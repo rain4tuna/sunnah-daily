@@ -494,11 +494,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "شَقَقْتُ نِطَاقِي فَأَوْكَأْتُ بِهِ السِّقَاءَ، فَسُمِّيَتْ ذَاتَ النِّطَاقَيْنِ",
-    "terjemah": "Aku membelah ikat pinggangku menjadi dua lalu mengikat wadah minuman dengannya, maka aku dinamai Dzatun Nithaqain.",
+    "arab": "...فَقُلْتُ لِأَبِي بَكْرٍ: وَاللَّهِ مَا أَجِدُ شَيْئًا أَرْبِطُ بِهِ إِلَّا نِطَاقِي، قَالَ: فَشُقِّيهِ بِاثْنَيْنِ، فَارْبِطِيهِ: بِوَاحِدٍ السِّقَاءَ، وَبِالآخَرِ السُّفْرَةَ، فَفَعَلْتُ، فَلِذَلِكَ سُمِّيَتْ ذَاتَ النِّطَاقَيْنِ",
+    "terjemah": "...Maka aku berkata kepada Abu Bakar, 'Demi Allah, aku tidak mendapati sesuatu pun untuk mengikatnya selain ikat pinggangku.' Beliau berkata, 'Belahlah menjadi dua, lalu ikatlah wadah air minum dengan salah satunya dan kantong makanan dengan yang lainnya.' Maka aku pun melakukannya, dan karena itulah (ia) dinamai Dzatun Nithaqain.",
     "sumber": "HR. Bukhari no. 2979",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:2979"
    },
    "faedah": "Andil sekecil apa pun dalam perjuangan dakwah akan bernilai abadi di hadapan Allah.",
    "latar_faedah": "kitab",
@@ -508,7 +509,102 @@
     "pengorbanan"
    ],
    "id": "ep020-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Inti peristiwa ini shahih dan diriwayatkan dalam Shahih Al-Bukhari (no. 2979 dan 3905). Terdapat dua detail dalam narasi yang perlu diluruskan: 1) Pembelahan ikat pinggang bukan murni inisiatif mandiri Asma secara langsung, melainkan atas arahan ayahnya (Abu Bakar) setelah Asma mengadu tak menemukan tali lain. 2) Gelar 'Dzatun Nithaqain' dalam riwayat sejarah (seperti riwayat Ibnu Ishaq dan Az-Zubair bin Bakkar dalam Al-Isti'ab dan Fathul Bari) disematkan langsung oleh Rasulullah ﷺ yang mendoakannya diganti dua ikat pinggang di surga, bukan disematkan oleh para sahabat.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv7Nltpe4v_a4Fg3i5Zvf1bRq6-P55ziTMLnh2UpfOjPkZPh38ukpnQUMTzcU8xIJopXIa0JSQ13r3lSUxcvvvvSJUOQ_e6YJOCTmr6wWiJfkOMC9VjqTYh4Y1OEP6",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjHzRWFfUKgMFFi567Nqpxme9U9p1peDxfzwbIiJC6J_OUeUU_0LHpupgOMJ7s78T46mFnV99XvXisl-RNo-D7zBYzmClDzrAF49Dg98exrcFSJm4Fm0LCzkaBqRoCmSLJ7CnmkgeKzc7kIrzgIbzHG-5T4UOZV_-tbpY4Z3ci7E77YonDigz4C_oXog_v_FZdxPRdIH6Mk12NWhU1oDbS8tcCexbgnyDu7aWiiK48bd6yVeBAp-rWTtHU6KbFIDOumEKfbxd5xuPVeiu_ypapXO14f81OHqP2pq8DsiNzIPhmC1OQSYdiYZ8LzCfmblGR2094Ahv8cSA8lG4wN3iffiLwlXzAraoyBerfoObGGLLsfKB0AFX1UQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv7Nltpe4v_a4Fg3i5Zvf1bRq6-P55ziTMLnh2UpfOjPkZPh38ukpnQUMTzcU8xIJopXIa0JSQ13r3lSUxcvvvvSJUOQ_e6YJOCTmr6wWiJfkOMC9VjqTYh4Y1OEP6",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSgJPtaINF1A0T6bSrIYuW1TqCWE1T9Ceww6j00rkAaS2EnKWtuByAHYDtrLYMh9NGjLqq-lOAmVgZ1Pc9OoqHhwSg0vID0TiRyj-ltnuumx_TNCtospKH49ACQ9RdMB3miayybu_Zwfa2OX8sL8Jgq1Z9hVuWKLNo96Dkjo2FSYWDAUvUmFy194VU49gj-luh-96aYrwU6n_4jPzZ"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah kamu kisah di balik gelar wanita pemilik dua ikat pinggang?",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "belt",
+      "star"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Menjelang hijrah, Asma binti Abi Bakr sibuk menyiapkan kantong makanan dan minuman untuk Rasulullah ﷺ serta ayahnya.",
+      "label": "Menyiapkan Bekal Hijrah",
+      "ikon": [
+       "roti",
+       "gelas"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "food bag",
+       "water container"
+      ]
+     },
+     {
+      "narasi": "Namun ketika bekal hendak diikat, tidak ditemukan seutas tali pun di dalam rumah.",
+      "label": "Tak Ada Seutas Tali",
+      "ikon": [
+       "rumah"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "rope",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Tanpa ragu, Asma merobek sabuk kain bajunya menjadi dua helai untuk mengikat perbekalan tersebut.",
+      "label": "Membelah Ikat Pinggang",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "belt",
+       "cloth"
+      ]
+     },
+     {
+      "narasi": "Berkat pengorbanan tulus ini, para sahabat menyematkan gelar mulia kepadanya, Dzatun Nithaqain.",
+      "label": "Gelar Dzatun Nithaqain",
+      "ikon": [
+       "bintang",
+       "cahaya"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "light",
+       "desert path"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Andil sekecil apa pun dalam perjuangan dakwah akan bernilai abadi di hadapan Allah.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "scale",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini",
+     "narasi": "Simpan video penuh teladan ini. Pengorbanan tulus selalu bernilai abadi. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgTQ6Y-AHHC/",
+   "fb": "https://www.facebook.com/reel/1094502166922715",
+   "yt": "https://youtube.com/shorts/jTXUMylN58o",
+   "waktu_posting": "2026-11-28T21:53:35"
   },
   {
    "menit": "20:25",
