@@ -623,11 +623,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Kisah penugasan Abdullah bin Abi Bakr dan Amir bin Fuhairah dalam perjalanan hijrah Nabi ﷺ.",
+    "arab": "«...يَبِيتُ عِنْدَهُمَا عَبْدُ اللَّهِ بْنُ أَبِي بَكْرٍ... فَلَا يَسْمَعُ أَمْرًا يُكْتَادَانِ بِهِ إِلَّا وَعَاهُ... وَيَرْعَى عَلَيْهِمَا عَامِرُ بْنُ فُهَيْرَةَ... وَاسْتَأْجَرَ رَسُولُ اللَّهِ ﷺ وَأَبُو بَكْرٍ... هَادِيًا خِرِّيتًا»",
+    "terjemah": "\"...Abdullah bin Abu Bakar bermalam bersama keduanya... tidaklah ia mendengar suatu rencana tipu daya (kaum Quraisy) terhadap keduanya melainkan ia memahaminya... dan Amir bin Fuhairah menggembalakan kambing perahan untuk keduanya... serta Rasulullah ﷺ dan Abu Bakar menyewa... seorang penunjuk jalan yang mahir.\"",
     "sumber": "HR. Bukhari no. 3905",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3905"
    },
    "faedah": "Tawakal yang benar harus dibarengi ikhtiar cerdas dan persiapan yang terencana matang.",
    "latar_faedah": "gurun",
@@ -637,7 +638,89 @@
     "tawakal"
    ],
    "id": "ep020-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini shahih dan berlandaskan riwayat HR. Bukhari no. 3905 mengenai peran Abdullah bin Abi Bakar mencari informasi, Amir bin Fuhairah menyediakan susu, dan penyewaan penunjuk jalan ahli (Abdullah bin Uraiqith). Adapun detail kambing Amir bin Fuhairah digembalakan mengikuti jejak Abdullah guna menghapus bekas langkah kakinya diriwayatkan oleh Ibnu Ishaq dalam As-Sirah An-Nabawiyyah.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana cara Rasulullah ﷺ mengecoh musuh yang mengejarnya saat hijrah?",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "stiker": [
+      "footprint",
+      "desert",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Madinah berada di utara Makkah, namun Rasulullah ﷺ justru melangkah ke selatan menuju Jabal Tsur.",
+      "label": "Menuju Arah Berlawanan",
+      "ikon": [
+       "gunung",
+       "gua"
+      ],
+      "ilustrasi": "gua",
+      "stiker": [
+       "mountain",
+       "cave",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Beliau menyewa penunjuk jalan ahli, dan menugaskan putra Abu Bakar radhiyallahu 'anhu mencari informasi di Makkah.",
+      "label": "Mempersiapkan Rencana Matang",
+      "ikon": [
+       "gulungan",
+       "kunci"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "scroll",
+       "city",
+       "key"
+      ]
+     },
+     {
+      "narasi": "Tak hanya itu, Amir bin Fuhairah diperintahkan menggembala kambing di atas jalan setapak guna menghapus jejak kaki mereka.",
+      "label": "Menghapus Jejak Kaki",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "footprint",
+       "sand",
+       "path"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tawakal sejati harus selalu dibarengi dengan ikhtiar cerdas dan persiapan yang matang.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Maksimalkan ikhtiarmu sebelum berserah diri kepada Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgTU20cBoxS/",
+   "fb": "https://www.facebook.com/reel/1154899460457555",
+   "yt": "https://youtube.com/shorts/JYIc0OKWq_Y",
+   "waktu_posting": "2026-11-28T22:28:13"
   },
   {
    "menit": "26:45",

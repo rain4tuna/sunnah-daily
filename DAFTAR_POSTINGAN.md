@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 171 video. Waktu dalam WIB, terbaru di atas.
+Total: 172 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 29 Nov 2026 05.28 | ep020-06 | Ikhtiar Cerdas Menghapus Jejak Musuh | HR. Bukhari no. 3905 (shahih) | [IG](https://www.instagram.com/reel/DgTU20cBoxS/) · [YouTube](https://youtube.com/shorts/JYIc0OKWq_Y) · [FB](https://www.facebook.com/reel/1154899460457555) |
 | 29 Nov 2026 04.53 | ep020-05 | Kisah Pemilik Dua Ikat Pinggang | HR. Bukhari no. 2979 (shahih) | [IG](https://www.instagram.com/reel/DgTQ6Y-AHHC/) · [YouTube](https://youtube.com/shorts/jTXUMylN58o) · [FB](https://www.facebook.com/reel/1094502166922715) |
 | 29 Nov 2026 02.19 | ep020-04 | Berhijrah Menggunakan Harta Sendiri | HR. Bukhari no. 3905 (shahih) | [IG](https://www.instagram.com/reel/DgS_PAmBd2n/) · [YouTube](https://youtube.com/shorts/fw5g1cxRuYs) · [FB](https://www.facebook.com/reel/944775451923175) |
 | 29 Nov 2026 00.17 | ep020-03 | Menjaga Amanah Milik Musuh Bebuyutan | QS. Al-An'am: 33 | [IG](https://www.instagram.com/reel/DgSxSe8Oqv1/) · [YouTube](https://youtube.com/shorts/2rywDB12kvs) · [FB](https://www.facebook.com/reel/1178944254481071) |
