@@ -262,11 +262,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "فَإِنَّهُمْ لَا يُكَذِّبُونَكَ وَلَٰكِنَّ الظَّالِمِينَ بِآيَاتِ اللَّهِ يَجْحَدُونَ",
-    "terjemah": "Sebenarnya mereka bukan mendustakan engkau, tetapi orang-orang yang zalim itu mengingkari ayat-ayat Allah.",
+    "arab": "قَدْ نَعْلَمُ إِنَّهُ لَيَحْزُنُكَ الَّذِي يَقُولُونَ ۖ فَإِنَّهُمْ لَا يُكَذِّبُونَكَ وَلَٰكِنَّ الظَّالِمِينَ بِآيَاتِ اللَّهِ يَجْحَدُونَ",
+    "terjemah": "Sungguh, Kami mengetahui bahwa apa yang mereka katakan itu menyedihkan hatimu, karena sebenarnya mereka bukan mendustakan engkau, melainkan orang-orang yang zalim itu mengingkari ayat-ayat Allah.",
     "sumber": "QS. Al-An'am: 33",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://tafsirweb.com/2179-surat-al-anam-ayat-33.html"
    },
    "faedah": "Amanah wajib dijaga dan ditunaikan dengan jujur, bahkan kepada orang yang memusuhi kita.",
    "latar_faedah": "kitab",
@@ -276,7 +277,87 @@
     "kejujuran"
    ],
    "id": "ep020-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa musuh bebuyutan justru menitipkan harta paling berharga kepada Nabi ﷺ?",
+     "ikon": [
+      "koin"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "gold coins",
+      "jewelry box",
+      "night city"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Kaum musyrikin Quraisy mencaci maki dakwah beliau, tetapi tetap menitipkan emas dan perhiasan.",
+      "label": "Harta Musuh Dititipkan",
+      "ikon": [
+       "koin"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "gold coins",
+       "jewelry"
+      ]
+     },
+     {
+      "narasi": "Di seantero Makkah, mereka tidak menemukan sosok yang lebih amanah selain Rasulullah ﷺ.",
+      "label": "Sosok Paling Terpercaya",
+      "ikon": [
+       "timbangan",
+       "hati"
+      ],
+      "ilustrasi": "kabah",
+      "stiker": [
+       "scale",
+       "stone wall"
+      ]
+     },
+     {
+      "narasi": "Saat berhijrah, beliau tidak mengambilnya, melainkan menugaskan Ali radhiyallahu 'anhu tinggal tiga hari demi mengembalikan semuanya secara utuh.",
+      "label": "Mengembalikan Harta Utuh",
+      "ikon": [
+       "kunci",
+       "kalender"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "desert hill",
+       "calendar",
+       "key"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Amanah wajib kita jaga dan tunaikan dengan jujur, bahkan kepada orang yang memusuhi kita.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "balance scale",
+      "treasure chest"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini agar bermanfaat",
+     "narasi": "Simpan video ini agar bermanfaat. Keluhuran akhlak terbukti saat kita tetap menjaga amanah para penentang. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgSxSe8Oqv1/",
+   "fb": "https://www.facebook.com/reel/1178944254481071",
+   "yt": "https://youtube.com/shorts/2rywDB12kvs",
+   "waktu_posting": "2026-11-28T17:17:22"
   },
   {
    "menit": "16:45",
