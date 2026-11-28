@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 169 video. Waktu dalam WIB, terbaru di atas.
+Total: 170 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 29 Nov 2026 02.19 | ep020-04 | Berhijrah Menggunakan Harta Sendiri | HR. Bukhari no. 3905 (shahih) | [IG](https://www.instagram.com/reel/DgS_PAmBd2n/) · [YouTube](https://youtube.com/shorts/fw5g1cxRuYs) · [FB](https://www.facebook.com/reel/944775451923175) |
 | 29 Nov 2026 00.17 | ep020-03 | Menjaga Amanah Milik Musuh Bebuyutan | QS. Al-An'am: 33 | [IG](https://www.instagram.com/reel/DgSxSe8Oqv1/) · [YouTube](https://youtube.com/shorts/2rywDB12kvs) · [FB](https://www.facebook.com/reel/1178944254481071) |
 | 28 Nov 2026 21.23 | ep020-02 | Pemuda yang Menantang Pedang Terhunus | QS. Al-Anfal: 30 | [IG](https://www.instagram.com/reel/DgSdY68onhY/) · [YouTube](https://youtube.com/shorts/woq6sBeC-S8) · [FB](https://www.facebook.com/reel/1731905021792124) |
 | 28 Nov 2026 20.54 | ep020-01 | Tangisan Bahagia Menemani Nabi Berhijrah | Sirah Ibnu Hisyam (1/485) & Musnad Ishaq bin Rahawayh (no. 1279); asalnya dalam HR. Bukhari no. 3905 (shahih) | [IG](https://www.instagram.com/reel/DgSaBSJBpf0/) · [YouTube](https://youtube.com/shorts/0jDiV93l11Y) · [FB](https://www.facebook.com/reel/1688013106293543) |

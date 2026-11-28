@@ -376,11 +376,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "لَا إِلَّا بِالثَّمَنِ",
-    "terjemah": "Tidak, kecuali dengan membayarnya.",
+    "arab": "...فَقَالَ أَبُو بَكْرٍ: فَخُذْ -بِأَبِي أَنْتَ يَا رَسُولَ اللَّهِ- إِحْدَى رَاحِلَتَيَّ هَاتَيْنِ، قَالَ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «بِالثَّمَنِ»...",
+    "terjemah": "Abu Bakar berkata: 'Ambillah—tebusanmu ayahku wahai Rasulullah—salah satu dari kedua unta tungganganku ini.' Rasulullah ﷺ bersabda: '(Hanya) dengan membayar harganya.'",
     "sumber": "HR. Bukhari no. 3905",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3905"
    },
    "faedah": "Usahakan menunaikan amal ibadah dengan biaya dan pengorbanan dari harta kita sendiri.",
    "latar_faedah": "gurun",
@@ -390,7 +391,91 @@
     "harta"
    ],
    "id": "ep020-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Rasulullah ﷺ menolak hadiah unta terbaik untuk perjalanan hijrah beliau?",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "kafilah",
+     "stiker": [
+      "footprint",
+      "sand",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Abu Bakar radhiyallahu 'anhu telah merawat dua unta berbulan-bulan dan menyerahkannya secara cuma-cuma.",
+      "label": "Hadiah Unta Terbaik",
+      "ikon": [
+       "kalender",
+       "jejak"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "calendar",
+       "path",
+       "night sky"
+      ]
+     },
+     {
+      "narasi": "Biasanya Nabi ﷺ senang menerima hadiah, namun kali ini beliau bersikeras membelinya dengan harga penuh.",
+      "label": "Membayar Harga Penuh",
+      "ikon": [
+       "koin",
+       "timbangan"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "coins",
+       "scale",
+       "market"
+      ]
+     },
+     {
+      "narasi": "Hijrah adalah ibadah agung, sehingga beliau ingin seluruh pengorbanan murni bersumber dari hartanya sendiri.",
+      "label": "Ibadah Murni Harta Sendiri",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "heart",
+       "sunlight",
+       "mountain"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Usahakan menunaikan amal ibadah dengan biaya dan pengorbanan dari harta kita sendiri.",
+     "ikon": [
+      "koin"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "coins",
+      "treasure",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini untuk diamalkan",
+     "narasi": "Simpan video ini untuk diamalkan. Berkorbanlah dengan hartamu sendiri demi menggapai rida-Nya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgS_PAmBd2n/",
+   "fb": "https://www.facebook.com/reel/944775451923175",
+   "yt": "https://youtube.com/shorts/fw5g1cxRuYs",
+   "waktu_posting": "2026-11-28T19:19:20"
   },
   {
    "menit": "18:05",
