@@ -145,11 +145,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Maka Nabi ﷺ mengusap kantong susunya seraya menyebut asma Allah dan berdoa, seketika kambing itu merenggangkan kakinya dan mengeluarkan susu dengan deras.",
+    "arab": "«... فَدَعَا بِهَا رَسُولُ اللَّهِ ﷺ، فَمَسَحَ بِيَدِهِ ضَرْعَهَا، وَسَمَّى اللَّهَ تَعَالَى، وَدَعَا لَهَا فِي شَاتِهَا، فَتَفَاجَّتْ عَلَيْهِ وَدَرَّتْ وَاجْتَرَّتْ ...»",
+    "terjemah": "... Maka Rasulullah ﷺ meminta kambing itu dibawakan, lalu beliau mengusap kantong susunya dengan tangan beliau, menyebut nama Allah Ta'ala, dan mendoakan keberkahan pada kambingnya. Seketika kambing itu merenggangkan kedua kakinya, mengalirkan susu, dan memamah biak...",
     "sumber": "HR. Al-Hakim dalam Al-Mustadrak no. 4274",
-    "derajat_kata_ustadz": "Disahihkan Al-Hakim dan Adz-Dzahabi, dihasankan Syaikh Al-Albani",
-    "dari_video": true
+    "derajat": "hasan",
+    "penilai": "Syaikh Al-Albani (dalam Takhrij Fiqh As-Sirah; disahihkan oleh Al-Hakim dan disepakati Adz-Dzahabi)",
+    "rujukan": "https://www.islamweb.net/ar/fatwa/229064/"
    },
    "faedah": "Mulailah setiap urusan dengan menyebut nama Allah agar mendatangkan keberkahan yang tak terduga.",
    "latar_faedah": "lentera",
@@ -159,7 +160,100 @@
     "pertolongan allah"
    ],
    "id": "ep021-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bisakah seekor kambing yang kurus kering memancarkan susu yang sangat melimpah ruah?",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "milk",
+      "desert",
+      "sun"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat musim paceklik dahsyat, rombongan Rasulullah ﷺ melintasi kemah Ummu Ma'bad radhiyallahu 'anha.",
+      "label": "Singgah di Kemah Sahabat",
+      "ikon": [
+       "tenda",
+       "matahari"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "tent",
+       "desert",
+       "sun"
+      ]
+     },
+     {
+      "narasi": "Di sana ada kambing betina yang begitu kurus hingga tak sanggup ikut digembalakan.",
+      "label": "Kambing Kurus Lemah",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "sand",
+       "mountain"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ meminta izin memerahnya, lalu membaca bismillah dan memohon berkah kepada Allah.",
+      "label": "Doa Memohon Berkah",
+      "ikon": [
+       "cahaya",
+       "gelas"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "cup",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Seketika kambing memancarkan susu melimpah ruah, mengenyangkan seluruh rombongan hingga menyisakan satu bejana penuh.",
+      "label": "Susu Melimpah Penuh Berkah",
+      "ikon": [
+       "gelas",
+       "tetes_air"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "bowl",
+       "milk"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mulailah setiap urusan dengan menyebut nama Allah agar mendatangkan keberkahan yang tak terduga.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Keberkahan selalu hadir bersama nama Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgVCPD3AMFH/",
+   "fb": "https://www.facebook.com/reel/1829873534959432",
+   "yt": "https://youtube.com/shorts/eBjRaDCRk-4",
+   "waktu_posting": "2026-11-29T14:24:10"
   },
   {
    "menit": "16:13",

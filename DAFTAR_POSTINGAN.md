@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 175 video. Waktu dalam WIB, terbaru di atas.
+Total: 176 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 29 Nov 2026 21.24 | ep021-02 | Berkah Kambing Kurus Ummu Ma'bad | HR. Al-Hakim dalam Al-Mustadrak no. 4274 (hasan) | [IG](https://www.instagram.com/reel/DgVCPD3AMFH/) · [YouTube](https://youtube.com/shorts/eBjRaDCRk-4) · [FB](https://www.facebook.com/reel/1829873534959432) |
 | 29 Nov 2026 21.01 | ep021-01 | Pelayanan Tulus Sahabat Sejati | HR. Bukhari no. 3615, 3652 dan Muslim no. 2009 (3007) (shahih) | [IG](https://www.instagram.com/reel/DgU_uezSfAk/) · [YouTube](https://youtube.com/shorts/ugFFSoCGZmI) · [FB](https://www.facebook.com/reel/1302844558680592) |
 | 29 Nov 2026 15.48 | ep020-08 | Perpisahan Mengharukan dengan Tanah Kelahiran | HR. Tirmidzi no. 3925 (shahih) | [IG](https://www.instagram.com/reel/DgUb4IiN4SG/) · [YouTube](https://youtube.com/shorts/RH2pBWkW7pY) · [FB](https://www.facebook.com/reel/1675379610733294) |
 | 29 Nov 2026 10.10 | ep020-07 | Jangan Sedih, Allah Bersama Kita | QS. At-Taubah: 40 | [IG](https://www.instagram.com/reel/DgT1NlGC770/) · [YouTube](https://youtube.com/shorts/HEfT1RpPXss) · [FB](https://www.facebook.com/reel/1448103187485312) |
