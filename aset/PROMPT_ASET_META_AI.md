@@ -56,7 +56,7 @@ yang diputar berulang. Prompt gerakannya ada di bagian 8.
    + BLOK GAYA KARAKTER.
 4. Latar belakang putih polos memang disengaja: nanti aku hapus otomatis jadi PNG transparan, lalu dirapikan dan
    dikecilkan ukurannya.
-5. Simpan hasil ke `D:\sunnah-daily\aset\mentah\<kategori>\` dengan nama sesuai kolom **File** di tabel
+5. Simpan hasil ke `E:\sunnah-daily\aset\mentah\<kategori>\` dengan nama sesuai kolom **File** di tabel
    (mis. `aset/mentah/karakter/k01_p03.png`). PNG atau JPG dua-duanya oke.
 
 ---

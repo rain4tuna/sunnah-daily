@@ -1,7 +1,7 @@
 PROMPT GOOGLE FLOW (VEO) - BATCH 1 (Sirah #1-#12)
 ==================================================================
 Aset dipanggil dengan @NAMA ASET DI FLOW (nama sama dengan file yang diunduh dari Flow, tanpa .jpg).
-Di baris ASET / FRAME, kode file di D:\sunnah-daily\aset\mentah\ ditulis di dalam kurung.
+Di baris ASET / FRAME, kode file di E:\sunnah-daily\aset\mentah\ ditulis di dalam kurung.
 Hasil video disimpan ke: aset\mentah\gerak\<HASIL>.mp4
 
 DAFTAR ASET YANG DIPAKAI (kode file -> nama di Flow):
