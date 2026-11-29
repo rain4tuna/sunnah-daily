@@ -515,11 +515,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Kaum muslimin di Madinah biasa keluar setiap pagi ke al-Harrah menanti kedatangan Rasulullah ﷺ hingga panas siang memulangkan mereka.",
+    "arab": "...وَسَمِعَ الْمُسْلِمُونَ بِالْمَدِينَةِ مَخْرَجَ رَسُولِ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنْ مَكَّةَ، فَكَانُوا يَغْدُونَ كُلَّ غَدَاةٍ إِلَى الْحَرَّةِ، فَيَنْتَظِرُونَهُ حَتَّى يَرُدَّهُمْ حَرُّ الظَّهِيرَةِ...",
+    "terjemah": "...Dan kaum muslimin di Madinah telah mendengar berita keberangkatan Rasulullah ﷺ dari Makkah. Mereka pun keluar setiap pagi menuju al-Harrah untuk menanti beliau, hingga terik siang memaksa mereka kembali pulang...",
     "sumber": "HR. Bukhari no. 3906",
-    "derajat_kata_ustadz": "Shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3906"
    },
    "faedah": "Cinta sejati kepada Rasulullah ﷺ dibuktikan dengan kesabaran menanti dan ketaatan mengamalkan sunnahnya.",
    "latar_faedah": "lentera",
@@ -529,7 +530,105 @@
     "kesabaran"
    ],
    "id": "ep021-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Seberapa besarkah kerinduan para sahabat di Madinah menanti kedatangan kekasih hati mereka?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "heart",
+      "sunrise",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Kabar hijrahnya Rasulullah ﷺ telah sampai ke telinga kaum Anshar di Madinah.",
+      "label": "Kabar Hijrah Telah Tiba",
+      "ikon": [
+       "gulungan",
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "scroll",
+       "desert",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Setiap pagi usai shalat Subuh, mereka berbondong-bondong keluar menuju tanah lapang al-Harrah.",
+      "label": "Menanti di al-Harrah",
+      "ikon": [
+       "masjid",
+       "sajadah"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "stiker": [
+       "mosque",
+       "prayer mat",
+       "morning"
+      ]
+     },
+     {
+      "narasi": "Mereka setia menunggu hingga panas matahari tengah hari memaksa mereka kembali pulang.",
+      "label": "Setia di Bawah Terik",
+      "ikon": [
+       "matahari",
+       "rumah"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "sun",
+       "house",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Keesokan harinya, penantian penuh cinta dan kerinduan itu pun kembali mereka ulang.",
+      "label": "Kerinduan Tiada Henti",
+      "ikon": [
+       "kalender",
+       "cahaya"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "calendar",
+       "light",
+       "sky"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Buktikan cinta sejati kepada Rasulullah ﷺ dengan sabar dan setia mengamalkan sunnahnya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light",
+      "book"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Begitulah besarnya kerinduan para sahabat kepada Rasulullah ﷺ. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgV1XUIvQHA/",
+   "fb": "https://www.facebook.com/reel/1017307351427144",
+   "yt": "https://youtube.com/shorts/zbhh7dPyojo",
+   "waktu_posting": "2026-11-29T21:50:26"
   },
   {
    "menit": "31:05",

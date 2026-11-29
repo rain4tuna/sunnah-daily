@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 178 video. Waktu dalam WIB, terbaru di atas.
+Total: 179 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 30 Nov 2026 04.50 | ep021-05 | Rindu Berat Menanti Sang Kekasih | HR. Bukhari no. 3906 (shahih) | [IG](https://www.instagram.com/reel/DgV1XUIvQHA/) · [YouTube](https://youtube.com/shorts/zbhh7dPyojo) · [FB](https://www.facebook.com/reel/1017307351427144) |
 | 30 Nov 2026 02.45 | ep021-04 | Satu Seruan Menembus Puluhan Jiwa | HR. Muslim no. 1814 (shahih) | [IG](https://www.instagram.com/reel/DgVnCl_q5iw/) · [YouTube](https://youtube.com/shorts/yl8HW8wyuh0) · [FB](https://www.facebook.com/reel/1726872005821802) |
 | 30 Nov 2026 00.19 | ep021-03 | Gambaran Fisik Manusia Paling Mulia | HR. Al-Hakim no. 4274, Ath-Thabarani dalam Al-Mu'jam Al-Kabir no. 3605, dan Ibnu Sa'd dalam Ath-Thabaqat Al-Kubra (1/230) (hasan) | [IG](https://www.instagram.com/reel/DgVWRXwz1c7/) · [YouTube](https://youtube.com/shorts/yf8RyEPob6E) · [FB](https://www.facebook.com/reel/1773999167645228) |
 | 29 Nov 2026 21.24 | ep021-02 | Berkah Kambing Kurus Ummu Ma'bad | HR. Al-Hakim dalam Al-Mustadrak no. 4274 (hasan) | [IG](https://www.instagram.com/reel/DgVCPD3AMFH/) · [YouTube](https://youtube.com/shorts/eBjRaDCRk-4) · [FB](https://www.facebook.com/reel/1829873534959432) |
