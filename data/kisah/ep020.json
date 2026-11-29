@@ -739,11 +739,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
-    "terjemah": "Ketika dia berkata kepada sahabatnya, 'Jangan engkau bersedih, sesungguhnya Allah bersama kita.'",
+    "arab": "... إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا ...",
+    "terjemah": "... ketika keduanya berada dalam gua, ketika dia berkata kepada sahabatnya, 'Jangan engkau bersedih, sesungguhnya Allah bersama kita.' ...",
     "sumber": "QS. At-Taubah: 40",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/9?from=40&to=40"
    },
    "faedah": "Kepanikan akan sirna ketika hati yakin bahwa pertolongan Allah selalu menyertai hamba-Nya.",
    "latar_faedah": "langit",
@@ -753,7 +754,88 @@
     "pertolongan Allah"
    ],
    "id": "ep020-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apa yang sebenarnya terjadi di bibir Gua Tsur saat musuh mengepung begitu dekat?",
+     "ikon": [
+      "gua"
+     ],
+     "ilustrasi": "gua",
+     "stiker": [
+      "cave",
+      "mountain"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Pasukan pelacak Quraisy akhirnya tiba tepat di mulut Gua Tsur, tempat Rasulullah ﷺ dan Abu Bakar bersembunyi.",
+      "label": "Pengepungan di Mulut Gua",
+      "ikon": [
+       "jejak",
+       "gua"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "cave",
+       "tracks",
+       "rock"
+      ]
+     },
+     {
+      "narasi": "Melihat musuh begitu dekat, Abu Bakar cemas bila ada yang menunduk melihat kaki, mereka pasti ketahuan.",
+      "label": "Kecemasan Abu Bakar",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "footprint",
+       "sand",
+       "shadow"
+      ]
+     },
+     {
+      "narasi": "Namun, Nabi ﷺ dengan tenang meneguhkan, jangan takut karena Allah adalah pihak ketiga yang menjaga mereka.",
+      "label": "Tenang Bersama Allah",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kepanikan kita seketika sirna saat hati sepenuhnya yakin bahwa pertolongan Allah selalu menyertai hamba-Nya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "heart",
+      "dawn",
+      "sun"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video pengingat ini",
+     "narasi": "Simpan video pengingat ini. Jangan pernah bersedih, pertolongan Allah selalu dekat bersama kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgT1NlGC770/",
+   "fb": "https://www.facebook.com/reel/1448103187485312",
+   "yt": "https://youtube.com/shorts/HEfT1RpPXss",
+   "waktu_posting": "2026-11-29T03:10:54"
   },
   {
    "menit": "29:25",
