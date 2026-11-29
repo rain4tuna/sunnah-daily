@@ -271,12 +271,13 @@
     }
    ],
    "dalil": {
-    "jenis": "atsar",
-    "arab": "",
-    "terjemah": "Aku melihat seorang lelaki yang tampak rupawan, wajahnya berseri-seri, penampilannya elok, bila diam tampak berwibawa, dan bila berbicara tampak agung bercahaya.",
-    "sumber": "Thabaqat Ibnu Sa'd (Kisah Ummu Ma'bad)",
-    "derajat_kata_ustadz": "Jalur periwayatannya banyak dan saling menguatkan",
-    "dari_video": true
+    "jenis": "hadits",
+    "arab": "«رَأَيْتُ رَجُلًا ظَاهِرَ الْوَضَاءَةِ، أَبْلَجَ الْوَجْهِ، حَسَنَ الْخَلْقِ... إِنْ صَمَتَ فَعَلَيْهِ الْوَقَارُ، وَإِنْ تَكَلَّمَ سَمَاهُ وَعَلَاهُ الْبَهَاءُ»",
+    "terjemah": "\"Aku melihat seorang lelaki yang tampak rupawan, berwajah cerah berseri-seri, elok fisiknya... bila diam tampak berwibawa, dan bila berbicara tampak agung bercahaya.\"",
+    "sumber": "HR. Al-Hakim no. 4274, Ath-Thabarani dalam Al-Mu'jam Al-Kabir no. 3605, dan Ibnu Sa'd dalam Ath-Thabaqat Al-Kubra (1/230)",
+    "derajat": "hasan",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://islamweb.net/ar/fatwa/30049"
    },
    "faedah": "Mengenal sifat mulia Rasulullah ﷺ menumbuhkan kerinduan dan kecintaan sejati kepada beliau.",
    "latar_faedah": "kitab",
@@ -286,7 +287,90 @@
     "akhlak mulia"
    ],
    "id": "ep021-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah Anda membayangkan betapa menakjubkannya perawakan fisik Rasulullah ﷺ?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "sunlight",
+      "dawn",
+      "horizon"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat suaminya terheran-heran melihat susu di rumah, Ummu Ma'bad melukiskan sosok beliau dengan sangat indah.",
+      "label": "Kisah di Rumah Ummu Ma'bad",
+      "ikon": [
+       "gelas",
+       "rumah"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "glass",
+       "milk",
+       "home"
+      ]
+     },
+     {
+      "narasi": "Beliau berwajah cerah berseri, berpostur proporsional, bermata hitam pekat, serta bersuara tegas penuh wibawa.",
+      "label": "Kemuliaan Fisik Rasulullah ﷺ",
+      "ikon": [
+       "bintang",
+       "cahaya"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "light",
+       "star",
+       "glow"
+      ]
+     },
+     {
+      "narasi": "Tutur katanya manis laksana untaian mutiara, hingga sang suami langsung rindu untuk menyusul beliau.",
+      "label": "Kerinduan yang Mendalam",
+      "ikon": [
+       "hati",
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "desert",
+       "footsteps",
+       "pearl"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mengenal sifat mulia Rasulullah ﷺ menumbuhkan kerinduan dan kecintaan sejati kepada beliau.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "light",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah indah ini",
+     "narasi": "Bagikan kisah indah ini agar semakin banyak yang mengenal perawakan Rasulullah ﷺ. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgVWRXwz1c7/",
+   "fb": "https://www.facebook.com/reel/1773999167645228",
+   "yt": "https://youtube.com/shorts/yf8RyEPob6E",
+   "waktu_posting": "2026-11-29T17:19:00"
   },
   {
    "menit": "23:08",
