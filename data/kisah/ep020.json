@@ -855,10 +855,11 @@
    "dalil": {
     "jenis": "hadits",
     "arab": "وَاللَّهِ إِنَّكِ لَخَيْرُ أَرْضِ اللَّهِ، وَأَحَبُّ أَرْضِ اللَّهِ إِلَى اللَّهِ، وَلَوْلَا أَنِّي أُخْرِجْتُ مِنْكِ مَا خَرَجْتُ",
-    "terjemah": "Demi Allah, sungguh engkau adalah sebaik-baik bumi Allah dan bumi yang paling dicintai Allah. Seandainya aku tidak diusir darimu, aku tidak akan keluar.",
+    "terjemah": "Demi Allah, sungguh engkau adalah sebaik-baik bumi Allah dan bumi yang paling dicintai Allah. Seandainya aku tidak diusir darimu, niscaya aku tidak akan keluar.",
     "sumber": "HR. Tirmidzi no. 3925",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/tirmidhi:3925"
    },
    "faedah": "Mencintai tanah air adalah fitrah, namun ketaatan kepada agama adalah prioritas tertinggi.",
    "latar_faedah": "gurun",
@@ -868,7 +869,86 @@
     "kota Makkah"
    ],
    "id": "ep020-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Rasulullah ﷺ begitu berat saat harus melangkahkan kaki meninggalkan kota Makkah?",
+     "ikon": [
+      "kabah"
+     ],
+     "ilustrasi": "kabah",
+     "stiker": [
+      "city",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sebelum melangkah jauh, Rasulullah ﷺ sempat berhenti dan menatap Makkah dengan duka mendalam.",
+      "label": "Berhenti Menatap Penuh Kerinduan",
+      "ikon": [
+       "jejak",
+       "hati"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "footprints",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Beliau berucap lirih bahwa Makkah adalah tanah terbaik yang paling dicintai Allah.",
+      "label": "Bumi Paling Dicintai Allah",
+      "ikon": [
+       "cahaya",
+       "bulan_bintang"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "city",
+       "moon"
+      ]
+     },
+     {
+      "narasi": "Tanpa pengusiran zalim musyrikin, beliau takkan pergi, namun agama dan tauhid harus diselamatkan.",
+      "label": "Rela Berkorban Demi Agama",
+      "ikon": [
+       "gunung",
+       "kunci"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "mountain",
+       "sun"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mencintai tanah air adalah fitrah, namun ketaatan pada agama tetaplah prioritas tertinggi.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "scale",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Begitu agung pengorbanan Rasulullah ﷺ demi tegaknya tauhid. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgUb4IiN4SG/",
+   "fb": "https://www.facebook.com/reel/1675379610733294",
+   "yt": "https://youtube.com/shorts/RH2pBWkW7pY",
+   "waktu_posting": "2026-11-29T08:48:44"
   }
  ]
 }
