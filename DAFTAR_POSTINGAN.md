@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 177 video. Waktu dalam WIB, terbaru di atas.
+Total: 178 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 30 Nov 2026 02.45 | ep021-04 | Satu Seruan Menembus Puluhan Jiwa | HR. Muslim no. 1814 (shahih) | [IG](https://www.instagram.com/reel/DgVnCl_q5iw/) · [YouTube](https://youtube.com/shorts/yl8HW8wyuh0) · [FB](https://www.facebook.com/reel/1726872005821802) |
 | 30 Nov 2026 00.19 | ep021-03 | Gambaran Fisik Manusia Paling Mulia | HR. Al-Hakim no. 4274, Ath-Thabarani dalam Al-Mu'jam Al-Kabir no. 3605, dan Ibnu Sa'd dalam Ath-Thabaqat Al-Kubra (1/230) (hasan) | [IG](https://www.instagram.com/reel/DgVWRXwz1c7/) · [YouTube](https://youtube.com/shorts/yf8RyEPob6E) · [FB](https://www.facebook.com/reel/1773999167645228) |
 | 29 Nov 2026 21.24 | ep021-02 | Berkah Kambing Kurus Ummu Ma'bad | HR. Al-Hakim dalam Al-Mustadrak no. 4274 (hasan) | [IG](https://www.instagram.com/reel/DgVCPD3AMFH/) · [YouTube](https://youtube.com/shorts/eBjRaDCRk-4) · [FB](https://www.facebook.com/reel/1829873534959432) |
 | 29 Nov 2026 21.01 | ep021-01 | Pelayanan Tulus Sahabat Sejati | HR. Bukhari no. 3615, 3652 dan Muslim no. 2009 (3007) (shahih) | [IG](https://www.instagram.com/reel/DgU_uezSfAk/) · [YouTube](https://youtube.com/shorts/ugFFSoCGZmI) · [FB](https://www.facebook.com/reel/1302844558680592) |

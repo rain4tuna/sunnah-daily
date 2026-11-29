@@ -389,11 +389,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Buraidah bin al-Hushaib radhiyallahu 'anhu ikut berperang bersama Rasulullah ﷺ dalam enam belas peperangan.",
-    "sumber": "HR. Muslim no. 1813",
-    "derajat_kata_ustadz": "Shahih",
-    "dari_video": true
+    "arab": "«...غَزَا مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ سِتَّ عَشْرَةَ غَزْوَةً»",
+    "terjemah": "Bahwa Buraidah radhiyallahu 'anhu ikut berperang bersama Rasulullah ﷺ dalam enam belas peperangan.",
+    "sumber": "HR. Muslim no. 1814",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/muslim:1814b"
    },
    "faedah": "Sampaikanlah kebenaran dengan bijak dan lembut karena hidayah dapat mengubah jalan hidup seseorang.",
    "latar_faedah": "lentera",
@@ -403,7 +404,99 @@
     "keberkahan perjumpaan"
    ],
    "id": "ep021-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah masuk Islamnya Buraidah radhiyallahu 'anhu bersama kaumnya (sekitar 80 keluarga/jiwa) di al-Ghamim saat Nabi ﷺ berhijrah disebutkan oleh para ulama sirah dan tarajum (seperti Ibnu Sa'd dalam At-Tabaqat al-Kubra, Ibnu Abdil Barr dalam Al-Isti'ab, dan Ibnu Katsir dalam Al-Bidayah wan-Nihayah). Adapun hadits khusus mengenai rincian dialog tafa'ul nama (Buraidah/Sahm) dinilai dha'if jiddan oleh Syaikh Al-Albani (Silsilah adh-Dha'ifah no. 5450), namun narasi video tidak memuat rincian tersebut sehingga kisah aman.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana sebuah perjumpaan singkat di padang pasir mampu mengislamkan puluhan keluarga seketika?",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "stiker": [
+      "desert",
+      "footprints"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat perjalanan hijrah di al-Ghamim, Rasulullah ﷺ berpapasan dengan Buraidah bin al-Hushaib bersama rombongannya.",
+      "label": "Perjumpaan di Padang Pasir",
+      "ikon": [
+       "jejak",
+       "gunung"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "sand",
+       "mountain"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ menyapa dan mendakwahkan Islam dengan penuh kelembutan budi pekerti.",
+      "label": "Dakwah Penuh Kelembutan",
+      "ikon": [
+       "cahaya",
+       "hati"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Hidayah pun menyentuh hati Buraidah, hingga sekitar delapan puluh keluarga masuk Islam hari itu juga.",
+      "label": "Delapan Puluh Keluarga Bersyahadat",
+      "ikon": [
+       "hati",
+       "rumah"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Kelak, Buraidah radhiyallahu 'anhu setia berjuang mendampingi Nabi ﷺ dalam enam belas peperangan.",
+      "label": "Setia Menemani Nabi ﷺ",
+      "ikon": [
+       "bintang",
+       "kalender"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "star"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Sampaikanlah kebenaran dengan bijak dan lembut, karena kebaikan tulus mampu mengubah jalan hidup seseorang.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "scale",
+      "scroll"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah penuh berkah ini.",
+     "narasi": "Bagikan kisah penuh berkah ini. Sebuah sapaan lembut mampu membuka puluhan pintu hidayah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgVnCl_q5iw/",
+   "fb": "https://www.facebook.com/reel/1726872005821802",
+   "yt": "https://youtube.com/shorts/yl8HW8wyuh0",
+   "waktu_posting": "2026-11-29T19:45:36"
   },
   {
    "menit": "25:27",
