@@ -647,11 +647,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Orang-orang Anshar yang belum pernah melihat Rasulullah ﷺ menyapa Abu Bakar, hingga matahari mengenai Rasulullah ﷺ lalu Abu Bakar menaunginya dengan selendangnya.",
+    "arab": "...فَطَفِقَ مَنْ جَاءَ مِنَ الْأَنْصَارِ مِمَّنْ لَمْ يَرَ رَسُولَ اللَّهِ ﷺ يُحَيِّي أَبَا بَكْرٍ، حَتَّى أَصَابَتِ الشَّمْسُ رَسُولَ اللَّهِ ﷺ، فَأَقْبَلَ أَبُو بَكْرٍ حَتَّى ظَلَّلَ عَلَيْهِ بِرِدَائِهِ، فَعَرَفَ النَّاسُ رَسُولَ اللَّهِ ﷺ...",
+    "terjemah": "Maka mulailah orang-orang Anshar yang belum pernah melihat Rasulullah ﷺ menyapa (memberi salam penghormatan kepada) Abu Bakar, hingga terik matahari mengenai Rasulullah ﷺ, lalu Abu Bakar segera datang menaunginya dengan selendangnya, barulah saat itu orang-orang mengenali Rasulullah ﷺ.",
     "sumber": "HR. Bukhari no. 3906",
-    "derajat_kata_ustadz": "Shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3906"
    },
    "faedah": "Ketawadukan hakiki tidak memerlukan simbol kemewahan untuk memancarkan kemuliaan dan kehormatan diri.",
    "latar_faedah": "lentera",
@@ -661,7 +662,99 @@
     "adab sahabat"
    ],
    "id": "ep021-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini shahih dan tercantum dalam riwayat panjang peristiwa hijrah di Shahih al-Bukhari no. 3906. Keterangan teks hadits menyebutkan bahwa sebab mereka keliru mengenali adalah karena Abu Bakar radhiyallahu 'anhu berdiri menyambut orang-orang sedangkan Rasulullah ﷺ duduk diam dengan penuh ketawadhuan, dan sebelumnya Zubair bin al-Awwam telah memakaikan pakaian putih yang serupa kepada keduanya.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa pemimpin teragung ini sempat dikira orang biasa oleh warganya sendiri?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "sun",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat rombongan hijrah tiba di Madinah, kaum Anshar menyambut mereka dengan penuh kerinduan.",
+      "label": "Tiba di Madinah",
+      "ikon": [
+       "pohon_kurma",
+       "masjid"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "palm tree",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Sebagian orang keliru memberi salam kepada Abu Bakar, mengira beliaulah sang Nabi.",
+      "label": "Keliru Mengenali Beliau",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "robe",
+       "city"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ berpenampilan sangat bersahaja, tanpa jubah megah atau mahkota kehormatan.",
+      "label": "Penampilan Sangat Bersahaja",
+      "ikon": [
+       "cahaya",
+       "rumah"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "cloth",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Kekeliruan berakhir ketika terik matahari menyengat, lalu Abu Bakar segera menaungi Rasulullah ﷺ dengan selendangnya.",
+      "label": "Abu Bakar Menaungi Beliau",
+      "ikon": [
+       "matahari",
+       "tenda"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "sun",
+       "shawl",
+       "shadow"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kemuliaan sejati terpancar dari ketawadukan hati, bukan dari gemerlap kemewahan pakaian.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "heart",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini",
+     "narasi": "Simpan video penuh teladan ini. Kesederhanaan Rasulullah ﷺ membuktikan bahwa wibawa sejati lahir dari kerendahan hati. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgV6CURBSvH/",
+   "fb": "https://www.facebook.com/reel/1481517660074204",
+   "yt": "https://youtube.com/shorts/k5hFqX7oI_w",
+   "waktu_posting": "2026-11-29T22:31:30"
   },
   {
    "menit": "42:00",
