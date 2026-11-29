@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 174 video. Waktu dalam WIB, terbaru di atas.
+Total: 175 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 29 Nov 2026 21.01 | ep021-01 | Pelayanan Tulus Sahabat Sejati | HR. Bukhari no. 3615, 3652 dan Muslim no. 2009 (3007) (shahih) | [IG](https://www.instagram.com/reel/DgU_uezSfAk/) · [YouTube](https://youtube.com/shorts/ugFFSoCGZmI) · [FB](https://www.facebook.com/reel/1302844558680592) |
 | 29 Nov 2026 15.48 | ep020-08 | Perpisahan Mengharukan dengan Tanah Kelahiran | HR. Tirmidzi no. 3925 (shahih) | [IG](https://www.instagram.com/reel/DgUb4IiN4SG/) · [YouTube](https://youtube.com/shorts/RH2pBWkW7pY) · [FB](https://www.facebook.com/reel/1675379610733294) |
 | 29 Nov 2026 10.10 | ep020-07 | Jangan Sedih, Allah Bersama Kita | QS. At-Taubah: 40 | [IG](https://www.instagram.com/reel/DgT1NlGC770/) · [YouTube](https://youtube.com/shorts/HEfT1RpPXss) · [FB](https://www.facebook.com/reel/1448103187485312) |
 | 29 Nov 2026 05.28 | ep020-06 | Ikhtiar Cerdas Menghapus Jejak Musuh | HR. Bukhari no. 3905 (shahih) | [IG](https://www.instagram.com/reel/DgTU20cBoxS/) · [YouTube](https://youtube.com/shorts/JYIc0OKWq_Y) · [FB](https://www.facebook.com/reel/1154899460457555) |
