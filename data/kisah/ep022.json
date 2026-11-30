@@ -384,11 +384,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Telah dekat zaman seorang nabi yang diutus dengan agama Ibrahim. Ia muncul di tanah Arab dan berhijrah ke negeri di antara dua tanah berbatu hitam yang banyak pohon kurmanya. Padanya ada tanda-tanda yang tidak samar: ia memakan hadiah, tidak memakan sedekah, dan di antara kedua pundaknya ada cap kenabian.",
+    "arab": "...قَدْ أَظَلَّكَ زَمَانُ نَبِيٍّ، هُوَ مَبْعُوثٌ بِدِينِ إِبْرَاهِيمَ، يَخْرُجُ بِأَرْضِ الْعَرَبِ، مُهَاجِرًا إِلَى أَرْضٍ بَيْنَ حَرَّتَيْنِ... بِهِ عَلَامَاتٌ لَا تَخْفَى: يَأْكُلُ الْهَدِيَّةَ، وَلَا يَأْكُلُ الصَّدَقَةَ، بَيْنَ كَتِفَيْهِ خَاتَمُ النُّبُوَّةِ...",
+    "terjemah": "...Telah dekat kepadamu zaman seorang nabi yang diutus dengan agama Ibrahim. Ia muncul di tanah Arab dan berhijrah ke suatu negeri di antara dua tanah berbatu hitam... padanya ada tanda-tanda yang tidak samar: ia memakan hadiah, tidak memakan sedekah, dan di antara kedua pundaknya ada cap kenabian...",
     "sumber": "HR. Ahmad no. 23737",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "derajat": "hasan",
+    "penilai": "Syaikh Syu'aib Al-Arna'uth & Syaikh Al-Albani",
+    "rujukan": "https://islamweb.net/ar/library/content/6/23225"
    },
    "faedah": "Petunjuk kebenaran selalu jelas dan benderang bagi jiwa yang berhati bersih.",
    "latar_faedah": "kitab",
@@ -398,7 +399,86 @@
     "salman al farisi"
    ],
    "id": "ep022-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah Anda tiga petunjuk rahasia mengenal Nabi ﷺ penutup?",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "key",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Bertahun-tahun Salman Al-Farisi radhiyallahu 'anhu mengembara dari Syam hingga Amorium demi berguru kepada pendeta bertauhid.",
+      "label": "Pengembaraan Mencari Kebenaran",
+      "ikon": [
+       "jejak",
+       "kitab"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "footprints",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Saat menjelang ajal, rahib terakhir berpesan bahwa kemunculan Nabi ﷺ akhir zaman pembawa ajaran Ibrahim telah sangat dekat.",
+      "label": "Kabar Dekatnya Nabi Akhir",
+      "ikon": [
+       "lentera",
+       "bintang"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Nabi ﷺ itu berhijrah ke tanah kurma berbatu hitam, mau memakan hadiah, menolak sedekah, serta memiliki cap kenabian.",
+      "label": "Tiga Tanda Kenabian",
+      "ikon": [
+       "pohon_kurma",
+       "koin"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "date palm",
+       "coins"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Petunjuk kebenaran selalu jelas dan benderang bagi jiwa yang berhati bersih.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan video ini kepada sesama",
+     "narasi": "Bagikan video ini kepada sesama. Kebenaran selalu benderang bagi pencarinya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgYZ4q0i9jx/",
+   "fb": "https://www.facebook.com/reel/951226637926168",
+   "yt": "https://youtube.com/shorts/h07EoCI0jT8",
+   "waktu_posting": "2026-11-30T21:48:28"
   },
   {
    "menit": "34:00",
