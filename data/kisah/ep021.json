@@ -773,11 +773,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "لِلْفُقَرَاءِ الْمُهَاجِرِينَ الَّذِينَ أُخْرِجُوا مِنْ دِيَارِهِمْ وَأَمْوَالِهِمْ يَبْتَغُونَ فَضْلًا مِنَ اللَّهِ وَرِضْوَانًا",
-    "terjemah": "Bagi orang-orang fakir yang berhijrah yang diusir dari kampung halaman dan dari harta benda mereka karena mencari karunia dari Allah dan keridhaan-Nya.",
+    "arab": "لِلْفُقَرَاءِ الْمُهَاجِرِينَ الَّذِينَ أُخْرِجُوا مِنْ دِيَارِهِمْ وَأَمْوَالِهِمْ يَبْتَغُونَ فَضْلًا مِنَ اللَّهِ وَرِضْوَانًا وَيَنْصُرُونَ اللَّهَ وَرَسُولَهُ ۚ أُولَٰئِكَ هُمُ الصَّادِقُونَ",
+    "terjemah": "(Harta rampasan itu juga) bagi para fakir yang berhijrah yang diusir dari kampung halaman dan harta benda mereka demi mencari karunia dari Allah dan keridaan-Nya, serta menolong (agama) Allah dan Rasul-Nya. Mereka itulah orang-orang yang benar.",
     "sumber": "QS. Al-Hasyr: 8",
-    "derajat_kata_ustadz": "Ayat Al-Qur'an",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/59?from=8&to=8"
    },
    "faedah": "Kekurangan harta di dunia bukanlah kehinaan bila hati senantiasa ikhlas mengharap ridha Allah.",
    "latar_faedah": "lentera",
@@ -787,7 +788,98 @@
     "kemuliaan sabar"
    ],
    "id": "ep021-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "1. Kisah sahabat menggali tanah dan menutupi badan dengan perisai demi menahan hawa dingin terjadi saat mereka sedang dalam suatu ekspedisi perang/ghazwah di luar Madinah (HR. Ahmad no. 17209 dan An-Nasa'i dari Abu Raihanah), bukan rutinitas kehidupan kaum fakir di Madinah. Kehidupan kaum fakir Muhajirin di Madinah (seperti Ahlush Shuffah) serba kekurangan karena pakaian yang sangat minim dan menahan lapar sampai pingsan saat shalat.\n2. Sabda Nabi ﷺ yang menyebut 'masuk surga 500 tahun / setengah hari akhirat lebih dahulu daripada orang kaya' pada riwayat yang kuat menggunakan lafaz umum 'orang-orang fakir kaum muslimin' (HR. At-Tirmidzi no. 2354 dari Abu Hurairah, dinilai hasan shahih oleh At-Tirmidzi dan shahih oleh Al-Albani). Adapun riwayat yang mengkhususkan 'fakir Muhajirin' dalam Shahih Muslim (no. 2979 dari Abdullah bin 'Amr) menyebutkan selisih waktunya 'empat puluh musim gugur/tahun' (أربعين خريفاً).",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah Anda siapa golongan yang masuk surga lima ratus tahun lebih awal?",
+     "ikon": [
+      "jam"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "heaven",
+      "clock"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Para sahabat Muhajirin rela meninggalkan rumah dan kekayaan di Makkah demi berhijrah.",
+      "label": "Rela Tinggalkan Harta Dunia",
+      "ikon": [
+       "rumah",
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "house",
+       "footstep"
+      ]
+     },
+     {
+      "narasi": "Di Madinah, mereka menahan lapar dengan batu di perut dan menggali tanah dari hawa dingin.",
+      "label": "Ujian Berat di Madinah",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "stone",
+       "ground"
+      ]
+     },
+     {
+      "narasi": "Allah memuji keikhlasan niat mereka di dalam Al-Qur'an atas pengorbanan yang tulus.",
+      "label": "Dipuji dalam Al-Qur'an",
+      "ikon": [
+       "quran",
+       "hati"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ mengabarkan bahwa kaum fakir Muhajirin mendahului orang kaya masuk surga lima ratus tahun.",
+      "label": "Mendahului Masuk Surga",
+      "ikon": [
+       "kunci",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "paradise",
+       "gate"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kekurangan harta di dunia bukanlah kehinaan bila hati senantiasa ikhlas mengharap ridha Allah.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "heart",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini",
+     "narasi": "Simpan video penuh hikmah ini. Kemiskinan di dunia tak menghalangi kemuliaan tertinggi di surga. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgWc0Y2zhbj/",
+   "fb": "https://www.facebook.com/reel/1673284224299173",
+   "yt": "https://youtube.com/shorts/7a3XgYfoX8E",
+   "waktu_posting": "2026-11-30T03:35:24"
   },
   {
    "menit": "48:19",
