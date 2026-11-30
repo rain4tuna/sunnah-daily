@@ -144,11 +144,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنَّ كَثِيْرًا مِّنَ الْاَحْبَارِ وَالرُّهْبَانِ لَيَأْكُلُوْنَ اَمْوَالَ النَّاسِ بِالْبَاطِلِ",
-    "terjemah": "Wahai orang-orang yang beriman, sesungguhnya banyak dari para rabi dan rahib benar-benar memakan harta orang dengan jalan yang batil.",
+    "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنَّ كَثِيْرًا مِّنَ الْاَحْبَارِ وَالرُّهْبَانِ لَيَأْكُلُوْنَ اَمْوَالَ النَّاسِ بِالْبَاطِلِ...",
+    "terjemah": "Wahai orang-orang yang beriman, sesungguhnya banyak dari para rabi dan rahib benar-benar memakan harta orang dengan jalan yang batil...",
     "sumber": "QS. At-Taubah: 34",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/9?from=34&to=34"
    },
    "faedah": "Keburukan oknum pemuka agama tidak boleh memadamkan tekad kita mencari kebenaran sejati.",
    "latar_faedah": "kitab",
@@ -158,7 +159,86 @@
     "ujian menuntut ilmu"
    ],
    "id": "ep022-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apa jadinya jika sosok yang Anda teladani dalam beragama ternyata seorang penipu?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Demi menuntut ilmu ke Syam, Salman Al-Farisi radhiyallahu 'anhu mengabdi kepada seorang uskup setelah lolos dari kurungan ayahnya.",
+      "label": "Mengabdi Demi Ilmu",
+      "ikon": [
+       "kitab",
+       "jejak"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "footprint"
+      ]
+     },
+     {
+      "narasi": "Namun, pemimpin agama itu culas; ia menyuruh umat bersedekah, tetapi emas dan peraknya ia timbun sendiri di dalam gentong.",
+      "label": "Menimbun Harta Sedekah",
+      "ikon": [
+       "koin"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "coins",
+       "gold"
+      ]
+     },
+     {
+      "narasi": "Kendati sangat membenci kemunafikan tersebut, Salman tidak patah arang dan terus melangkah mencari kebenaran hakiki.",
+      "label": "Teguh Mencari Kebenaran",
+      "ikon": [
+       "cahaya",
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "sun",
+       "path"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Keburukan oknum pemuka agama jangan pernah memadamkan tekad kita dalam mencari kebenaran sejati.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan video penuh hikmah ini.",
+     "narasi": "Bagikan video penuh hikmah ini jika Anda sepakat bahwa kebenaran tetaplah kebenaran. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgXnAC9Pc1x/",
+   "fb": "https://www.facebook.com/reel/1153292100789808",
+   "yt": "https://youtube.com/shorts/oGkd_ZA9SlU",
+   "waktu_posting": "2026-11-30T14:23:40"
   },
   {
    "menit": "16:40",
