@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 181 video. Waktu dalam WIB, terbaru di atas.
+Total: 182 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 30 Nov 2026 15.53 | ep022-01 | Pangeran Persia Meninggalkan Penyembahan Api | QS. Al-'Ankabut: 69 | [IG](https://www.instagram.com/reel/DgXBKM1h2qv/) · [YouTube](https://youtube.com/shorts/VIhOmsgZxA4) · [FB](https://www.facebook.com/reel/4376087109349830) |
 | 30 Nov 2026 10.35 | ep021-07 | Kemuliaan di Balik Kemiskinan Muhajirin | QS. Al-Hasyr: 8 | [IG](https://www.instagram.com/reel/DgWc0Y2zhbj/) · [YouTube](https://youtube.com/shorts/7a3XgYfoX8E) · [FB](https://www.facebook.com/reel/1673284224299173) |
 | 30 Nov 2026 05.31 | ep021-06 | Pemimpin Agung yang Begitu Sederhana | HR. Bukhari no. 3906 (shahih) | [IG](https://www.instagram.com/reel/DgV6CURBSvH/) · [YouTube](https://youtube.com/shorts/k5hFqX7oI_w) · [FB](https://www.facebook.com/reel/1481517660074204) |
 | 30 Nov 2026 04.50 | ep021-05 | Rindu Berat Menanti Sang Kekasih | HR. Bukhari no. 3906 (shahih) | [IG](https://www.instagram.com/reel/DgV1XUIvQHA/) · [YouTube](https://youtube.com/shorts/zbhh7dPyojo) · [FB](https://www.facebook.com/reel/1017307351427144) |

@@ -898,11 +898,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "",
-    "terjemah": "Ali radhiyallahu 'anhu senantiasa mengenang kebaikan Sahl bin Hunaif ketika beliau wafat di Irak.",
-    "sumber": "Mushannaf Ibnu Abi Syaibah no. 32321",
-    "derajat_kata_ustadz": "Sanad hasan menurut Imam Ahmad",
-    "dari_video": true
+    "arab": "«...فَقَالَتْ: هَذَا سَهْلُ بْنُ حُنَيْفٍ... عَدَا عَلَى أَوْثَانِ قَوْمِهِ فَكَسَرَهَا، ثُمَّ جَاءَنِي بِهَا، فَقَالَ: احْتَطِبِي بِهَذَا، فَكَانَ عَلِيٌّ يَأْثُرُ ذَلِكَ مِنْ أَمْرِ سَهْلٍ حِينَ هَلَكَ عِنْدَهُ بِالْعِرَاقِ»",
+    "terjemah": "\"...Wanita itu berkata: 'Ini adalah Sahl bin Hunaif... ia menghancurkan berhala-berhala kaumnya, lalu membawakannya kepadaku dan berkata: Jadikanlah ini kayu bakar.' Maka Ali selalu mengenang kebaikan Sahl tersebut ketika beliau wafat di sisinya di Irak.\"",
+    "sumber": "Ibnu Hisyam, As-Sirah an-Nabawiyyah (1/494)",
+    "derajat": "lemah",
+    "penilai": "Para ulama hadits dan muhaqqiq sirah (sanadnya munqathi')",
+    "rujukan": "https://www.islamweb.net/ar/library/content/58/494/منزل-علي-بن-أبي-طالب-بقباء"
    },
    "faedah": "Bantulah sesama dengan sedekah tersembunyi sesuai kemampuan tanpa mengharapkan pujian dan sorotan manusia.",
    "latar_faedah": "lentera",
@@ -912,7 +913,13 @@
     "keikhlasan amal"
    ],
    "id": "ep021-08",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Penisbatan sumber ke 'Mushannaf Ibnu Abi Syaibah no. 32321' adalah keliru total; nomor tersebut berisi hadits marfu' tentang telaga Haudh dari Ibnu Umar, bukan kisah Sahl bin Hunaif.\n2. Riwayat kisah ini bersumber dari jalur Muhammad bin Ishaq dari Hind bin Sa'd bin Sahl bin Hunaif (cucu Sahl) langsung dari Ali bin Abi Thalib. Sanad ini lemah karena terputus (munqathi') antara Hind dan Ali, serta perawinya (Hind) berstatus mastur/tidak dikenal kredibilitasnya oleh para kritikus hadits.\n3. Klaim bahwa Imam Ahmad menilai sanad kisah ini hasan tidak berdasar.",
+    "sumber_cek": []
+   },
+   "layak": false
   }
  ]
 }

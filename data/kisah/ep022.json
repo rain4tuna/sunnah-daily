@@ -1,0 +1,386 @@
+{
+ "episode": 22,
+ "judul": "Sirah Nabawiyah #22 - Kisah Salman Al-Farisi Masuk Islam",
+ "url": "https://www.youtube.com/watch?v=SPaXY_sJW9M",
+ "kisah": [
+  {
+   "menit": "03:40",
+   "judul_hook": "Pangeran Persia Meninggalkan Penyembahan Api",
+   "narasi_hook": "Bagaimana seorang anak bangsawan Persia bisa meninggalkan agamanya?",
+   "latar_hook": "lentera",
+   "adegan": [
+    {
+     "narasi": "Salman Al-Farisi radhiyallahu 'anhu adalah putra kepala desa terpandang di Isfahan, Persia. Karena rasa cinta yang teramat besar, ayahnya mengurung Salman di rumah laksana seorang gadis pingitan.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Ia tumbuh tekun mempelajari agama Majusi hingga diangkat menjadi penjaga api suci yang bertugas memastikan kobaran apinya tidak pernah padam sedetik pun.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Suatu hari, ketika diutus memeriksa ladang ayahnya, Salman melewati sebuah gereja Nasrani dan terpukau mendengar lantunan doa mereka. Hatinya tersentuh dan seketika yakin bahwa ajaran ini jauh lebih baik daripada menyembah api.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ اللَّهَ لَمَعَ الْمُحْسِنِينَ",
+    "terjemah": "Dan orang-orang yang berjihad untuk (mencari keridaan) Kami, benar-benar akan Kami tunjukkan kepada mereka jalan-jalan Kami. Dan sungguh, Allah beserta orang-orang yang berbuat baik.",
+    "sumber": "QS. Al-'Ankabut: 69",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/29?from=69&to=69"
+   },
+   "faedah": "Hati yang tulus mencari kebenaran akan selalu dibimbing Allah menuju cahaya hidayah-Nya.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "hidayah",
+    "pencarian kebenaran",
+    "salman al farisi"
+   ],
+   "id": "ep022-01",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana seorang penjaga api suci Persia akhirnya menemukan cahaya kebenaran?",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "fire",
+      "lamp"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Salman Al-Farisi radhiyallahu 'anhu adalah putra pembesar di Isfahan yang sangat disayangi ayahnya, hingga ia dikurung rapat di dalam rumah.",
+      "label": "Putra Terpandang yang Dikurung",
+      "ikon": [
+       "rumah",
+       "kunci"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "house",
+       "door",
+       "lock"
+      ]
+     },
+     {
+      "narasi": "Salman tekun mempelajari ajaran Majusi sampai dipercaya menjaga api sesembahan agar apinya tak pernah padam sedetik pun.",
+      "label": "Penjaga Kobaran Api",
+      "ikon": [
+       "lentera",
+       "jam"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "fire",
+       "stone",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Saat keluar memeriksa ladang, langkahnya terhenti mendengar lantunan doa di gereja. Hatinya bergetar yakin ajaran ini jauh melampaui penyembahan api.",
+      "label": "Panggilan Menuju Kebenaran",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "road",
+       "field",
+       "sunrise"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Siapa pun yang bersungguh-sungguh mencari kebenaran pasti akan Allah bimbing menuju cahaya hidayah-Nya.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "light",
+      "path"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini untuk renungan",
+     "narasi": "Simpan video ini untuk renungan. Ketulusan hati selalu menuntun jiwa pada cahaya sejati. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgXBKM1h2qv/",
+   "fb": "https://www.facebook.com/reel/4376087109349830",
+   "yt": "https://youtube.com/shorts/VIhOmsgZxA4",
+   "waktu_posting": "2026-11-30T08:53:00"
+  },
+  {
+   "menit": "13:50",
+   "judul_hook": "Kecewa Panutan Agamanya Ternyata Penipu",
+   "narasi_hook": "Apa jadinya jika guru agama Anda ternyata sangat culas?",
+   "latar_hook": "kitab",
+   "adegan": [
+    {
+     "narasi": "Setelah melarikan diri dari kurungan ayahnya menuju negeri Syam, Salman Al-Farisi radhiyallahu 'anhu mendatangi gereja dan mengabdi kepada sang uskup demi menuntut ilmu.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Namun tak lama kemudian, Salman menyaksikan borok sang uskup. Pemimpin agama itu gemar menyeru umatnya bersedekah, tetapi emas dan perak yang terkumpul justru ia simpan sendiri di dalam gentong tanpa pernah dibagikan kepada fakir miskin.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Kendati sangat membenci kelakuan buruk sang rahib, Salman tidak putus asa dan tetap teguh melanjutkan perjalanannya mencari kebenaran hakiki.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنَّ كَثِيْرًا مِّنَ الْاَحْبَارِ وَالرُّهْبَانِ لَيَأْكُلُوْنَ اَمْوَالَ النَّاسِ بِالْبَاطِلِ",
+    "terjemah": "Wahai orang-orang yang beriman, sesungguhnya banyak dari para rabi dan rahib benar-benar memakan harta orang dengan jalan yang batil.",
+    "sumber": "QS. At-Taubah: 34",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Keburukan oknum pemuka agama tidak boleh memadamkan tekad kita mencari kebenaran sejati.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "amanah",
+    "kejujuran",
+    "ujian menuntut ilmu"
+   ],
+   "id": "ep022-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "16:40",
+   "judul_hook": "Tujuh Gentong Emas Terbongkar",
+   "narasi_hook": "Mengapa jasad seorang uskup agung disalib dan dilempari batu?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Ketika uskup yang culas itu meninggal dunia, orang-orang Nasrani berduyun-duyun berkumpul dengan takzim hendak memakamkan jasadnya.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Salman Al-Farisi radhiyallahu 'anhu lantas angkat bicara membongkar kedoknya. Di hadapan khalayak yang tak percaya, Salman menunjukkan ruang rahasia sang uskup.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Masyarakat terperangah saat mengeluarkan tujuh gentong besar penuh berisi emas dan perak. Mengetahui penipuan itu, mereka murka, menolak memakamkannya, lalu menyalib jasad sang uskup dan merajamnya dengan batu.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "",
+    "terjemah": "Maka mereka mengeluarkan tujuh gentong yang penuh berisi emas dan perak. Tatkala melihatnya, mereka berkata: 'Demi Allah, kami tidak akan menguburkannya selamanya!' Lalu mereka menyalibnya dan merajamnya dengan batu.",
+    "sumber": "HR. Ahmad no. 23737",
+    "derajat_kata_ustadz": "hasan",
+    "dari_video": true
+   },
+   "faedah": "Harta yang ditimbun dari jalan kebatilan kelak berujung pada kehinaan yang nyata.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "bahaya korupsi",
+    "harta batil",
+    "kejujuran"
+   ],
+   "id": "ep022-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "28:40",
+   "judul_hook": "Tiga Tanda Nabi Akhir Zaman",
+   "narasi_hook": "Tahukah Anda tiga petunjuk rahasia mengenal Nabi penutup?",
+   "latar_hook": "kitab",
+   "adegan": [
+    {
+     "narasi": "Bertahun-tahun Salman Al-Farisi radhiyallahu 'anhu mengembara dari Syam, Mosul, Nasibin, hingga Amorium di Turki demi berguru kepada para pendeta saleh bertauhid.",
+     "latar": "kafilah"
+    },
+    {
+     "narasi": "Saat rahib saleh terakhir di Amorium terbaring menjelang ajal, ia berpesan bahwa tiada lagi orang lurus tersisa, namun kemunculan nabi akhir zaman pembawa ajaran Ibrahim telah sangat dekat.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Sang rahib membocorkan tiga tandanya: nabi itu berhijrah ke tanah kurma di antara dua bukit cadas hitam, mau memakan hadiah, menolak sedekah, dan memiliki tanda kenabian di punggungnya.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "",
+    "terjemah": "Telah dekat zaman seorang nabi yang diutus dengan agama Ibrahim. Ia muncul di tanah Arab dan berhijrah ke negeri di antara dua tanah berbatu hitam yang banyak pohon kurmanya. Padanya ada tanda-tanda yang tidak samar: ia memakan hadiah, tidak memakan sedekah, dan di antara kedua pundaknya ada cap kenabian.",
+    "sumber": "HR. Ahmad no. 23737",
+    "derajat_kata_ustadz": "hasan",
+    "dari_video": true
+   },
+   "faedah": "Petunjuk kebenaran selalu jelas dan benderang bagi jiwa yang berhati bersih.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "tanda kenabian",
+    "nubuat rasulullah",
+    "salman al farisi"
+   ],
+   "id": "ep022-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "34:00",
+   "judul_hook": "Dikhianati dan Dijual Jadi Budak",
+   "narasi_hook": "Seberapa mahal harga yang harus dibayar demi menjemput hidayah?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Mendengar ciri negeri sang Nabi, Salman Al-Farisi radhiyallahu 'anhu rela menyerahkan seluruh sapi dan kambing miliknya kepada kafilah pedagang Arab agar membawanya ke Hijaz.",
+     "latar": "kafilah"
+    },
+    {
+     "narasi": "Malang tak dapat ditolak, setibanya di Wadi Al-Qura, para pedagang itu mengkhianatinya secara zalim dan menjual Salman sebagai budak kepada seorang lelaki Yahudi.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Salman lalu dibeli lagi oleh kerabat majikannya dari Bani Quraizhah dan dibawa masuk ke Yatsrib. Begitu melihat hamparan pohon kurma di antara bebatuan hitam, Salman yakin inilah kota yang dijanjikan.",
+     "latar": "kebun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "",
+    "terjemah": "Tatkala mereka membawaku sampai ke Wadi Al-Qura, mereka menzalimiku dan menjualku kepada seorang lelaki Yahudi sebagai budak.",
+    "sumber": "HR. Ahmad no. 23737",
+    "derajat_kata_ustadz": "hasan",
+    "dari_video": true
+   },
+   "faedah": "Ujian getir dan perih dalam ketaatan sering kali mengantar kita pada takdir terbaik.",
+   "latar_faedah": "gurun",
+   "tema": [
+    "pengorbanan",
+    "kesabaran",
+    "takdir allah"
+   ],
+   "id": "ep022-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "38:50",
+   "judul_hook": "Tubuh Gemetar di Pucuk Kurma",
+   "narasi_hook": "Mengapa Salman mendadak gemetar hebat di atas pohon?",
+   "latar_hook": "kebun",
+   "adegan": [
+    {
+     "narasi": "Selama belasan tahun Salman Al-Farisi radhiyallahu 'anhu menghabiskan hari-harinya dalam jeratan perbudakan yang melelahkan di Madinah, menanti kabar yang tak kunjung tiba.",
+     "latar": "kebun"
+    },
+    {
+     "narasi": "Suatu siang ketika Salman tengah memanjat pohon kurma, seorang kerabat majikannya berteriak panik mengabarkan bahwa kaum Anshar sedang berkumpul menyambut kedatangan seorang nabi dari Makkah di Quba.",
+     "latar": "kebun"
+    },
+    {
+     "narasi": "Mendengar kabar itu, sekujur tubuh Salman bergetar hebat karena gembira bercampur haru, sampai-sampai ia hampir terjatuh menimpa sang majikan di bawahnya.",
+     "latar": "kebun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "",
+    "terjemah": "Tatkala aku mendengar perkataannya, sekujur tubuhku gemetar hingga aku mengira akan jatuh menimpa majikanku.",
+    "sumber": "HR. Ahmad no. 23737",
+    "derajat_kata_ustadz": "hasan",
+    "dari_video": true
+   },
+   "faedah": "Kerinduan mendalam pada kebenaran akan menggetarkan seluruh jiwa saat kabar gembira tiba.",
+   "latar_faedah": "kebun",
+   "tema": [
+    "kerinduan iman",
+    "cinta rasul",
+    "kebahagiaan mukmin"
+   ],
+   "id": "ep022-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "41:20",
+   "judul_hook": "Ujian Tiga Tanda Kenabian",
+   "narasi_hook": "Bagaimana cara cerdas Salman membuktikan kerasulan Nabi Muhammad ﷺ?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Salman Al-Farisi radhiyallahu 'anhu bergegas menuju Quba membawa kurma dan berkata: 'Ini adalah sedekah.' Rasulullah ﷺ menyuruh para sahabat memakannya, sedangkan beliau sendiri menahan tangannya.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Di hari berikutnya di Madinah, Salman datang lagi menyerahkan kurma seraya berucap: 'Ini adalah hadiah.' Kali ini Rasulullah ﷺ memakannya bersama para sahabat. Dua tanda telah terbukti.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Saat prosesi pemakaman di Baqi', Nabi ﷺ yang paham rasa penasaran Salman sengaja menurunkan selendangnya. Melihat cap kenabian di punggung beliau, Salman luruh bersimpuh, mencium sang Nabi, dan menangis tersedu-sedu.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِنَّ الصَّدَقَةَ لَا تَنْبَغِي لِآلِ مُحَمَّدٍ إِنَّمَا هِيَ أَوْسَاخُ النَّاسِ",
+    "terjemah": "Sesungguhnya sedekah itu tidak layak bagi keluarga Muhammad, karena sedekah itu hanyalah kotoran manusia (pembersih dosa mereka).",
+    "sumber": "HR. Muslim no. 1072",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Iman yang kokoh berakar pada pembuktian ilmu dan kerendahan hati menyambut kebenaran.",
+   "latar_faedah": "masjid",
+   "tema": [
+    "keimanan",
+    "tanda kenabian",
+    "kemuliaan nabi"
+   ],
+   "id": "ep022-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "50:25",
+   "judul_hook": "Tiga Ratus Kurma Berkah Rasulullah",
+   "narasi_hook": "Bagaimana mukjizat pohon kurma membebaskan Salman dari perbudakan?",
+   "latar_hook": "kebun",
+   "adegan": [
+    {
+     "narasi": "Majikan Yahudi menetapkan syarat tebusan yang amat mustahil bagi Salman Al-Farisi radhiyallahu 'anhu: menanam tiga ratus pohon kurma hingga hidup subur serta membayar empat puluh uqiyah emas.",
+     "latar": "kebun"
+    },
+    {
+     "narasi": "Rasulullah ﷺ segera menyeru para sahabat bergotong-royong mengumpulkan bibit kurma. Beliau ﷺ sendiri yang menancapkan langsung ketiga ratus bibit kurma tersebut ke tanah dengan tangan mulianya.",
+     "latar": "kebun"
+    },
+    {
+     "narasi": "Atas kuasa Allah, seluruh pohon kurma tumbuh hidup tanpa ada satu pun yang mati. Ditambah sebutir emas berkah pemberian Nabi ﷺ yang menutupi timbangan tebusan, Salman pun resmi menjadi manusia merdeka.",
+     "latar": "kebun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "",
+    "terjemah": "Maka demi Dzat yang jiwa Salman berada di tangan-Nya, tidak ada satu bibit pohon kurma pun yang mati.",
+    "sumber": "HR. Ahmad no. 23737",
+    "derajat_kata_ustadz": "hasan",
+    "dari_video": true
+   },
+   "faedah": "Pertolongan Allah dan berkah-Nya selalu menaungi hamba yang bersungguh-sungguh menggapai kebaikan.",
+   "latar_faedah": "kebun",
+   "tema": [
+    "mukjizat nabi",
+    "kemerdekaan",
+    "ukhuwah islamiyah"
+   ],
+   "id": "ep022-08",
+   "status": "Belum"
+  }
+ ]
+}
