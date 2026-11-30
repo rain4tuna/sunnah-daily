@@ -501,11 +501,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Tatkala mereka membawaku sampai ke Wadi Al-Qura, mereka menzalimiku dan menjualku kepada seorang lelaki Yahudi sebagai budak.",
+    "arab": "«...حَتَّى إِذَا قَدِمُوا بِي وَادِيَ الْقُرَى ظَلَمُونِي فَبَاعُونِي مِنْ رَجُلٍ مِنْ يَهُودَ عَبْدًا...»",
+    "terjemah": "...Hingga ketika mereka membawaku sampai ke Wadi Al-Qura, mereka menzalimiku dan menjualku kepada seorang lelaki Yahudi sebagai budak...",
     "sumber": "HR. Ahmad no. 23737",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "derajat": "hasan",
+    "penilai": "Syaikh Syu'aib Al-Arna'uth",
+    "rujukan": "https://dorar.net/hadith/sharh/11743"
    },
    "faedah": "Ujian getir dan perih dalam ketaatan sering kali mengantar kita pada takdir terbaik.",
    "latar_faedah": "gurun",
@@ -515,7 +516,87 @@
     "takdir allah"
    ],
    "id": "ep022-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Seberapa mahal harga yang harus dibayar demi menjemput sebuah hidayah?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "heart",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Salman Al-Farisi radhiyallahu 'anhu rela menyerahkan seluruh hartanya kepada kafilah pedagang demi menuju Hijaz.",
+      "label": "Rela Menyerahkan Seluruh Harta",
+      "ikon": [
+       "koin",
+       "jejak"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "coins",
+       "sand",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Namun di Wadi Al-Qura, para pedagang itu mengkhianatinya secara zalim dan menjual Salman sebagai budak.",
+      "label": "Dikhianati dan Dijual",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "storm",
+       "rocks"
+      ]
+     },
+     {
+      "narasi": "Ia lalu dibawa ke Yatsrib, dan saat melihat hamparan pohon kurma di bebatuan hitam, Salman yakin inilah kota yang dijanjikan.",
+      "label": "Melihat Kota yang Dijanjikan",
+      "ikon": [
+       "pohon_kurma",
+       "gunung"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "palm tree",
+       "stones",
+       "sunrise"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Ujian getir dan perih dalam ketaatan sering kali mengantar kita pada takdir terbaik.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "light",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jangan pernah lelah menjemput hidayah Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgYecPdSKZk/",
+   "fb": "https://www.facebook.com/reel/1685459026521350",
+   "yt": "https://youtube.com/shorts/PaaY0sAmOmo",
+   "waktu_posting": "2026-11-30T22:28:09"
   },
   {
    "menit": "38:50",
