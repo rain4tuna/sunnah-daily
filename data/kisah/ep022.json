@@ -260,12 +260,13 @@
     }
    ],
    "dalil": {
-    "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Maka mereka mengeluarkan tujuh gentong yang penuh berisi emas dan perak. Tatkala melihatnya, mereka berkata: 'Demi Allah, kami tidak akan menguburkannya selamanya!' Lalu mereka menyalibnya dan merajamnya dengan batu.",
+    "jenis": "atsar",
+    "arab": "فَاسْتَخْرَجُوا مِنْهُ سَبْعَ قِلَالٍ مَمْلُوءَةً ذَهَبًا وَوَرِقًا، قَالَ: فَلَمَّا رَأَوْهَا قَالُوا: وَاللَّهِ لَا نَدْفِنُهُ أَبَدًا، فَصَلَبُوهُ، ثُمَّ رَجَمُوهُ بِالْحِجَارَةِ",
+    "terjemah": "Maka mereka mengeluarkan darinya tujuh tempayan besar penuh berisi emas dan perak. Tatkala melihatnya, mereka berkata: 'Demi Allah, kami tidak akan menguburkannya selamanya!' Lalu mereka menyalibnya kemudian merajamnya dengan batu.",
     "sumber": "HR. Ahmad no. 23737",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "derajat": "hasan",
+    "penilai": "Syaikh Syu'aib Al-Arna'uth dan Syaikh Al-Albani",
+    "rujukan": "https://dorar.net"
    },
    "faedah": "Harta yang ditimbun dari jalan kebatilan kelak berujung pada kehinaan yang nyata.",
    "latar_faedah": "lentera",
@@ -275,7 +276,92 @@
     "kejujuran"
    ],
    "id": "ep022-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa jasad seorang pemuka agama disalib dan dilempari batu oleh pengikutnya sendiri?",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "badai",
+     "tokoh": "berdiri",
+     "stiker": [
+      "stone",
+      "grave",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat seorang uskup culas wafat, kaumnya berkumpul dengan takzim hendak memakamkan jasadnya.",
+      "label": "Hendak Memakamkan Sang Uskup",
+      "ikon": [
+       "rumah"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "berdiri",
+      "stiker": [
+       "house",
+       "door",
+       "ground"
+      ]
+     },
+     {
+      "narasi": "Salman Al-Farisi radhiyallahu 'anhu lantas membongkar kedoknya dan menunjukkan sebuah ruang rahasia.",
+      "label": "Membongkar Ruang Rahasia",
+      "ikon": [
+       "kunci",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "key",
+       "door",
+       "secret room"
+      ]
+     },
+     {
+      "narasi": "Ditemukan tujuh gentong emas dan perak, hingga kaumnya murka lalu menyalib serta merajam jasadnya.",
+      "label": "Tujuh Gentong Emas Terbongkar",
+      "ikon": [
+       "koin"
+      ],
+      "ilustrasi": "sedekah",
+      "tokoh": "panik",
+      "stiker": [
+       "gold coin",
+       "silver coin",
+       "jar",
+       "stone"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Harta yang ditimbun dari jalan kebatilan pasti akan berujung pada kehinaan yang nyata.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "scale",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar jadi pengingat",
+     "narasi": "Simpan agar jadi pengingat. Kebatilan tidak akan pernah tersembunyi selamanya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgX1FfQh0oq/",
+   "fb": "https://www.facebook.com/reel/3407574896097340",
+   "yt": "https://youtube.com/shorts/xRPSgxZGQzQ",
+   "waktu_posting": "2026-11-30T16:26:44"
   },
   {
    "menit": "28:40",

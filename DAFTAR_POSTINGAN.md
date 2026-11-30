@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 183 video. Waktu dalam WIB, terbaru di atas.
+Total: 184 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 30 Nov 2026 23.26 | ep022-03 | Tujuh Gentong Emas Terbongkar | HR. Ahmad no. 23737 (hasan) | [IG](https://www.instagram.com/reel/DgX1FfQh0oq/) · [YouTube](https://youtube.com/shorts/xRPSgxZGQzQ) · [FB](https://www.facebook.com/reel/3407574896097340) |
 | 30 Nov 2026 21.23 | ep022-02 | Kecewa Panutan Agamanya Ternyata Penipu | QS. At-Taubah: 34 | [IG](https://www.instagram.com/reel/DgXnAC9Pc1x/) · [YouTube](https://youtube.com/shorts/oGkd_ZA9SlU) · [FB](https://www.facebook.com/reel/1153292100789808) |
 | 30 Nov 2026 15.53 | ep022-01 | Pangeran Persia Meninggalkan Penyembahan Api | QS. Al-'Ankabut: 69 | [IG](https://www.instagram.com/reel/DgXBKM1h2qv/) · [YouTube](https://youtube.com/shorts/VIhOmsgZxA4) · [FB](https://www.facebook.com/reel/4376087109349830) |
 | 30 Nov 2026 10.35 | ep021-07 | Kemuliaan di Balik Kemiskinan Muhajirin | QS. Al-Hasyr: 8 | [IG](https://www.instagram.com/reel/DgWc0Y2zhbj/) · [YouTube](https://youtube.com/shorts/7a3XgYfoX8E) · [FB](https://www.facebook.com/reel/1673284224299173) |
