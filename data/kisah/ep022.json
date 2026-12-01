@@ -738,11 +738,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "إِنَّ الصَّدَقَةَ لَا تَنْبَغِي لِآلِ مُحَمَّدٍ إِنَّمَا هِيَ أَوْسَاخُ النَّاسِ",
-    "terjemah": "Sesungguhnya sedekah itu tidak layak bagi keluarga Muhammad, karena sedekah itu hanyalah kotoran manusia (pembersih dosa mereka).",
+    "arab": "إِنَّ الصَّدَقَةَ لَا تَنْبَغِي لِآلِ مُحَمَّدٍ، إِنَّمَا هِيَ أَوْسَاخُ النَّاسِ",
+    "terjemah": "Sesungguhnya sedekah itu tidak layak bagi keluarga Muhammad, karena sedekah itu hanyalah kotoran manusia.",
     "sumber": "HR. Muslim no. 1072",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:1072a"
    },
    "faedah": "Iman yang kokoh berakar pada pembuktian ilmu dan kerendahan hati menyambut kebenaran.",
    "latar_faedah": "masjid",
@@ -752,7 +753,85 @@
     "kemuliaan nabi"
    ],
    "id": "ep022-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana cara cerdas Salman membuktikan kebenaran kerasulan Nabi Muhammad ﷺ?",
+     "ikon": [
+      "kitab"
+     ],
+     "ilustrasi": "kafilah",
+     "stiker": [
+      "desert",
+      "scroll"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di Quba, Salman membawa kurma sedekah, namun Nabi ﷺ menolak memakannya dan membagikannya ke sahabat.",
+      "label": "Ujian Pertama: Sedekah",
+      "ikon": [
+       "kurma"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "dates",
+       "palm"
+      ]
+     },
+     {
+      "narasi": "Keesokan harinya di Madinah, Salman membawa kurma hadiah, dan kali ini Nabi ﷺ ikut menyantapnya.",
+      "label": "Ujian Kedua: Hadiah",
+      "ikon": [
+       "kurma",
+       "piring"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "dates",
+       "plate"
+      ]
+     },
+     {
+      "narasi": "Di Baqi', Nabi ﷺ menurunkan selendangnya hingga Salman melihat cap kenabian lalu menangis haru.",
+      "label": "Cap Kenabian Terlihat",
+      "ikon": [
+       "cahaya",
+       "hati"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "garment",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Iman kokoh berakar dari pembuktian ilmu dan kerendahan hati menyambut kebenaran.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "book",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah penuh hikmah ini",
+     "narasi": "Bagikan kisah penuh hikmah ini. Tiga tanda kenabian telah menuntun Salman kepada kebenaran sejati. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgZlpEkowtZ/",
+   "fb": "https://www.facebook.com/reel/1189140747129003",
+   "yt": "https://youtube.com/shorts/wd9oNOCFhBU",
+   "waktu_posting": "2026-12-01T08:50:14"
   },
   {
    "menit": "50:25",

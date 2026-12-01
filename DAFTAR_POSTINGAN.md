@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 188 video. Waktu dalam WIB, terbaru di atas.
+Total: 189 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 01 Dec 2026 15.50 | ep022-07 | Ujian Tiga Tanda Kenabian | HR. Muslim no. 1072 (shahih) | [IG](https://www.instagram.com/reel/DgZlpEkowtZ/) · [YouTube](https://youtube.com/shorts/wd9oNOCFhBU) · [FB](https://www.facebook.com/reel/1189140747129003) |
 | 01 Dec 2026 13.04 | h041 | Bangun Tidur, Jangan Lupa Ini! | HR. Bukhari no. 6312 dan Muslim no. 2711 (shahih) | [IG](https://www.instagram.com/reel/DgZSsuWIUvi/) · [YouTube](https://youtube.com/shorts/20x1MgwQ0Xw) · [FB](https://www.facebook.com/reel/1763612951400752) |
 | 01 Dec 2026 07.30 | ep022-06 | Tubuh Gemetar di Pucuk Kurma | HR. Ahmad no. 23737 (hasan) | [IG](https://www.instagram.com/reel/DgYshK3J_Xw/) · [YouTube](https://youtube.com/shorts/YFCgGwRYRcw) · [FB](https://www.facebook.com/reel/1153870403686279) |
 | 01 Dec 2026 05.28 | ep022-05 | Dikhianati dan Dijual Jadi Budak | HR. Ahmad no. 23737 (hasan) | [IG](https://www.instagram.com/reel/DgYecPdSKZk/) · [YouTube](https://youtube.com/shorts/PaaY0sAmOmo) · [FB](https://www.facebook.com/reel/1685459026521350) |
