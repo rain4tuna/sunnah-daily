@@ -1,0 +1,385 @@
+{
+ "episode": 23,
+ "judul": "Sirah Nabawiyah #23 - Kisah Pembangunan Masjid Quba",
+ "url": "https://www.youtube.com/watch?v=Ny4neae9518",
+ "kisah": [
+  {
+   "menit": "03:40",
+   "judul_hook": "Pahala Umrah dari Masjid Quba",
+   "narasi_hook": "Tahukah kamu ada amalan sederhana yang bernilai pahala setara ibadah umrah?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Masjid Quba adalah masjid pertama yang dibangun dalam sejarah Islam dengan landasan ketakwaan sejak hari pertama.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Rasulullah ﷺ mengabarkan bahwa siapa saja yang bersuci dari rumahnya, lalu mendatangi Masjid Quba dan mendirikan shalat di sana, niscaya baginya pahala seperti pahala umrah.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Karena keutamaannya yang begitu agung, Rasulullah ﷺ senantiasa menyempatkan diri mengunjunginya setiap hari Sabtu, baik dengan berjalan kaki maupun berkendara.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ تَطَهَّرَ فِي بَيْتِهِ ثُمَّ أَتَى مَسْجِدَ قُبَاءٍ فَصَلَّى فِيهِ صَلَاةً كَانَ لَهُ كَأَجْرِ عُمْرَةٍ",
+    "terjemah": "Barang siapa bersuci di rumahnya lalu mendatangi Masjid Quba dan shalat di dalamnya, maka baginya pahala seperti pahala umrah.",
+    "sumber": "HR. Ibnu Majah no. 1412",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/ibnmajah:1412"
+   },
+   "faedah": "Sempatkan bersuci dari penginapan dan shalat di Masjid Quba saat berziarah ke Madinah.",
+   "latar_faedah": "masjid",
+   "tema": [
+    "Masjid Quba",
+    "keutamaan umrah",
+    "shalat sunnah"
+   ],
+   "id": "ep023-01",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah kamu amalan sederhana yang bernilai pahala setara ibadah umrah?",
+     "ikon": [
+      "kabah"
+     ],
+     "ilustrasi": "kabah",
+     "stiker": [
+      "kaaba",
+      "mosque"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Masjid Quba merupakan masjid pertama dalam sejarah Islam yang dibangun atas dasar ketakwaan.",
+      "label": "Masjid Pertama Sejarah Islam",
+      "ikon": [
+       "masjid",
+       "hati"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "stone"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ mengabarkan, siapa yang bersuci dari rumah lalu shalat di sana, mendapat pahala seperti umrah.",
+      "label": "Bersuci Lalu Shalat",
+      "ikon": [
+       "tetes_air",
+       "sajadah"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "water drop",
+       "door",
+       "prayer mat"
+      ]
+     },
+     {
+      "narasi": "Karena keutamaannya, Rasulullah ﷺ rutin mengunjunginya setiap hari Sabtu, baik berjalan kaki maupun berkendara.",
+      "label": "Kunjungan Rutin Hari Sabtu",
+      "ikon": [
+       "kalender",
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "calendar",
+       "footprint",
+       "path"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Sempatkanlah bersuci dari penginapan dan shalat di Masjid Quba saat berkunjung ke Madinah.",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "hotel",
+      "mosque"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Raih pahala umrah dengan berkunjung ke Masjid Quba. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgaML_hto90/",
+   "fb": "https://www.facebook.com/reel/4742309462581233",
+   "yt": "https://youtube.com/shorts/GoLuoLtwtWM",
+   "waktu_posting": "2026-12-01T14:27:00"
+  },
+  {
+   "menit": "10:10",
+   "judul_hook": "Unta Penentu Tempat Tinggal Nabi",
+   "narasi_hook": "Siapa yang menentukan di mana Rasulullah ﷺ akan tinggal saat pertama kali memasuki Madinah?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Ketika Rasulullah ﷺ memasuki Madinah, para kabilah Anshar berebut memegang tali kekang unta beliau dan memohon agar beliau sudi singgah di tempat mereka.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Dengan penuh kebijaksanaan, Rasulullah ﷺ meminta para sahabat melepaskan unta tunggangannya karena unta tersebut sedang bergerak di bawah perintah Allah Ta'ala.",
+     "latar": "kafilah"
+    },
+    {
+     "narasi": "Unta itu terus melangkah hingga akhirnya menderum tepat di lokasi yang kelak menjadi Masjid Nabawi dan rumah Abu Ayyub Al-Anshari radhiyallahu 'anhu.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "خَلُّوا سَبِيلَهَا فَإِنَّهَا مَأْمُورَةٌ",
+    "terjemah": "Biarkanlah unta ini berjalan, karena sesungguhnya ia sedang diperintah.",
+    "sumber": "Sirah Ibnu Hisyam",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Segala ketetapan Allah berjalan dengan hikmah sempurna yang melampaui perhitungan manusia.",
+   "latar_faedah": "langit",
+   "tema": [
+    "hijrah Madinah",
+    "tawakal",
+    "Masjid Nabawi"
+   ],
+   "id": "ep023-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "14:35",
+   "judul_hook": "Hari Paling Terang di Madinah",
+   "narasi_hook": "Bagaimanakah suasana hari paling bahagia dan bercahaya dalam sejarah kota Madinah?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Kedatangan Rasulullah ﷺ disambut luapan kegembiraan luar biasa oleh seluruh penduduk Madinah, dari anak-anak hingga para wanita yang naik ke atap-atap rumah.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Gema takbir dan tahmid membahana di setiap sudut lorong dan jalanan, menyambut kedatangan manusia paling mulia dengan penuh haru.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Anas bin Malik radhiyallahu 'anhu menuturkan bahwa tidak ada hari yang lebih terang benderang dan indah selain hari saat Rasulullah ﷺ memasuki kota Madinah.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "لَمَّا كَانَ الْيَوْمُ الَّذِي دَخَلَ فِيهِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْمَدِينَةَ أَضَاءَ مِنْهَا كُلُّ شَيْءٍ",
+    "terjemah": "Ketika tiba hari di mana Rasulullah ﷺ masuk ke kota Madinah, segala sesuatu di kota itu menjadi terang benderang.",
+    "sumber": "HR. Ahmad no. 12693, sanadnya shahih",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Kecintaan kepada Rasulullah ﷺ menghadirkan cahaya kebahagiaan sejati dalam jiwa seorang mukmin.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "cinta Nabi",
+    "hijrah",
+    "kegembiraan iman"
+   ],
+   "id": "ep023-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "26:00",
+   "judul_hook": "Alasan Penetapan Awal Kalender Hijriah",
+   "narasi_hook": "Mengapa kalender Islam tidak dimulai dari hari kelahiran atau wafatnya Rasulullah ﷺ?",
+   "latar_hook": "kitab",
+   "adegan": [
+    {
+     "narasi": "Di masa kekhalifahan Umar bin Khattab radhiyallahu 'anhu, timbul kebingungan akibat surat utang yang hanya tertulis jatuh tempo pada bulan Sya'ban tanpa kejelasan tahun.",
+     "latar": "kitab"
+    },
+    {
+     "narasi": "Khalifah Umar mengumpulkan para sahabat untuk bermusyawarah menetapkan titik awal penanggalan kaum muslimin.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Para sahabat sepakat memilih peristiwa hijrah Nabi ﷺ, momen agung yang memisahkan kebenaran dan kebatilan serta menjadi tonggak berdirinya kejayaan Islam.",
+     "latar": "kafilah"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "مَا عَدُّوا مِنْ مَبْعَثِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَلاَ مِنْ وَفَاتِهِ، مَا عَدُّوا إِلَّا مِنْ مَقْدَمِهِ المَدِينَةَ",
+    "terjemah": "Para sahabat tidak memulai penanggalan dari diutusnya Nabi ﷺ dan tidak pula dari wafatnya, melainkan dari kedatangan beliau di Madinah.",
+    "sumber": "HR. Bukhari no. 3934",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Hijrah adalah tonggak perubahan besar menuju ketaatan dan kebangkitan umat Islam.",
+   "latar_faedah": "gurun",
+   "tema": [
+    "kalender Hijriah",
+    "Umar bin Khattab",
+    "musyawarah"
+   ],
+   "id": "ep023-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "34:40",
+   "judul_hook": "Adab Luhur Menghormati Rasulullah",
+   "narasi_hook": "Pernahkah kamu membayangkan betapa gemetar hati seorang sahabat jika posisinya berada di atas Rasulullah ﷺ?",
+   "latar_hook": "lentera",
+   "adegan": [
+    {
+     "narasi": "Saat Rasulullah ﷺ tinggal di lantai bawah rumah Abu Ayyub Al-Anshari radhiyallahu 'anhu, sebuah bejana air di lantai atas tanpa sengaja pecah.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Abu Ayyub dan istrinya panik seketika, khawatir tetesan air menembus lantai dan mengenai tubuh mulia Rasulullah ﷺ.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Tanpa ragu, mereka mengeringkan tumpahan air menggunakan satu-satunya selimut yang mereka miliki demi menjaga kenyamanan dan kehormatan Nabi ﷺ.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "",
+    "terjemah": "Kami mengambil satu-satunya selimut kain beledu yang kami miliki untuk mengeringkan air agar tidak menetes mengenai Rasulullah ﷺ.",
+    "sumber": "Al-Mustadrak Al-Hakim no. 5947",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Agungkan sunnah dan kehormatan Rasulullah ﷺ dengan pengorbanan serta adab terbaik.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "adab kepada Nabi",
+    "Abu Ayyub",
+    "pengorbanan"
+   ],
+   "id": "ep023-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "41:20",
+   "judul_hook": "Balas Budi yang Mengharukan",
+   "narasi_hook": "Bagaimanakah cara mulia seorang sahabat membalas kebaikan orang yang pernah melayani Rasulullah ﷺ?",
+   "latar_hook": "lentera",
+   "adegan": [
+    {
+     "narasi": "Tatkala Abu Ayyub Al-Anshari radhiyallahu 'anhu berkunjung ke Basrah, Ibnu Abbas radhiyallahu 'anhu menyambutnya dengan penuh takzim.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Ibnu Abbas sengaja mengosongkan rumahnya sendiri untuk ditempati Abu Ayyub, persis seperti Abu Ayyub dahulu memuliakan Rasulullah ﷺ di Madinah.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Tidak hanya itu, Ibnu Abbas melunasi utang Abu Ayyub puluhan ribu dirham serta menghadiahkan puluhan budak sebagai wujud bakti membalas jasa.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ صَنَعَ إِلَيْكُمْ مَعْرُوفًا فَكَافِئُوهُ، فَإِنْ لَمْ تَجِدُوا مَا تُكَافِئُونَهُ فَادْعُوا لَهُ",
+    "terjemah": "Barang siapa berbuat kebaikan kepadamu maka balaslah ia. Jika engkau tidak mendapati sesuatu untuk membalasnya, maka doakanlah ia.",
+    "sumber": "HR. Abu Dawud no. 1672, disahihkan Al-Albani",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Jangan pernah lupakan kebaikan orang lain dan balaslah dengan pemberian terbaik.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "balas budi",
+    "Ibnu Abbas",
+    "akhlak mulia"
+   ],
+   "id": "ep023-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "53:40",
+   "judul_hook": "Memaksakan Diri demi Pahala Shalat",
+   "narasi_hook": "Mengapa para sahabat rela menahan sakit demam yang hebat demi tetap shalat berdiri?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Saat wabah demam melanda Madinah, para sahabat Muhajirin ikut terserang sakit parah hingga terpaksa mengerjakan shalat sunnah dalam keadaan duduk di masjid.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Rasulullah ﷺ kemudian mengingatkan bahwa pahala shalat orang yang duduk bernilai separuh dari shalat orang yang mampu berdiri.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Mendengar hal itu, para sahabat yang menggigil demam langsung memaksakan diri bangkit dan berdiri tegap karena rindu meraih pahala yang sempurna.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "صَلَاةُ الْقَاعِدِ نِصْفُ صَلَاةِ الْقَائِمِ",
+    "terjemah": "Shalat orang yang duduk adalah setengah dari pahala shalat orang yang berdiri.",
+    "sumber": "HR. Ahmad no. 13243",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Bersemangatlah mengejar kesempurnaan pahala ibadah dan jangan bermudah-mudah mencari keringanan.",
+   "latar_faedah": "masjid",
+   "tema": [
+    "semangat ibadah",
+    "shalat berjamaah",
+    "keutamaan sahabat"
+   ],
+   "id": "ep023-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "59:35",
+   "judul_hook": "Doa Nabi Menghalau Wabah Penyakit",
+   "narasi_hook": "Bagaimana kota Madinah berubah dari daerah rawan demam menjadi kota yang menenteramkan?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Pada awal hijrah, cuaca Madinah yang lembap dan wabah demam yang parah membuat banyak sahabat jatuh sakit hingga merasa ajal mendekat.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Melihat penderitaan para sahabatnya, Rasulullah ﷺ berdoa memohon agar Allah menumbuhkan rasa cinta mendalam terhadap Madinah dan menyehatkan udaranya.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Rasulullah ﷺ juga memohon keberkahan takaran makanan serta dipindahkannya wabah penyakit dari Madinah menuju daerah Juhfah.",
+     "latar": "kebun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "اللَّهُمَّ حَبِّبْ إِلَيْنَا المَدِينَةَ كَحُبِّنَا مَكَّةَ أَوْ أَشَدَّ، وَصَحِّحْهَا، وَبَارِكْ لَنَا فِي صَاعِهَا وَمُدِّهَا، وَانْقُلْ حُمَّاهَا فَاجْعَلْهَا بِالجُحْفَةِ",
+    "terjemah": "Ya Allah, jadikanlah kami mencintai Madinah sebagaimana kecintaan kami kepada Makkah atau bahkan lebih. Sehatkanlah udaranya, berkahilah takaran sha' dan mudnya, serta pindahkanlah demamnya ke Juhfah.",
+    "sumber": "HR. Bukhari no. 1889",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Panjatkan doa memohon perlindungan dari wabah serta keberkahan bagi negeri tempat tinggal.",
+   "latar_faedah": "langit",
+   "tema": [
+    "doa Nabi",
+    "keberkahan Madinah",
+    "menghalau wabah"
+   ],
+   "id": "ep023-08",
+   "status": "Belum"
+  }
+ ]
+}
