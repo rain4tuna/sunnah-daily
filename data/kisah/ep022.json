@@ -619,11 +619,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Tatkala aku mendengar perkataannya, sekujur tubuhku gemetar hingga aku mengira akan jatuh menimpa majikanku.",
+    "arab": "«... فَلَمَّا سَمِعْتُهَا أَخَذَتْنِي العُرَوَاءُ، حَتَّى ظَنَنْتُ سَأَسْقُطُ عَلَى سَيِّدِي ...»",
+    "terjemah": "Tatkala aku mendengar perkataannya, sekujur tubuhku bergetar hebat hingga aku mengira akan jatuh menimpa majikanku.",
     "sumber": "HR. Ahmad no. 23737",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "derajat": "hasan",
+    "penilai": "Syaikh Syu'aib Al-Arnauth & Syaikh Al-Albani",
+    "rujukan": "https://dorar.net/hadith/sharh/86450"
    },
    "faedah": "Kerinduan mendalam pada kebenaran akan menggetarkan seluruh jiwa saat kabar gembira tiba.",
    "latar_faedah": "kebun",
@@ -633,7 +634,88 @@
     "kebahagiaan mukmin"
    ],
    "id": "ep022-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa tubuh Salman mendadak bergetar hebat saat berada di puncak pohon kurma?",
+     "ikon": [
+      "pohon_kurma"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "date palm",
+      "tree"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Selama belasan tahun Salman Al-Farisi radhiyallahu 'anhu menjalani perbudakan melelahkan di Madinah, menanti kabar kebenaran.",
+      "label": "Belasan Tahun Menanti Kebenaran",
+      "ikon": [
+       "jam",
+       "kalender"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "city",
+       "night",
+       "hourglass"
+      ]
+     },
+     {
+      "narasi": "Suatu siang di atas pohon kurma, kerabat majikannya panik mengabarkan bahwa kaum Anshar menyambut kedatangan Nabi ﷺ di Quba.",
+      "label": "Kabar Kedatangan Nabi ﷺ",
+      "ikon": [
+       "pohon_kurma",
+       "matahari"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "tokoh": "panik",
+      "stiker": [
+       "sun",
+       "palm tree",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Mendengar kabar itu, sekujur tubuh Salman bergetar hebat karena haru, hingga hampir terjatuh menimpa sang majikan.",
+      "label": "Tubuh Bergetar Penuh Haru",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "date palm"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kerinduan mendalam pada kebenaran akan menggetarkan seluruh jiwa saat kabar gembira itu tiba.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "light",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini",
+     "narasi": "Simpan video penuh hikmah ini. Getaran rindu Salman mengajarkan arti ketulusan mencari kebenaran. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgYshK3J_Xw/",
+   "fb": "https://www.facebook.com/reel/1153870403686279",
+   "yt": "https://youtube.com/shorts/YFCgGwRYRcw",
+   "waktu_posting": "2026-12-01T00:30:58"
   },
   {
    "menit": "41:20",
