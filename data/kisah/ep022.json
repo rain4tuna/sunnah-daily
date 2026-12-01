@@ -854,11 +854,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Maka demi Dzat yang jiwa Salman berada di tangan-Nya, tidak ada satu bibit pohon kurma pun yang mati.",
+    "arab": "«... فَوَالَّذِي نَفْسُ سَلْمَانَ بِيَدِهِ، مَا مَاتَتْ مِنْهَا وَدِيَّةٌ وَاحِدَةٌ...»",
+    "terjemah": "Maka demi Dzat yang jiwa Salman berada di tangan-Nya, tidak ada satu bibit pohon kurma pun yang mati darinya.",
     "sumber": "HR. Ahmad no. 23737",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "derajat": "hasan",
+    "penilai": "Syaikh Syu'aib Al-Arna'uth",
+    "rujukan": "https://www.islamweb.net/ar/library/content/6/23225/حديث-سلمان-الفارسي-رضي-الله-عنه"
    },
    "faedah": "Pertolongan Allah dan berkah-Nya selalu menaungi hamba yang bersungguh-sungguh menggapai kebaikan.",
    "latar_faedah": "kebun",
@@ -868,7 +869,89 @@
     "ukhuwah islamiyah"
    ],
    "id": "ep022-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana mungkin tiga ratus pohon kurma bisa membebaskan Salman dari jerat perbudakan?",
+     "ikon": [
+      "pohon_kurma"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "stiker": [
+      "palm tree",
+      "date fruit"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Majikan Yahudi menetapkan tebusan berat bagi Salman Al-Farisi: menanam tiga ratus kurma hingga hidup subur serta empat puluh uqiyah emas.",
+      "label": "Syarat Tebusan Salman",
+      "ikon": [
+       "pohon_kurma",
+       "timbangan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "tree",
+       "gold coin",
+       "scale"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ mengajak para sahabat mengumpulkan bibit, lalu beliau ﷺ menancapkan langsung seluruh bibit tersebut dengan tangan mulianya.",
+      "label": "Tangan Mulia Rasulullah ﷺ",
+      "ikon": [
+       "pohon_kurma",
+       "cahaya"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "date palm",
+       "seedling",
+       "garden"
+      ]
+     },
+     {
+      "narasi": "Atas kuasa Allah, seluruh pohon kurma tumbuh hidup, dan sebutir emas berkah Nabi ﷺ melunasi timbangan hingga Salman merdeka.",
+      "label": "Salman Resmi Merdeka",
+      "ikon": [
+       "koin",
+       "kunci"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "gold piece",
+       "key",
+       "sunrise"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Pertolongan dan berkah Allah selalu menaungi setiap hamba yang bersungguh-sungguh menggapai kebaikan.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "sunlight"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Tulis Aamiin di komentar",
+     "narasi": "Tulis Aamiin di komentar jika yakin pertolongan Allah selalu hadir. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgZ0eyfy1Et/",
+   "fb": "https://www.facebook.com/reel/2127201721494931",
+   "yt": "https://youtube.com/shorts/Jrs7VhgZYgc",
+   "waktu_posting": "2026-12-01T10:59:58"
   }
  ]
 }
