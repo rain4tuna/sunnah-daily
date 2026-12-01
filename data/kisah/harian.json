@@ -4626,6 +4626,138 @@
    "fb": "https://www.facebook.com/reel/1217853921193562",
    "yt": "https://youtube.com/shorts/SYxUdm8Lp9U",
    "waktu_posting": "2026-11-27T11:57:56"
+  },
+  {
+   "judul_hook": "Bangun Tidur, Jangan Lupa Ini!",
+   "narasi_hook": "Pernah nggak, saat baru melek di pagi hari, tangan kita malah refleks mencari HP?",
+   "adegan": [
+    {
+     "narasi": "Padahal, amalan sunnah yang dicontohkan Rasulullah ﷺ begitu membuka mata adalah langsung mengingat dan memuji Allah."
+    },
+    {
+     "narasi": "Bacalah doa yang ringkas ini: Alhamdulillahilladzi ahyana ba'da ma amatana wa ilaihin nusyur."
+    },
+    {
+     "narasi": "Artinya, segala puji bagi Allah yang telah menghidupkan kita kembali setelah mematikan kita, dan kepada-Nya tempat kembali."
+    },
+    {
+     "narasi": "Doa ini menjadi wujud syukur atas nikmat ruh yang kembali, sekaligus pengingat bahwa kelak kita semua pasti dibangkitkan."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+    "terjemah": "Segala puji bagi Allah yang telah menghidupkan kami setelah mematikan kami, dan kepada-Nya tempat kembali (dibangkitkan).",
+    "sumber": "HR. Bukhari no. 6312 dan Muslim no. 2711",
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari dan Imam Muslim",
+    "rujukan": "https://sunnah.com/bukhari:6312"
+   },
+   "faedah": "Yuk, jadikan puji syukur kepada Allah sebagai kata pertama yang kita ucapkan setiap pagi.",
+   "tema": [
+    "doa bangun tidur",
+    "adab tidur",
+    "dzikir pagi"
+   ],
+   "alasan": "Terdapat dalil shahih muttafaqun 'alaih (HR. Bukhari dan Muslim) yang secara jelas meriwayatkan bacaan doa bangun tidur dari Nabi ﷺ.",
+   "sumber_riset": [],
+   "id": "h041",
+   "topik": "Doa bangun tidur",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Saat baru bangun tidur, apa hal pertama yang refleks kamu cari?",
+     "ikon": [
+      "jam"
+     ],
+     "ilustrasi": "pintu",
+     "tokoh": "berdiri",
+     "stiker": [
+      "clock",
+      "door",
+      "bed"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ mencontohkan amalan mulia, yaitu langsung mengingat dan memuji Allah begitu membuka mata.",
+      "label": "Sunnah Saat Bangun Tidur",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunrise",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Ucapkanlah doa ringkas ini: Alhamdulillahilladzi ahyana ba'da ma amatana wa ilaihin nusyur.",
+      "label": "Doa Bangun Tidur",
+      "ikon": [
+       "tasbih"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdoa",
+      "stiker": [
+       "lantern",
+       "prayer beads"
+      ]
+     },
+     {
+      "narasi": "Artinya, segala puji bagi Allah yang menghidupkan kita kembali setelah mematikan kita, dan kepada-Nya tempat kembali.",
+      "label": "Arti Doa Bangun Tidur",
+      "ikon": [
+       "hati",
+       "bintang"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "stiker": [
+       "mosque",
+       "dawn",
+       "stars"
+      ]
+     },
+     {
+      "narasi": "Doa ini adalah wujud syukur atas kembalinya ruh, sekaligus pengingat hari kebangkitan kelak.",
+      "label": "Wujud Syukur dan Pengingat",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "scales",
+       "garden"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jadikan puji syukur kepada Allah sebagai ucapan pertama kita setiap pagi.",
+     "ikon": [
+      "matahari"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "sun",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan.",
+     "narasi": "Simpan agar mudah diamalkan. Jangan biarkan pagi kita dimulai tanpa mengingat Allah. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgZSsuWIUvi/",
+   "fb": "https://www.facebook.com/reel/1763612951400752",
+   "yt": "https://youtube.com/shorts/20x1MgwQ0Xw",
+   "waktu_posting": "2026-12-01T06:04:44"
   }
  ]
 }
