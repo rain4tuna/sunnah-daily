@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 192 video. Waktu dalam WIB, terbaru di atas.
+Total: 193 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 02 Dec 2026 05.36 | ep023-03 | Hari Paling Terang di Madinah | HR. At-Tirmidzi no. 3618, Ibnu Majah no. 1631, Ahmad no. 13328 (shahih) | [IG](https://www.instagram.com/reel/DgbD-KWtkcs/) · [YouTube](https://youtube.com/shorts/vrPA_ueozRk) |
 | 01 Dec 2026 21.27 | ep023-01 | Pahala Umrah dari Masjid Quba | HR. Ibnu Majah no. 1412 (shahih) | [IG](https://www.instagram.com/reel/DgaML_hto90/) · [YouTube](https://youtube.com/shorts/GoLuoLtwtWM) · [FB](https://www.facebook.com/reel/4742309462581233) |
 | 01 Dec 2026 19.00 | h042 | Jangan Langsung Tidur di Kasur! | HR. Bukhari no. 6320 & Muslim no. 2714 (shahih) | [IG](https://www.instagram.com/reel/DgZ7Zi9Tr6H/) · [YouTube](https://youtube.com/shorts/z7o4K2iymuo) · [FB](https://www.facebook.com/reel/1504650881855551) |
 | 01 Dec 2026 17.59 | ep022-08 | Tiga Ratus Kurma Berkah Rasulullah | HR. Ahmad no. 23737 (hasan) | [IG](https://www.instagram.com/reel/DgZ0eyfy1Et/) · [YouTube](https://youtube.com/shorts/Jrs7VhgZYgc) · [FB](https://www.facebook.com/reel/2127201721494931) |

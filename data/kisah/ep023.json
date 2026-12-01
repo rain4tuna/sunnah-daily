@@ -144,10 +144,11 @@
    "dalil": {
     "jenis": "hadits",
     "arab": "خَلُّوا سَبِيلَهَا فَإِنَّهَا مَأْمُورَةٌ",
-    "terjemah": "Biarkanlah unta ini berjalan, karena sesungguhnya ia sedang diperintah.",
-    "sumber": "Sirah Ibnu Hisyam",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "terjemah": "Biarkanlah jalannya (unta ini), karena sesungguhnya ia diperintahkan.",
+    "sumber": "Sirah Ibnu Hisyam (2/112-113); HR. Ath-Thabarani dalam Al-Mu'jam Al-Awsath (no. 3568) & Al-Baihaqi dalam Dala'il An-Nubuwwah (2/508)",
+    "derajat": "lemah",
+    "penilai": "Syaikh Al-Albani (Silsilah Al-Ahadits Adh-Dha'ifah no. 6508) & Al-Hafizh Al-Haitsami",
+    "rujukan": "https://dorar.net"
    },
    "faedah": "Segala ketetapan Allah berjalan dengan hikmah sempurna yang melampaui perhitungan manusia.",
    "latar_faedah": "langit",
@@ -157,7 +158,13 @@
     "Masjid Nabawi"
    ],
    "id": "ep023-02",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Kisah bahwa unta Nabi ﷺ berjalan menentukan sendiri tempat singgah dan memilih rumah Abu Ayyub dengan ucapan Nabi ﷺ 'khallu sabilaha fainnaha ma'murah' memang sangat masyhur di kitab-kitab Sirah, namun seluruh sanadnya bermasalah (mu'dhal tanpa sanad bersambung dalam Sirah Ibnu Ishaq, serta terdapat rawi matruk/dha'if pada riwayat perawi lain). Adapun riwayat yang shahih dalam Shahih Al-Bukhari (no. 3911) menjelaskan bahwa penentuan tempat tinggal tersebut bukan dilepas kepada unta, melainkan Nabi ﷺ sendiri yang bertanya: 'Rumah kerabat kita yang manakah yang paling dekat?' Lalu Abu Ayyub Al-Anshari radhiyallahu 'anhu menawarkan rumahnya karena letaknya paling dekat.",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "14:35",
@@ -180,11 +187,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "لَمَّا كَانَ الْيَوْمُ الَّذِي دَخَلَ فِيهِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْمَدِينَةَ أَضَاءَ مِنْهَا كُلُّ شَيْءٍ",
+    "arab": "لَمَّا كَانَ الْيَوْمُ الَّذِي دَخَلَ فِيهِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْمَدِينَةَ أَضَاءَ مِنْهَا كُلُّ شَيْءٍ...",
     "terjemah": "Ketika tiba hari di mana Rasulullah ﷺ masuk ke kota Madinah, segala sesuatu di kota itu menjadi terang benderang.",
-    "sumber": "HR. Ahmad no. 12693, sanadnya shahih",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "sumber": "HR. At-Tirmidzi no. 3618, Ibnu Majah no. 1631, Ahmad no. 13328",
+    "derajat": "shahih",
+    "penilai": "Imam At-Tirmidzi & Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/tirmidhi:3618"
    },
    "faedah": "Kecintaan kepada Rasulullah ﷺ menghadirkan cahaya kebahagiaan sejati dalam jiwa seorang mukmin.",
    "latar_faedah": "lentera",
@@ -194,7 +202,88 @@
     "kegembiraan iman"
    ],
    "id": "ep023-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimanakah suasana hari paling bercahaya dan membahagiakan dalam sejarah kota Madinah?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "city",
+      "sunlight",
+      "dawn"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Kedatangan Rasulullah ﷺ disambut luapan kegembiraan penduduk Madinah, hingga para wanita naik ke atap rumah.",
+      "label": "Penyambutan Penuh Luapan Kegembiraan",
+      "ikon": [
+       "rumah",
+       "pohon_kurma"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "rooftop",
+       "house",
+       "palm tree"
+      ]
+     },
+     {
+      "narasi": "Gema takbir dan tahmid membahana di seluruh lorong jalanan, menyambut manusia paling mulia dengan penuh haru.",
+      "label": "Gema Takbir di Jalanan",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "street",
+       "path",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Anas bin Malik menuturkan, tiada hari yang lebih terang benderang selain hari kedatangan Rasulullah ﷺ.",
+      "label": "Hari Paling Terang Benderang",
+      "ikon": [
+       "matahari",
+       "lentera"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "stiker": [
+       "sun",
+       "lantern",
+       "morning light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mencintai Rasulullah ﷺ menghadirkan cahaya kebahagiaan sejati di dalam jiwa seorang mukmin.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Tulis Aamiin di komentar",
+     "narasi": "Tulis Aamiin di komentar. Semoga hati kita selalu dipenuhi cinta kepada beliau. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgbD-KWtkcs/",
+   "yt": "https://youtube.com/shorts/vrPA_ueozRk",
+   "waktu_posting": "2026-12-01T22:36:35"
   },
   {
    "menit": "26:00",
