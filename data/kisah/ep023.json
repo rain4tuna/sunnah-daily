@@ -553,11 +553,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "مَنْ صَنَعَ إِلَيْكُمْ مَعْرُوفًا فَكَافِئُوهُ، فَإِنْ لَمْ تَجِدُوا مَا تُكَافِئُونَهُ فَادْعُوا لَهُ",
-    "terjemah": "Barang siapa berbuat kebaikan kepadamu maka balaslah ia. Jika engkau tidak mendapati sesuatu untuk membalasnya, maka doakanlah ia.",
-    "sumber": "HR. Abu Dawud no. 1672, disahihkan Al-Albani",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "...وَمَنْ صَنَعَ إِلَيْكُمْ مَعْرُوفًا فَكَافِئُوهُ، فَإِنْ لَمْ تَجِدُوا مَا تُكَافِئُونَهُ، فَادْعُوا لَهُ حَتَّى تَرَوْا أَنَّكُمْ قَدْ كَافَأْتُمُوهُ",
+    "terjemah": "...Dan barang siapa berbuat kebaikan kepadamu maka balaslah ia. Jika kalian tidak mendapati sesuatu untuk membalasnya, maka doakanlah ia hingga kalian merasa telah membalas kebaikannya.",
+    "sumber": "HR. Abu Dawud no. 1672",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/abudawud:1672"
    },
    "faedah": "Jangan pernah lupakan kebaikan orang lain dan balaslah dengan pemberian terbaik.",
    "latar_faedah": "kitab",
@@ -567,7 +568,88 @@
     "akhlak mulia"
    ],
    "id": "ep023-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini diriwayatkan oleh Al-Hakim dalam Al-Mustadrak (no. 5943) dan At-Thabarani dalam Al-Mu'jam Al-Kabir (no. 3877), serta dinukil Adz-Dzahabi (Siyar A'lam An-Nubala) dan Ibnu Katsir (Al-Bidayah wan-Nihayah). Sanadnya dishahihkan oleh Al-Hakim dan disepakati Adz-Dzahabi, meski sebagian muhaqqiq mencatat adanya inqitha' antara Habib bin Abi Tsabit dan Abu Ayyub. Kisah ini masyhur dan mu'tabar dalam literatur tarikh.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana cara seorang sahabat membalas budi orang yang pernah melayani Rasulullah ﷺ?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat Abu Ayyub Al-Anshari berkunjung ke Basrah, Ibnu Abbas menyambutnya dengan penuh takzim.",
+      "label": "Penyambutan Penuh Takzim",
+      "ikon": [
+       "jejak",
+       "rumah"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "footsteps",
+       "door",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Ibnu Abbas bahkan mengosongkan rumahnya sendiri untuk ditempati sang tamu, meneladani pemuliaan Rasulullah ﷺ di Madinah.",
+      "label": "Mengosongkan Rumah Demi Tamu",
+      "ikon": [
+       "rumah",
+       "kunci"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "house",
+       "key",
+       "room"
+      ]
+     },
+     {
+      "narasi": "Tak hanya itu, beliau melunasi utang puluhan ribu dirham dan memberi puluhan budak sebagai baktinya.",
+      "label": "Melunasi Utang Puluhan Ribu",
+      "ikon": [
+       "koin",
+       "timbangan"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "coins",
+       "scale"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan pernah melupakan kebaikan orang lain dan balaslah dengan pemberian terbaik.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "gift",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Mulailah membalas kebaikan sesama dengan tulus. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgdGWyjB-3Q/",
+   "fb": "https://www.facebook.com/reel/1472326771501005",
+   "yt": "https://youtube.com/shorts/Z3f4POQ_BEw",
+   "waktu_posting": "2026-12-02T17:33:36"
   },
   {
    "menit": "53:40",
