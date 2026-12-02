@@ -673,10 +673,11 @@
    "dalil": {
     "jenis": "hadits",
     "arab": "صَلَاةُ الْقَاعِدِ نِصْفُ صَلَاةِ الْقَائِمِ",
-    "terjemah": "Shalat orang yang duduk adalah setengah dari pahala shalat orang yang berdiri.",
-    "sumber": "HR. Ahmad no. 13243",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "terjemah": "Shalat orang yang duduk bernilai separuh dari shalat orang yang berdiri.",
+    "sumber": "HR. Ahmad no. 12395 (penomoran Syamilah/Ihya' at-Turats: no. 11987)",
+    "derajat": "shahih",
+    "penilai": "Syu'aib Al-Arnauth",
+    "rujukan": "https://sunnah.com/ibnmajah:1230"
    },
    "faedah": "Bersemangatlah mengejar kesempurnaan pahala ibadah dan jangan bermudah-mudah mencari keringanan.",
    "latar_faedah": "masjid",
@@ -686,7 +687,90 @@
     "keutamaan sahabat"
    ],
    "id": "ep023-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah sabab wurud hadits ini memiliki asal yang shahih dalam Musnad Ahmad (no. 12395) dan Mushannaf Abdirrazzaq (no. 4120) dari Anas bin Malik dan Abdullah bin 'Amr radhiyallahu 'anhuma. Para ulama pensyarah hadits (seperti Al-Khaththabi, An-Nawawi, dan Ibnu Hajar) menegaskan bahwa ketentuan 'pahala separuh' ini berlaku untuk shalat sunnah (atau orang yang sebenarnya masih mampu memaksakan diri berdiri walau ada kepayahan demam). Adapun orang sakit yang benar-benar tidak sanggup berdiri pada shalat wajib, pahalanya tetap sempurna berdasarkan kaidah umum hadits Bukhari: 'Jika seorang hamba sakit atau safar, dicatat baginya pahala seperti saat ia sehat dan mukim'.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQSEKgYWGqpJyom7euhedaxXXvqFswpfQ0JYwRr3rPfiYXjXls4MGYM3l-XbdxqtqL_mgOpHgWW0--nWXZYtHRo-O9vXWRMnyHwS4brsuOoDp7YEWtiAlCTRPqy0KPgMPb1FoOmjJUgjIwawET2NBuEVjqH-JlKzRfww9xEWOxOqlDJYp8BSMWsX2nP943heaequ3OtmgWNZXhmairQVFKrui-OTWqD1HY0o49VmcT_KgEQ6yEBhhRp9e5",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtw4hiAJYG-kjnffn5SjDoDFxf6eZrPcvyJlwcvz0QYIqYTr-AYqWJVUOP832VjJR-S1q27xSgdNIH0zP0YGMjH59f_IisvpNV5l0h_UrB4hZ1dc7dykcJA9jHBBk5JeQqwRHvNFRA9DjYNu-4FvLk5DXgfuFV8mpIAun4wjEDGzGv3_mruM6yAPlGDjV77v4aol78A7bks9USorVaMameXfEtuUZiqGjg7AGkOlgaG3cGILZt6cHyBfApZE7NRFFp6hajew_4ZlM3Wf4MpBXu8wPl3Qzv60vv7CGYKnW-0Yog_9XWdBXJgflNh5DUbuiEbBrnl3fnQdWDw-BEwewTV7HlB8Lo_asKy2zX8Bx2ZpiXQQ9XiyZp",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQSEKgYWGqpJyom7euhedaxXXvqFswpfQ0JYwRr3rPfiYXjXls4MGYM3l-XbdxqtqL_mgOpHgWW0--nWXZYtHRo-O9vXWRMnyHwS4brsuOoDp7YEWtiAlCTRPqy0KPgMPb1FoOmjJUgjIwawET2NBuEVjqH-JlKzRfww9xEWOxOqlDJYp8BSMWsX2nP943heaequ3OtmgWNZXhmairQVFKrui-OTWqD1HY0o49VmcT_KgEQ6yEBhhRp9e5",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVN5HqEt_SYrYJtoPouen8HrVhCPIiENQkDDL6khaNivpPzggCD4hVsoUJRSxwqItcadKXOi2NUZMf0AOOPpoMLzR9Oy64vicCeBp9WNeL1vCwLPKNKLOyyWpM-JWeH2FjwdzFtLUj_kosDUjxuDr7e1bXNCADubJo2_LWxQ5HTF27ODB2qYrJQ9EGnY20MQHfc_flIUxSY78lU_5vDRpEiBBGjZPHtEfuHWMDi-EEiYX_L_d47JvVQWaVnAaffCZCZzDm12Qr0RED_tUUsXxVzPROoclYG2tuhq1Qsv3TIvq7VPSUCE7xYcbHVUWg84fLy9VeV-LG-0Mqdp4GXhwReggFMkUZGOyvF4N5mLHAvchL3SU23Ou5LJIhoC57LIxmYjslRuR0cFrUaUyzOdRjmVPHk8-hAx3BJ5rCZsijr2QVBf3Bzgh0XSk4vDVF0Ci3T8si_g7NTaK8ih8JiUuLrrnrkNkQzQC3BFoKYfBs3Tj5D0BuwqgJ0X6pDjgdlJg-l2ojvNUVPBrLXJYTO5bp94oznBj4lBJFi2lxL08XGgpLjp-0evQH_Xem8x-cyYEhD7L3HcPPe3JT-DT6lSPMpmZo9KYF3E_9mq83BSbYsKBu_Nh_6T6EpUirYAASOGeGSzXFwj-G2bgZZgm4vqxBR_KeintAxNmPIc9sbTD7cnQT8AnF_JuA-41ZTvFU4HnMHegSeH8B0AwNf7H0mnoDIG0oQKvsed3EOrVxrPegOBvB-DpslwTwC-8iG-A5kfntiLEDmlB8ngSDK3zw0IdE4QH2lPJNAzJGCAM=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQSEKgYWGqpJyom7euhedaxXXvqFswpfQ0JYwRr3rPfiYXjXls4MGYM3l-XbdxqtqL_mgOpHgWW0--nWXZYtHRo-O9vXWRMnyHwS4brsuOoDp7YEWtiAlCTRPqy0KPgMPb1FoOmjJUgjIwawET2NBuEVjqH-JlKzRfww9xEWOxOqlDJYp8BSMWsX2nP943heaequ3OtmgWNZXhmairQVFKrui-OTWqD1HY0o49VmcT_KgEQ6yEBhhRp9e5"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa para sahabat rela menahan demam hebat hanya demi shalat berdiri?",
+     "ikon": [
+      "sajadah"
+     ],
+     "ilustrasi": "masjid",
+     "stiker": [
+      "mosque",
+      "prayer mat"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat wabah demam melanda Madinah, para sahabat Muhajirin terpaksa shalat sunnah sambil duduk di masjid.",
+      "label": "Wabah Demam di Madinah",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "city",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Namun, Rasulullah ﷺ mengingatkan bahwa pahala shalat orang yang duduk bernilai separuh dari yang berdiri.",
+      "label": "Pahala Bernilai Separuh",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "scale",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Mendengar hal itu, mereka yang sedang menggigil langsung memaksakan diri bangkit demi meraih pahala sempurna.",
+      "label": "Bangkit Berdiri Tegap",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "heart"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari bersemangat mengejar kesempurnaan pahala ibadah dan jangan bermudah-mudah mencari keringanan.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan.",
+     "narasi": "Simpan agar mudah diamalkan. Jangan remehkan pahala shalat berdiri kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/Dgdn9VZp-cp/",
+   "fb": "https://www.facebook.com/reel/1161772076559738",
+   "yt": "https://youtube.com/shorts/509SKNCDijE",
+   "waktu_posting": "2026-12-02T22:27:15"
   },
   {
    "menit": "59:35",
