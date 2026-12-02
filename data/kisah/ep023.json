@@ -426,12 +426,13 @@
     }
    ],
    "dalil": {
-    "jenis": "atsar",
-    "arab": "",
-    "terjemah": "Kami mengambil satu-satunya selimut kain beledu yang kami miliki untuk mengeringkan air agar tidak menetes mengenai Rasulullah ﷺ.",
-    "sumber": "Al-Mustadrak Al-Hakim no. 5947",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "jenis": "hadits",
+    "arab": "...فَقُمْتُ أَنَا وَأُمُّ أَيُّوبَ بِقَطِيفَةٍ لَنَا مَا لَنَا لِحَافٌ غَيْرُهَا، نُنَشِّفُ بِهَا الْمَاءَ فَرَقًا أَنْ يَصِلَ إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَيْءٌ يُؤْذِيهِ",
+    "terjemah": "...Maka aku dan Ummu Ayyub segera bergegas dengan sehelai kain beledu milik kami—yang mana kami tidak memiliki selimut lain selain kain tersebut—kami gunakan untuk mengeringkan air itu karena khawatir ada tetesan yang sampai mengenai Rasulullah ﷺ sehingga mengganggu beliau.",
+    "sumber": "HR. Al-Hakim dalam Al-Mustadrak no. 5939 (cetakan lain no. 5993); juga diriwayatkan oleh Ath-Thabarani dalam Al-Mu'jam Al-Kabir no. 3855",
+    "derajat": "shahih",
+    "penilai": "Al-Hakim (sesuai syarat Muslim) dan disepakati oleh Adz-Dzahabi",
+    "rujukan": "https://www.islamweb.net/ar/library/content/74/5993"
    },
    "faedah": "Agungkan sunnah dan kehormatan Rasulullah ﷺ dengan pengorbanan serta adab terbaik.",
    "latar_faedah": "lentera",
@@ -441,7 +442,95 @@
     "pengorbanan"
    ],
    "id": "ep023-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAmZGD50JZ895-s-atK92G__Z9Qprg5XF3UEFjSBwtZf5WO3cy0G-qooZWWThmlVxATjwhhrNKDya_pnynjo-bz6l4SK-M328_6JPKm9Kw6iV2tDVVAksUhufCDK1Z1lfxuQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcTeibRrTloQyD0Q4Z2HbpUQc3dyutd4x2y6pvwCAp-XWxj7kyhJr7xzplhBwKQOm47YcyBEDQHATqmN2ezXsEDg3rNTsmIRNfcmGx1H3YjittCCTwLNtqGIvP-6XXi6FNuO9dL8eKBRqYgDYtUL4s1ri7VxrdlCXabvSeKG_-4DzouYztp9WHkVS8IqPa7eeScKpgiC_viAQGcl7srwBqKlLlfnrA3doTOPpq0VqF4NVwqWeJutAdVVMUw3SMtOnwfCoYFl6uDpblJFfOJu5Gal9cE1XpN0W9udguPVYbyRRpaKKh0rS7oVmEYE2o",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHbsilN0Fg1XSO11wNTK8kSdVMJX45tcILY7vOmqSJw3QnuWebA6QN4Rd0xrWez9rTSAWF_tOTFmaCaJcwRYflNZPcwlouP5W1aPfa4THx33rDXCMdzgIBSnSmGPCQPOQBkxfCNhGGlZ8Y4kDiP2HXYxdFOkWIsjBmqqA3GH8sAOxBIDRsEgQkw33uhzguS6esXikxgXZ41B3L_vXl0prPuh8hC4x7y0DXykF2LcgVTbHW0RI0Mmx_udeUCS6HDimsON0SM5bdssCmfK9dbVjLeSKLIHqucKylwuP-SUjLqlorZP0pkumKOy3YyN4r_hii-Cl4Js1kM2w9kJC7GFI2aWy2",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcTeibRrTloQyD0Q4Z2HbpUQc3dyutd4x2y6pvwCAp-XWxj7kyhJr7xzplhBwKQOm47YcyBEDQHATqmN2ezXsEDg3rNTsmIRNfcmGx1H3YjittCCTwLNtqGIvP-6XXi6FNuO9dL8eKBRqYgDYtUL4s1ri7VxrdlCXabvSeKG_-4DzouYztp9WHkVS8IqPa7eeScKpgiC_viAQGcl7srwBqKlLlfnrA3doTOPpq0VqF4NVwqWeJutAdVVMUw3SMtOnwfCoYFl6uDpblJFfOJu5Gal9cE1XpN0W9udguPVYbyRRpaKKh0rS7oVmEYE2o",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFITvU_DcxRz20BwopxOVrnwvxHFIZPfq8Xyf_cH35OVcQwOm7LgbdwTcbWRimwmxYbYBx5kYQonVj190hP39rfstm2hS0Q0UV1WuGUnm4A4b7OAIT9ZTVLw0qhnI0XfcxMh-xcZZehMzRDytuQMenGQK1-lQ53t9DPmigrfgZO",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHbsilN0Fg1XSO11wNTK8kSdVMJX45tcILY7vOmqSJw3QnuWebA6QN4Rd0xrWez9rTSAWF_tOTFmaCaJcwRYflNZPcwlouP5W1aPfa4THx33rDXCMdzgIBSnSmGPCQPOQBkxfCNhGGlZ8Y4kDiP2HXYxdFOkWIsjBmqqA3GH8sAOxBIDRsEgQkw33uhzguS6esXikxgXZ41B3L_vXl0prPuh8hC4x7y0DXykF2LcgVTbHW0RI0Mmx_udeUCS6HDimsON0SM5bdssCmfK9dbVjLeSKLIHqucKylwuP-SUjLqlorZP0pkumKOy3YyN4r_hii-Cl4Js1kM2w9kJC7GFI2aWy2"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu membayangkan betapa gemetarnya hati sahabat saat posisinya di atas Rasulullah ﷺ?",
+     "ikon": [
+      "rumah"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "house",
+      "floor",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat Rasulullah ﷺ tinggal di lantai bawah rumah Abu Ayyub Al-Anshari radhiyallahu 'anhu, sebuah bejana air di lantai atas pecah.",
+      "label": "Bejana Air Pecah",
+      "ikon": [
+       "rumah",
+       "gelas"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "jar",
+       "water",
+       "floor"
+      ]
+     },
+     {
+      "narasi": "Abu Ayyub dan istrinya panik seketika, khawatir tetesan air menembus lantai hingga mengenai tubuh mulia Nabi ﷺ.",
+      "label": "Khawatir Mengganggu Nabi ﷺ",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "water drops",
+       "ceiling",
+       "lamp"
+      ]
+     },
+     {
+      "narasi": "Tanpa ragu, mereka mengeringkannya memakai satu-satunya selimut yang dimiliki demi menjaga kehormatan beliau.",
+      "label": "Pengorbanan Selimut Satu-satunya",
+      "ikon": [
+       "sajadah",
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "blanket",
+       "fabric"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Agungkanlah sunnah dan kehormatan Rasulullah ﷺ dengan adab serta pengorbanan terbaik dalam hidup kita.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "light",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Muliakan adab kepada Nabi ﷺ di setiap keadaan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgcxjnAPysk/",
+   "fb": "https://www.facebook.com/reel/1464180695276874",
+   "yt": "https://youtube.com/shorts/UFAXgHlsLJM",
+   "waktu_posting": "2026-12-02T14:32:21"
   },
   {
    "menit": "41:20",
