@@ -4889,6 +4889,134 @@
    "fb": "https://www.facebook.com/reel/1504650881855551",
    "yt": "https://youtube.com/shorts/z7o4K2iymuo",
    "waktu_posting": "2026-12-01T12:00:22"
+  },
+  {
+   "judul_hook": "Kebiasaan Nabi ﷺ Sebelum Memejamkan Mata",
+   "narasi_hook": "Pernahkah kamu penasaran, bacaan apa yang selalu dirutinkan oleh Nabi ﷺ setiap malam menjelang tidur?",
+   "adegan": [
+    {
+     "narasi": "Amalannya adalah membaca surat Al-Mulk dan As-Sajdah, amalan mulia yang penuh dengan keberkahan."
+    },
+    {
+     "narasi": "Waktunya dibaca pada malam hari di tempat tidur, tepat sebelum kita merebahkan badan dan beristirahat."
+    },
+    {
+     "narasi": "Keutamaannya begitu agung, yaitu kita meneladani kebiasaan Rasulullah ﷺ yang tidak pernah beliau tinggalkan sebelum tidur."
+    },
+    {
+     "narasi": "Dengan membacanya, malam kita ditutup indah bersama Al-Qur'an persis seperti tuntunan Nabi ﷺ."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "عَنْ جَابِرٍ، أَنَّ النَّبِيَّ ﷺ كَانَ لَا يَنَامُ حَتَّى يَقْرَأَ: {الم تَنْزِيلُ}، وَ{تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ}",
+    "terjemah": "Dari Jabir (ia berkata) bahwa Nabi ﷺ tidak tidur sampai beliau membaca Alif Lam Mim Tanzil (surat As-Sajdah) dan Tabarakalladzi biyadihil Mulk (surat Al-Mulk).",
+    "sumber": "HR. At-Tirmidzi no. 2892",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/tirmidhi:2892"
+   },
+   "faedah": "Yuk, biasakan membaca surat Al-Mulk sebelum tidur agar istirahat kita bernilai pahala sunnah.",
+   "tema": [
+    "adab tidur",
+    "surat al mulk",
+    "sunnah nabi"
+   ],
+   "alasan": "Hadits riwayat At-Tirmidzi no. 2892 berderajat shahih (dishahihkan oleh Syaikh Al-Albani), secara sharih menunjukkan kebiasaan rutin Rasulullah ﷺ membaca surat Al-Mulk sebelum tidur.",
+   "sumber_riset": [],
+   "id": "h043",
+   "topik": "Membaca surat Al-Mulk sebelum tidur",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apa bacaan yang selalu dirutinkan Nabi ﷺ setiap malam sebelum memejamkan mata?",
+     "ikon": [
+      "bulan_bintang"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "moon",
+      "night sky"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Amalan mulia tersebut adalah membaca dua surat penuh berkah, yaitu surat Al-Mulk dan As-Sajdah.",
+      "label": "Al-Mulk dan As-Sajdah",
+      "ikon": [
+       "quran"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "quran page"
+      ]
+     },
+     {
+      "narasi": "Waktu membacanya tepat di tempat tidur pada malam hari, sebelum merebahkan badan untuk beristirahat.",
+      "label": "Sebelum Merebahkan Badan",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "pintu",
+      "tokoh": "duduk_membaca",
+      "stiker": [
+       "bed",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Keutamaannya begitu agung karena ini adalah kebiasaan Rasulullah ﷺ yang tidak pernah beliau tinggalkan.",
+      "label": "Kebiasaan Mulia Rasulullah ﷺ",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Dengan mengamalkannya, malam kita ditutup indah bersama Al-Qur'an persis sesuai tuntunan Nabi ﷺ.",
+      "label": "Tutup Malam dengan Al-Qur'an",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer mat",
+       "light beam"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Yuk, biasakan membaca surat Al-Mulk sebelum tidur agar istirahat kita bernilai pahala sunnah.",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "book",
+      "star"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan.",
+     "narasi": "Simpan agar mudah diamalkan. Mari hidupkan kebiasaan indah Nabi ﷺ setiap malam. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgbwFr1Owbj/",
+   "fb": "https://www.facebook.com/reel/1894624301890577",
+   "yt": "https://youtube.com/shorts/Rmi0feO7xaI",
+   "waktu_posting": "2026-12-02T05:00:01"
   }
  ]
 }
