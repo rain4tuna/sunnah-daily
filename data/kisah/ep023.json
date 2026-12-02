@@ -307,10 +307,11 @@
    "dalil": {
     "jenis": "atsar",
     "arab": "مَا عَدُّوا مِنْ مَبْعَثِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَلاَ مِنْ وَفَاتِهِ، مَا عَدُّوا إِلَّا مِنْ مَقْدَمِهِ المَدِينَةَ",
-    "terjemah": "Para sahabat tidak memulai penanggalan dari diutusnya Nabi ﷺ dan tidak pula dari wafatnya, melainkan dari kedatangan beliau di Madinah.",
+    "terjemah": "Para sahabat tidak menetapkan awal penanggalan dari masa diutusnya Nabi ﷺ dan tidak pula dari waktu wafatnya, melainkan mereka menetapkannya dari waktu kedatangan beliau di Madinah.",
     "sumber": "HR. Bukhari no. 3934",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3934"
    },
    "faedah": "Hijrah adalah tonggak perubahan besar menuju ketaatan dan kebangkitan umat Islam.",
    "latar_faedah": "gurun",
@@ -320,7 +321,90 @@
     "musyawarah"
    ],
    "id": "ep023-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa kalender Islam tidak dimulai dari kelahiran atau wafatnya Rasulullah ﷺ?",
+     "ikon": [
+      "kalender"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "calendar",
+      "moon",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Dahulu di masa Khalifah Umar radhiyallahu 'anhu, muncul kebingungan karena surat utang tertulis jatuh tempo bulan Sya'ban tanpa tahun.",
+      "label": "Surat Utang Tanpa Tahun",
+      "ikon": [
+       "gulungan",
+       "pena"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "scroll",
+       "pen",
+       "ink"
+      ]
+     },
+     {
+      "narasi": "Khalifah Umar pun segera mengumpulkan para sahabat untuk bermusyawarah menetapkan titik awal penanggalan.",
+      "label": "Musyawarah Para Sahabat",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "mosque",
+       "lantern",
+       "carpet"
+      ]
+     },
+     {
+      "narasi": "Para sahabat sepakat memilih peristiwa hijrah Nabi ﷺ, momen pemisah kebenaran dan kebatilan menuju kejayaan Islam.",
+      "label": "Tonggak Kejayaan Islam",
+      "ikon": [
+       "bulan_bintang",
+       "cahaya"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "sand dune",
+       "sun",
+       "path"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jadikan momen hijrah sebagai tonggak perubahan nyata menuju ketaatan dan kebangkitan diri kita.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "sunrise",
+      "light",
+      "mountain"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan video penuh hikmah ini",
+     "narasi": "Bagikan video penuh hikmah ini. Mari kenang selalu makna hijrah Rasulullah ﷺ dalam hidup kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgcKH0TBaAo/",
+   "fb": "https://www.facebook.com/reel/2291133088423824",
+   "yt": "https://youtube.com/shorts/VvyQ49oyxas",
+   "waktu_posting": "2026-12-02T08:47:33"
   },
   {
    "menit": "34:40",
