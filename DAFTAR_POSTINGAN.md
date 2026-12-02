@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 195 video. Waktu dalam WIB, terbaru di atas.
+Total: 196 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 02 Dec 2026 18.59 | h044 | Makan Bareng? Jangan Ambil yang Jauh! | HR. Bukhari no. 5376 dan Muslim no. 2022 (shahih) | [IG](https://www.instagram.com/reel/DgcgJGUOE4o/) · [YouTube](https://youtube.com/shorts/JX_yNJ1fDeg) · [FB](https://www.facebook.com/reel/1442736341220596) |
 | 02 Dec 2026 15.47 | ep023-04 | Alasan Penetapan Awal Kalender Hijriah | HR. Bukhari no. 3934 (shahih) | [IG](https://www.instagram.com/reel/DgcKH0TBaAo/) · [YouTube](https://youtube.com/shorts/VvyQ49oyxas) · [FB](https://www.facebook.com/reel/2291133088423824) |
 | 02 Dec 2026 12.00 | h043 | Kebiasaan Nabi ﷺ Sebelum Memejamkan Mata | HR. At-Tirmidzi no. 2892 (shahih) | [IG](https://www.instagram.com/reel/DgbwFr1Owbj/) · [YouTube](https://youtube.com/shorts/Rmi0feO7xaI) · [FB](https://www.facebook.com/reel/1894624301890577) |
 | 02 Dec 2026 05.36 | ep023-03 | Hari Paling Terang di Madinah | HR. At-Tirmidzi no. 3618, Ibnu Majah no. 1631, Ahmad no. 13328 (shahih) | [IG](https://www.instagram.com/reel/DgbD-KWtkcs/) · [YouTube](https://youtube.com/shorts/vrPA_ueozRk) |

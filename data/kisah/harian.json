@@ -5017,6 +5017,121 @@
    "fb": "https://www.facebook.com/reel/1894624301890577",
    "yt": "https://youtube.com/shorts/Rmi0feO7xaI",
    "waktu_posting": "2026-12-02T05:00:01"
+  },
+  {
+   "judul_hook": "Makan Bareng? Jangan Ambil yang Jauh!",
+   "narasi_hook": "Pernahkah kamu refleks mengambil lauk di seberang saat makan bersama dalam satu wadah?",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ mengajarkan sebuah adab sederhana yang mulia, yakni selalu mendahulukan makan dari bagian yang paling dekat dengan kita."
+    },
+    {
+     "narasi": "Ketika kita makan bersama dan jenis makanannya sama, santaplah makanan di hadapan kita terlebih dahulu tanpa menjangkau area orang lain."
+    },
+    {
+     "narasi": "Adab penuh kasih ini diajarkan langsung oleh Nabi ﷺ kepada sahabat Umar bin Abi Salamah demi menjaga kesantunan dan kenyamanan bersama."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ",
+    "terjemah": "Wahai anak, sebutlah nama Allah, makanlah dengan tangan kananmu, dan makanlah dari apa yang ada di dekatmu.",
+    "sumber": "HR. Bukhari no. 5376 dan Muslim no. 2022",
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari dan Imam Muslim",
+    "rujukan": "https://sunnah.com/bukhari:5376"
+   },
+   "faedah": "Yuk, hidupkan sunnah Nabi ﷺ dengan selalu mengambil makanan terdekat saat bersantap bersama!",
+   "tema": [
+    "adab makan",
+    "makan dari yang terdekat",
+    "sunnah nabi"
+   ],
+   "alasan": "Terdapat dalil shahih muttafaqun 'alaih yang diriwayatkan oleh Imam Bukhari dan Imam Muslim.",
+   "sumber_riset": [],
+   "id": "h044",
+   "topik": "Makan dari yang terdekat",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu refleks mengambil lauk di seberang saat makan bersama dalam satu wadah?",
+     "ikon": [
+      "piring"
+     ],
+     "ilustrasi": "hidangan",
+     "tokoh": "berbagi",
+     "stiker": [
+      "plate",
+      "food"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ mengajarkan adab mulia, yaitu selalu mendahulukan makanan yang paling dekat dengan kita.",
+      "label": "Dahulukan Makanan Terdekat",
+      "ikon": [
+       "piring",
+       "cahaya"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "plate",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Jika jenis makanannya sama, santaplah yang ada di hadapan kita tanpa menjangkau area orang lain.",
+      "label": "Jangan Jangkau Area Lain",
+      "ikon": [
+       "piring",
+       "roti"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "tokoh": "berbagi",
+      "stiker": [
+       "bread",
+       "plate"
+      ]
+     },
+     {
+      "narasi": "Nabi ﷺ mengajarkan adab ini kepada sahabat Umar bin Abi Salamah demi menjaga kesantunan dan kenyamanan bersama.",
+      "label": "Menjaga Kenyamanan Bersama",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "heart",
+       "lantern"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari hidupkan sunnah Nabi ﷺ dengan selalu mengambil makanan terdekat saat bersantap bersama.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "plate",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang agar selalu ingat adab makan bersama. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgcgJGUOE4o/",
+   "fb": "https://www.facebook.com/reel/1442736341220596",
+   "yt": "https://youtube.com/shorts/JX_yNJ1fDeg",
+   "waktu_posting": "2026-12-02T11:59:56"
   }
  ]
 }
