@@ -5132,6 +5132,136 @@
    "fb": "https://www.facebook.com/reel/1442736341220596",
    "yt": "https://youtube.com/shorts/JX_yNJ1fDeg",
    "waktu_posting": "2026-12-02T11:59:56"
+  },
+  {
+   "judul_hook": "Kenapa Nabi ﷺ Menjilati Jari?",
+   "narasi_hook": "Pernahkah kamu merasa ragu atau malu menjilati jari dan menghabiskan sisa makanan di piring sampai bersih?",
+   "adegan": [
+    {
+     "narasi": "Padahal, Rasulullah ﷺ secara khusus menganjurkan umatnya untuk menjilati sisa makanan di jemari dan membersihkan piring makan."
+    },
+    {
+     "narasi": "Adab mulia ini kita lakukan tepat setelah selesai bersantap, sebelum tangan kita diseka dengan serbet atau dicuci air."
+    },
+    {
+     "narasi": "Nabi ﷺ mengingatkan alasannya, yaitu karena kita tidak pernah mengetahui di bagian makanan mana letak keberkahan itu berada."
+    },
+    {
+     "narasi": "Maka jangan biarkan remah makanan tersisa dan terbuang sia-sia agar kita tidak melewatkan berkah tersebut."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "عَنْ جَابِرٍ، أَنَّ النَّبِيَّ ﷺ أَمَرَ بِلَعْقِ الْأَصَابِعِ وَالصَّحْفَةِ، وَقَالَ: «إِنَّكُمْ لَا تَدْرُونَ فِي أَيِّهِ الْبَرَكَةُ»",
+    "terjemah": "Dari Jabir bahwa Nabi ﷺ memerintahkan untuk menjilati jari-jemari dan piring, seraya bersabda: 'Sesungguhnya kalian tidak mengetahui di bagian mana berkah itu berada.'",
+    "sumber": "HR. Muslim no. 2033",
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:2033a"
+   },
+   "faedah": "Yuk, habiskan makanan dan amalkan sunnah ini demi meraih keberkahan setiap kali makan!",
+   "tema": [
+    "adab makan",
+    "menjilat jari",
+    "keberkahan makanan"
+   ],
+   "alasan": "",
+   "sumber_riset": [],
+   "id": "h045",
+   "topik": "Menjilat jari dan menghabiskan makanan",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu merasa ragu atau malu menjilati jemari dan membersihkan piring makan?",
+     "ikon": [
+      "piring"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "plate",
+      "food"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Padahal, Rasulullah ﷺ menganjurkan kita menjilati sisa makanan di jemari dan membersihkan piring.",
+      "label": "Anjuran Menjilati Jari Makan",
+      "ikon": [
+       "piring",
+       "roti"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "bread",
+       "plate"
+      ]
+     },
+     {
+      "narasi": "Adab ini kita lakukan tepat setelah bersantap, sebelum tangan diseka serbet atau dicuci air.",
+      "label": "Sebelum Tangan Dicuci Air",
+      "ikon": [
+       "tetes_air",
+       "gelas"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "water",
+       "napkin"
+      ]
+     },
+     {
+      "narasi": "Nabi ﷺ mengingatkan, kita tidak pernah mengetahui di bagian mana letak keberkahan itu berada.",
+      "label": "Meraih Berkah Tersembunyi",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "light",
+       "food"
+      ]
+     },
+     {
+      "narasi": "Maka jangan biarkan remah tersisa sia-sia agar kita tidak melewatkan berkah tersebut.",
+      "label": "Habiskan Sisa Makanan Bersih",
+      "ikon": [
+       "piring",
+       "kurma"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "crumbs",
+       "plate"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Habiskan makanan dan amalkan sunnah ini demi meraih keberkahan di setiap suapan.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "plate",
+      "blessing"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jangan lewatkan berkah di piringmu. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgeRrz6x5MD/",
+   "fb": "https://www.facebook.com/reel/2759962841133780",
+   "yt": "https://youtube.com/shorts/OQNknFLY3RU",
+   "waktu_posting": "2026-12-03T04:32:01"
   }
  ]
 }

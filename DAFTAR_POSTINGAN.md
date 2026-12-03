@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 199 video. Waktu dalam WIB, terbaru di atas.
+Total: 200 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 03 Dec 2026 11.32 | h045 | Kenapa Nabi ﷺ Menjilati Jari? | HR. Muslim no. 2033 (shahih) | [IG](https://www.instagram.com/reel/DgeRrz6x5MD/) · [YouTube](https://youtube.com/shorts/OQNknFLY3RU) · [FB](https://www.facebook.com/reel/2759962841133780) |
 | 03 Dec 2026 05.27 | ep023-07 | Memaksakan Diri demi Pahala Shalat | HR. Ahmad no. 12395 (penomoran Syamilah/Ihya' at-Turats: no. 11987) (shahih) | [IG](https://www.instagram.com/reel/Dgdn9VZp-cp/) · [YouTube](https://youtube.com/shorts/509SKNCDijE) · [FB](https://www.facebook.com/reel/1161772076559738) |
 | 03 Dec 2026 00.33 | ep023-06 | Balas Budi yang Mengharukan | HR. Abu Dawud no. 1672 (shahih) | [IG](https://www.instagram.com/reel/DgdGWyjB-3Q/) · [YouTube](https://youtube.com/shorts/Z3f4POQ_BEw) · [FB](https://www.facebook.com/reel/1472326771501005) |
 | 02 Dec 2026 21.32 | ep023-05 | Adab Luhur Menghormati Rasulullah | HR. Al-Hakim dalam Al-Mustadrak no. 5939 (cetakan lain no. 5993); juga diriwayatkan oleh Ath-Thabarani dalam Al-Mu'jam Al-Kabir no. 3855 (shahih) | [IG](https://www.instagram.com/reel/DgcxjnAPysk/) · [YouTube](https://youtube.com/shorts/UFAXgHlsLJM) · [FB](https://www.facebook.com/reel/1464180695276874) |
