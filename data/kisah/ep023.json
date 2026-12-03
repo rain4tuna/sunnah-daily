@@ -795,9 +795,10 @@
     "jenis": "hadits",
     "arab": "اللَّهُمَّ حَبِّبْ إِلَيْنَا المَدِينَةَ كَحُبِّنَا مَكَّةَ أَوْ أَشَدَّ، وَصَحِّحْهَا، وَبَارِكْ لَنَا فِي صَاعِهَا وَمُدِّهَا، وَانْقُلْ حُمَّاهَا فَاجْعَلْهَا بِالجُحْفَةِ",
     "terjemah": "Ya Allah, jadikanlah kami mencintai Madinah sebagaimana kecintaan kami kepada Makkah atau bahkan lebih. Sehatkanlah udaranya, berkahilah takaran sha' dan mudnya, serta pindahkanlah demamnya ke Juhfah.",
-    "sumber": "HR. Bukhari no. 1889",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "sumber": "HR. Bukhari no. 5654 (lihat pula no. 1889) dan Muslim no. 1376",
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari & Imam Muslim",
+    "rujukan": "https://sunnah.com/bukhari:5654"
    },
    "faedah": "Panjatkan doa memohon perlindungan dari wabah serta keberkahan bagi negeri tempat tinggal.",
    "latar_faedah": "langit",
@@ -807,7 +808,86 @@
     "menghalau wabah"
    ],
    "id": "ep023-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana kota Madinah berubah dari sarang wabah menjadi negeri yang begitu menenteramkan?",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "city",
+      "night sky"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Awal hijrah, udara lembap Madinah dan wabah demam parah membuat banyak sahabat sakit keras.",
+      "label": "Wabah Demam Awal Hijrah",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "rain cloud",
+       "wind"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ pun berdoa memohon cinta mendalam pada Madinah dan agar udaranya disehatkan.",
+      "label": "Doa Cinta dan Kesembuhan",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "heart",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Beliau ﷺ juga memohon keberkahan takaran makanan serta dipindahkannya wabah penyakit menuju Juhfah.",
+      "label": "Keberkahan dan Perlindungan Negeri",
+      "ikon": [
+       "timbangan",
+       "kurma"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "scales",
+       "dates fruit"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari selalu memohon perlindungan dari wabah serta limpahan berkah bagi tempat tinggal kita.",
+     "ikon": [
+      "rumah"
+     ],
+     "ilustrasi": "doa_malam",
+     "tokoh": "berdoa",
+     "stiker": [
+      "prayer rug",
+      "house"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Doa tulus Nabi ﷺ selalu membawa ketenteraman bagi negerinya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/Dgeu6J4t9KV/",
+   "fb": "https://www.facebook.com/reel/1911509420010620",
+   "yt": "https://youtube.com/shorts/nf2XlOS0jUs",
+   "waktu_posting": "2026-12-03T08:47:11"
   }
  ]
 }

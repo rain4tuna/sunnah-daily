@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 201 video. Waktu dalam WIB, terbaru di atas.
+Total: 202 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 03 Dec 2026 15.47 | ep023-08 | Doa Nabi Menghalau Wabah Penyakit | HR. Bukhari no. 5654 (lihat pula no. 1889) dan Muslim no. 1376 (shahih) | [IG](https://www.instagram.com/reel/Dgeu6J4t9KV/) · [YouTube](https://youtube.com/shorts/nf2XlOS0jUs) · [FB](https://www.facebook.com/reel/1911509420010620) |
 | 03 Dec 2026 11.58 | h046 | Makanan Kurang Pas? Lakukan Hal Ini! | HR. Bukhari no. 5409 dan Muslim no. 2064 (shahih) | [IG](https://www.instagram.com/reel/DgeUsoFtIqb/) · [YouTube](https://youtube.com/shorts/_kz7_w0wiP8) · [FB](https://www.facebook.com/reel/2234578860803387) |
 | 03 Dec 2026 11.32 | h045 | Kenapa Nabi ﷺ Menjilati Jari? | HR. Muslim no. 2033 (shahih) | [IG](https://www.instagram.com/reel/DgeRrz6x5MD/) · [YouTube](https://youtube.com/shorts/OQNknFLY3RU) · [FB](https://www.facebook.com/reel/2759962841133780) |
 | 03 Dec 2026 05.27 | ep023-07 | Memaksakan Diri demi Pahala Shalat | HR. Ahmad no. 12395 (penomoran Syamilah/Ihya' at-Turats: no. 11987) (shahih) | [IG](https://www.instagram.com/reel/Dgdn9VZp-cp/) · [YouTube](https://youtube.com/shorts/509SKNCDijE) · [FB](https://www.facebook.com/reel/1161772076559738) |
