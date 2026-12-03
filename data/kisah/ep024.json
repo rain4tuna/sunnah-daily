@@ -191,12 +191,13 @@
     }
    ],
    "dalil": {
-    "jenis": "hadits",
-    "arab": "اللَّهُمَّ ارْزُقْنِي شَهَادَةً فِي سَبِيلِكَ وَاجْعَلْ مَوْتِي فِي بَلَدِ رَسُولِكَ",
-    "terjemah": "Ya Allah, anugerahkanlah kepadaku mati syahid di jalan-Mu, dan jadikanlah kematianku di negeri Rasul-Mu.",
+    "jenis": "atsar",
+    "arab": "اللَّهُمَّ ارْزُقْنِي شَهَادَةً فِي سَبِيلِكَ، وَاجْعَلْ مَوْتِي فِي بَلَدِ رَسُولِكَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+    "terjemah": "Ya Allah, anugerahkanlah kepadaku mati syahid di jalan-Mu, dan jadikanlah kematianku di negeri Rasul-Mu shallallahu 'alaihi wa sallam.",
     "sumber": "HR. Bukhari no. 1890",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:1890"
    },
    "faedah": "Berdoalah dengan penuh keyakinan karena tidak ada yang mustahil bagi Allah.",
    "latar_faedah": "langit",
@@ -206,7 +207,88 @@
     "umar bin khattab"
    ],
    "id": "ep024-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana cara seseorang meraih mati syahid di dalam kota yang damai?",
+     "ikon": [
+      "bulan_bintang"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "city",
+      "night",
+      "moon"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sahabat mulia Umar bin Khattab sering memanjatkan doa yang terdengar mustahil. Beliau memohon mati syahid, namun meminta kematian itu terjadi di kota Madinah.",
+      "label": "Doa Mustahil Sahabat Umar",
+      "ikon": [
+       "hati",
+       "masjid"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "mosque",
+       "prayer rug",
+       "heart"
+      ]
+     },
+     {
+      "narasi": "Banyak orang bertanya-tanya, mungkinkah syahid diraih di ibu kota yang damai tanpa pergi ke medan perang?",
+      "label": "Tanda Tanya Banyak Orang",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "lantern",
+       "carpet"
+      ]
+     },
+     {
+      "narasi": "Namun Allah mengabulkan doa tulusnya. Beliau ditikam saat sedang mengimami kaum muslimin shalat Subuh di Masjid Nabawi.",
+      "label": "Terkabul Saat Mengimami Subuh",
+      "ikon": [
+       "masjid",
+       "cahaya"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "stiker": [
+       "mosque",
+       "dawn",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Berdoalah dengan penuh keyakinan kepada Allah, karena tidak ada hal yang mustahil bagi-Nya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Tulis Aamiin di komentar",
+     "narasi": "Tulis Aamiin di komentar. Tidak ada yang mustahil jika Allah berkehendak. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgfS22NpTNE/",
+   "fb": "https://www.facebook.com/reel/1819268272671475",
+   "yt": "https://youtube.com/shorts/eDbBeIrGMGY",
+   "waktu_posting": "2026-12-03T14:01:33"
   },
   {
    "menit": "18:20",
