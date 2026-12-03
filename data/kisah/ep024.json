@@ -1,0 +1,377 @@
+{
+ "episode": 24,
+ "judul": "Sirah Nabawiyah #24 - Keutamaan Kota Madinah",
+ "url": "https://www.youtube.com/watch?v=KwVMkPpdcWY",
+ "kisah": [
+  {
+   "menit": "01:20",
+   "judul_hook": "Mengapa Nabi Mengganti Nama Madinah?",
+   "narasi_hook": "Mengapa Nabi ﷺ melarang memanggil Madinah dengan sebutan lamanya?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Sebelum hijrahnya Rasulullah ﷺ, kota Madinah dikenal luas dengan nama Yatsrib oleh penduduk setempat. Namun, secara bahasa, kata Yatsrib memiliki makna yang buruk, yaitu celaan atau caci maki. Rasulullah ﷺ yang mencintai kebaikan tidak menyukai sebutan tersebut untuk kota yang beliau cintai.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Nabi ﷺ kemudian mengganti nama kota itu menjadi Thabah atau Thaybah, yang berarti tempat yang suci, harum, dan penuh kebaikan. Beliau bahkan mengingatkan siapa saja yang masih memanggilnya Yatsrib agar segera beristighfar memohon ampunan kepada Allah Ta'ala.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِنَّ اللَّهَ تَعَالَى سَمَّى الْمَدِينَةَ طَابَةَ",
+    "terjemah": "Sesungguhnya Allah Ta'ala menamai Madinah dengan Thabah.",
+    "sumber": "HR. Muslim no. 1385",
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:1385"
+   },
+   "faedah": "Gunakanlah panggilan dan kata-kata yang baik agar membawa keberkahan hidup.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "keutamaan madinah",
+    "adab berbicara",
+    "nama baik"
+   ],
+   "id": "ep024-01",
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Pernyataan bahwa Nabi ﷺ mengingatkan orang yang menyebut nama Yatsrib agar beristighfar berasal dari hadits riwayat Ahmad (no. 18512): 'Barang siapa menyebut Madinah dengan Yatsrib, hendaklah beristighfar...'. Hadits ini berderajat dha'if (dilemahkan Ibnul Jauzi dan Syaikh Al-Albani dalam Dha'if Al-Jami' no. 5739 karena perawi Yazid bin Abi Ziyad dha'if). Adapun makruhnya menyebut Yatsrib serta penamaannya dengan Madinah, Thabah, dan Thaybah telah sahih dalam riwayat Bukhari dan Muslim.",
+    "sumber_cek": []
+   },
+   "layak": false
+  },
+  {
+   "menit": "05:40",
+   "judul_hook": "Kemanakah Iman Akan Kembali Pulang?",
+   "narasi_hook": "Tahukah Anda ke mana iman akan bermuara di akhir zaman?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ mengabarkan sebuah perumpamaan yang sangat indah mengenai masa depan keimanan umat manusia. Beliau menegaskan bahwa pada akhirnya, seluruh keimanan akan kembali berpusat ke kota Madinah, persis seperti seekor ular yang bergegas kembali pulang menuju sarangnya ketika merasa terancam di luar.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Kota suci ini senantiasa dijaga oleh Allah Ta'ala dari berbagai fitnah dan keburukan. Madinah bukan sekadar kota bersejarah, melainkan benteng keimanan yang kokoh, tempat orang-orang beriman menemukan ketenangan dan perlindungan saat kekacauan melanda seluruh penjuru bumi.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِنَّ الْإِيمَانَ لَيَأْرِزُ إِلَى الْمَدِينَةِ كَمَا تَأْرِزُ الْحَيَّةُ إِلَى جُحْرِهَا",
+    "terjemah": "Sesungguhnya iman akan kembali berkumpul ke Madinah sebagaimana ular kembali masuk ke sarangnya.",
+    "sumber": "HR. Bukhari no. 1876 dan Muslim no. 147",
+    "derajat": "shahih",
+    "penilai": "Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:1876"
+   },
+   "faedah": "Tautkan hati pada sunnah Nabi ﷺ agar iman tetap teguh terjaga.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "keimanan",
+    "keutamaan madinah",
+    "akhir zaman"
+   ],
+   "id": "ep024-02",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Ke mana sebenarnya seluruh keimanan akan bermuara saat akhir zaman tiba?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "desert",
+      "hourglass"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ mengabarkan bahwa kelak seluruh keimanan akan kembali berpusat ke kota Madinah.",
+      "label": "Iman Berpusat ke Madinah",
+      "ikon": [
+       "masjid",
+       "cahaya"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "light",
+       "dome"
+      ]
+     },
+     {
+      "narasi": "Ibarat seekor ular yang bergegas pulang menuju sarangnya ketika merasa terancam di luar.",
+      "label": "Kembali Menuju Sarang",
+      "ikon": [
+       "rumah",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "home",
+       "door",
+       "rock"
+      ]
+     },
+     {
+      "narasi": "Kota suci ini senantiasa dijaga Allah Ta'ala dari berbagai fitnah dan keburukan.",
+      "label": "Dijaga dari Fitnah",
+      "ikon": [
+       "bulan_bintang",
+       "kunci"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "city",
+       "night",
+       "key"
+      ]
+     },
+     {
+      "narasi": "Madinah menjadi benteng kokoh tempat orang-orang beriman menemukan ketenangan saat kekacauan melanda bumi.",
+      "label": "Benteng Kokoh Beriman",
+      "ikon": [
+       "gunung",
+       "lentera"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "mountain",
+       "lantern",
+       "shelter"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tautkan selalu hati kita pada sunnah Nabi ﷺ agar keimanan tetap teguh terjaga.",
+     "ikon": [
+      "kitab"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "book",
+      "lamp"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar menguatkan iman",
+     "narasi": "Simpan agar menguatkan iman. Rawatlah keimanan kita hingga akhir zaman. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/Dge8mtFiPd1/",
+   "fb": "https://www.facebook.com/reel/1466746284966027",
+   "yt": "https://youtube.com/shorts/VoL5jMrLSh0",
+   "waktu_posting": "2026-12-03T10:47:00"
+  },
+  {
+   "menit": "15:40",
+   "judul_hook": "Doa Mustahil Umar Dikabulkan Allah",
+   "narasi_hook": "Bagaimana cara meraih syahid di dalam kota yang damai?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Sahabat mulia Umar bin Khattab radhiyallahu 'anhu sering memanjatkan sebuah doa yang terdengar mustahil di telinga banyak orang. Beliau memohon kepada Allah agar dianugerahi mati syahid, namun beliau juga meminta agar kematian mulia itu terjadi di dalam kota Madinah.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Banyak orang bertanya-tanya, bagaimana mungkin seorang khalifah bisa syahid sementara ia tinggal di ibu kota yang damai dan tidak sedang bertempur di medan perang? Namun, Allah mengabulkan doa tulusnya. Beliau ditikam saat sedang mengimami kaum muslimin shalat Subuh di Masjid Nabawi.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "اللَّهُمَّ ارْزُقْنِي شَهَادَةً فِي سَبِيلِكَ وَاجْعَلْ مَوْتِي فِي بَلَدِ رَسُولِكَ",
+    "terjemah": "Ya Allah, anugerahkanlah kepadaku mati syahid di jalan-Mu, dan jadikanlah kematianku di negeri Rasul-Mu.",
+    "sumber": "HR. Bukhari no. 1890",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Berdoalah dengan penuh keyakinan karena tidak ada yang mustahil bagi Allah.",
+   "latar_faedah": "langit",
+   "tema": [
+    "doa mustajab",
+    "syahid",
+    "umar bin khattab"
+   ],
+   "id": "ep024-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "18:20",
+   "judul_hook": "Nabi Menolak Tanah Hibah Masjid",
+   "narasi_hook": "Mengapa Nabi ﷺ menolak tanah gratis untuk pembangunan masjid?",
+   "latar_hook": "kebun",
+   "adegan": [
+    {
+     "narasi": "Ketika unta Rasulullah ﷺ menderem di sebuah lahan pengeringan kurma di Madinah, beliau berniat mendirikan masjid di atasnya. Lahan tersebut ternyata milik dua anak yatim dari Bani Najjar bernama Suhail dan Sahl yang hidup di bawah pengasuhan wali mereka.",
+     "latar": "kebun"
+    },
+    {
+     "narasi": "Mengetahui tanah mereka dipilih oleh Nabi ﷺ, kedua anak yatim itu dengan tulus ingin menghadiahkannya secara cuma-cuma. Namun, Rasulullah ﷺ menolak keras mengambil keuntungan dari mereka. Beliau tetap membayarnya dengan harga yang pantas demi menjaga hak anak yatim secara adil.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "بَلْ نَهَبُهُ لَكَ يَا رَسُولَ اللَّهِ، فَأَبَى رَسُولُ اللَّهِ ﷺ أَنْ يَقْبَلَهُ مِنْهُمَا هِبَةً حَتَّى ابْتَاعَهُ",
+    "terjemah": "Kedua anak itu berkata, 'Kami menghibahkannya untukmu, wahai Rasulullah.' Namun beliau menolak menerimanya sebagai hibah hingga beliau membelinya.",
+    "sumber": "HR. Bukhari no. 3906",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Hormatilah hak anak yatim dan jangan mengambil keuntungan dari kelemahan mereka.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "keadilan",
+    "hak anak yatim",
+    "masjid nabawi"
+   ],
+   "id": "ep024-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "28:10",
+   "judul_hook": "Pahala Ganda Ammar Bin Yasir",
+   "narasi_hook": "Mengapa sahabat ini memikul dua bata sekaligus saat membangun masjid?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Dalam proses pembangunan Masjid Nabawi, Rasulullah ﷺ ikut bekerja membopong batu dan tanah bersama para sahabat lainnya. Saat semua orang memikul satu bata demi satu bata, sahabat Ammar bin Yasir radhiyallahu 'anhu justru memikul dua bata sekaligus di pundaknya.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Melihat Ammar bermandikan keringat, Rasulullah ﷺ dengan penuh kasih menyeka debu dari kepalanya. Beliau bersabda bahwa para sahabat lainnya mendapatkan satu pahala, sedangkan Ammar mendapatkan dua pahala karena kesungguhannya berlelah-lelah demi mengharap ganjaran negeri akhirat.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "لِلنَّاسِ أَجْرٌ وَلَكَ أَجْرَانِ",
+    "terjemah": "Bagi manusia lain satu pahala, sedangkan bagimu dua pahala.",
+    "sumber": "HR. Ahmad no. 18784",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Kerahkan usaha terbaik dalam ibadah demi mengharap pahala berlipat dari Allah.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "semangat ibadah",
+    "ammar bin yasir",
+    "amal shalih"
+   ],
+   "id": "ep024-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "32:40",
+   "judul_hook": "Menengok Rumah Sederhana Pemimpin Umat",
+   "narasi_hook": "Sebesar apakah rumah manusia termulia di muka bumi?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Banyak orang membayangkan kediaman seorang pemimpin besar pastilah megah dan luas. Namun, bilik tempat tinggal istri-istri Rasulullah ﷺ di samping Masjid Nabawi sungguh jauh dari kemewahan dunia. Panjang ruangannya hanya sekitar lima meter dengan lebar empat meter saja.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Dinding bilik tersebut terbuat dari tanah liat dan pelepah kurma yang sangat sederhana. Seorang tabi'in bernama Hasan Al-Bashri mengisahkan bahwa ketika ia memasuki rumah Nabi ﷺ pada masa khalifah Utsman, langit-langit atapnya begitu rendah hingga dapat ia sentuh dengan tangannya.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "كُنْتُ أَدْخُلُ بُيُوتَ أَزْوَاجِ النَّبِيِّ ﷺ... فَأَتَنَاوَلُ سَقْفَهَا بِيَدِي",
+    "terjemah": "Dahulu aku pernah masuk ke rumah istri-istri Nabi ﷺ... lalu tanganku dapat menyentuh atapnya.",
+    "sumber": "HR. Al-Bukhari dalam Al-Adabul Mufrad no. 450",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Kebahagiaan sejati terletak pada kelapangan hati, bukan kemewahan tempat tinggal.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kesederhanaan",
+    "zuhud",
+    "rumah nabi"
+   ],
+   "id": "ep024-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "37:45",
+   "judul_hook": "Membeli Istana Surga di Madinah",
+   "narasi_hook": "Bagaimana sedekah tanah mampu menebus istana megah di surga?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Jumlah kaum muslimin di Madinah terus bertambah pesat hingga Masjid Nabawi tidak lagi muat menampung jamaah shalat. Rasulullah ﷺ kemudian menyeru para sahabat dan menjanjikan istana di surga bagi siapa saja yang bersedia membeli tanah di samping masjid untuk diperluas.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Mendengar seruan agung tersebut, Utsman bin Affan radhiyallahu 'anhu segera menyambutnya tanpa ragu. Beliau mengeluarkan puluhan ribu dirham dari kantong pribadinya untuk membebaskan tanah tersebut demi kepentingan ibadah kaum muslimin hingga akhir zaman.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ يُوَسِّعُ لَنَا بِهَذَا الْبَيْتِ فِي الْمَسْجِدِ بِبَيْتٍ لَهُ فِي الْجَنَّةِ",
+    "terjemah": "Siapakah yang mau meluaskan masjid kami ini dengan rumah baginya di surga?",
+    "sumber": "HR. Tirmidzi no. 3703 & An-Nasa'i no. 3608",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Keluarkankanlah harta terbaik untuk jalan Allah sebagai bekal istana di akhirat.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "sedekah",
+    "utsman bin affan",
+    "masjid nabawi"
+   ],
+   "id": "ep024-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "46:00",
+   "judul_hook": "Tangisan Pilu Sebatang Pohon Kurma",
+   "narasi_hook": "Pernahkah Anda mendengar sebatang kayu menangis terisak-isak?",
+   "latar_hook": "kebun",
+   "adegan": [
+    {
+     "narasi": "Pada awal masa hijrah, Rasulullah ﷺ biasa bersandar pada sebatang pohon kurma kering ketika menyampaikan khutbah di hadapan para sahabat. Namun, setelah dibuatkan sebuah mimbar kayu, beliau mulai berkhutbah dari atas mimbar tersebut dan meninggalkan sandaran lamanya.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Seketika terdengar suara rintihan tangis yang begitu pilu dari batang kurma itu, mirip isakan anak kecil yang kehilangan ibunya. Seluruh jamaah masjid tertegun mendengarnya, hingga Rasulullah ﷺ turun dari mimbar, lalu memeluk batang pohon tersebut dengan hangat sampai ia kembali tenang.",
+     "latar": "kebun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "حَنَّ ذَلِكَ الْجِذْعُ وَسُمِعَ لَهُ صِيَاحٌ كَصِيَاحِ الصَّبِيِّ",
+    "terjemah": "Batang kurma itu menangis merintih dan terdengar darinya suara tangisan seperti tangisan anak kecil.",
+    "sumber": "HR. Bukhari no. 3585",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Kayu mati saja merindukan Rasulullah ﷺ, terlebih lagi hati orang yang beriman.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "mukjizat nabi",
+    "cinta rasul",
+    "batang kurma"
+   ],
+   "id": "ep024-08",
+   "status": "Belum"
+  }
+ ]
+}

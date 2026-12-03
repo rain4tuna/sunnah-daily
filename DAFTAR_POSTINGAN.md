@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 202 video. Waktu dalam WIB, terbaru di atas.
+Total: 203 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 03 Dec 2026 17.47 | ep024-02 | Kemanakah Iman Akan Kembali Pulang? | HR. Bukhari no. 1876 dan Muslim no. 147 (shahih) | [IG](https://www.instagram.com/reel/Dge8mtFiPd1/) · [YouTube](https://youtube.com/shorts/VoL5jMrLSh0) · [FB](https://www.facebook.com/reel/1466746284966027) |
 | 03 Dec 2026 15.47 | ep023-08 | Doa Nabi Menghalau Wabah Penyakit | HR. Bukhari no. 5654 (lihat pula no. 1889) dan Muslim no. 1376 (shahih) | [IG](https://www.instagram.com/reel/Dgeu6J4t9KV/) · [YouTube](https://youtube.com/shorts/nf2XlOS0jUs) · [FB](https://www.facebook.com/reel/1911509420010620) |
 | 03 Dec 2026 11.58 | h046 | Makanan Kurang Pas? Lakukan Hal Ini! | HR. Bukhari no. 5409 dan Muslim no. 2064 (shahih) | [IG](https://www.instagram.com/reel/DgeUsoFtIqb/) · [YouTube](https://youtube.com/shorts/_kz7_w0wiP8) · [FB](https://www.facebook.com/reel/2234578860803387) |
 | 03 Dec 2026 11.32 | h045 | Kenapa Nabi ﷺ Menjilati Jari? | HR. Muslim no. 2033 (shahih) | [IG](https://www.instagram.com/reel/DgeRrz6x5MD/) · [YouTube](https://youtube.com/shorts/OQNknFLY3RU) · [FB](https://www.facebook.com/reel/2759962841133780) |
