@@ -5262,6 +5262,122 @@
    "fb": "https://www.facebook.com/reel/2759962841133780",
    "yt": "https://youtube.com/shorts/OQNknFLY3RU",
    "waktu_posting": "2026-12-03T04:32:01"
+  },
+  {
+   "judul_hook": "Makanan Kurang Pas? Lakukan Hal Ini!",
+   "narasi_hook": "Pernah nggak kamu mendapati makanan yang rasanya kurang pas di lidah, lalu spontan mengeluh atau mengomentarinya?",
+   "adegan": [
+    {
+     "narasi": "Ternyata, adab indah yang selalu dijaga oleh Rasulullah ﷺ adalah sama sekali tidak pernah mencela makanan apa pun."
+    },
+    {
+     "narasi": "Ketika hidangan disajikan, jika beliau berselera maka beliau memakannya, tetapi jika tidak suka, beliau cukup meninggalkannya dengan tenang tanpa berkata buruk."
+    },
+    {
+     "narasi": "Sikap mulia ini merupakan wujud syukur atas rezeki pemberian Allah, sekaligus menjaga perasaan orang yang sudah berlelah-lelah menyiapkannya untuk kita."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَا عَابَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ طَعَامًا قَطُّ، إِنِ اشْتَهَاهُ أَكَلَهُ، وَإِنْ كَرِهَهُ تَرَكَهُ",
+    "terjemah": "Nabi ﷺ sama sekali tidak pernah mencela makanan. Apabila beliau berselera, beliau memakannya, dan apabila tidak suka, beliau meninggalkannya.",
+    "sumber": "HR. Bukhari no. 5409 dan Muslim no. 2064",
+    "derajat": "shahih",
+    "penilai": "Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:5409"
+   },
+   "faedah": "Yuk, biasakan tahan lisan dan hargai setiap makanan yang tersaji di depan kita.",
+   "tema": [
+    "adab makan",
+    "tidak mencela makanan",
+    "syukur nikmat"
+   ],
+   "alasan": "",
+   "sumber_riset": [],
+   "id": "h046",
+   "topik": "Tidak mencela makanan",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu spontan mengeluh saat rasa makanan kurang pas di lidah?",
+     "ikon": [
+      "piring"
+     ],
+     "ilustrasi": "hidangan",
+     "tokoh": "berdiri",
+     "stiker": [
+      "plate",
+      "food"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ sama sekali tidak pernah mencela hidangan apa pun yang disajikan.",
+      "label": "Tidak Pernah Mencela Makanan",
+      "ikon": [
+       "piring"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "plate",
+       "bread"
+      ]
+     },
+     {
+      "narasi": "Bila berselera beliau memakannya, namun jika tidak suka, beliau meninggalkannya dengan tenang tanpa mencela.",
+      "label": "Makan Atau Tinggalkan Tenang",
+      "ikon": [
+       "roti",
+       "hati"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "bread",
+       "dates"
+      ]
+     },
+     {
+      "narasi": "Sikap mulia ini adalah wujud syukur, sekaligus menjaga perasaan orang yang telah lelah memasak.",
+      "label": "Wujud Syukur Dan Menghargai",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "tokoh": "berbagi",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari biasakan menahan lisan dan selalu menghargai hidangan yang tersaji.",
+     "ikon": [
+      "piring"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berdoa",
+     "stiker": [
+      "food",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan.",
+     "narasi": "Simpan agar mudah diamalkan. Mulai sekarang, tahan lisan saat menyantap hidangan apa pun. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgeUsoFtIqb/",
+   "fb": "https://www.facebook.com/reel/2234578860803387",
+   "yt": "https://youtube.com/shorts/_kz7_w0wiP8",
+   "waktu_posting": "2026-12-03T04:58:18"
   }
  ]
 }

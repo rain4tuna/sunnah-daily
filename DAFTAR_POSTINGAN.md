@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 200 video. Waktu dalam WIB, terbaru di atas.
+Total: 201 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 03 Dec 2026 11.58 | h046 | Makanan Kurang Pas? Lakukan Hal Ini! | HR. Bukhari no. 5409 dan Muslim no. 2064 (shahih) | [IG](https://www.instagram.com/reel/DgeUsoFtIqb/) · [YouTube](https://youtube.com/shorts/_kz7_w0wiP8) · [FB](https://www.facebook.com/reel/2234578860803387) |
 | 03 Dec 2026 11.32 | h045 | Kenapa Nabi ﷺ Menjilati Jari? | HR. Muslim no. 2033 (shahih) | [IG](https://www.instagram.com/reel/DgeRrz6x5MD/) · [YouTube](https://youtube.com/shorts/OQNknFLY3RU) · [FB](https://www.facebook.com/reel/2759962841133780) |
 | 03 Dec 2026 05.27 | ep023-07 | Memaksakan Diri demi Pahala Shalat | HR. Ahmad no. 12395 (penomoran Syamilah/Ihya' at-Turats: no. 11987) (shahih) | [IG](https://www.instagram.com/reel/Dgdn9VZp-cp/) · [YouTube](https://youtube.com/shorts/509SKNCDijE) · [FB](https://www.facebook.com/reel/1161772076559738) |
 | 03 Dec 2026 00.33 | ep023-06 | Balas Budi yang Mengharukan | HR. Abu Dawud no. 1672 (shahih) | [IG](https://www.instagram.com/reel/DgdGWyjB-3Q/) · [YouTube](https://youtube.com/shorts/Z3f4POQ_BEw) · [FB](https://www.facebook.com/reel/1472326771501005) |
