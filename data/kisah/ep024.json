@@ -586,7 +586,7 @@
     "masjid nabawi"
    ],
    "id": "ep024-07",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Teks Arab di naskah awal ('man yuwassi'u lana bi hadzal bait...') tidak cocok dengan lafal di Tirmidzi 3703 / Nasa'i 3608; diganti dengan lafal yang benar. Riwayat menyebut balasan 'yang lebih baik darinya di surga' (Nasa'i 3609: 'rumah di surga'), bukan 'istana'. Harga yang disebut dalam riwayat An-Nasa'i no. 3607 adalah 20.000 atau 25.000 tanpa menyebut mata uangnya, jadi 'puluhan ribu dirham' diperhalus.",
@@ -594,7 +594,90 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana sedekah sebidang tanah mampu menebus istana megah di surga?",
+     "ikon": [
+      "rumah"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "land",
+      "palace"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di Madinah, kaum muslimin terus bertambah hingga Masjid Nabawi terasa sempit bagi jamaahnya.",
+      "label": "Masjid Nabawi Terasa Sempit",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "mosque",
+       "city"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ menawarkan siapa yang mau membeli tanah di sampingnya untuk balasan terbaik di surga.",
+      "label": "Tawaran Istana Surga",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "land",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Utsman bin Affan radhiyallahu 'anhu langsung membelinya dengan harta pribadi, sekitar dua puluh hingga dua puluh lima ribu.",
+      "label": "Harta Pribadi Utsman",
+      "ikon": [
+       "koin"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "coins",
+       "money"
+      ]
+     },
+     {
+      "narasi": "Beliau lalu menjadikannya bagian dari masjid untuk kenyamanan seluruh kaum muslimin.",
+      "label": "Perluasan Masjid Nabawi",
+      "ikon": [
+       "masjid",
+       "pintu"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "door"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Keluarkanlah harta terbaik di jalan Allah sebagai bekal istana di akhirat.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "heart",
+      "palace"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Sedekah terbaik kelak menjadi istana megah di surga. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DggHd1EBjc8/",
+   "fb": "https://www.facebook.com/reel/1081753724879029",
+   "yt": "https://youtube.com/shorts/RQK3X5huNkg",
+   "waktu_posting": "2026-12-03T21:41:20"
   },
   {
    "menit": "46:00",
