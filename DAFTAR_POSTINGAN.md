@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 203 video. Waktu dalam WIB, terbaru di atas.
+Total: 204 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 03 Dec 2026 18.58 | h047 | Mulai Kanan Dulu saat Berwudhu? | HR. Bukhari no. 168 dan Muslim no. 268 (shahih) | [IG](https://www.instagram.com/reel/DgfEzhMKs4z/) · [YouTube](https://youtube.com/shorts/nDeKP7DOZlA) · [FB](https://www.facebook.com/reel/4465240087069948) |
 | 03 Dec 2026 17.47 | ep024-02 | Kemanakah Iman Akan Kembali Pulang? | HR. Bukhari no. 1876 dan Muslim no. 147 (shahih) | [IG](https://www.instagram.com/reel/Dge8mtFiPd1/) · [YouTube](https://youtube.com/shorts/VoL5jMrLSh0) · [FB](https://www.facebook.com/reel/1466746284966027) |
 | 03 Dec 2026 15.47 | ep023-08 | Doa Nabi Menghalau Wabah Penyakit | HR. Bukhari no. 5654 (lihat pula no. 1889) dan Muslim no. 1376 (shahih) | [IG](https://www.instagram.com/reel/Dgeu6J4t9KV/) · [YouTube](https://youtube.com/shorts/nf2XlOS0jUs) · [FB](https://www.facebook.com/reel/1911509420010620) |
 | 03 Dec 2026 11.58 | h046 | Makanan Kurang Pas? Lakukan Hal Ini! | HR. Bukhari no. 5409 dan Muslim no. 2064 (shahih) | [IG](https://www.instagram.com/reel/DgeUsoFtIqb/) · [YouTube](https://youtube.com/shorts/_kz7_w0wiP8) · [FB](https://www.facebook.com/reel/2234578860803387) |

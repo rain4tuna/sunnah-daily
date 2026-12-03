@@ -5378,6 +5378,120 @@
    "fb": "https://www.facebook.com/reel/2234578860803387",
    "yt": "https://youtube.com/shorts/_kz7_w0wiP8",
    "waktu_posting": "2026-12-03T04:58:18"
+  },
+  {
+   "judul_hook": "Mulai Kanan Dulu saat Berwudhu?",
+   "narasi_hook": "Pernahkah kamu tanpa sadar membasuh tangan atau kaki kiri lebih dulu saat berwudhu?",
+   "adegan": [
+    {
+     "narasi": "Salah satu sunnah penting saat bersuci adalah tayammun, yaitu mendahulukan anggota tubuh sebelah kanan sebelum yang kiri."
+    },
+    {
+     "narasi": "Saat berwudhu, basuhlah tangan kanan hingga siku sebelum tangan kiri, begitu pula saat mencuci kaki hingga mata kaki."
+    },
+    {
+     "narasi": "Amalan sederhana ini merupakan kebiasaan yang sangat disukai oleh Rasulullah ﷺ di setiap kali beliau bersuci."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "كَانَ النَّبِيُّ ﷺ يُعْجِبُهُ التَّيَمُّنُ فِي تَنَعُّلِهِ وَتَرَجُّلِهِ وَطُهُورِهِ وَفِي شَأْنِهِ كُلِّهِ",
+    "terjemah": "Nabi ﷺ menyukai mendahulukan yang kanan ketika memakai sandal, menyisir rambut, bersuci, dan dalam seluruh urusannya.",
+    "sumber": "HR. Bukhari no. 168 dan Muslim no. 268",
+    "derajat": "shahih",
+    "penilai": "Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:168"
+   },
+   "faedah": "Yuk, biasakan dahulukan anggota kanan agar wudhu kita sesuai sunnah Rasulullah ﷺ.",
+   "tema": [
+    "wudhu",
+    "sunnah thaharah",
+    "tayammun"
+   ],
+   "alasan": "Hadits shahih disepakati oleh Imam Al-Bukhari dan Muslim (Muttafaqun 'alaih).",
+   "sumber_riset": [],
+   "id": "h047",
+   "topik": "Mendahulukan anggota kanan saat wudhu",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu tanpa sadar membasuh tangan kiri lebih dulu saat berwudhu?",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "air",
+     "tokoh": "berdiri",
+     "stiker": [
+      "water",
+      "drops"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Dalam bersuci, ada sunnah penting bernama tayammun, yaitu mendahulukan anggota tubuh sebelah kanan.",
+      "label": "Sunnah Mendahulukan Anggota Kanan",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Basuhlah tangan kanan hingga siku sebelum kiri, begitu pula saat mencuci kaki hingga mata kaki.",
+      "label": "Basuh Kanan Sebelum Kiri",
+      "ikon": [
+       "tetes_air",
+       "sumur"
+      ],
+      "ilustrasi": "air",
+      "tokoh": "berdiri",
+      "stiker": [
+       "water",
+       "well"
+      ]
+     },
+     {
+      "narasi": "Amalan sederhana ini merupakan kebiasaan yang sangat disukai oleh Rasulullah ﷺ setiap kali beliau bersuci.",
+      "label": "Kebiasaan Dicintai Rasulullah ﷺ",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Biasakan selalu mendahulukan bagian kanan agar wudhu kita sempurna sesuai sunnah Rasulullah ﷺ.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Mulai wudhumu dari yang kanan mulai hari ini. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgfEzhMKs4z/",
+   "fb": "https://www.facebook.com/reel/4465240087069948",
+   "yt": "https://youtube.com/shorts/nDeKP7DOZlA",
+   "waktu_posting": "2026-12-03T11:58:40"
   }
  ]
 }
