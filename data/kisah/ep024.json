@@ -307,11 +307,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "بَلْ نَهَبُهُ لَكَ يَا رَسُولَ اللَّهِ، فَأَبَى رَسُولُ اللَّهِ ﷺ أَنْ يَقْبَلَهُ مِنْهُمَا هِبَةً حَتَّى ابْتَاعَهُ",
-    "terjemah": "Kedua anak itu berkata, 'Kami menghibahkannya untukmu, wahai Rasulullah.' Namun beliau menolak menerimanya sebagai hibah hingga beliau membelinya.",
+    "arab": "«...فَقَالَا: لَا، بَلْ نَهَبُهُ لَكَ يَا رَسُولَ اللَّهِ، فَأَبَى رَسُولُ اللَّهِ أَنْ يَقْبَلَهُ مِنْهُمَا هِبَةً حَتَّى ابْتَاعَهُ مِنْهُمَا...»",
+    "terjemah": "Kedua anak itu berkata, 'Tidak, kami menghibahkannya untukmu, wahai Rasulullah.' Namun Rasulullah menolak menerimanya sebagai hibah hingga beliau membelinya dari mereka berdua.",
     "sumber": "HR. Bukhari no. 3906",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3906"
    },
    "faedah": "Hormatilah hak anak yatim dan jangan mengambil keuntungan dari kelemahan mereka.",
    "latar_faedah": "kitab",
@@ -321,7 +322,85 @@
     "masjid nabawi"
    ],
    "id": "ep024-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Nabi ﷺ menolak tanah gratis saat hendak membangun masjid di Madinah?",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "masjid",
+     "stiker": [
+      "mosque",
+      "land"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Unta beliau berhenti di lahan pengeringan kurma milik dua anak yatim, Suhail dan Sahl.",
+      "label": "Lahan Milik Dua Yatim",
+      "ikon": [
+       "pohon_kurma",
+       "kurma"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "date palm",
+       "dates"
+      ]
+     },
+     {
+      "narasi": "Kedua anak itu dengan tulus ingin menghadiahkan tanah mereka secara cuma-cuma kepada beliau.",
+      "label": "Niat Tulus Menghibahkan",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "gift"
+      ]
+     },
+     {
+      "narasi": "Namun Rasulullah ﷺ menolak keras dan tetap membayarnya dengan harga pantas demi keadilan.",
+      "label": "Nabi Membayar Haknya",
+      "ikon": [
+       "koin",
+       "timbangan"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "coins",
+       "scale"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Hormatilah hak anak yatim dan jangan pernah mengambil keuntungan dari kelemahan mereka.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "scale",
+      "justice"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Keadilan sejati menjaga hak yang lemah tanpa pamrih. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgfVZndhxFG/",
+   "fb": "https://www.facebook.com/reel/1508624304500482",
+   "yt": "https://youtube.com/shorts/9U5a9_rG34o",
+   "waktu_posting": "2026-12-03T14:23:46"
   },
   {
    "menit": "28:10",
