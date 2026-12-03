@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 206 video. Waktu dalam WIB, terbaru di atas.
+Total: 207 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 03 Dec 2026 23.51 | ep024-06 | Menengok Rumah Sederhana Pemimpin Umat | HR. Al-Bukhari dalam Al-Adabul Mufrad no. 450 (shahih) | [IG](https://www.instagram.com/reel/DgfmWjsgAwe/) · [YouTube](https://youtube.com/shorts/JqNIlVrDVaM) · [FB](https://www.facebook.com/reel/1103899576013214) |
 | 03 Dec 2026 21.23 | ep024-04 | Nabi Menolak Tanah Hibah Masjid | HR. Bukhari no. 3906 (shahih) | [IG](https://www.instagram.com/reel/DgfVZndhxFG/) · [YouTube](https://youtube.com/shorts/9U5a9_rG34o) · [FB](https://www.facebook.com/reel/1508624304500482) |
 | 03 Dec 2026 21.01 | ep024-03 | Doa Mustahil Umar Dikabulkan Allah | HR. Bukhari no. 1890 (shahih) | [IG](https://www.instagram.com/reel/DgfS22NpTNE/) · [YouTube](https://youtube.com/shorts/eDbBeIrGMGY) · [FB](https://www.facebook.com/reel/1819268272671475) |
 | 03 Dec 2026 18.58 | h047 | Mulai Kanan Dulu saat Berwudhu? | HR. Bukhari no. 168 dan Muslim no. 268 (shahih) | [IG](https://www.instagram.com/reel/DgfEzhMKs4z/) · [YouTube](https://youtube.com/shorts/nDeKP7DOZlA) · [FB](https://www.facebook.com/reel/4465240087069948) |

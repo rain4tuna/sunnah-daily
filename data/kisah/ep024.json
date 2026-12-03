@@ -419,11 +419,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "لِلنَّاسِ أَجْرٌ وَلَكَ أَجْرَانِ",
-    "terjemah": "Bagi manusia lain satu pahala, sedangkan bagimu dua pahala.",
-    "sumber": "HR. Ahmad no. 18784",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "arab": "يَا ابْنَ سُمَيَّةَ، لِلنَّاسِ أَجْرٌ وَلَكَ أَجْرَانِ...",
+    "terjemah": "Wahai putra Sumayyah, bagi orang-orang satu pahala, sedangkan bagimu dua pahala...",
+    "sumber": "HR. Abdurrazzaq, Al-Mushannaf no. 20426",
+    "derajat": "lemah",
+    "penilai": "Para Peneliti Hadits",
+    "rujukan": "https://dorar.net"
    },
    "faedah": "Kerahkan usaha terbaik dalam ibadah demi mengharap pahala berlipat dari Allah.",
    "latar_faedah": "kitab",
@@ -433,7 +434,13 @@
     "amal shalih"
    ],
    "id": "ep024-05",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Rujukan 'HR. Ahmad no. 18784' keliru, karena nomor tersebut berisi hadits dari Abdullah bin 'Ukaym tentang pemanfaatan kulit bangkai. Lafaz 'bagi orang-orang satu pahala dan bagimu dua pahala' diriwayatkan oleh Abdurrazzaq dalam Al-Mushannaf (no. 20426) dan Al-Bayhaqi dalam Dalail an-Nubuwwah (2/550), tetapi sanadnya lemah (dha'if) karena terdapat perawi mubham ('dari seseorang yang mendengar Al-Hasan').\n2. Peristiwa Ammar memikul dua bata dan Nabi ﷺ menyeka debu darinya memang shahih dalam riwayat Bukhari (no. 447), namun sabda Nabi ﷺ saat itu bukan menjanjikan dua pahala, melainkan nubuat: 'Aduhai Ammar, dia akan dibunuh oleh kelompok pembangkang (al-fiah al-baghiyah)...'",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "32:40",
@@ -452,11 +459,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "كُنْتُ أَدْخُلُ بُيُوتَ أَزْوَاجِ النَّبِيِّ ﷺ... فَأَتَنَاوَلُ سَقْفَهَا بِيَدِي",
-    "terjemah": "Dahulu aku pernah masuk ke rumah istri-istri Nabi ﷺ... lalu tanganku dapat menyentuh atapnya.",
+    "arab": "كُنْتُ أَدْخُلُ بُيُوتَ أَزْوَاجِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي خِلَافَةِ عُثْمَانَ بْنِ عَفَّانَ، فَأَتَنَاوَلُ سُقُفَهَا بِيَدِي",
+    "terjemah": "Dahulu aku pernah memasuki rumah istri-istri Nabi ﷺ pada masa kekhalifahan Utsman bin Affan, lalu tanganku dapat menyentuh atapnya.",
     "sumber": "HR. Al-Bukhari dalam Al-Adabul Mufrad no. 450",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/adab:450"
    },
    "faedah": "Kebahagiaan sejati terletak pada kelapangan hati, bukan kemewahan tempat tinggal.",
    "latar_faedah": "lentera",
@@ -466,7 +474,85 @@
     "rumah nabi"
    ],
    "id": "ep024-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu membayangkan seberapa luas rumah manusia termulia di muka bumi?",
+     "ikon": [
+      "rumah"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "house",
+      "night city"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Bilik tempat tinggal istri-istri Rasulullah ﷺ di samping Masjid Nabawi sungguh jauh dari kemewahan.",
+      "label": "Kediaman Pemimpin Umat",
+      "ikon": [
+       "masjid",
+       "rumah"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "simple room"
+      ]
+     },
+     {
+      "narasi": "Ukurannya hanya sekitar lima kali empat meter, berdinding tanah liat serta pelepah kurma.",
+      "label": "Ukuran Lima Kali Empat",
+      "ikon": [
+       "pohon_kurma",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "palm branch",
+       "clay wall"
+      ]
+     },
+     {
+      "narasi": "Bahkan, Hasan Al-Bashri mengisahkan atap rumah Nabi ﷺ begitu rendah hingga tersentuh tangan.",
+      "label": "Atap Rendah Bersahaja",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "low roof",
+       "lantern"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kebahagiaan sejati hadir dari kelapangan hati kita, bukan megahnya tempat tinggal.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "pure heart",
+      "peace"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini",
+     "narasi": "Simpan video penuh teladan ini untuk mengingat indahnya kesederhanaan beliau. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgfmWjsgAwe/",
+   "fb": "https://www.facebook.com/reel/1103899576013214",
+   "yt": "https://youtube.com/shorts/JqNIlVrDVaM",
+   "waktu_posting": "2026-12-03T16:51:59"
   },
   {
    "menit": "37:45",
