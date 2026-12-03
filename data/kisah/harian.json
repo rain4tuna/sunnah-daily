@@ -5492,6 +5492,726 @@
    "fb": "https://www.facebook.com/reel/4465240087069948",
    "yt": "https://youtube.com/shorts/nDeKP7DOZlA",
    "waktu_posting": "2026-12-03T11:58:40"
+  },
+  {
+   "judul_hook": "Sela-Sela Jarimu Sudah Kebasahan?",
+   "narasi_hook": "Saat berwudhu, pernahkah kamu memperhatikan apakah sela-sela jarimu benar-benar terkena air?",
+   "adegan": [
+    {
+     "narasi": "Salah satu sunnah wudhu yang sering terlewat adalah menyela-nyela jari, yaitu mengalirkan air di antara jari-jari."
+    },
+    {
+     "narasi": "Caranya, saat membasuh tangan, masukkan jari-jari tangan yang satu ke sela jari tangan yang lain. Begitu pula saat membasuh kaki, gunakan jari tangan untuk mengalirkan air ke sela-sela jari kaki, supaya tidak ada bagian yang tertinggal kering."
+    },
+    {
+     "narasi": "Rasulullah ﷺ sendiri memerintahkan hal ini ketika ditanya tentang wudhu: sempurnakan wudhu dan sela-selailah jari-jemari. Ini perintah langsung dari beliau, jadi jangan diremehkan."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "أَسْبِغِ الْوُضُوءَ وَخَلِّلْ بَيْنَ الأَصَابِعِ وَبَالِغْ فِي الاِسْتِنْشَاقِ إِلاَّ أَنْ تَكُونَ صَائِمًا",
+    "terjemah": "Sempurnakanlah wudhu, sela-selailah di antara jari-jemari, dan bersungguh-sungguhlah ketika memasukkan air ke hidung kecuali jika engkau sedang berpuasa.",
+    "sumber": "HR. Abu Dawud no. 142 dan Tirmidzi no. 788",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani (Shahih Abu Dawud); Tirmidzi: hasan shahih",
+    "rujukan": "https://sunnah.com/tirmidhi:788"
+   },
+   "faedah": "Yuk, mulai wudhu berikutnya, jangan lupa menyela-nyela jari tangan dan kakimu.",
+   "tema": [
+    "wudhu",
+    "sunnah thaharah",
+    "takhlil jari"
+   ],
+   "alasan": "Hadits Laqith bin Shabirah; dishahihkan Syaikh Al-Albani, Tirmidzi menilainya hasan shahih.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h048",
+   "topik": "Menyela-nyela jari saat wudhu",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Dua Rakaat Penghapus Dosa",
+   "narasi_hook": "Tahukah kamu, ada shalat dua rakaat yang ganjarannya luar biasa dan bisa dikerjakan setiap selesai wudhu?",
+   "adegan": [
+    {
+     "narasi": "Amalannya sederhana: setelah berwudhu dengan baik dan sempurna, kerjakan shalat sunnah dua rakaat, kapan pun kamu selesai berwudhu."
+    },
+    {
+     "narasi": "Utsman bin Affan pernah mencontohkan wudhu Nabi ﷺ, lalu menyampaikan sabda beliau tentang shalat dua rakaat setelahnya."
+    },
+    {
+     "narasi": "Siapa yang berwudhu seperti itu lalu shalat dua rakaat dengan khusyuk, tidak sibuk dengan bisikan hatinya, diampuni dosanya yang telah lalu. Kuncinya ada pada wudhu yang sempurna dan hati yang hadir."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ تَوَضَّأَ نَحْوَ وُضُوئِي هَذَا ثُمَّ صَلَّى رَكْعَتَيْنِ لاَ يُحَدِّثُ فِيهِمَا نَفْسَهُ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+    "terjemah": "Barang siapa berwudhu seperti wudhuku ini, kemudian shalat dua rakaat tanpa berbicara dengan dirinya sendiri (khusyuk) di dalamnya, diampuni dosanya yang telah lalu.",
+    "sumber": "HR. Bukhari no. 159 dan Muslim no. 226",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:159"
+   },
+   "faedah": "Biasakan shalat dua rakaat setelah wudhu, dan usahakan khusyuk di dalamnya.",
+   "tema": [
+    "shalat sunnah wudhu",
+    "ampunan dosa",
+    "khusyuk"
+   ],
+   "alasan": "Hadits Utsman bin Affan, muttafaqun 'alaih.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h049",
+   "topik": "Shalat dua rakaat setelah wudhu",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Lebih Baik dari Dunia Seisinya",
+   "narasi_hook": "Ada dua rakaat ringan sebelum subuh yang nilainya melebihi dunia dan semua isinya.",
+   "adegan": [
+    {
+     "narasi": "Amalan itu adalah shalat sunnah fajar, dua rakaat sebelum shalat subuh."
+    },
+    {
+     "narasi": "Waktunya setelah masuk waktu subuh, sebelum shalat subuh dikerjakan. Rasulullah ﷺ biasa mengerjakannya dengan ringan, sehingga tidak memakan waktu lama."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda bahwa dua rakaat fajar lebih baik daripada dunia dan seisinya. Bayangkan, semua harta, jabatan, dan kesenangan dunia tidak sebanding dengan dua rakaat yang hanya butuh beberapa menit ini."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "رَكْعَتَا الْفَجْرِ خَيْرٌ مِنَ الدُّنْيَا وَمَا فِيهَا",
+    "terjemah": "Dua rakaat fajar lebih baik daripada dunia dan seisinya.",
+    "sumber": "HR. Muslim no. 725",
+    "derajat": "shahih",
+    "penilai": "Muslim",
+    "rujukan": "https://sunnah.com/muslim:725"
+   },
+   "faedah": "Jangan lewatkan dua rakaat sebelum subuh, nilainya melebihi dunia seisinya.",
+   "tema": [
+    "qabliyah subuh",
+    "shalat sunnah fajar",
+    "keutamaan shalat"
+   ],
+   "alasan": "Hadits Aisyah radhiyallahu 'anha dalam Shahih Muslim.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h050",
+   "topik": "Shalat sunnah sebelum subuh",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Keterangan bahwa Nabi ﷺ meringankan dua rakaat ini juga shahih (HR. Bukhari no. 1165 dari Aisyah).",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Bingung Memilih? Ini Sunnahnya",
+   "narasi_hook": "Sedang bimbang memilih pekerjaan, pasangan, atau keputusan penting lainnya?",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ mengajarkan para sahabat shalat istikharah dalam semua urusan, seperti beliau mengajarkan surat dari Al-Qur'an."
+    },
+    {
+     "narasi": "Caranya, kerjakan shalat dua rakaat selain shalat wajib, lalu berdoa dengan doa istikharah yang diajarkan Nabi ﷺ, dan sebutkan urusan yang sedang kamu pertimbangkan."
+    },
+    {
+     "narasi": "Dalam doa itu kita memohon pilihan terbaik kepada Allah dengan ilmu-Nya dan meminta kemampuan dengan kuasa-Nya, karena Dia Maha Mengetahui sedangkan kita tidak."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِذَا هَمَّ أَحَدُكُمْ بِالأَمْرِ فَلْيَرْكَعْ رَكْعَتَيْنِ مِنْ غَيْرِ الْفَرِيضَةِ ثُمَّ لِيَقُلِ اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ ...",
+    "terjemah": "Jika salah seorang dari kalian berkehendak melakukan suatu urusan, hendaklah ia shalat dua rakaat selain shalat wajib, kemudian berdoa: Ya Allah, aku memohon pilihan kepada-Mu dengan ilmu-Mu dan memohon kemampuan dengan kuasa-Mu ...",
+    "sumber": "HR. Bukhari no. 1166",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:1166"
+   },
+   "faedah": "Libatkan Allah dalam setiap keputusanmu dengan shalat istikharah.",
+   "tema": [
+    "istikharah",
+    "shalat sunnah",
+    "doa"
+   ],
+   "alasan": "Hadits Jabir bin Abdillah dalam Shahih Bukhari (juga no. 6382 dan 7390).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h051",
+   "topik": "Shalat istikharah",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Raih Syafaat Lewat Adzan",
+   "narasi_hook": "Setiap kali adzan berkumandang, ada kesempatan besar yang sering kita lewatkan begitu saja.",
+   "adegan": [
+    {
+     "narasi": "Sunnahnya, saat mendengar adzan, kita menirukan ucapan muadzin kalimat demi kalimat, sebagaimana diperintahkan Rasulullah ﷺ. Setelah itu bershalawatlah kepada beliau."
+    },
+    {
+     "narasi": "Setelah adzan selesai, bacalah doa: Allahumma rabba hadzihid da'watit tammah, washshalatil qaimah, ati Muhammadanil wasilata wal fadhilah, wab'atshu maqamam mahmudanilladzi wa'adtah."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, siapa yang membaca doa ini ketika mendengar adzan, ia berhak mendapat syafaat beliau pada hari kiamat."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ قَالَ حِينَ يَسْمَعُ النِّدَاءَ اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلاَةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ ... حَلَّتْ لَهُ شَفَاعَتِي يَوْمَ الْقِيَامَةِ",
+    "terjemah": "Barang siapa ketika mendengar adzan mengucapkan: Ya Allah, Rabb pemilik seruan yang sempurna ini dan shalat yang akan ditegakkan, berikanlah kepada Muhammad wasilah dan keutamaan ..., maka ia berhak mendapat syafaatku pada hari kiamat.",
+    "sumber": "HR. Bukhari no. 614",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:614"
+   },
+   "faedah": "Yuk, jawab adzan dan baca doanya setiap kali adzan berkumandang.",
+   "tema": [
+    "adzan",
+    "doa setelah adzan",
+    "syafaat"
+   ],
+   "alasan": "Hadits Jabir bin Abdillah dalam Shahih Bukhari; perintah menirukan muadzin juga dalam HR. Muslim no. 384.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h052",
+   "topik": "Menjawab adzan dan doa setelah adzan",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Perintah menirukan muadzin lalu bershalawat ada dalam HR. Muslim no. 384 (shahih).",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Waktu Doa yang Tak Ditolak",
+   "narasi_hook": "Tahukah kamu, ada jeda singkat setiap hari yang doa di dalamnya tidak ditolak?",
+   "adegan": [
+    {
+     "narasi": "Waktu itu adalah antara adzan dan iqamah, saat kita menunggu shalat berjamaah dimulai, baik di masjid maupun di rumah."
+    },
+    {
+     "narasi": "Daripada mengobrol atau sibuk dengan ponsel, manfaatkan waktu ini untuk berdoa kepada Allah dengan sungguh-sungguh."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda bahwa doa antara adzan dan iqamah tidak ditolak. Maka mintalah kebaikan dunia dan akhirat di waktu ini, untuk dirimu, keluargamu, dan kaum muslimin."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "الدُّعَاءُ لاَ يُرَدُّ بَيْنَ الأَذَانِ وَالإِقَامَةِ",
+    "terjemah": "Doa tidak ditolak di antara adzan dan iqamah.",
+    "sumber": "HR. Tirmidzi no. 212 dan Abu Dawud no. 521",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani; Tirmidzi: hasan",
+    "rujukan": "https://sunnah.com/tirmidhi:212"
+   },
+   "faedah": "Isi waktu antara adzan dan iqamah dengan doa, jangan dibiarkan berlalu sia-sia.",
+   "tema": [
+    "waktu mustajab",
+    "doa",
+    "adzan dan iqamah"
+   ],
+   "alasan": "Hadits Anas bin Malik; dishahihkan Syaikh Al-Albani.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h053",
+   "topik": "Berdoa di antara adzan dan iqamah",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Saat Allah Menawarkan Ampunan",
+   "narasi_hook": "Ada waktu istimewa setiap malam ketika Allah menawarkan ampunan dan mengabulkan doa.",
+   "adegan": [
+    {
+     "narasi": "Waktu itu adalah sepertiga malam terakhir, menjelang waktu subuh, saat kebanyakan orang masih terlelap tidur."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, Rabb kita turun ke langit dunia setiap malam ketika tersisa sepertiga malam terakhir."
+    },
+    {
+     "narasi": "Allah berfirman: siapa yang berdoa kepada-Ku akan Aku kabulkan, siapa yang meminta akan Aku beri, dan siapa yang memohon ampun akan Aku ampuni. Kesempatan ini datang setiap malam, bukan hanya di bulan Ramadhan."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "يَنْزِلُ رَبُّنَا تَبَارَكَ وَتَعَالَى كُلَّ لَيْلَةٍ إِلَى السَّمَاءِ الدُّنْيَا حِينَ يَبْقَى ثُلُثُ اللَّيْلِ الآخِرُ يَقُولُ مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ ...",
+    "terjemah": "Rabb kita Tabaraka wa Ta'ala turun ke langit dunia setiap malam ketika tersisa sepertiga malam terakhir. Dia berfirman: Siapa yang berdoa kepada-Ku, akan Aku kabulkan ...",
+    "sumber": "HR. Bukhari no. 1145 dan Muslim no. 758",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:1145"
+   },
+   "faedah": "Coba bangun sebelum subuh, lalu berdoa dan mohon ampun kepada Allah.",
+   "tema": [
+    "sepertiga malam",
+    "doa mustajab",
+    "istighfar"
+   ],
+   "alasan": "Hadits Abu Hurairah, muttafaqun 'alaih.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h054",
+   "topik": "Berdoa di sepertiga malam terakhir",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Hujan Turun, Ucapkan Ini",
+   "narasi_hook": "Saat hujan turun, apa yang biasanya kamu ucapkan?",
+   "adegan": [
+    {
+     "narasi": "Hujan adalah rahmat dari Allah yang menghidupkan bumi dan tanaman. Daripada mengeluh karena basah atau macet, Rasulullah ﷺ mencontohkan doa singkat ketika melihat hujan turun."
+    },
+    {
+     "narasi": "Aisyah radhiyallahu 'anha menceritakan, jika Nabi ﷺ melihat hujan, beliau mengucapkan: Shayyiban nafi'a."
+    },
+    {
+     "narasi": "Artinya, semoga menjadi hujan yang lebat dan bermanfaat. Doanya pendek dan mudah dihafal, bahkan oleh anak-anak sekalipun. Ajarkan juga kepada keluarga di rumah."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "كَانَ إِذَا رَأَى الْمَطَرَ قَالَ صَيِّبًا نَافِعًا",
+    "terjemah": "Rasulullah ﷺ apabila melihat hujan, beliau mengucapkan: (Semoga menjadi) hujan yang lebat dan bermanfaat.",
+    "sumber": "HR. Bukhari no. 1032",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:1032"
+   },
+   "faedah": "Hafalkan doa pendek ini dan ucapkan setiap kali hujan turun.",
+   "tema": [
+    "doa hujan",
+    "doa harian",
+    "rahmat"
+   ],
+   "alasan": "Hadits Aisyah dalam Shahih Bukhari. Riwayat An-Nasa'i no. 1523 (shahih menurut Al-Albani) berlafal 'Allahummaj'alhu shayyiban nafi'a'.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h055",
+   "topik": "Doa ketika turun hujan",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Baju Baru? Jangan Lupa Doanya",
+   "narasi_hook": "Punya baju baru dan langsung ingin memakainya? Ada doa sunnah yang dibaca saat itu.",
+   "adegan": [
+    {
+     "narasi": "Abu Sa'id Al-Khudri menceritakan, jika Rasulullah ﷺ memakai pakaian baru, beliau menyebut nama pakaiannya, seperti gamis atau sorban."
+    },
+    {
+     "narasi": "Lalu beliau memuji Allah: Ya Allah, segala puji bagi-Mu, Engkaulah yang memberiku pakaian ini. Pakaian baru adalah nikmat, maka sambutlah dengan syukur."
+    },
+    {
+     "narasi": "Setelah itu beliau memohon kebaikan pakaian itu dan kebaikan tujuan dibuatnya, serta berlindung dari keburukannya dan keburukan tujuan dibuatnya."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا صُنِعَ لَهُ وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ",
+    "terjemah": "Ya Allah, segala puji bagi-Mu, Engkaulah yang memberiku pakaian ini. Aku memohon kepada-Mu kebaikannya dan kebaikan tujuan dibuatnya, dan aku berlindung kepada-Mu dari keburukannya dan keburukan tujuan dibuatnya.",
+    "sumber": "HR. Abu Dawud no. 4020",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/abudawud:4020"
+   },
+   "faedah": "Setiap memakai pakaian baru, pujilah Allah dengan doa ini.",
+   "tema": [
+    "doa pakaian baru",
+    "syukur",
+    "doa harian"
+   ],
+   "alasan": "Hadits Abu Sa'id Al-Khudri; dishahihkan Syaikh Al-Albani.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h056",
+   "topik": "Doa memakai pakaian baru",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Doa Saat Hati Terluka",
+   "narasi_hook": "Ketika musibah datang dan hati terasa berat, ada kalimat yang diajarkan Rasulullah ﷺ untuk diucapkan.",
+   "adegan": [
+    {
+     "narasi": "Ucapkan: Inna lillahi wa inna ilaihi raji'un, sesungguhnya kita milik Allah dan kepada-Nya kita kembali."
+    },
+    {
+     "narasi": "Lalu lanjutkan dengan doa: Allahumma'jurni fi mushibati wa akhlif li khairan minha. Artinya, Ya Allah, berilah aku pahala dalam musibahku dan gantilah dengan yang lebih baik."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, tidaklah seorang muslim tertimpa musibah lalu mengucapkannya, kecuali Allah menggantinya dengan yang lebih baik. Ummu Salamah mengamalkannya dan Allah memberinya ganti yang lebih baik."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+    "terjemah": "Sesungguhnya kami milik Allah dan kepada-Nya kami kembali. Ya Allah, berilah aku pahala dalam musibahku dan gantilah untukku dengan yang lebih baik darinya.",
+    "sumber": "HR. Muslim no. 918",
+    "derajat": "shahih",
+    "penilai": "Muslim",
+    "rujukan": "https://sunnah.com/muslim:918a"
+   },
+   "faedah": "Saat musibah datang, ucapkan doa ini dengan penuh harap kepada Allah.",
+   "tema": [
+    "doa musibah",
+    "sabar",
+    "istirja'"
+   ],
+   "alasan": "Hadits Ummu Salamah dalam Shahih Muslim.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h057",
+   "topik": "Doa ketika tertimpa musibah",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Doa Diam-Diam untuk Saudaramu",
+   "narasi_hook": "Pernahkah kamu mendoakan temanmu tanpa ia tahu?",
+   "adegan": [
+    {
+     "narasi": "Mendoakan saudara sesama muslim saat ia tidak ada di dekat kita dan tidak mengetahuinya adalah amalan yang dianjurkan, karena lebih dekat kepada keikhlasan."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, siapa yang mendoakan saudaranya dari kejauhan, malaikat yang ditugaskan untuknya berkata: Amin, dan untukmu pula semisal itu."
+    },
+    {
+     "narasi": "Jadi, setiap kebaikan yang kita minta untuk saudara kita, malaikat pun mendoakan semisalnya untuk kita sendiri. Doa untuk orang lain ternyata kembali kepada kita."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ دَعَا لأَخِيهِ بِظَهْرِ الْغَيْبِ قَالَ الْمَلَكُ الْمُوَكَّلُ بِهِ آمِينَ وَلَكَ بِمِثْلٍ",
+    "terjemah": "Barang siapa mendoakan saudaranya tanpa sepengetahuannya, malaikat yang ditugaskan untuknya berkata: Amin, dan bagimu semisal itu.",
+    "sumber": "HR. Muslim no. 2732",
+    "derajat": "shahih",
+    "penilai": "Muslim",
+    "rujukan": "https://sunnah.com/muslim:2732b"
+   },
+   "faedah": "Malam ini, sebut nama saudaramu dalam doa tanpa perlu ia tahu.",
+   "tema": [
+    "doa untuk saudara",
+    "ukhuwah",
+    "doa mustajab"
+   ],
+   "alasan": "Hadits Abu Darda' dalam Shahih Muslim.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h058",
+   "topik": "Mendoakan saudara tanpa sepengetahuannya",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Jabat Tangan Penggugur Dosa",
+   "narasi_hook": "Berjabat tangan sering kita anggap sekadar basa-basi, padahal ada pahala besar di baliknya.",
+   "adegan": [
+    {
+     "narasi": "Sunnahnya, ketika dua orang muslim bertemu, mereka saling mengucapkan salam lalu berjabat tangan dengan hangat, bukan sekadar formalitas."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, tidaklah dua orang muslim bertemu lalu berjabat tangan, kecuali keduanya diampuni sebelum mereka berpisah."
+    },
+    {
+     "narasi": "Amalan ringan ini juga mempererat persaudaraan dan menumbuhkan rasa sayang di antara sesama muslim. Sambut saudaramu dengan senyum dan tanyakan kabarnya."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَا مِنْ مُسْلِمَيْنِ يَلْتَقِيَانِ فَيَتَصَافَحَانِ إِلاَّ غُفِرَ لَهُمَا قَبْلَ أَنْ يَفْتَرِقَا",
+    "terjemah": "Tidaklah dua orang muslim bertemu lalu berjabat tangan, kecuali keduanya diampuni sebelum mereka berpisah.",
+    "sumber": "HR. Abu Dawud no. 5212 dan Tirmidzi no. 2727",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani (Syu'aib Al-Arnauth: shahih lighairihi)",
+    "rujukan": "https://sunnah.com/abudawud:5212"
+   },
+   "faedah": "Saat bertemu saudara sesama muslim, sapa dengan salam dan jabat tangannya.",
+   "tema": [
+    "jabat tangan",
+    "akhlak",
+    "ampunan"
+   ],
+   "alasan": "Hadits Al-Bara' bin 'Azib; dishahihkan Syaikh Al-Albani (sebagian ulama menilai sanadnya lemah tetapi menguat dengan jalur lain).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h059",
+   "topik": "Berjabat tangan ketika bertemu",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Sebagian peneliti (mis. Zubair Ali Zai) melemahkan sanad ini karena perawi Al-Ajlah, namun Al-Albani menshahihkannya dan Al-Arnauth menilainya shahih lighairihi karena jalur-jalur lain.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Diundang? Ini Sunnahnya",
+   "narasi_hook": "Pernah dapat undangan walimah tapi rasanya malas datang?",
+   "adegan": [
+    {
+     "narasi": "Memenuhi undangan, terutama undangan walimah pernikahan, adalah perkara yang diperintahkan Rasulullah ﷺ, selama tidak ada halangan atau kemungkaran di dalamnya."
+    },
+    {
+     "narasi": "Beliau bersabda dengan tegas, jika salah seorang dari kalian diundang ke walimah, hendaklah ia mendatanginya. Jadi, ini bukan sekadar basa-basi sosial."
+    },
+    {
+     "narasi": "Dengan hadir, kita ikut menggembirakan saudara kita, mendoakan keberkahan untuknya, dan menjaga hubungan baik di antara sesama muslim. Kehadiran kita adalah hadiah bagi tuan rumah."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِذَا دُعِيَ أَحَدُكُمْ إِلَى الْوَلِيمَةِ فَلْيَأْتِهَا",
+    "terjemah": "Apabila salah seorang dari kalian diundang ke walimah, hendaklah ia mendatanginya.",
+    "sumber": "HR. Bukhari no. 5173",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:5173"
+   },
+   "faedah": "Jika diundang walimah dan tidak ada halangan, datanglah dan doakan tuan rumah.",
+   "tema": [
+    "memenuhi undangan",
+    "walimah",
+    "akhlak"
+   ],
+   "alasan": "Hadits Abdullah bin Umar dalam Shahih Bukhari.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h060",
+   "topik": "Memenuhi undangan",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Tamu Datang, Tanda Iman",
+   "narasi_hook": "Cara kita menyambut tamu ternyata berkaitan langsung dengan iman.",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ bersabda, siapa yang beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tamunya. Jadi memuliakan tamu adalah cerminan iman seseorang."
+    },
+    {
+     "narasi": "Beliau juga menjelaskan, jamuan istimewa bagi tamu adalah sehari semalam, dan hak bertamu adalah tiga hari. Lebih dari itu terhitung sedekah."
+    },
+    {
+     "narasi": "Sambut tamu dengan wajah ramah, sajikan hidangan sesuai kemampuan tanpa memaksakan diri, dan buat ia merasa dihargai selama berada di rumah kita."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ",
+    "terjemah": "Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan tamunya.",
+    "sumber": "HR. Bukhari no. 6019",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:6019"
+   },
+   "faedah": "Muliakan setiap tamu yang datang, sebagai bukti iman kepada Allah dan hari akhir.",
+   "tema": [
+    "memuliakan tamu",
+    "adab",
+    "iman"
+   ],
+   "alasan": "Hadits Abu Syuraih dalam Shahih Bukhari (juga hadits Abu Hurairah no. 6018).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h061",
+   "topik": "Memuliakan tamu",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Tetangga Hampir Jadi Ahli Waris",
+   "narasi_hook": "Seberapa penting tetangga dalam Islam? Jawabannya mungkin mengejutkanmu.",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ bersabda bahwa malaikat Jibril terus-menerus berpesan kepada beliau tentang tetangga, yaitu agar memperhatikan hak-hak mereka."
+    },
+    {
+     "narasi": "Saking seringnya pesan itu disampaikan, beliau sampai mengira tetangga akan dijadikan ahli waris. Ini menunjukkan betapa besar hak tetangga dalam Islam."
+    },
+    {
+     "narasi": "Memuliakan tetangga bisa dimulai dari hal sederhana: menyapa dengan ramah, berbagi makanan, tidak mengganggu dengan suara bising, dan menolong saat mereka butuh."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ",
+    "terjemah": "Jibril terus-menerus berpesan kepadaku tentang tetangga, sampai aku mengira ia akan menjadikannya ahli waris.",
+    "sumber": "HR. Bukhari no. 6015",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:6015"
+   },
+   "faedah": "Hari ini, lakukan satu kebaikan kecil untuk tetanggamu.",
+   "tema": [
+    "tetangga",
+    "akhlak",
+    "berbuat baik"
+   ],
+   "alasan": "Hadits Abdullah bin Umar dalam Shahih Bukhari (juga dari Aisyah no. 6014).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h062",
+   "topik": "Memuliakan tetangga",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Bukan Golongan Kami Jika...",
+   "narasi_hook": "Ada satu sikap yang kalau ditinggalkan, Rasulullah ﷺ sampai bersabda: bukan termasuk golongan kami.",
+   "adegan": [
+    {
+     "narasi": "Sikap itu adalah menyayangi yang lebih muda dan menghormati yang lebih tua."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, bukan termasuk golongan kami orang yang tidak menyayangi anak kecil kami dan tidak mengenal kemuliaan orang tua kami."
+    },
+    {
+     "narasi": "Wujudnya bisa berupa lemah lembut kepada anak-anak, sopan dalam bicara kepada orang tua, dan mendahulukan mereka dalam urusan yang pantas, misalnya memberi tempat duduk."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "لَيْسَ مِنَّا مَنْ لَمْ يَرْحَمْ صَغِيرَنَا وَيَعْرِفْ شَرَفَ كَبِيرِنَا",
+    "terjemah": "Bukan termasuk golongan kami orang yang tidak menyayangi yang kecil di antara kami dan tidak mengenal kemuliaan yang tua di antara kami.",
+    "sumber": "HR. Tirmidzi no. 1920",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani; Tirmidzi: hasan shahih",
+    "rujukan": "https://sunnah.com/tirmidhi:1920"
+   },
+   "faedah": "Sayangi yang muda, hormati yang tua, mulai dari keluarga sendiri.",
+   "tema": [
+    "adab",
+    "menghormati orang tua",
+    "kasih sayang"
+   ],
+   "alasan": "Hadits Abdullah bin Amr; Tirmidzi menilainya hasan shahih, dishahihkan Syaikh Al-Albani.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h063",
+   "topik": "Menyayangi yang muda dan menghormati yang tua",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   }
  ]
 }

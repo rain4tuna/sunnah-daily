@@ -561,21 +561,22 @@
    "latar_hook": "masjid",
    "adegan": [
     {
-     "narasi": "Jumlah kaum muslimin di Madinah terus bertambah pesat hingga Masjid Nabawi tidak lagi muat menampung jamaah shalat. Rasulullah ﷺ kemudian menyeru para sahabat dan menjanjikan istana di surga bagi siapa saja yang bersedia membeli tanah di samping masjid untuk diperluas.",
+     "narasi": "Jumlah kaum muslimin di Madinah terus bertambah hingga Masjid Nabawi terasa sempit bagi jamaahnya. Rasulullah ﷺ lalu bertanya siapa yang mau membeli sebidang tanah di dekat masjid untuk menambah luasnya, dengan balasan yang lebih baik di surga.",
      "latar": "masjid"
     },
     {
-     "narasi": "Mendengar seruan agung tersebut, Utsman bin Affan radhiyallahu 'anhu segera menyambutnya tanpa ragu. Beliau mengeluarkan puluhan ribu dirham dari kantong pribadinya untuk membebaskan tanah tersebut demi kepentingan ibadah kaum muslimin hingga akhir zaman.",
+     "narasi": "Utsman bin Affan radhiyallahu 'anhu menyambut seruan itu. Beliau membeli tanah tersebut dengan harta pribadinya, sekitar dua puluh hingga dua puluh lima ribu, lalu menjadikannya bagian dari masjid untuk kaum muslimin.",
      "latar": "kota"
     }
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "مَنْ يُوَسِّعُ لَنَا بِهَذَا الْبَيْتِ فِي الْمَسْجِدِ بِبَيْتٍ لَهُ فِي الْجَنَّةِ",
-    "terjemah": "Siapakah yang mau meluaskan masjid kami ini dengan rumah baginya di surga?",
-    "sumber": "HR. Tirmidzi no. 3703 & An-Nasa'i no. 3608",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "arab": "مَنْ يَشْتَرِي بُقْعَةَ آلِ فُلاَنٍ فَيَزِيدُهَا فِي الْمَسْجِدِ بِخَيْرٍ لَهُ مِنْهَا فِي الْجَنَّةِ",
+    "terjemah": "Siapa yang mau membeli sebidang tanah milik keluarga Fulan lalu menambahkannya ke masjid, dengan (balasan) yang lebih baik darinya di surga?",
+    "sumber": "HR. Tirmidzi no. 3703 dan An-Nasa'i no. 3608",
+    "derajat": "hasan",
+    "penilai": "Syaikh Al-Albani (hasan di Sunan At-Tirmidzi, shahih di Sunan An-Nasa'i)",
+    "rujukan": "https://sunnah.com/tirmidhi:3703"
    },
    "faedah": "Keluarkankanlah harta terbaik untuk jalan Allah sebagai bekal istana di akhirat.",
    "latar_faedah": "kitab",
@@ -585,7 +586,15 @@
     "masjid nabawi"
    ],
    "id": "ep024-07",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Teks Arab di naskah awal ('man yuwassi'u lana bi hadzal bait...') tidak cocok dengan lafal di Tirmidzi 3703 / Nasa'i 3608; diganti dengan lafal yang benar. Riwayat menyebut balasan 'yang lebih baik darinya di surga' (Nasa'i 3609: 'rumah di surga'), bukan 'istana'. Harga yang disebut dalam riwayat An-Nasa'i no. 3607 adalah 20.000 atau 25.000 tanpa menyebut mata uangnya, jadi 'puluhan ribu dirham' diperhalus.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   },
   {
    "menit": "46:00",
@@ -594,21 +603,22 @@
    "latar_hook": "kebun",
    "adegan": [
     {
-     "narasi": "Pada awal masa hijrah, Rasulullah ﷺ biasa bersandar pada sebatang pohon kurma kering ketika menyampaikan khutbah di hadapan para sahabat. Namun, setelah dibuatkan sebuah mimbar kayu, beliau mulai berkhutbah dari atas mimbar tersebut dan meninggalkan sandaran lamanya.",
+     "narasi": "Pada masa awal di Madinah, Rasulullah ﷺ biasa berkhutbah di dekat sebatang pohon kurma di masjid. Setelah dibuatkan sebuah mimbar, beliau pun berkhutbah dari atas mimbar tersebut.",
      "latar": "masjid"
     },
     {
-     "narasi": "Seketika terdengar suara rintihan tangis yang begitu pilu dari batang kurma itu, mirip isakan anak kecil yang kehilangan ibunya. Seluruh jamaah masjid tertegun mendengarnya, hingga Rasulullah ﷺ turun dari mimbar, lalu memeluk batang pohon tersebut dengan hangat sampai ia kembali tenang.",
+     "narasi": "Tiba-tiba terdengar tangisan dari batang kurma itu, seperti tangisan anak kecil. Rasulullah ﷺ turun lalu memeluknya, dan ia merintih seperti anak kecil yang sedang ditenangkan hingga akhirnya diam. Beliau bersabda, batang itu menangis karena dzikir yang biasa ia dengar.",
      "latar": "kebun"
     }
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "حَنَّ ذَلِكَ الْجِذْعُ وَسُمِعَ لَهُ صِيَاحٌ كَصِيَاحِ الصَّبِيِّ",
-    "terjemah": "Batang kurma itu menangis merintih dan terdengar darinya suara tangisan seperti tangisan anak kecil.",
-    "sumber": "HR. Bukhari no. 3585",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "arab": "فَصَاحَتِ النَّخْلَةُ صِيَاحَ الصَّبِيِّ، ثُمَّ نَزَلَ النَّبِيُّ ﷺ فَضَمَّهُ إِلَيْهِ تَئِنُّ أَنِينَ الصَّبِيِّ الَّذِي يُسَكَّنُ",
+    "terjemah": "Maka batang kurma itu berteriak (menangis) seperti tangisan anak kecil. Lalu Nabi ﷺ turun dan memeluknya, sementara ia merintih seperti rintihan anak kecil yang sedang ditenangkan.",
+    "sumber": "HR. Bukhari no. 3584",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3584"
    },
    "faedah": "Kayu mati saja merindukan Rasulullah ﷺ, terlebih lagi hati orang yang beriman.",
    "latar_faedah": "lentera",
@@ -618,7 +628,15 @@
     "batang kurma"
    ],
    "id": "ep024-08",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisahnya shahih (Bukhari 918, 2095, 3584, 3585). Teks Arab dan nomor di naskah awal ('hanna dzalikal jidz'u...' dengan no. 3585) tidak cocok dengan lafal Bukhari 3585 ('shautan ka shautil 'isyar'); diganti dengan lafal Bukhari 3584 yang memuat tangisan seperti anak kecil dan pelukan Nabi ﷺ. Ungkapan 'anak kecil yang kehilangan ibunya' tidak ada dalam riwayat; yang ada 'seperti anak kecil yang sedang ditenangkan'. Nabi ﷺ menjelaskan batang itu menangis karena dzikir yang biasa ia dengar.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   }
  ]
 }
