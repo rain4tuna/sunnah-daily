@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 208 video. Waktu dalam WIB, terbaru di atas.
+Total: 209 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 04 Dec 2026 05.50 | ep024-08 | Tangisan Pilu Sebatang Pohon Kurma | HR. Bukhari no. 3584 (shahih) | [IG](https://www.instagram.com/reel/DggPXFRBMY1/) · [YouTube](https://youtube.com/shorts/auWKwkam4-s) · [FB](https://www.facebook.com/reel/1196334256159609) |
 | 04 Dec 2026 04.41 | ep024-07 | Membeli Istana Surga di Madinah | HR. Tirmidzi no. 3703 dan An-Nasa'i no. 3608 (hasan) | [IG](https://www.instagram.com/reel/DggHd1EBjc8/) · [YouTube](https://youtube.com/shorts/RQK3X5huNkg) · [FB](https://www.facebook.com/reel/1081753724879029) |
 | 03 Dec 2026 23.51 | ep024-06 | Menengok Rumah Sederhana Pemimpin Umat | HR. Al-Bukhari dalam Al-Adabul Mufrad no. 450 (shahih) | [IG](https://www.instagram.com/reel/DgfmWjsgAwe/) · [YouTube](https://youtube.com/shorts/JqNIlVrDVaM) · [FB](https://www.facebook.com/reel/1103899576013214) |
 | 03 Dec 2026 21.23 | ep024-04 | Nabi Menolak Tanah Hibah Masjid | HR. Bukhari no. 3906 (shahih) | [IG](https://www.instagram.com/reel/DgfVZndhxFG/) · [YouTube](https://youtube.com/shorts/9U5a9_rG34o) · [FB](https://www.facebook.com/reel/1508624304500482) |

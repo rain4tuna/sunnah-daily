@@ -711,7 +711,7 @@
     "batang kurma"
    ],
    "id": "ep024-08",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Kisahnya shahih (Bukhari 918, 2095, 3584, 3585). Teks Arab dan nomor di naskah awal ('hanna dzalikal jidz'u...' dengan no. 3585) tidak cocok dengan lafal Bukhari 3585 ('shautan ka shautil 'isyar'); diganti dengan lafal Bukhari 3584 yang memuat tangisan seperti anak kecil dan pelukan Nabi ﷺ. Ungkapan 'anak kecil yang kehilangan ibunya' tidak ada dalam riwayat; yang ada 'seperti anak kecil yang sedang ditenangkan'. Nabi ﷺ menjelaskan batang itu menangis karena dzikir yang biasa ia dengar.",
@@ -719,7 +719,92 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah Anda membayangkan sebatang kayu kering bisa menangis tersedu-sedu karena rindu?",
+     "ikon": [
+      "pohon_kurma"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "wood",
+      "tree"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Dahulu di Madinah, Rasulullah ﷺ biasa bersandar pada sebatang pohon kurma saat berkhutbah di masjid.",
+      "label": "Sandaran Khutbah Nabi ﷺ",
+      "ikon": [
+       "masjid",
+       "pohon_kurma"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "palm tree"
+      ]
+     },
+     {
+      "narasi": "Ketika sebuah mimbar baru dibuat, beliau pun berpindah khutbah ke atas mimbar tersebut.",
+      "label": "Mimbar Baru di Masjid",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "mosque",
+       "wood"
+      ]
+     },
+     {
+      "narasi": "Tiba-tiba batang kurma itu menangis terisak seperti anak kecil yang ditinggalkan.",
+      "label": "Tangisan Pilu Batang Kurma",
+      "ikon": [
+       "pohon_kurma",
+       "tetes_air"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "tree trunk",
+       "tear"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ segera turun memeluknya hingga tenang, karena kayu itu rindu mendengar dzikir beliau.",
+      "label": "Pelukan Hangat Rasulullah ﷺ",
+      "ikon": [
+       "hati",
+       "tasbih"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "tree",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kayu mati saja merindukan Rasulullah ﷺ dan majelis dzikir, apalagi hati orang yang beriman.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan video ini sekarang",
+     "narasi": "Bagikan video ini sekarang. Hidupkan kerinduan bershalawat kepada beliau di hati kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DggPXFRBMY1/",
+   "fb": "https://www.facebook.com/reel/1196334256159609",
+   "yt": "https://youtube.com/shorts/auWKwkam4-s",
+   "waktu_posting": "2026-12-03T22:50:09"
   }
  ]
 }
