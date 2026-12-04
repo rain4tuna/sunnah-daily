@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 210 video. Waktu dalam WIB, terbaru di atas.
+Total: 211 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 04 Dec 2026 18.08 | h048 | Sela-Sela Jarimu Sudah Kebasahan? | HR. Abu Dawud no. 142 dan Tirmidzi no. 788 (shahih) | [IG](https://www.instagram.com/reel/Dghj1xCNIGM/) · [YouTube](https://youtube.com/shorts/ormt5McM_pg) · [FB](https://www.facebook.com/reel/1482905090487997) |
 | 04 Dec 2026 15.48 | ep025-01 | Ada Taman Surga di Bumi? | HR. Bukhari no. 1195, Muslim no. 1390 (shahih) | [IG](https://www.instagram.com/reel/DghT0J5BKZw/) · [YouTube](https://youtube.com/shorts/Mps0fCm2wTA) · [FB](https://www.facebook.com/reel/1239105418466137) |
 | 04 Dec 2026 05.50 | ep024-08 | Tangisan Pilu Sebatang Pohon Kurma | HR. Bukhari no. 3584 (shahih) | [IG](https://www.instagram.com/reel/DggPXFRBMY1/) · [YouTube](https://youtube.com/shorts/auWKwkam4-s) · [FB](https://www.facebook.com/reel/1196334256159609) |
 | 04 Dec 2026 04.41 | ep024-07 | Membeli Istana Surga di Madinah | HR. Tirmidzi no. 3703 dan An-Nasa'i no. 3608 (hasan) | [IG](https://www.instagram.com/reel/DggHd1EBjc8/) · [YouTube](https://youtube.com/shorts/RQK3X5huNkg) · [FB](https://www.facebook.com/reel/1081753724879029) |
