@@ -5649,7 +5649,7 @@
    ],
    "id": "h049",
    "topik": "Shalat dua rakaat setelah wudhu",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -5657,7 +5657,89 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah kamu ada dua rakaat ringan yang mampu menghapus seluruh dosa lalu?",
+     "ikon": [
+      "sajadah"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdoa",
+     "stiker": [
+      "prayer rug",
+      "lantern",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Cukup berwudhu dengan sempurna, lalu tunaikan shalat sunnah dua rakaat kapan pun selesai bersuci.",
+      "label": "Shalat Sunnah Setelah Wudhu",
+      "ikon": [
+       "tetes_air",
+       "sajadah"
+      ],
+      "ilustrasi": "air",
+      "tokoh": "berdiri",
+      "stiker": [
+       "water",
+       "water drops",
+       "prayer rug"
+      ]
+     },
+     {
+      "narasi": "Sahabat Utsman bin Affan mencontohkan wudhu Nabi ﷺ, lalu menyampaikan kabar gembira ini dari beliau.",
+      "label": "Teladan Wudhu Nabi",
+      "ikon": [
+       "gulungan",
+       "tetes_air"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "water",
+       "scroll",
+       "book"
+      ]
+     },
+     {
+      "narasi": "Siapa yang shalat dengan khusyuk tanpa sibuk dengan bisikan hati, seluruh dosanya yang lalu diampuni.",
+      "label": "Pengampun Dosa Yang Lalu",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "heart",
+       "prayer rug",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Biasakan shalat dua rakaat setelah wudhu dan hadirkan hati sepenuhnya di dalamnya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "garden",
+      "water"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Bersihkan diri dan raih ampunan melalui dua rakaat ini. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DghpfwzTj-e/",
+   "fb": "https://www.facebook.com/reel/1530215985613697",
+   "yt": "https://youtube.com/shorts/KR1DtE_YAE4",
+   "waktu_posting": "2026-12-04T11:58:02"
   },
   {
    "judul_hook": "Lebih Baik dari Dunia Seisinya",
