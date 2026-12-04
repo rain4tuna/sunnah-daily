@@ -5536,7 +5536,79 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Saat berwudhu, pernahkah kamu memperhatikan apakah sela-sela jarimu benar-benar terkena air?",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "air",
+     "tokoh": "berdiri",
+     "stiker": [
+      "water",
+      "clean water"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Salah satu sunnah wudhu yang sering terlewat adalah menyela jari, mengalirkan air di antaranya.",
+      "label": "Sunnah yang Sering Terlewat",
+      "ikon": [
+       "tetes_air",
+       "masjid"
+      ],
+      "ilustrasi": "masjid",
+      "tokoh": "berdiri",
+      "stiker": [
+       "water drop",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Masukkan jemari tangan ke sela tangan lainnya, lalu basuh sela jari kaki supaya tidak ada yang kering.",
+      "label": "Ratakan Air ke Jari",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "tokoh": "berdiri",
+      "stiker": [
+       "water",
+       "stream"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ sendiri memerintahkan untuk menyempurnakan wudhu dan menyela-nyela jari-jemari.",
+      "label": "Perintah Rasulullah ﷺ",
+      "ikon": [
+       "kitab",
+       "cahaya"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mulai wudhu berikutnya, jangan lupa menyela-nyela sela jari tangan dan kakimu.",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berdiri",
+     "stiker": [
+      "water drop",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Pastikan wudhumu sempurna hingga ke sela jari. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   }
   },
   {
    "judul_hook": "Dua Rakaat Penghapus Dosa",
