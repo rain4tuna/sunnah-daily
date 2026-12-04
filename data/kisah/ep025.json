@@ -360,12 +360,13 @@
     }
    ],
    "dalil": {
-    "jenis": "hadits",
+    "jenis": "atsar",
     "arab": "بَارَكَ اللَّهُ لَكَ فِي أَهْلِكَ وَمَالِكَ، دُلُّونِي عَلَى السُّوقِ",
-    "terjemah": "Semoga Allah memberkahi bagimu pada keluarga dan hartamu, cukup tunjukkanlah kepadaku di mana pasar.",
-    "sumber": "HR. Bukhari no. 2048",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "terjemah": "Semoga Allah memberkahi engkau pada keluarga dan hartamu. Tunjukkanlah kepadaku di mana letak pasar.",
+    "sumber": "HR. Bukhari no. 2049",
+    "derajat": "shahih",
+    "penilai": "Imam al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:2049"
    },
    "faedah": "Jadilah pribadi mandiri yang menjaga kehormatan diri dengan bekerja keras menjemput rezeki halal.",
    "latar_faedah": "kota",
@@ -375,7 +376,100 @@
     "Abdurrahman bin Auf"
    ],
    "id": "ep025-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa sahabat mulia ini menolak saat ditawari separuh harta secara cuma-cuma?",
+     "ikon": [
+      "koin"
+     ],
+     "ilustrasi": "sedekah",
+     "stiker": [
+      "coins",
+      "gold"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sa'ad bin Rabi' menawarkan separuh hartanya dan mempersilakan saudaranya memilih salah satu istrinya.",
+      "label": "Tawaran Harta dan Keluarga",
+      "ikon": [
+       "rumah",
+       "koin"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "house",
+       "coins"
+      ]
+     },
+     {
+      "narasi": "Namun Abdurrahman bin Auf menolaknya dengan santun dan mendoakan keberkahan bagi Sa'ad.",
+      "label": "Menolak Demi Kehormatan Diri",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Ia hanya meminta satu hal sederhana, tunjukkan di mana letak pasar Madinah.",
+      "label": "Tunjukkan Letak Pasar",
+      "ikon": [
+       "pintu",
+       "jejak"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "market",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Berkat kemandirian dan kerja keras berniaga, beliau pun segera bangkit meraih kesuksesan besar.",
+      "label": "Bangkit Lewat Kemandirian",
+      "ikon": [
+       "timbangan",
+       "matahari"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "scales",
+       "sun"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jagalah kehormatan diri dengan mandiri dan bekerja keras menjemput rezeki yang halal.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berdiri",
+     "stiker": [
+      "garden",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Kehormatan sejati lahir dari kerja keras dan kemandirian. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgihIiPRVcN/",
+   "fb": "https://www.facebook.com/reel/3052651318443159",
+   "yt": "https://youtube.com/shorts/mWJcpxeH06o",
+   "waktu_posting": "2026-12-04T20:03:59"
   },
   {
    "menit": "23:17",
