@@ -135,11 +135,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَأُولُو الْأَرْحَامِ بَعْضُهُمْ أَوْلَىٰ بِبَعْضٍ فِي كِتَابِ اللَّهِ",
-    "terjemah": "Dan orang-orang yang mempunyai hubungan kerabat sebagian mereka lebih berhak terhadap sesamanya di dalam kitab Allah.",
+    "arab": "... وَأُولُو الْأَرْحَامِ بَعْضُهُمْ أَوْلَىٰ بِبَعْضٍ فِي كِتَابِ اللَّهِ مِنَ الْمُؤْمِنِينَ وَالْمُهَاجِرِينَ إِلَّا أَنْ تَفْعَلُوا إِلَىٰ أَوْلِيَائِكُمْ مَعْرُوفًا ...",
+    "terjemah": "...Dan orang-orang yang mempunyai hubungan kerabat, sebagian mereka lebih berhak terhadap sesamanya di dalam Kitab Allah daripada orang-orang mukmin dan kaum Muhajirin, kecuali jika kamu hendak berbuat baik kepada sahabat-sahabatmu...",
     "sumber": "QS. Al-Ahzab: 6",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/33?from=6&to=6"
    },
    "faedah": "Jalinlah persaudaraan karena iman yang tulus melebihi sekadar ikatan kepentingan duniawi.",
    "latar_faedah": "kota",
@@ -149,7 +150,86 @@
     "hukum waris"
    ],
    "id": "ep025-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah Anda, orang asing pernah saling mewarisi harta hanya karena ikatan iman?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "coins"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat kaum Muhajirin tiba di Madinah tanpa harta, Rasulullah ﷺ mempersaudarakan mereka dengan kaum Anshar.",
+      "label": "Persaudaraan di Madinah",
+      "ikon": [
+       "masjid",
+       "rumah"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "desert",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Ikatan iman ini begitu kuat, hingga mereka saling mewarisi harta saat ada yang wafat meski tanpa hubungan nasab.",
+      "label": "Saling Mewarisi Harta",
+      "ikon": [
+       "koin",
+       "timbangan"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "coins",
+       "scale"
+      ]
+     },
+     {
+      "narasi": "Setelah kaum Muhajirin mandiri, Allah menurunkan ketetapan bahwa hak waris kembali kepada hubungan kekerabatan rahim.",
+      "label": "Ketetapan Waris Kerabat",
+      "ikon": [
+       "quran",
+       "cahaya"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jalinlah persaudaraan tulus karena iman, melebihi sekadar ikatan kepentingan duniawi semata.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "heart",
+      "home"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Begitulah agungnya ikatan iman di masa awal Islam. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/Dgh6WQ_SAlO/",
+   "fb": "https://www.facebook.com/reel/2556413438101924",
+   "yt": "https://youtube.com/shorts/P9gUPxjOGqA",
+   "waktu_posting": "2026-12-04T14:25:08"
   },
   {
    "menit": "12:05",
