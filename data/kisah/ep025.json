@@ -1,0 +1,349 @@
+{
+ "episode": 25,
+ "judul": "Sirah Nabawiyah #25 - Aturan Persaudaraan Muhajirin Dan Anshor",
+ "url": "https://www.youtube.com/watch?v=_IklnSzZRzQ",
+ "kisah": [
+  {
+   "menit": "03:25",
+   "judul_hook": "Ada Taman Surga di Bumi?",
+   "narasi_hook": "Tahukah Anda ada tempat di bumi yang disebut langsung sebagai taman surga?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Di dalam Masjid Nabawi, terdapat satu tempat yang sangat mulia antara rumah Nabi ﷺ dan mimbarnya, yang dinamakan Raudhah. Para ulama menjelaskan bahwa tempat ini kelak akan diangkat ke surga, atau beribadah dengan ikhlas di sana menjadi sebab nyata seorang hamba dimasukkan ke dalam surga Allah.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Rasulullah ﷺ memotivasi umatnya agar senantiasa bersemangat mendirikan shalat dan bermunajat di tempat yang penuh keberkahan tersebut.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَا بَيْنَ بَيْتِي وَمِنْبَرِي رَوْضَةٌ مِنْ رِيَاضِ الْجَنَّةِ",
+    "terjemah": "Antara rumahku dan mimbarku adalah taman di antara taman-taman surga.",
+    "sumber": "HR. Bukhari no. 1195, Muslim no. 1390",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:1195"
+   },
+   "faedah": "Manfaatkan setiap tempat dan waktu terbaik untuk memperbanyak doa serta ibadah kepada Allah.",
+   "latar_faedah": "masjid",
+   "tema": [
+    "Masjid Nabawi",
+    "Raudhah",
+    "keutamaan ibadah"
+   ],
+   "id": "ep025-01",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah Anda ada bagian bumi yang disebut langsung sebagai taman surga?",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "mosque",
+      "garden",
+      "earth"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di Masjid Nabawi, area antara rumah Nabi ﷺ dan mimbarnya dinamakan Raudhah.",
+      "label": "Raudhah di Masjid Nabawi",
+      "ikon": [
+       "masjid",
+       "rumah"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Tempat mulia ini kelak akan diangkat ke surga, atau menjadi sebab pengantarnya bagi hamba yang ikhlas.",
+      "label": "Sebab Meraih Surga",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "tokoh": "berdoa",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ pun memotivasi umatnya untuk giat mendirikan shalat dan bermunajat di sana.",
+      "label": "Bermunajat di Raudhah",
+      "ikon": [
+       "sajadah"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer rug",
+       "lantern"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Manfaatkan setiap tempat dan waktu terbaik untuk memperbanyak doa serta ibadah kepada Allah.",
+     "ikon": [
+      "tasbih"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdoa",
+     "stiker": [
+      "prayer beads",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Semoga kita bisa bersujud di taman surga dunia ini. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   }
+  },
+  {
+   "menit": "06:25",
+   "judul_hook": "Persaudaraan Mengalahkan Warisan Darah",
+   "narasi_hook": "Pernahkah Anda membayangkan orang asing saling mewarisi harta karena ikatan iman?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Ketika kaum Muhajirin tiba di Madinah tanpa membawa harta benda, Rasulullah ﷺ mempersaudarakan mereka dengan kaum Anshar satu per satu. Ikatan persaudaraan karena Allah ini begitu kokoh, hingga pada masa awal hijrah, jika salah seorang meninggal, saudaranya sesama mukmin saling mewarisi harta meskipun tidak ada ikatan nasab.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Hukum saling mewarisi ini terus berlaku hingga kaum Muhajirin mampu hidup mandiri, lalu Allah menurunkan ketetapan waris berdasarkan hubungan kekerabatan rahim.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَأُولُو الْأَرْحَامِ بَعْضُهُمْ أَوْلَىٰ بِبَعْضٍ فِي كِتَابِ اللَّهِ",
+    "terjemah": "Dan orang-orang yang mempunyai hubungan kerabat sebagian mereka lebih berhak terhadap sesamanya di dalam kitab Allah.",
+    "sumber": "QS. Al-Ahzab: 6",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Jalinlah persaudaraan karena iman yang tulus melebihi sekadar ikatan kepentingan duniawi.",
+   "latar_faedah": "kota",
+   "tema": [
+    "persaudaraan",
+    "Muhajirin Anshar",
+    "hukum waris"
+   ],
+   "id": "ep025-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "12:05",
+   "judul_hook": "Pujian Abadi untuk Kaum Anshar",
+   "narasi_hook": "Bagaimana cara kaum Anshar memperlakukan saudara mereka yang baru datang?",
+   "latar_hook": "kebun",
+   "adegan": [
+    {
+     "narasi": "Kaum Anshar menyambut kedatangan kaum Muhajirin dengan dada yang lapang dan cinta yang mendalam. Mereka sama sekali tidak menyimpan rasa iri atau hasad atas keutamaan iman dan bagian yang Allah karuniakan kepada kaum Muhajirin.",
+     "latar": "kebun"
+    },
+    {
+     "narasi": "Bahkan mereka memiliki sifat itsar, yaitu rela mengorbankan dan mendahulukan kebutuhan saudara mereka di atas keperluan diri sendiri, meski mereka sendiri sedang dalam kesempitan hidup.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَيُؤْثِرُونَ عَلَىٰ أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ",
+    "terjemah": "Dan mereka mengutamakan (orang-orang Muhajirin) atas diri mereka sendiri, sekalipun mereka sedang dalam kesusahan.",
+    "sumber": "QS. Al-Hasyr: 9",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Mendahulukan kebutuhan sesama mukmin adalah bukti tingginya keimanan dan kelapangan hati.",
+   "latar_faedah": "kebun",
+   "tema": [
+    "sifat itsar",
+    "kemuliaan Anshar",
+    "kasih sayang"
+   ],
+   "id": "ep025-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "15:27",
+   "judul_hook": "Tawaran Separuh Harta Ditolak Halus",
+   "narasi_hook": "Diberi separuh harta cuma-cuma, mengapa sahabat mulia ini justru menolaknya?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Sa'ad bin Rabi' radhiyallahu 'anhu, seorang saudagar kaya dari kaum Anshar, menawarkan separuh hartanya dan mempersilakan Abdurrahman bin Auf radhiyallahu 'anhu memilih salah satu istrinya untuk diceraikan lalu dinikahi setelah masa iddah. Namun dengan penuh kehormatan diri, Abdurrahman bin Auf menolak tawaran itu dan mendoakan keberkahan bagi saudaranya.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Ia hanya meminta satu hal sederhana, tunjukkan di mana letak pasar. Berkat kemandirian dan kerja kerasnya berniaga, ia pun segera bangkit dan meraih kesuksesan.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "بَارَكَ اللَّهُ لَكَ فِي أَهْلِكَ وَمَالِكَ، دُلُّونِي عَلَى السُّوقِ",
+    "terjemah": "Semoga Allah memberkahi bagimu pada keluarga dan hartamu, cukup tunjukkanlah kepadaku di mana pasar.",
+    "sumber": "HR. Bukhari no. 2048",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Jadilah pribadi mandiri yang menjaga kehormatan diri dengan bekerja keras menjemput rezeki halal.",
+   "latar_faedah": "kota",
+   "tema": [
+    "kehormatan diri",
+    "kemandirian",
+    "Abdurrahman bin Auf"
+   ],
+   "id": "ep025-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "23:17",
+   "judul_hook": "Jangan Beri Kami Sebelum Saudara",
+   "narasi_hook": "Maukah Anda menolak hadiah berharga demi mendahulukan saudara seagama Anda?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Suatu hari, Rasulullah ﷺ mengumpulkan kaum Anshar hendak membagikan tanah dan hasil bumi dari wilayah Bahrain khusus untuk mereka. Bukannya bergembira mengambil jatah istimewa tersebut, kaum Anshar dengan tulus menolak tawaran Rasulullah ﷺ.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Mereka berkata dengan penuh keikhlasan, 'Kami tidak akan menerimanya wahai Rasulullah, kecuali engkau juga memberikan bagian yang serupa kepada saudara-saudara kami kaum Muhajirin.' Jiwa persaudaraan mereka mengalahkan ambisi mengumpulkan kekayaan duniawi.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "لَا، إِلَّا أَنْ تَقْطِعَ لِإِخْوَانِنَا مِنَ الْمُهَاجِرِينَ مِثْلَهَا",
+    "terjemah": "Jangan, kecuali engkau juga memberikan bagian semisal itu untuk saudara-saudara kami dari kaum Muhajirin.",
+    "sumber": "HR. Bukhari no. 3794",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Tumbuhkan rasa empati dengan tidak merasa tenang ketika saudara seiman hidup serba kekurangan.",
+   "latar_faedah": "masjid",
+   "tema": [
+    "itsar",
+    "persaudaraan",
+    "kedermawanan"
+   ],
+   "id": "ep025-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "26:25",
+   "judul_hook": "Wasiat Terakhir untuk Kaum Anshar",
+   "narasi_hook": "Apa pesan penuh haru Rasulullah ﷺ menjelang akhir hayat beliau?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Menjelang wafatnya, Rasulullah ﷺ menaiki mimbar dan menyampaikan khutbah yang begitu menyentuh hati para sahabat. Beliau berwasiat khusus kepada kaum muslimin agar senantiasa berbuat baik dan menjaga kehormatan kaum Anshar.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Nabi ﷺ menegaskan bahwa kaum Anshar telah menunaikan seluruh kewajiban mereka dalam menolong dakwah dan melindungi beliau. Beliau berpesan agar kebaikan kaum Anshar diterima dengan syukur, dan kekhilafan mereka dimaafkan dengan lapang dada.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "أُوصِيكُمْ بِالأَنْصَارِ، فَإِنَّهُمْ كَرِشِي وَعَيْبَتِي، وَقَدْ قَضَوُا الَّذِي عَلَيْهِمْ",
+    "terjemah": "Aku wasiatkan kepada kalian untuk berbuat baik kepada kaum Anshar, sungguh mereka adalah tempat curahan hatiku dan orang-orang dekatku, dan mereka telah menunaikan kewajiban mereka.",
+    "sumber": "HR. Bukhari no. 3799",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Hargai dan balaslah jasa orang-orang yang telah berkorban demi tegaknya kebaikan dalam hidupmu.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "wasiat Nabi",
+    "jasa Anshar",
+    "akhlak mulia"
+   ],
+   "id": "ep025-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "38:43",
+   "judul_hook": "Mimpi Menjadi Syiar Islam",
+   "narasi_hook": "Bagaimana lafaz adzan pertama kali hadir menyatukan saf kaum muslimin?",
+   "latar_hook": "langit",
+   "adegan": [
+    {
+     "narasi": "Sebelum adzan disyariatkan, para sahabat kebingungan menentukan cara memanggil kaum muslimin untuk shalat berjamaah. Hingga suatu malam, sahabat Abdullah bin Zaid radhiyallahu 'anhu bermimpi didatangi seorang lelaki berbaju hijau yang mengajarkan lafaz takbir dan panggilan shalat yang agung.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Pagi harinya ia menceritakan mimpi tersebut kepada Rasulullah ﷺ. Beliau membenarkannya dan memerintahkan agar lafaz itu diajarkan kepada Bilal bin Rabah radhiyallahu 'anhu karena suaranya yang lebih lantang dan merdu.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِنَّهَا لَرُؤْيَا حَقٌّ إِنْ شَاءَ اللَّهُ، فَقُمْ مَعَ بِلَالٍ فَأَلْقِ عَلَيْهِ مَا رَأَيْتَ فَلْيُؤَذِّنْ بِهِ",
+    "terjemah": "Sesungguhnya itu adalah mimpi yang benar insya Allah. Bangkitlah bersama Bilal dan ajarkan kepadanya apa yang engkau lihat agar ia mengumandangkannya.",
+    "sumber": "HR. Abu Dawud no. 499, Tirmidzi no. 189",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Tempatkan seseorang pada tugas yang paling sesuai dengan bakat dan potensi terbaik yang dimilikinya.",
+   "latar_faedah": "masjid",
+   "tema": [
+    "pensyariatan adzan",
+    "mimpi shahih",
+    "Bilal bin Rabah"
+   ],
+   "id": "ep025-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "44:30",
+   "judul_hook": "Saksi Abadi di Hari Kiamat",
+   "narasi_hook": "Mengapa Anda dianjurkan mengumandangkan adzan meski sedang sendirian di pedalaman?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Abu Sa'id Al-Khudri radhiyallahu 'anhu menasihati seorang penggembala kambing agar tetap mengumandangkan adzan dengan suara lantang saat waktu shalat tiba di padang gembalaan terbuka.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Beliau menyampaikan sabda Rasulullah ﷺ bahwa sejauh jangkauan suara seorang muadzin berkumandang, tidak ada jin, manusia, maupun benda mati yang mendengarnya melainkan kelak akan menjadi saksi pembela baginya di hadapan Allah pada hari kiamat.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "فَإِنَّهُ لَا يَسْمَعُ مَدَى صَوْتِ الْمُؤَذِّنِ جِنٌّ وَلَا إِنْسٌ وَلَا شَيْءٌ إِلَّا شَهِدَ لَهُ يَوْمَ الْقِيَامَةِ",
+    "terjemah": "Sungguh tidaklah mendengar sejauh jangkauan suara muadzin baik jin, manusia, maupun sesuatu apa pun melainkan akan menjadi saksi baginya pada hari kiamat.",
+    "sumber": "HR. Bukhari no. 609",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Jangan ragu mengagungkan asma Allah di mana pun berada, karena seluruh alam menjadi saksimu.",
+   "latar_faedah": "gurun",
+   "tema": [
+    "keutamaan adzan",
+    "muadzin",
+    "saksi hari kiamat"
+   ],
+   "id": "ep025-08",
+   "status": "Belum"
+  }
+ ]
+}
