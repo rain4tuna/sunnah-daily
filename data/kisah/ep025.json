@@ -248,11 +248,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَيُؤْثِرُونَ عَلَىٰ أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ",
-    "terjemah": "Dan mereka mengutamakan (orang-orang Muhajirin) atas diri mereka sendiri, sekalipun mereka sedang dalam kesusahan.",
+    "arab": "وَالَّذِينَ تَبَوَّءُوا الدَّارَ وَالْإِيمَانَ مِنْ قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِي صُدُورِهِمْ حَاجَةً مِمَّا أُوتُوا وَيُؤْثِرُونَ عَلَىٰ أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ...",
+    "terjemah": "Dan orang-orang (Anshar) yang telah menempati kota Madinah dan telah beriman sebelum (kedatangan) mereka, mereka mencintai orang yang berhijrah kepada mereka. Dan mereka tidak menaruh keinginan dalam hati mereka terhadap apa yang diberikan kepada mereka (Muhajirin); dan mereka mengutamakan (Muhajirin) atas diri mereka sendiri, sekalipun mereka sedang dalam kesulitan...",
     "sumber": "QS. Al-Hasyr: 9",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/sura/59/9"
    },
    "faedah": "Mendahulukan kebutuhan sesama mukmin adalah bukti tingginya keimanan dan kelapangan hati.",
    "latar_faedah": "kebun",
@@ -262,7 +263,86 @@
     "kasih sayang"
    ],
    "id": "ep025-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana kaum Anshar menyambut saudara seiman yang datang tanpa membawa apa pun?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "pintu",
+     "stiker": [
+      "door",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Kaum Anshar menyambut kedatangan kaum Muhajirin dengan dada lapang dan cinta mendalam.",
+      "label": "Menyambut Penuh Cinta",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Tidak ada sedikit pun rasa iri atas karunia yang Allah berikan kepada Muhajirin.",
+      "label": "Tanpa Rasa Iri",
+      "ikon": [
+       "hati",
+       "timbangan"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "scale"
+      ]
+     },
+     {
+      "narasi": "Dengan sifat itsar, mereka rela mendahulukan kebutuhan saudaranya, meski diri sendiri dalam kesempitan hidup.",
+      "label": "Mendahulukan Saudara Seiman",
+      "ikon": [
+       "roti",
+       "rumah"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "bread",
+       "house"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mendahulukan kebutuhan sesama mukmin menjadi bukti nyata tingginya iman dan kelapangan hati kita.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "sunlight"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan.",
+     "narasi": "Simpan agar mudah diamalkan. Begitulah indahnya kelapangan hati kaum Anshar dalam memuliakan saudaranya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgiPpcAR3EU/",
+   "fb": "https://www.facebook.com/reel/1847785889862713",
+   "yt": "https://youtube.com/shorts/x7pe-FwMNbM",
+   "waktu_posting": "2026-12-04T17:31:15"
   },
   {
    "menit": "15:27",
