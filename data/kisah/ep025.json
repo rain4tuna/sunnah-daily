@@ -600,11 +600,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "أُوصِيكُمْ بِالأَنْصَارِ، فَإِنَّهُمْ كَرِشِي وَعَيْبَتِي، وَقَدْ قَضَوُا الَّذِي عَلَيْهِمْ",
-    "terjemah": "Aku wasiatkan kepada kalian untuk berbuat baik kepada kaum Anshar, sungguh mereka adalah tempat curahan hatiku dan orang-orang dekatku, dan mereka telah menunaikan kewajiban mereka.",
+    "arab": "أُوصِيكُمْ بِالأَنْصَارِ، فَإِنَّهُمْ كَرِشِي وَعَيْبَتِي، وَقَدْ قَضَوُا الَّذِي عَلَيْهِمْ وَبَقِيَ الَّذِي لَهُمْ، فَاقْبَلُوا مِنْ مُحْسِنِهِمْ، وَتَجَاوَزُوا عَنْ مُسِيئِهِمْ",
+    "terjemah": "Aku berwasiat kepada kalian tentang kaum Anshar, sungguh mereka adalah tempat curahan hatiku dan orang-orang terdekatku. Mereka telah menunaikan kewajiban mereka dan tersisa hak bagi mereka; maka terimalah orang yang berbuat baik di antara mereka dan maafkanlah orang yang berbuat khilaf di antara mereka.",
     "sumber": "HR. Bukhari no. 3799",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3799"
    },
    "faedah": "Hargai dan balaslah jasa orang-orang yang telah berkorban demi tegaknya kebaikan dalam hidupmu.",
    "latar_faedah": "lentera",
@@ -614,7 +615,84 @@
     "akhlak mulia"
    ],
    "id": "ep025-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pesan penuh haru apakah yang Rasulullah ﷺ sampaikan menjelang akhir hayat beliau?",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Menjelang wafatnya, Rasulullah ﷺ menaiki mimbar dan berwasiat agar kaum muslimin menjaga kehormatan kaum Anshar.",
+      "label": "Wasiat Menjaga Kaum Anshar",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "stairs"
+      ]
+     },
+     {
+      "narasi": "Beliau menegaskan bahwa kaum Anshar telah menunaikan seluruh kewajiban dalam menolong dakwah dan melindungi beliau.",
+      "label": "Pengorbanan Tulus Kaum Anshar",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "footprint",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Nabi ﷺ berpesan agar kebaikan mereka diterima dengan syukur, dan kekhilafan mereka dimaafkan dengan lapang dada.",
+      "label": "Maafkan Khilaf Balas Kebaikan",
+      "ikon": [
+       "hati",
+       "timbangan"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "scale"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Hargai dan balaslah jasa orang-orang yang telah berkorban demi tegaknya kebaikan dalam hidupmu.",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "river"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini.",
+     "narasi": "Simpan video penuh hikmah ini. Jangan lupakan pesan haru beliau tentang membalas kebaikan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/Dgix6UwzHUF/",
+   "fb": "https://www.facebook.com/reel/1182537914301206",
+   "yt": "https://youtube.com/shorts/e_vLo_7Jy8Q",
+   "waktu_posting": "2026-12-04T22:30:42"
   },
   {
    "menit": "38:43",
