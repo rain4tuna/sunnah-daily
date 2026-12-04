@@ -488,11 +488,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "لَا، إِلَّا أَنْ تَقْطِعَ لِإِخْوَانِنَا مِنَ الْمُهَاجِرِينَ مِثْلَهَا",
-    "terjemah": "Jangan, kecuali engkau juga memberikan bagian semisal itu untuk saudara-saudara kami dari kaum Muhajirin.",
+    "arab": "دَعَا النَّبِيُّ ﷺ الأَنْصَارَ إِلَى أَنْ يُقْطِعَ لَهُمُ الْبَحْرَيْنَ، فَقَالُوا: لَا، إِلَّا أَنْ تَقْطِعَ لِإِخْوَانِنَا مِنَ الْمُهَاجِرِينَ مِثْلَهَا...",
+    "terjemah": "Nabi ﷺ memanggil kaum Anshar untuk membagikan tanah Bahrain bagi mereka, lalu mereka berkata: 'Tidak, kecuali engkau juga memberikan bagian serupa untuk saudara-saudara kami dari kaum Muhajirin...'",
     "sumber": "HR. Bukhari no. 3794",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3794"
    },
    "faedah": "Tumbuhkan rasa empati dengan tidak merasa tenang ketika saudara seiman hidup serba kekurangan.",
    "latar_faedah": "masjid",
@@ -502,7 +503,85 @@
     "kedermawanan"
    ],
    "id": "ep025-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Maukah Anda menolak hadiah istimewa demi mendahulukan saudara seagama?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "gift",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Suatu hari, Rasulullah ﷺ mengumpulkan kaum Anshar untuk membagikan tanah Bahrain khusus bagi mereka.",
+      "label": "Tawaran Istimewa untuk Anshar",
+      "ikon": [
+       "pohon_kurma",
+       "koin"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "land",
+       "coins"
+      ]
+     },
+     {
+      "narasi": "Namun, kaum Anshar dengan tulus menolak jatah berharga tersebut sebelum saudaranya menerimanya.",
+      "label": "Menolak Hadiah Berharga",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "gift",
+       "scales"
+      ]
+     },
+     {
+      "narasi": "Mereka meminta agar kaum Muhajirin juga diberi bagian serupa, mengalahkan ambisi kekayaan duniawi.",
+      "label": "Dahulukan Kaum Muhajirin",
+      "ikon": [
+       "cahaya",
+       "hati"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "coins",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari tumbuhkan empati dengan tidak merasa tenang saat melihat saudara seiman hidup serba kekurangan.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "heart",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Tulis Aamiin di komentar",
+     "narasi": "Tulis Aamiin di komentar. Dahulukan saudaramu agar keberkahan meliputi kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgivZF4z8K3/",
+   "fb": "https://www.facebook.com/reel/1890875688762810",
+   "yt": "https://youtube.com/shorts/qATQnpsqyvA",
+   "waktu_posting": "2026-12-04T22:08:45"
   },
   {
    "menit": "26:25",

@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 215 video. Waktu dalam WIB, terbaru di atas.
+Total: 216 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 05 Dec 2026 05.08 | ep025-05 | Jangan Beri Kami Sebelum Saudara | HR. Bukhari no. 3794 (shahih) | [IG](https://www.instagram.com/reel/DgivZF4z8K3/) · [YouTube](https://youtube.com/shorts/qATQnpsqyvA) · [FB](https://www.facebook.com/reel/1890875688762810) |
 | 05 Dec 2026 03.03 | ep025-04 | Tawaran Separuh Harta Ditolak Halus | HR. Bukhari no. 2049 (shahih) | [IG](https://www.instagram.com/reel/DgihIiPRVcN/) · [YouTube](https://youtube.com/shorts/mWJcpxeH06o) · [FB](https://www.facebook.com/reel/3052651318443159) |
 | 05 Dec 2026 00.31 | ep025-03 | Pujian Abadi untuk Kaum Anshar | QS. Al-Hasyr: 9 | [IG](https://www.instagram.com/reel/DgiPpcAR3EU/) · [YouTube](https://youtube.com/shorts/x7pe-FwMNbM) · [FB](https://www.facebook.com/reel/1847785889862713) |
 | 04 Dec 2026 21.25 | ep025-02 | Persaudaraan Mengalahkan Warisan Darah | QS. Al-Ahzab: 6 | [IG](https://www.instagram.com/reel/Dgh6WQ_SAlO/) · [YouTube](https://youtube.com/shorts/P9gUPxjOGqA) · [FB](https://www.facebook.com/reel/2556413438101924) |
