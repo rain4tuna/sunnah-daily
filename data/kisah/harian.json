@@ -6028,7 +6028,80 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Setiap kali adzan berkumandang, ada peluang besar yang sering kita lewatkan begitu saja.",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "masjid",
+     "tokoh": "berdiri",
+     "stiker": [
+      "mosque",
+      "minaret",
+      "clock"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat mendengar adzan, tirukan ucapan muadzin kalimat demi kalimat, lalu bershalawatlah kepada Rasulullah ﷺ.",
+      "label": "Tirukan Ucapan Muadzin",
+      "ikon": [
+       "tasbih",
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "prayer beads",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Setelah adzan selesai, panjatkan doa memohon wasilah dan kedudukan terpuji bagi Rasulullah ﷺ.",
+      "label": "Doa Setelah Adzan Selesai",
+      "ikon": [
+       "kitab",
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "book",
+       "paper"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda, siapa yang membaca doa ini berhak mendapat syafaat beliau di hari kiamat.",
+      "label": "Raih Syafaat Hari Kiamat",
+      "ikon": [
+       "bintang",
+       "kunci"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "star",
+       "key"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari selalu menjawab adzan dan membaca doanya setiap kali seruan shalat berkumandang.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "fajar",
+     "tokoh": "berdoa",
+     "stiker": [
+      "mosque",
+      "sun"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang agar mudah mengamalkannya. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "lentera"
   },
   {
    "judul_hook": "Waktu Doa yang Tak Ditolak",
