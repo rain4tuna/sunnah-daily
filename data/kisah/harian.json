@@ -5901,7 +5901,7 @@
    ],
    "id": "h051",
    "topik": "Shalat istikharah",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -5909,7 +5909,81 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Sedang bimbang memilih pekerjaan, pasangan, atau keputusan penting dalam hidupmu?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdiri",
+     "stiker": [
+      "heart",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ mengajarkan para sahabat shalat istikharah dalam semua urusan, layaknya mengajarkan surat Al-Qur'an.",
+      "label": "Ajaran Istikharah dalam Urusan",
+      "ikon": [
+       "quran"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "quran",
+       "book"
+      ]
+     },
+     {
+      "narasi": "Kerjakan shalat dua rakaat selain shalat wajib, lalu panjatkan doa istikharah sambil menyebutkan urusanmu.",
+      "label": "Dua Rakaat dan Doa",
+      "ikon": [
+       "sajadah"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer mat",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Kita memohon pilihan terbaik dengan ilmu Allah dan memohon kemampuan dengan kuasa-Nya, karena Dialah Maha Mengetahui.",
+      "label": "Memohon Pilihan Terbaik-Nya",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "tokoh": "berdoa",
+      "stiker": [
+       "light",
+       "star"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Libatkan selalu Allah dalam setiap keputusanmu melalui shalat istikharah.",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "fajar",
+     "tokoh": "berdiri",
+     "stiker": [
+      "key",
+      "sunrise"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan saat bimbang menentukan pilihan. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgkOXTIomtG/",
+   "fb": "https://www.facebook.com/reel/1444327927786719",
+   "yt": "https://youtube.com/shorts/wsWf6Z_IfyA",
+   "waktu_posting": "2026-12-05T11:58:36"
   },
   {
    "judul_hook": "Raih Syafaat Lewat Adzan",
