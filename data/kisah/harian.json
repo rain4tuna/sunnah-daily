@@ -5776,7 +5776,7 @@
    ],
    "id": "h050",
    "topik": "Shalat sunnah sebelum subuh",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Keterangan bahwa Nabi ﷺ meringankan dua rakaat ini juga shahih (HR. Bukhari no. 1165 dari Aisyah).",
@@ -5784,7 +5784,87 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah kamu ada dua rakaat singkat yang nilainya jauh melampaui seluruh dunia?",
+     "ikon": [
+      "sajadah"
+     ],
+     "ilustrasi": "waktu_subuh",
+     "stiker": [
+      "prayer rug",
+      "dawn",
+      "world"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Amalan istimewa ini adalah shalat sunnah fajar, dua rakaat sebelum kita menunaikan shalat subuh.",
+      "label": "Shalat Sunnah Dua Rakaat",
+      "ikon": [
+       "masjid",
+       "sajadah"
+      ],
+      "ilustrasi": "masjid",
+      "tokoh": "berdiri",
+      "stiker": [
+       "mosque",
+       "prayer mat",
+       "dawn"
+      ]
+     },
+     {
+      "narasi": "Waktunya tepat setelah masuk subuh, dan Rasulullah ﷺ biasa mengerjakannya dengan ringan tanpa memakan waktu lama.",
+      "label": "Dikerjakan Ringan Setelah Subuh",
+      "ikon": [
+       "jam",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "clock",
+       "sunrise",
+       "morning light"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda bahwa dua rakaat ini lebih baik daripada dunia seisinya, melampaui segala harta dan jabatan.",
+      "label": "Melebihi Seluruh Kemewahan Dunia",
+      "ikon": [
+       "timbangan",
+       "koin"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "coins",
+       "scale",
+       "treasure"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan pernah lewatkan dua rakaat sebelum subuh karena nilainya sungguh melebihi dunia dan seisinya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "doa_malam",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "light",
+      "dawn"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Raih kebaikan yang melebihi dunia setiap pagi. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgjeeHegwc-/",
+   "fb": "https://www.facebook.com/reel/1234944432437543",
+   "yt": "https://youtube.com/shorts/CX-vj8fHN4g",
+   "waktu_posting": "2026-12-05T04:59:53"
   },
   {
    "judul_hook": "Bingung Memilih? Ini Sunnahnya",

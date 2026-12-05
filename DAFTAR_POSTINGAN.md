@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 218 video. Waktu dalam WIB, terbaru di atas.
+Total: 219 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 05 Dec 2026 11.59 | h050 | Lebih Baik dari Dunia Seisinya | HR. Muslim no. 725 (shahih) | [IG](https://www.instagram.com/reel/DgjeeHegwc-/) · [YouTube](https://youtube.com/shorts/CX-vj8fHN4g) · [FB](https://www.facebook.com/reel/1234944432437543) |
 | 05 Dec 2026 10.46 | ep025-07 | Mimpi Menjadi Syiar Islam | HR. Abu Dawud no. 499, At-Tirmidzi no. 189 (shahih) | [IG](https://www.instagram.com/reel/DgjWDuwBjbN/) · [YouTube](https://youtube.com/shorts/a24oGtjaomg) · [FB](https://www.facebook.com/reel/2088973322506498) |
 | 05 Dec 2026 05.30 | ep025-06 | Wasiat Terakhir untuk Kaum Anshar | HR. Bukhari no. 3799 (shahih) | [IG](https://www.instagram.com/reel/Dgix6UwzHUF/) · [YouTube](https://youtube.com/shorts/e_vLo_7Jy8Q) · [FB](https://www.facebook.com/reel/1182537914301206) |
 | 05 Dec 2026 05.08 | ep025-05 | Jangan Beri Kami Sebelum Saudara | HR. Bukhari no. 3794 (shahih) | [IG](https://www.instagram.com/reel/DgivZF4z8K3/) · [YouTube](https://youtube.com/shorts/qATQnpsqyvA) · [FB](https://www.facebook.com/reel/1890875688762810) |
