@@ -711,11 +711,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "إِنَّهَا لَرُؤْيَا حَقٌّ إِنْ شَاءَ اللَّهُ، فَقُمْ مَعَ بِلَالٍ فَأَلْقِ عَلَيْهِ مَا رَأَيْتَ فَلْيُؤَذِّنْ بِهِ",
-    "terjemah": "Sesungguhnya itu adalah mimpi yang benar insya Allah. Bangkitlah bersama Bilal dan ajarkan kepadanya apa yang engkau lihat agar ia mengumandangkannya.",
-    "sumber": "HR. Abu Dawud no. 499, Tirmidzi no. 189",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "إِنَّهَا لَرُؤْيَا حَقٌّ إِنْ شَاءَ اللَّهُ، فَقُمْ مَعَ بِلَالٍ فَأَلْقِ عَلَيْهِ مَا رَأَيْتَ فَلْيُؤَذِّنْ بِهِ، فَإِنَّهُ أَنْدَى صَوْتًا مِنْكَ",
+    "terjemah": "Sesungguhnya itu adalah mimpi yang benar insya Allah. Berdirilah bersama Bilal dan sampaikan kepadanya apa yang engkau lihat (dalam mimpi) agar dia menyerukannya, karena suaranya lebih lantang darimu.",
+    "sumber": "HR. Abu Dawud no. 499, At-Tirmidzi no. 189",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/abudawud:499"
    },
    "faedah": "Tempatkan seseorang pada tugas yang paling sesuai dengan bakat dan potensi terbaik yang dimilikinya.",
    "latar_faedah": "masjid",
@@ -725,7 +726,105 @@
     "Bilal bin Rabah"
    ],
    "id": "ep025-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Dari mana asal mula panggilan adzan yang menyatukan saf shalat kaum muslimin?",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "masjid",
+     "stiker": [
+      "mosque",
+      "minaret",
+      "prayer mat"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sebelumnya, para sahabat kebingungan menentukan cara memanggil jamaah untuk shalat bersama.",
+      "label": "Musyawarah Memanggil Jamaah Shalat",
+      "ikon": [
+       "jam",
+       "lentera"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "clock",
+       "lantern",
+       "carpet"
+      ]
+     },
+     {
+      "narasi": "Hingga suatu malam, sahabat Abdullah bin Zaid bermimpi diajarkan lafaz seruan shalat.",
+      "label": "Mimpi Sahabat Abdullah bin Zaid",
+      "ikon": [
+       "bulan_bintang"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "moon",
+       "night",
+       "stars"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ membenarkan mimpi tersebut dan memerintahkan lafaznya diajarkan kepada Bilal.",
+      "label": "Pembenaran Rasulullah ﷺ",
+      "ikon": [
+       "cahaya",
+       "matahari"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "sunrise",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Bilal radhiyallahu 'anhu dipilih mengumandangkannya karena memiliki suara lebih lantang dan merdu.",
+      "label": "Amanah Sesuai Kelebihan Suara",
+      "ikon": [
+       "masjid",
+       "cahaya"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "stiker": [
+       "mosque",
+       "dawn",
+       "sky"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tempatkan seseorang pada tugas yang paling sesuai dengan bakat dan potensi terbaiknya.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "scale",
+      "book",
+      "table"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini agar bermanfaat",
+     "narasi": "Simpan video ini agar bermanfaat. Begitulah lafaz adzan pertama kali hadir menjadi syiar. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/DgjWDuwBjbN/",
+   "fb": "https://www.facebook.com/reel/2088973322506498",
+   "yt": "https://youtube.com/shorts/a24oGtjaomg",
+   "waktu_posting": "2026-12-05T03:46:24"
   },
   {
    "menit": "44:30",
