@@ -1,0 +1,111 @@
+{
+ "menit": "04:00",
+ "judul_hook": "Wajah Ini Bukan Wajah Pendusta",
+ "narasi_hook": "Bagaimana cara mengenali tanda kejujuran seorang nabi?",
+ "latar_hook": "kota",
+ "adegan": [
+  {
+   "narasi": "Ketika Rasulullah ﷺ tiba di Madinah, masyarakat berbondong-bondong menyambut beliau, termasuk Abdullah bin Salam radhiyallahu 'anhu.",
+   "latar": "kota"
+  },
+  {
+   "narasi": "Begitu menatap wajah Nabi ﷺ dengan seksama, Abdullah langsung yakin bahwa wajah itu bukanlah raut wajah seorang pendusta.",
+   "latar": "masjid"
+  },
+  {
+   "narasi": "Kalimat pertama yang ia dengar dari Nabi ﷺ adalah seruan menebarkan salam, memberi makan, menyambung silaturahmi, dan shalat malam agar masuk surga dengan selamat.",
+   "latar": "lentera"
+  }
+ ],
+ "dalil": {
+  "jenis": "hadits",
+  "arab": "يَا أَيُّهَا النَّاسُ، أَفْشُوا السَّلَامَ، وَأَطْعِمُوا الطَّعَامَ، وَصِلُوا الْأَرْحَامَ، وَصَلُّوا بِاللَّيْلِ وَالنَّاسُ نِيَامٌ، تَدْخُلُوا الْجَنَّةَ بِسَلَامٍ",
+  "terjemah": "Wahai sekalian manusia, sebarkanlah salam, berikanlah makanan, sambunglah silaturahmi, dan shalatlah di malam hari ketika manusia tertidur, niscaya kalian akan masuk surga dengan selamat.",
+  "sumber": "HR. Ibnu Majah no. 3251, Tirmidzi no. 2485, dan Ahmad no. 23784",
+  "derajat": "shahih",
+  "penilai": "Imam At-Tirmidzi & Syaikh Al-Albani",
+  "rujukan": "https://sunnah.com/ibnmajah:3251"
+ },
+ "faedah": "Tebarkan salam, sedekah makan, rajin silaturahmi, dan shalat malam demi meraih keselamatan surga.",
+ "latar_faedah": "langit",
+ "tema": [
+  "akhlak",
+  "amalan surga",
+  "kejujuran"
+ ],
+ "id": "ep026-02",
+ "status": "Belum",
+ "cek": {
+  "kisah_lemah": false,
+  "catatan": "",
+  "sumber_cek": []
+ },
+ "layak": true,
+ "storyboard_ikon": {
+  "hook": {
+   "narasi": "Bagaimana seseorang bisa langsung mengenali kejujuran seorang nabi hanya dari tatapan pertama?",
+   "ikon": [
+    "hati"
+   ],
+   "ilustrasi": "hati",
+   "stiker": [
+    "heart",
+    "light"
+   ]
+  },
+  "poin": [
+   {
+    "narasi": "Ketika Rasulullah ﷺ tiba di Madinah, masyarakat berbondong-bondong menyambut kedatangan beliau, termasuk Abdullah bin Salam radhiyallahu 'anhu.",
+    "label": "Rasulullah Tiba di Madinah",
+    "ikon": [
+     "masjid"
+    ],
+    "ilustrasi": "masjid",
+    "stiker": [
+     "mosque",
+     "city"
+    ]
+   },
+   {
+    "narasi": "Begitu menatap wajah Nabi ﷺ dengan seksama, Abdullah langsung yakin bahwa wajah itu bukanlah raut wajah seorang pendusta.",
+    "label": "Bukan Raut Wajah Pendusta",
+    "ikon": [
+     "cahaya"
+    ],
+    "ilustrasi": "fajar",
+    "stiker": [
+     "sunlight",
+     "dawn"
+    ]
+   },
+   {
+    "narasi": "Beliau ﷺ lalu menyerukan menebarkan salam, memberi makan, menyambung silaturahmi, dan shalat malam agar masuk surga dengan selamat.",
+    "label": "Seruan Meraih Keselamatan Surga",
+    "ikon": [
+     "piring",
+     "sajadah"
+    ],
+    "ilustrasi": "hidangan",
+    "stiker": [
+     "plate",
+     "prayer rug"
+    ]
+   }
+  ],
+  "faedah": {
+   "narasi": "Mari tebarkan salam, bersedekah makanan, rajin menyambung silaturahmi, dan shalat malam demi meraih keselamatan surga.",
+   "ikon": [
+    "kunci"
+   ],
+   "ilustrasi": "taman_berkah",
+   "stiker": [
+    "key",
+    "garden"
+   ]
+  },
+  "penutup": {
+   "ajakan": "Simpan agar mudah diamalkan",
+   "narasi": "Simpan agar mudah diamalkan. Kejujuran menuntun kita menuju keselamatan surga. Ikuti Sunnah Daily untuk kisah berikutnya."
+  }
+ }
+}

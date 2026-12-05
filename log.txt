@@ -1,0 +1,44 @@
+Seri: sirah
+Menonton episode 26: Sirah Nabawiyah #26 - Masuk Islamnya Abdullah Bin Salam
+Kisah ep026-01: Takbir Rahasia di Pohon Kurma
+   Google Search: 16 kueri, 5 sitasi
+   dilewati: Rincian kisah bahwa Abdullah bin Salam bertakbir di atas pohon kurma lalu ditegur oleh bibinya (Khalidah binti al-Harits) diriwayatkan oleh Ibnu Ishaq tanpa sanad yang muttashil dan shahih (terdapat perawi mubham: 'حدثني بعض أهله' / seorang dari keluarganya) sehingga derajatnya lemah. Riwayat yang shahih dalam Shahih al-Bukhari (no. 3938) hanya menyebutkan bahwa beliau sedang memetik buah di kebun saat mendengar kedatangan Nabi ﷺ, lalu bergegas menemui beliau untuk menguji dengan 3 pertanyaan. Riwayat shahih lain (HR. At-Tirmidzi no. 2485) menyebutkan beliau ikut berkerumun melihat wajah Nabi ﷺ dan langsung meyakini bahwa wajah beliau bukan wajah pendusta.
+Kisah ep026-02: Wajah Ini Bukan Wajah Pendusta
+   Google Search: 8 kueri, 0 sitasi
+   template: motion_kaya (SunnahMotion) — hati, masjid, fajar, hidangan, taman_berkah
+   babak: hook, poin, poin, poin, dalil, faedah, penutup
+   TTS 1/7
+   TTS 2/7
+   TTS 3/7
+   TTS 4/7
+   TTS 5/7
+   TTS 6/7
+   TTS 7/7
+   SFX: 29 efek dipasang
+   Remotion 300/2349 frame
+   Remotion 600/2349 frame
+   Remotion 900/2349 frame
+   Remotion 1200/2349 frame
+   Remotion 1500/2349 frame
+   Remotion 1800/2349 frame
+   Remotion 2100/2349 frame
+   Remotion 2349/2349 frame
+Video 78.3 detik -> hasil/ep026-02.mp4
+   percobaan 1: curl HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+   percobaan 2: HTTP 400 b'{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+   upload langsung gagal, coba lewat URL: upload gagal: percobaan 1: curl HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} | percobaan 2: HTTP 400 b'{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+Diposting ke IG: https://www.instagram.com/reel/DgkcqfeKNTN/
+Diposting ke Facebook: https://www.facebook.com/reel/1880750946277742
+Diposting ke YouTube: https://youtube.com/shorts/rYwKQR-j9bE
+::warning::TikTok dilewati: kredensial TikTok (TT_ACCESS_TOKEN atau TT_CLIENT_KEY/SECRET/REFRESH_TOKEN) belum diset.
+::warning::Telegram dilewati: TG_BOT_TOKEN / TG_CHAT_ID belum diset.
+
+Simpan agar mudah diamalkan. Wajah Ini Bukan Wajah Pendusta
+
+Inti faedah: Tebarkan salam, sedekah makan, rajin silaturahmi, dan shalat malam demi meraih keselamatan surga.
+
+Dalil: "Wahai sekalian manusia, sebarkanlah salam, berikanlah makanan, sambunglah silaturahmi, dan shalatlah di malam hari ketika manusia tertidur, niscaya kalian akan masuk surga dengan selamat." (HR. Ibnu Majah no. 3251, Tirmidzi no. 2485, dan Ahmad no. 23784 · Shahih)
+
+Disarikan dari kajian Sirah Nabawiyah Bagian 26 - Masuk Islamnya Abdullah Bin Salam bersama Ust. Dr. Firanda Andirja, M.A.. Topik: sirah nabawiyah, kisah Rasulullah ﷺ, akhlak, amalan surga, kejujuran.
+
+#sunnahdaily #sirahnabawiyah #kisahnabi #akhlak #amalansurga
