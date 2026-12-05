@@ -10,6 +10,8 @@ import contohPanjang from "./contoh_panjang.json";
 import { DataClay, VideoClay } from "./Clay";
 import contohClay from "./contoh_clay.json";
 import { DataKaya, GaleriKaya, SunnahMotion } from "./SunnahMotion";
+import { LemoEmas, LemoLentera, LemoPiktogram } from "./lemo/LemoKanvas";
+import { DataLemo } from "./lemo/umum";
 
 const FPS = 30;
 
@@ -104,6 +106,19 @@ export const Root: React.FC = () => (
       defaultProps={data as DataKaya}
       calculateMetadata={({ props }) => ({ durationInFrames: props.frame ?? Math.ceil(props.durasi * FPS) })}
     />
+    {([["LemoEmas", LemoEmas], ["LemoPiktogram", LemoPiktogram], ["LemoLentera", LemoLentera]] as const).map(([id, K]) => (
+      <Composition
+        key={id}
+        id={id}
+        component={K}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={Math.ceil((data as DataLemo).durasi * FPS)}
+        defaultProps={data as DataLemo}
+        calculateMetadata={({ props }) => ({ durationInFrames: props.frame ?? Math.ceil(props.durasi * FPS) })}
+      />
+    ))}
     <Composition id="Galeri" component={Galeri} width={1080} height={1920} fps={FPS} durationInFrames={300} />
     <Composition id="GaleriKaya" component={GaleriKaya} width={1080} height={1920} fps={FPS} durationInFrames={180} />
   </>
