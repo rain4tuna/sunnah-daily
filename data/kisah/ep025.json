@@ -844,10 +844,11 @@
    "dalil": {
     "jenis": "hadits",
     "arab": "فَإِنَّهُ لَا يَسْمَعُ مَدَى صَوْتِ الْمُؤَذِّنِ جِنٌّ وَلَا إِنْسٌ وَلَا شَيْءٌ إِلَّا شَهِدَ لَهُ يَوْمَ الْقِيَامَةِ",
-    "terjemah": "Sungguh tidaklah mendengar sejauh jangkauan suara muadzin baik jin, manusia, maupun sesuatu apa pun melainkan akan menjadi saksi baginya pada hari kiamat.",
+    "terjemah": "Sungguh, tidaklah mendengar sejauh jangkauan suara seorang muadzin, baik dari kalangan jin, manusia, maupun sesuatu apa pun, melainkan akan bersaksi untuknya pada hari kiamat.",
     "sumber": "HR. Bukhari no. 609",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:609"
    },
    "faedah": "Jangan ragu mengagungkan asma Allah di mana pun berada, karena seluruh alam menjadi saksimu.",
    "latar_faedah": "gurun",
@@ -857,7 +858,87 @@
     "saksi hari kiamat"
    ],
    "id": "ep025-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa kita dianjurkan tetap mengumandangkan adzan meski sedang sendirian di pedalaman?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "tokoh": "berdiri",
+     "stiker": [
+      "mountain",
+      "field"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Abu Sa'id Al-Khudri radhiyallahu 'anhu menasihati seorang penggembala agar tetap mengumandangkan adzan dengan lantang saat waktu shalat tiba di alam terbuka.",
+      "label": "Adzan di Alam Terbuka",
+      "ikon": [
+       "matahari",
+       "jam"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "clock"
+      ]
+     },
+     {
+      "narasi": "Beliau menyampaikan sabda Rasulullah ﷺ, bahwa sejauh jangkauan suara adzan berkumandang, tidak ada satu pun yang luput mendengarnya.",
+      "label": "Jangkauan Suara Adzan",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "stiker": [
+       "light",
+       "sky"
+      ]
+     },
+     {
+      "narasi": "Baik jin, manusia, maupun benda mati yang mendengarnya kelak akan menjadi saksi pembela di hadapan Allah pada hari kiamat.",
+      "label": "Saksi Pembela Hari Kiamat",
+      "ikon": [
+       "timbangan",
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "scale",
+       "star"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan ragu mengagungkan asma Allah di mana pun berada, karena seluruh alam akan bersaksi untukmu.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "earth"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Teruslah kumandangkan adzan walau sendirian. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "ig": "https://www.instagram.com/reel/Dgj4hT_qrGE/",
+   "fb": "https://www.facebook.com/reel/1200926809028603",
+   "yt": "https://youtube.com/shorts/NVnhwjhmNmQ",
+   "waktu_posting": "2026-12-05T08:47:45"
   }
  ]
 }
