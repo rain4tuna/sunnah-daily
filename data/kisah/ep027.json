@@ -1,0 +1,347 @@
+{
+ "episode": 27,
+ "judul": "Sirah Nabawiyah #27 - Kaum Yahudi Menentang Dakwah Rasulullah",
+ "url": "https://www.youtube.com/watch?v=xnwGjv03lMk",
+ "kisah": [
+  {
+   "menit": "00:50",
+   "judul_hook": "Ketika Dengki Menutup Pintu Hidayah",
+   "narasi_hook": "Mengapa kaum Yahudi menolak Rasulullah ﷺ padahal telah lama menantikannya?",
+   "latar_hook": "kitab",
+   "adegan": [
+    {
+     "narasi": "Kaum Yahudi di Madinah telah mengenal ciri-ciri Nabi terakhir dari kitab suci mereka dan sangat menanti kedatangannya.",
+     "latar": "kitab"
+    },
+    {
+     "narasi": "Namun ketika Rasulullah ﷺ diutus, mereka justru mengingkarinya karena dengki bahwa Nabi penutup berasal dari bangsa Arab, bukan dari kalangan Bani Israil.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَلَمَّا جَاءَهُمْ كِتَابٌ مِنْ عِنْدِ اللَّهِ مُصَدِّقٌ لِمَا مَعَهُمْ وَكَانُوا مِنْ قَبْلُ يَسْتَفْتِحُونَ عَلَى الَّذِينَ كَفَرُوا فَلَمَّا جَاءَهُمْ مَا عَرَفُوا كَفَرُوا بِهِ ۚ فَلَعْنَةُ اللَّهِ عَلَى الْكَافِرِينَ",
+    "terjemah": "Dan setelah datang kepada mereka Kitab (Al-Qur'an) dari Allah yang membenarkan apa yang ada pada mereka, padahal sebelumnya mereka memohon kemenangan atas orang-orang kafir, maka setelah datang kepada mereka apa yang telah mereka ketahui, mereka lalu ingkar kepadanya. Maka laknat Allah bagi orang-orang yang ingkar.",
+    "sumber": "QS. Al-Baqarah: 89",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/2?from=89&to=89"
+   },
+   "faedah": "Jauhkan rasa dengki agar hati lapang menerima kebenaran dari siapa pun datangnya.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "hasad",
+    "hidayah",
+    "sirah"
+   ],
+   "id": "ep027-01",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa kaum yang menanti nabi terakhir justru menolaknya saat beliau tiba?",
+     "ikon": [
+      "kitab"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "book",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Kaum Yahudi di Madinah telah mengenal tanda nabi terakhir dari kitab suci mereka.",
+      "label": "Mengenal Ciri Nabi",
+      "ikon": [
+       "kitab",
+       "lentera"
+      ],
+      "ilustrasi": "kota_malam",
+      "tokoh": "duduk_membaca",
+      "stiker": [
+       "scroll",
+       "city"
+      ]
+     },
+     {
+      "narasi": "Namun ketika Rasulullah ﷺ diutus, mereka berpaling dan menolak kebenaran itu.",
+      "label": "Menolak Rasulullah ﷺ",
+      "ikon": [
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Dengki membutakan mereka, hanya karena sang nabi diutus bukan dari Bani Israil.",
+      "label": "Tergelincir Karena Dengki",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "storm",
+       "clouds"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jauhkan rasa dengki agar hati lapang menerima kebenaran dari siapa pun datangnya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "sunlight"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jangan biarkan rasa dengki menutup pintu hidayah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   }
+  },
+  {
+   "menit": "05:10",
+   "judul_hook": "Bahaya Menyembunyikan Kebenaran Demi Dunia",
+   "narasi_hook": "Tahukah Anda ancaman bagi orang yang sengaja menyembunyikan ilmu?",
+   "latar_hook": "lentera",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ pernah menanyakan suatu perkara kepada para pemuka Yahudi yang mengetahui kebenarannya.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Bukannya menjawab jujur, mereka menyembunyikan ilmu tersebut, memberikan jawaban palsu, lalu merasa bangga dan ingin dipuji atas kebohongan itu demi keuntungan dunia.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَإِذْ أَخَذَ اللَّهُ مِيثَاقَ الَّذِينَ أُوتُوا الْكِتَابَ لَتُبَيِّنُنَّهُ لِلنَّاسِ وَلَا تَكْتُمُونَهُ",
+    "terjemah": "Dan ingatlah ketika Allah mengambil janji dari orang-orang yang diberi Kitab: 'Hendaklah kamu menerangkannya kepada manusia dan janganlah menyembunyikannya'.",
+    "sumber": "QS. Ali 'Imran: 187",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Sampaikan ilmu dan kebenaran secara jujur tanpa mengharap pujian duniawi.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "amanah ilmu",
+    "kejujuran",
+    "akhlak"
+   ],
+   "id": "ep027-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "10:20",
+   "judul_hook": "Siasat Licik Mempermainkan Keimanan",
+   "narasi_hook": "Pernahkah Anda mendengar tipu daya berpura-pura masuk Islam sehari saja?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Sebagian musuh dakwah merancang makar licik dengan pura-pura beriman kepada ajaran Nabi ﷺ di pagi hari, lalu murtad di sore harinya.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Tujuan mereka hanyalah menyebarkan keraguan dan mengguncang keyakinan kaum mukminin yang baru memeluk Islam di Madinah.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "آمِنُوا بِالَّذِي أُنزِلَ عَلَى الَّذِينَ آمَنُوا وَجْهَ النَّهَارِ وَاكْفُرُوا آخِرَهُ لَعَلَّهُمْ يَرْجِعُونَ",
+    "terjemah": "Perlihatkanlah bahwa kamu beriman kepada apa yang diturunkan kepada orang-orang beriman pada awal siang dan ingkarilah pada akhirnya, agar mereka kembali.",
+    "sumber": "QS. Ali 'Imran: 72",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Kuatkan iman dan ilmu agar tidak mudah terombang-ambing oleh syubhat keraguan.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "keteguhan iman",
+    "syubhat",
+    "dakwah"
+   ],
+   "id": "ep027-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "13:30",
+   "judul_hook": "Hati-Hati Memilih Teman Dekat Kepercayaan",
+   "narasi_hook": "Mengapa kita dilarang menjadikan pencela agama sebagai teman rahasia?",
+   "latar_hook": "lentera",
+   "adegan": [
+    {
+     "narasi": "Sebagian kaum muslimin di Madinah sempat bersikap akrab dan membocorkan rahasia kepada orang-orang munafik yang memusuhi Islam.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Allah Ta'ala lantas menegur kaum mukminin, memperingatkan bahwa kebencian musuh telah nyata dari ucapan mereka, dan apa yang tersembunyi di dalam dada jauh lebih besar.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا بِطَانَةً مِّن دُونِكُمْ لَا يَأْلُونَكُمْ خَبَالًا",
+    "terjemah": "Wahai orang-orang yang beriman, janganlah kamu ambil menjadi teman kepercayaanmu orang-orang yang di luar kalanganmu, mereka tidak henti-hentinya menimbulkan kemudaratan bagimu.",
+    "sumber": "QS. Ali 'Imran: 118",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Pilihlah sahabat karib yang saleh dan menjaga kehormatan agama kita.",
+   "latar_faedah": "masjid",
+   "tema": [
+    "sahabat",
+    "ukhuwah",
+    "kehati-hatian"
+   ],
+   "id": "ep027-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "15:20",
+   "judul_hook": "Ketika Rasulullah ﷺ Ditanya Soal Ruh",
+   "narasi_hook": "Apa jawaban Nabi ﷺ saat diuji tentang hakikat ruh?",
+   "latar_hook": "kebun",
+   "adegan": [
+    {
+     "narasi": "Abdullah bin Mas'ud radhiyallahu 'anhu mengisahkan saat Nabi ﷺ sedang berada di kebun dan bersandar pada pelepah kurma, sekelompok orang Yahudi lewat dan menguji beliau dengan pertanyaan rumit tentang ruh.",
+     "latar": "kebun"
+    },
+    {
+     "narasi": "Rasulullah ﷺ terdiam menunggu wahyu turun, hingga Allah menegaskan bahwa ruh adalah urusan-Nya semata, sedangkan ilmu manusia sangatlah terbatas.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَيَسْأَلُونَكَ عَنِ الرُّوحِ ۖ قُلِ الرُّوحُ مِنْ أَمْرِ رَبِّي وَمَا أُوتِيتُم مِّنَ الْعِلْمِ إِلَّا قَلِيلًا",
+    "terjemah": "Dan mereka bertanya kepadamu tentang ruh. Katakanlah: 'Ruh itu termasuk urusan Tuhanku, dan tidaklah kamu diberi pengetahuan melainkan sedikit'.",
+    "sumber": "QS. Al-Isra': 85",
+    "derajat_kata_ustadz": "Shahih Bukhari dan Muslim",
+    "dari_video": true
+   },
+   "faedah": "Sadarilah keterbatasan akal manusia dan serahkan perkara gaib kepada ketetapan Allah.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "ilmu gaib",
+    "mukjizat",
+    "wahyu"
+   ],
+   "id": "ep027-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "17:35",
+   "judul_hook": "Menolak Hidayah Karena Benci Malaikat",
+   "narasi_hook": "Dapatkah kebencian pribadi membuat seseorang menolak seluruh kebenaran risalah?",
+   "latar_hook": "kitab",
+   "adegan": [
+    {
+     "narasi": "Para pemuka Yahudi mendatangi Rasulullah ﷺ dengan empat pertanyaan rahasia yang hanya diketahui oleh seorang nabi sejati.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Beliau ﷺ menjawab seluruh pertanyaan tersebut dengan tepat hingga mereka mengakuinya, namun mereka tetap menolak beriman hanya karena malaikat pembawa wahyu adalah Malaikat Jibril 'alaihissalam.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "قُلْ مَن كَانَ عَدُوًّا لِّجِبْرِيلَ فَإِنَّهُ نَزَّلَهُ عَلَىٰ قَلْبِكَ بِإِذْنِ اللَّهِ",
+    "terjemah": "Katakanlah: 'Barang siapa yang menjadi musuh Jibril, maka sesungguhnya Jibril itu telah menurunkannya ke dalam hatimu dengan izin Allah'.",
+    "sumber": "QS. Al-Baqarah: 97",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Jangan biarkan kebencian pribadi menolak kebenaran nyata yang ada di depan mata.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kebenaran",
+    "hawa nafsu",
+    "keikhlasan"
+   ],
+   "id": "ep027-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "24:25",
+   "judul_hook": "Trik Menutup Ayat Terbongkar Seketika",
+   "narasi_hook": "Bagaimana kebohongan para pengubah hukum kitab suci terbongkar?",
+   "latar_hook": "kitab",
+   "adegan": [
+    {
+     "narasi": "Ketika terjadi kasus perzinaan, kaum Yahudi mendatangi Nabi ﷺ dan mengklaim bahwa hukuman dalam Taurat hanyalah dipermalukan dan dicambuk, bukan rajam.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Nabi ﷺ meminta Taurat dibuka, lalu Abdullah bin Salam radhiyallahu 'anhu menyuruh salah seorang di antara mereka mengangkat tangannya yang sengaja menutupi ayat rajam.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "",
+    "terjemah": "Abdullah bin Salam berkata: 'Angkat tanganmu!' Maka orang itu mengangkat tangannya, dan ternyata di bawah tangannya terdapat ayat rajam.",
+    "sumber": "HR. Al-Bukhari no. 4556 & Muslim no. 1699",
+    "derajat_kata_ustadz": "Shahih Bukhari dan Muslim",
+    "dari_video": true
+   },
+   "faedah": "Kebohongan yang ditutupi serapat apa pun pasti akan terungkap pada waktunya.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kejujuran",
+    "hukum Allah",
+    "kebatilan"
+   ],
+   "id": "ep027-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "34:30",
+   "judul_hook": "Kesabaran Menghadapi Celaan Tokoh Munafik",
+   "narasi_hook": "Bagaimana kelembutan Rasulullah ﷺ saat dihina langsung di hadapan umum?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Ketika Rasulullah ﷺ melintasi sebuah majelis dan membacakan Al-Qur'an, Abdullah bin Ubay bin Salul menutup hidungnya lalu mencela seraya menyuruh Nabi ﷺ pergi.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Alih-alih membalas dengan amarah, beliau ﷺ meredakan pertengkaran yang nyaris pecah, lalu dengan lapang dada memaafkan perlakuan kasar tokoh munafik tersebut.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "",
+    "terjemah": "Maka Nabi ﷺ meredakan mereka hingga mereka terdiam, kemudian Nabi ﷺ menaiki hewannya dan melanjutkan perjalanan, lalu memaafkannya.",
+    "sumber": "HR. Al-Bukhari no. 2987 & Muslim no. 1798",
+    "derajat_kata_ustadz": "Shahih Bukhari dan Muslim",
+    "dari_video": true
+   },
+   "faedah": "Balaslah celaan orang lain dengan kesabaran, maaf, dan kelembutan akhlak mulia.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kesabaran",
+    "akhlak mulia",
+    "memaafkan"
+   ],
+   "id": "ep027-08",
+   "status": "Belum"
+  }
+ ]
+}
