@@ -6020,7 +6020,7 @@
    ],
    "id": "h052",
    "topik": "Menjawab adzan dan doa setelah adzan",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Perintah menirukan muadzin lalu bershalawat ada dalam HR. Muslim no. 384 (shahih).",
@@ -6028,7 +6028,82 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Setiap kali adzan berkumandang, ada peluang syafaat besar yang sering kita lewatkan.",
+     "ikon": [
+      "jam"
+     ],
+     "ilustrasi": "masjid",
+     "tokoh": "berdiri",
+     "stiker": [
+      "mosque",
+      "clock"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat adzan terdengar, tirukanlah ucapan muadzin kalimat demi kalimat, lalu bershalawatlah kepada Rasulullah ﷺ.",
+      "label": "Tirukan Adzan dan Bershalawat",
+      "ikon": [
+       "tasbih"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "prayer beads",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Setelah adzan selesai, lanjutkan dengan membaca doa permohonan wasilah dan keutamaan untuk beliau.",
+      "label": "Membaca Doa Setelah Adzan",
+      "ikon": [
+       "kitab"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "tokoh": "berdoa",
+      "stiker": [
+       "book",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ menjanjikan bahwa siapa yang mengamalkannya berhak memperoleh syafaat beliau di hari kiamat kelak.",
+      "label": "Meraih Syafaat Hari Kiamat",
+      "ikon": [
+       "bintang",
+       "cahaya"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "star",
+       "light beam"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mulai hari ini, selalu jawab seruan adzan dan rutinkan membaca doanya.",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "waktu_subuh",
+     "tokoh": "berdoa",
+     "stiker": [
+      "mosque",
+      "dawn"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jangan biarkan adzan berlalu tanpa meraih syafaat beliau. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgmC2OPgtMU/",
+   "fb": "https://www.facebook.com/reel/1463904962525861",
+   "yt": "https://youtube.com/shorts/DTJh4rV6AuI",
+   "waktu_posting": "2026-12-06T04:56:17"
   },
   {
    "judul_hook": "Waktu Doa yang Tak Ditolak",
