@@ -134,11 +134,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَإِذْ أَخَذَ اللَّهُ مِيثَاقَ الَّذِينَ أُوتُوا الْكِتَابَ لَتُبَيِّنُنَّهُ لِلنَّاسِ وَلَا تَكْتُمُونَهُ",
-    "terjemah": "Dan ingatlah ketika Allah mengambil janji dari orang-orang yang diberi Kitab: 'Hendaklah kamu menerangkannya kepada manusia dan janganlah menyembunyikannya'.",
+    "arab": "وَإِذْ أَخَذَ اللَّهُ مِيثَاقَ الَّذِينَ أُوتُوا الْكِتَابَ لَتُبَيِّنُنَّهُ لِلنَّاسِ وَلَا تَكْتُمُونَهُ...",
+    "terjemah": "Dan (ingatlah) ketika Allah mengambil janji dari orang-orang yang diberi Kitab, '(Hendaklah) kamu benar-benar menerangkannya kepada manusia dan janganlah menyembunyikannya'...",
     "sumber": "QS. Ali 'Imran: 187",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/3?from=187&to=187"
    },
    "faedah": "Sampaikan ilmu dan kebenaran secara jujur tanpa mengharap pujian duniawi.",
    "latar_faedah": "lentera",
@@ -148,7 +149,108 @@
     "akhlak"
    ],
    "id": "ep027-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah Anda bahaya besar bagi orang yang sengaja menyembunyikan kebenaran demi dunia?",
+     "ikon": [
+      "kitab"
+     ],
+     "ilustrasi": "badai",
+     "tokoh": "takut",
+     "stiker": [
+      "book",
+      "storm",
+      "lightning"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ pernah menanyakan suatu perkara penting kepada para pemuka Yahudi yang tahu kebenarannya.",
+      "label": "Pertanyaan Rasulullah ﷺ",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "scroll",
+       "quill",
+       "book"
+      ]
+     },
+     {
+      "narasi": "Namun, mereka justru menyembunyikan ilmu itu dan sengaja memberikan jawaban palsu.",
+      "label": "Menyembunyikan Kebenaran",
+      "ikon": [
+       "kunci"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdiri",
+      "stiker": [
+       "key",
+       "lantern",
+       "lock"
+      ]
+     },
+     {
+      "narasi": "Mereka bahkan merasa bangga ingin dipuji atas kebohongan itu demi keuntungan duniawi.",
+      "label": "Mengejar Pujian Dunia",
+      "ikon": [
+       "koin",
+       "timbangan"
+      ],
+      "ilustrasi": "sedekah",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "coins",
+       "scale",
+       "market"
+      ]
+     },
+     {
+      "narasi": "Allah pun mengingatkan janji mereka yang diberi Kitab agar menerangkan kebenaran tanpa menyembunyikannya.",
+      "label": "Amanah Menyampaikan Kebenaran",
+      "ikon": [
+       "kitab",
+       "cahaya"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "tokoh": "duduk_membaca",
+      "stiker": [
+       "book",
+       "light",
+       "scroll"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Sampaikan setiap ilmu dan kebenaran secara jujur tanpa pernah mengharapkan pujian duniawi.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini agar bermanfaat",
+     "narasi": "Simpan video ini agar bermanfaat. Jangan sampai kita menukar kebenaran demi pujian dunia. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgmdZVjhszE/",
+   "fb": "https://www.facebook.com/reel/1946839206294547",
+   "yt": "https://youtube.com/shorts/TxvcIDK_2d0",
+   "waktu_posting": "2026-12-06T08:48:24"
   },
   {
    "menit": "10:20",
