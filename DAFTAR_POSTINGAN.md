@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 230 video. Waktu dalam WIB, terbaru di atas.
+Total: 231 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 07 Dec 2026 04.58 | ep027-07 | Trik Menutup Ayat Terbongkar Seketika | HR. Al-Bukhari no. 3635 & Muslim no. 1699 (shahih) | [IG](https://www.instagram.com/reel/Dgn303fBwek/) · [YouTube](https://youtube.com/shorts/HAY7DQpwL8E) · [FB](https://www.facebook.com/reel/917775098030089) |
 | 07 Dec 2026 02.38 | ep027-06 | Menolak Hidayah Karena Benci Malaikat | QS. Al-Baqarah: 97 | [IG](https://www.instagram.com/reel/DgnnyVTB1JI/) · [YouTube](https://youtube.com/shorts/Pk6Ve9qiS24) · [FB](https://www.facebook.com/reel/988779213954780) |
 | 07 Dec 2026 00.34 | ep027-05 | Ketika Rasulullah ﷺ Ditanya Soal Ruh | QS. Al-Isra': 85 | [IG](https://www.instagram.com/reel/DgnZjhTOXhb/) · [YouTube](https://youtube.com/shorts/BR7p_6rcXXU) · [FB](https://www.facebook.com/reel/1230660022859992) |
 | 06 Dec 2026 21.24 | ep027-04 | Hati-Hati Memilih Teman Dekat Kepercayaan | QS. Ali 'Imran: 118 | [IG](https://www.instagram.com/reel/DgnD6YQyrgY/) · [YouTube](https://youtube.com/shorts/geyeqVdO23M) · [FB](https://www.facebook.com/reel/1705750417646351) |
