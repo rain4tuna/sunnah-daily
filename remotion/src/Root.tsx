@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { AbsoluteFill, Audio, Composition, Sequence, cancelRender, continueRender, delayRender, staticFile } from "remotion";
 import { FONTS } from "./fontdata";
 import data from "./data.json";
@@ -16,13 +16,14 @@ import { DataLemo } from "./lemo/umum";
 const FPS = 30;
 
 // Font dimuat dari data yang ditanam (bukan lewat jaringan): pemuatan lewat URL kadang menggantung saat render.
-const tunggu = delayRender("font");
-Promise.all(FONTS.map(({ family, weight, b64 }) => {
+// Handle delayRender dibuat di dalam komponen Root, bukan di tingkat modul: handle tingkat modul dibuat sebelum Remotion
+// siap, sehingga continueRender tidak menghentikan timernya dan render yang lebih lama dari batas waktu ikut gagal.
+const fontSiap = Promise.all(FONTS.map(({ family, weight, b64 }) => {
   const biner = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
   const f = new FontFace(family, biner.buffer, { weight });
   document.fonts.add(f);
   return f.load();
-})).then(() => continueRender(tunggu), (e) => cancelRender(e));
+}));
 
 type Data = { kicker: string; handle?: string; durasi: number; frame?: number; audio?: string; segmen: Segmen[] };
 
@@ -64,7 +65,13 @@ const Galeri: React.FC = () => (
   </AbsoluteFill>
 );
 
-export const Root: React.FC = () => (
+export const Root: React.FC = () => {
+  const [tunggu] = useState(() => delayRender("font"));
+  useEffect(() => { fontSiap.then(() => continueRender(tunggu), (e) => cancelRender(e)); }, [tunggu]);
+  return <Daftar />;
+};
+
+const Daftar: React.FC = () => (
   <>
     <Composition
       id="SunnahDaily"

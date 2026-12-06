@@ -30,11 +30,13 @@ export function buatLentera(g: G, d: DataLemo): Style {
   const BINTANG = (() => { const r = rng(77), s: number[][] = []; for (let i = 0; i < 90; i++) s.push([r() * 1080, -300 + r() * 1300, .8 + r() * 1.8, r() * 6]); return s; })();
 
   /** Satu lembar kertas berlampu: warna dasar, cahaya tembus dari LAMPU, serat, tepi atas hangat & tepi bawah gelap. */
-  function lembar(path: Path2D, warna: string, o: { trans?: number; nyala?: number; bayang?: boolean } = {}) {
-    const { trans = .3, nyala = 1, bayang = true } = o;
+  // Ringan untuk render tanpa GPU: bayangan = salinan bergeser (bukan shadowBlur), tekstur hanya diisi di kotak lembar.
+  function lembar(path: Path2D, warna: string, o: { trans?: number; nyala?: number; bayang?: boolean; kotak?: number[] } = {}) {
+    const { trans = .3, nyala = 1, bayang = true, kotak = [-400, -800, 2000, 3600] } = o;
+    const [kx, ky, kw, kh] = kotak;
     const dasar = rgb(warna), cahaya = rgb(TANGGA.cahaya), m = .2 + .8 * nyala;
     g.save();
-    if (bayang) { g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 26; g.shadowOffsetY = 16; }
+    if (bayang) { g.save(); g.translate(0, 18); g.fillStyle = 'rgba(0,0,0,.22)'; g.fill(path); g.translate(0, -8); g.fillStyle = 'rgba(0,0,0,.3)'; g.fill(path); g.restore(); }
     g.fillStyle = css(dasar, m); g.fill(path);
     g.restore();
     g.save(); g.clip(path);
@@ -42,11 +44,11 @@ export function buatLentera(g: G, d: DataLemo): Style {
       g.globalCompositeOperation = 'lighter';
       const gr = g.createRadialGradient(LAMPU.x, LAMPU.y, 0, LAMPU.x, LAMPU.y, 900), k = trans * nyala * LAMPU.k;
       gr.addColorStop(0, `rgba(${cahaya.join(',')},${.55 * k})`); gr.addColorStop(.45, `rgba(${cahaya.join(',')},${.2 * k})`); gr.addColorStop(1, `rgba(${cahaya.join(',')},0)`);
-      g.fillStyle = gr; g.fillRect(-400, -800, 2000, 3600);
-      g.globalAlpha = .7 * k; g.fillStyle = BUBUR; g.fillRect(-400, -800, 2000, 3600);
+      g.fillStyle = gr; g.fillRect(kx, ky, kw, kh);
+      g.globalAlpha = .7 * k; g.fillStyle = BUBUR; g.fillRect(kx, ky, kw, kh);
       g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
     }
-    g.fillStyle = SERAT; g.fillRect(-400, -800, 2000, 3600);
+    g.fillStyle = SERAT; g.fillRect(kx, ky, kw, kh);
     g.save(); g.translate(0, 4); g.strokeStyle = `rgba(${cahaya.join(',')},${.35 + .4 * nyala})`; g.lineWidth = 5; g.stroke(path); g.restore();
     g.save(); g.translate(0, -6); g.strokeStyle = 'rgba(0,0,0,.45)'; g.lineWidth = 9; g.stroke(path); g.restore();
     g.restore();
@@ -55,9 +57,10 @@ export function buatLentera(g: G, d: DataLemo): Style {
   function nyalaPath(path: Path2D, k: number, t: number) {
     if (k <= 0) return;
     const fl = 1 + .06 * Math.sin(7.3 * t) * Math.sin(3.1 * t + 1);
-    g.save(); g.globalCompositeOperation = 'lighter'; g.shadowColor = TANGGA.cahaya; g.shadowBlur = 40 * k;
+    g.save(); g.globalCompositeOperation = 'lighter'; g.lineJoin = 'round';
+    for (const [lw, a] of [[44, .07], [22, .12]]) { g.lineWidth = lw; g.strokeStyle = `rgba(255,184,98,${a * k})`; g.stroke(path); }
     g.fillStyle = `rgba(255,190,110,${.85 * k * fl})`; g.fill(path);
-    g.shadowBlur = 0; g.globalAlpha = .4 * k; g.fillStyle = BUBUR; g.fill(path);
+    g.globalAlpha = .4 * k; g.fillStyle = BUBUR; g.fill(path);
     g.restore();
   }
 
@@ -110,7 +113,7 @@ export function buatLentera(g: G, d: DataLemo): Style {
       pasangLapis(cam, dd, naik);
       g.translate(40, 610);
       const k = kertas(b.peran);
-      if (k) lembar(b.p, k.w, { trans: k.trans, nyala: .5 + .5 * nyala });
+      if (k) lembar(b.p, k.w, { trans: k.trans, nyala: .5 + .5 * nyala, kotak: [-20, -20, 1040, 1100] });
       else nyalaPath(b.p, nyala * (b.peran === 'logam' ? .7 : 1), t);
     }
     g.setTransform(1, 0, 0, 1, 0, 0);
@@ -123,7 +126,7 @@ export function buatLentera(g: G, d: DataLemo): Style {
     g.save(); g.font = font; const w = g.measureText(teks).width + pad * 2, h = parseInt((font.match(/(\d+)px/) || ['', '54'])[1]) * 1.5;
     const x0 = align === 'center' ? x - w / 2 : x, ww = w * easeOut(p);
     const path = P2((q) => { q.moveTo(x0, y - h / 2); q.lineTo(x0 + ww, y - h / 2); q.lineTo(x0 + ww - 14, y); q.lineTo(x0 + ww, y + h / 2); q.lineTo(x0, y + h / 2); q.closePath(); });
-    g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 20; g.shadowOffsetY = 10; g.fillStyle = kw; g.fill(path); g.shadowColor = 'transparent';
+    g.save(); g.translate(0, 10); g.fillStyle = 'rgba(0,0,0,.35)'; g.fill(path); g.restore(); g.fillStyle = kw; g.fill(path);
     g.clip(path); g.fillStyle = SERAT; g.fillRect(x0, y - h, w, h * 2);
     g.globalCompositeOperation = 'lighter'; const gr = g.createRadialGradient(LAMPU.x, LAMPU.y, 0, LAMPU.x, LAMPU.y, 800); gr.addColorStop(0, 'rgba(255,180,90,.25)'); gr.addColorStop(1, 'rgba(255,180,90,0)'); g.fillStyle = gr; g.fillRect(x0, y - h, w, h * 2); g.globalCompositeOperation = 'source-over';
     g.fillStyle = warna; g.textBaseline = 'middle'; g.fillText(teks, x0 + pad, y + 2);
@@ -162,7 +165,7 @@ export function buatLentera(g: G, d: DataLemo): Style {
     while (baris.length > 8 && fs > 34) { fs -= 4; g.font = `400 ${fs}px Amiri`; baris = bungkus(g, s.arab || '', w - 110); }
     g.restore();
     const lh = fs * 2.15, h = 110 + baris.length * lh;
-    lembar(P2((q) => q.roundRect(x0, y0, w, h, 6)), '#141a36', { trans: .06, nyala: .6 });
+    lembar(P2((q) => q.roundRect(x0, y0, w, h, 6)), '#141a36', { trans: .06, nyala: .6, kotak: [x0, y0, w, h] });
     const lama = Math.max(1, s.ucapAkhir - s.mulai - 1.2) * .6;
     g.save(); g.font = `400 ${fs}px Amiri`; g.direction = 'rtl'; g.textAlign = 'right'; g.textBaseline = 'middle'; g.globalCompositeOperation = 'lighter';
     baris.forEach((l, k) => {
@@ -199,20 +202,20 @@ export function buatLentera(g: G, d: DataLemo): Style {
       pasangLapis(cam, 0);
       const bx = 820, by = 300 - fajar * 100;
       LAMPU = { x: bx, y: by + 120, k: lerp(.25, 1, nyala0) };
-      lembar(P2((q) => q.rect(-400, -900, 1900, 3000)), TANGGA.langit, { trans: .9, nyala: nyala0, bayang: false });
+      lembar(P2((q) => q.rect(-400, -900, 1900, 3000)), TANGGA.langit, { trans: .9, nyala: nyala0, bayang: false, kotak: [-400, -900, 1900, 3000] });
       g.save(); g.globalCompositeOperation = 'lighter';
       const rb = 30 + 60 * lubang;
       SX.clearRect(0, 0, 400, 400); SX.globalCompositeOperation = 'source-over'; SX.fillStyle = `rgba(255,214,150,${.25 + .75 * lubang})`;
       SX.beginPath(); SX.arc(200, 200, Math.max(3, rb), 0, TAU); SX.fill();
       SX.globalCompositeOperation = 'destination-out'; SX.beginPath(); SX.arc(200 + rb * .42 * lubang, 200 - rb * .24 * lubang, Math.max(0, rb * .88 * lubang), 0, TAU); SX.fill();
       g.shadowColor = TANGGA.cahaya; g.shadowBlur = 70 * lubang; g.drawImage(SABIT, bx - 200, by - 200);
-      g.shadowBlur = 8;
-      for (const [x, y, s, ph] of BINTANG) { const k = nyala0 * (.5 + .5 * Math.sin(t * 1.3 + ph)) * (1 - fajar * .8); if (k > .05) { g.fillStyle = `rgba(255,230,190,${k})`; g.beginPath(); g.arc(x, y, s, 0, TAU); g.fill(); } }
+      g.shadowBlur = 0;
+      for (const [x, y, s, ph] of BINTANG) { const k = nyala0 * (.5 + .5 * Math.sin(t * 1.3 + ph)) * (1 - fajar * .8); if (k > .05) { g.fillStyle = `rgba(255,200,140,${k * .14})`; g.beginPath(); g.arc(x, y, s * 3.2, 0, TAU); g.fill(); g.fillStyle = `rgba(255,230,190,${k})`; g.beginPath(); g.arc(x, y, s, 0, TAU); g.fill(); } }
       g.restore();
       // motif segmen (yang keluar + yang masuk)
       for (let i = 0; i < N; i++) if (S[i].jenis !== 'dalil' && t > t0[i] - .2 && t < t1[i] + .5) motif(i, t, cam);
       // depan tetap
-      pasangLapis(cam, 1); lembar(DEPAN, TANGGA.depan, { trans: .05, nyala: .3 + .7 * nyala0 });
+      pasangLapis(cam, 1); lembar(DEPAN, TANGGA.depan, { trans: .05, nyala: .3 + .7 * nyala0, kotak: [-200, 1050, 1500, 1250] });
       g.setTransform(1, 0, 0, 1, 0, 0);
       // teks per segmen (larut)
       for (let i = 0; i < N; i++) { const a = ramp(t, t0[i], t0[i] + .6) * (1 - ramp(t, t1[i] - .3, t1[i] + .3)); teksSegmen(i, t, a); }
