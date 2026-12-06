@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 228 video. Waktu dalam WIB, terbaru di atas.
+Total: 229 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 07 Dec 2026 00.34 | ep027-05 | Ketika Rasulullah ﷺ Ditanya Soal Ruh | QS. Al-Isra': 85 | [IG](https://www.instagram.com/reel/DgnZjhTOXhb/) · [YouTube](https://youtube.com/shorts/BR7p_6rcXXU) · [FB](https://www.facebook.com/reel/1230660022859992) |
 | 06 Dec 2026 21.24 | ep027-04 | Hati-Hati Memilih Teman Dekat Kepercayaan | QS. Ali 'Imran: 118 | [IG](https://www.instagram.com/reel/DgnD6YQyrgY/) · [YouTube](https://youtube.com/shorts/geyeqVdO23M) · [FB](https://www.facebook.com/reel/1705750417646351) |
 | 06 Dec 2026 21.06 | ep027-03 | Siasat Licik Mempermainkan Keimanan | QS. Ali 'Imran: 72 | [IG](https://www.instagram.com/reel/DgnBzdHuNKY/) · [YouTube](https://youtube.com/shorts/xQxv6hLjuKY) · [FB](https://www.facebook.com/reel/1113994374971419) |
 | 06 Dec 2026 18.55 | h053 | Waktu Doa yang Tak Ditolak | HR. Tirmidzi no. 212 dan Abu Dawud no. 521 (shahih) | [IG](https://www.instagram.com/reel/Dgmy0bKR9TA/) · [YouTube](https://youtube.com/shorts/vioLXsTG3WE) · [FB](https://www.facebook.com/reel/1635191164370612) |

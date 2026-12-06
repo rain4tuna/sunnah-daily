@@ -505,10 +505,11 @@
    "dalil": {
     "jenis": "ayat",
     "arab": "وَيَسْأَلُونَكَ عَنِ الرُّوحِ ۖ قُلِ الرُّوحُ مِنْ أَمْرِ رَبِّي وَمَا أُوتِيتُم مِّنَ الْعِلْمِ إِلَّا قَلِيلًا",
-    "terjemah": "Dan mereka bertanya kepadamu tentang ruh. Katakanlah: 'Ruh itu termasuk urusan Tuhanku, dan tidaklah kamu diberi pengetahuan melainkan sedikit'.",
+    "terjemah": "Dan mereka bertanya kepadamu (Muhammad) tentang ruh. Katakanlah, 'Ruh itu termasuk urusan Tuhanku, sedangkan kamu tidak diberi pengetahuan melainkan sedikit'.",
     "sumber": "QS. Al-Isra': 85",
-    "derajat_kata_ustadz": "Shahih Bukhari dan Muslim",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/17?from=85&to=85"
    },
    "faedah": "Sadarilah keterbatasan akal manusia dan serahkan perkara gaib kepada ketetapan Allah.",
    "latar_faedah": "lentera",
@@ -518,7 +519,85 @@
     "wahyu"
    ],
    "id": "ep027-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apa jawaban Nabi ﷺ saat diuji pertanyaan rumit tentang hakikat ruh?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Abdullah bin Mas'ud mengisahkan, ketika Nabi ﷺ bersandar pada pelepah kurma di sebuah kebun, sekelompok orang Yahudi lewat menguji beliau.",
+      "label": "Ujian Pertanyaan Rumit",
+      "ikon": [
+       "pohon_kurma"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "palm tree",
+       "garden"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ terdiam menunggu wahyu turun untuk menjawab persoalan tersebut.",
+      "label": "Menanti Turunnya Wahyu",
+      "ikon": [
+       "bulan_bintang"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "moon",
+       "night sky"
+      ]
+     },
+     {
+      "narasi": "Allah menegaskan bahwa ruh adalah urusan-Nya semata, sedangkan ilmu manusia sangatlah terbatas.",
+      "label": "Ruh Adalah Urusan Allah",
+      "ikon": [
+       "quran",
+       "kitab"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "scroll"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Sadarilah keterbatasan akal manusia dan serahkan perkara gaib kepada ketetapan Allah.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "desk",
+      "lamp"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Hakikat ruh adalah milik Allah semata. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/DgnZjhTOXhb/",
+   "fb": "https://www.facebook.com/reel/1230660022859992",
+   "yt": "https://youtube.com/shorts/BR7p_6rcXXU",
+   "waktu_posting": "2026-12-06T17:34:02"
   },
   {
    "menit": "17:35",
