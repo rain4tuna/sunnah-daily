@@ -88,9 +88,9 @@ export function buatPiktogram(g: G, d: DataLemo): Style {
       case 'air': return c.T[3];
       case 'cahaya': return c.aksen;
       case 'kain': return c.T[4];
-      case 'gelap': return c.gelap;
+      case 'gelap': case 'tokoh': return c.gelap;
       case 'aksen': case 'atap': case 'logam': return c.aksen;
-      default: return c.fig; // bangunan, tokoh
+      default: return c.fig; // bangunan
     }
   }
 

@@ -109,7 +109,7 @@ export function figur(x: number, y: number, U: number, nama: string, arah = 1): 
   const q = new Path2D(), sx = (v: number) => x + v * arah;
   const nx = Math.sin(ps.lean) * U * .34, ny = -Math.cos(ps.lean) * U * .34;
   const kaki = (h: number, k: number) => { const kx = Math.sin(h) * L, ky = Math.cos(h) * L; kapsul(q, sx(0), y, sx(kx), y + ky, w); kapsul(q, sx(kx), y + ky, sx(kx + Math.sin(h + k) * L), y + ky + Math.cos(h + k) * L, w * .92); };
-  const lengan = (s: number, e: number) => { const ox = nx, oy = ny + U * .03, ex = ox + Math.sin(s) * A, ey = oy + Math.cos(s) * A; kapsul(q, sx(ox), oy, sx(ex), ey, w * .85); kapsul(q, sx(ex), ey, sx(ex + Math.sin(s + e) * A), ey + Math.cos(s + e) * A, w * .78); };
+  const lengan = (s: number, e: number) => { const ox = nx, oy = y + ny + U * .03, ex = ox + Math.sin(s) * A, ey = oy + Math.cos(s) * A; kapsul(q, sx(ox), oy, sx(ex), ey, w * .85); kapsul(q, sx(ex), ey, sx(ex + Math.sin(s + e) * A), ey + Math.cos(s + e) * A, w * .78); };
   kaki(ps.hL, ps.kL); kaki(ps.hR, ps.kR);
   kapsul(q, sx(0), y, sx(nx), y + ny, w * 1.35);
   lengan(ps.sL, ps.eL); lengan(ps.sR, ps.eR);
