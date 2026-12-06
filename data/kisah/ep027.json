@@ -384,11 +384,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا بِطَانَةً مِّن دُونِكُمْ لَا يَأْلُونَكُمْ خَبَالًا",
-    "terjemah": "Wahai orang-orang yang beriman, janganlah kamu ambil menjadi teman kepercayaanmu orang-orang yang di luar kalanganmu, mereka tidak henti-hentinya menimbulkan kemudaratan bagimu.",
+    "arab": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا بِطَانَةً مِنْ دُونِكُمْ لَا يَأْلُونَكُمْ خَبَالًا وَدُّوا مَا عَنِتُّمْ قَدْ بَدَتِ الْبَغْضَاءُ مِنْ أَفْوَاهِهِمْ وَمَا تُخْفِي صُدُورُهُمْ أَكْبَرُ...",
+    "terjemah": "Wahai orang-orang yang beriman, janganlah kamu menjadikan orang-orang yang di luar kalanganmu sebagai teman kepercayaanmu; (karena) mereka tidak henti-hentinya menimbulkan kemudaratan bagimu. Mereka menyukai apa yang menyusahkanmu. Telah nyata kebencian dari mulut mereka, dan apa yang tersembunyi di dalam dada mereka jauh lebih besar...",
     "sumber": "QS. Ali 'Imran: 118",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/surah/3?verse=118"
    },
    "faedah": "Pilihlah sahabat karib yang saleh dan menjaga kehormatan agama kita.",
    "latar_faedah": "masjid",
@@ -398,7 +399,93 @@
     "kehati-hatian"
    ],
    "id": "ep027-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kita menyadari bahaya menyimpan rahasia bersama orang yang mencela agama kita?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdiri",
+     "stiker": [
+      "heart",
+      "key",
+      "chest"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Dahulu di Madinah, sebagian muslim sempat akrab dan membocorkan rahasia kepada orang munafik.",
+      "label": "Kisah Sahabat di Madinah",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "mosque",
+       "city",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Padahal orang-orang munafik itu memusuhi Islam dan menyukai segala hal yang menyusahkan kaum beriman.",
+      "label": "Permusuhan Kaum Munafik",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "storm",
+       "cloud",
+       "rain"
+      ]
+     },
+     {
+      "narasi": "Allah menegur mereka karena kebencian musuh telah nyata terucap, dan isi dadanya jauh lebih berbahaya.",
+      "label": "Teguran dari Langit",
+      "ikon": [
+       "quran",
+       "cahaya"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "light",
+       "scroll"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Maka pilihlah sahabat karib yang saleh dan selalu menjaga kehormatan agama kita.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berjalan",
+     "stiker": [
+      "lantern",
+      "garden",
+      "path"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video pengingat ini",
+     "narasi": "Simpan video pengingat ini agar kita selalu waspada memilih teman terdekat. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgnD6YQyrgY/",
+   "fb": "https://www.facebook.com/reel/1705750417646351",
+   "yt": "https://youtube.com/shorts/geyeqVdO23M",
+   "waktu_posting": "2026-12-06T14:24:55"
   },
   {
    "menit": "15:20",
