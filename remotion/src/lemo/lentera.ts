@@ -10,7 +10,7 @@ import {
 export const FONT_LENTERA = { judul: 'Fraunces', teks: 'Lora' };
 
 export function buatLentera(g: G, d: DataLemo): Style {
-  const FJ = FONT_LENTERA.judul, FT = FONT_LENTERA.teks;
+  const FJ = `${FONT_LENTERA.judul}, Amiri`, FT = `${FONT_LENTERA.teks}, Amiri`; // Amiri: cadangan untuk ﷺ
   const S = d.segmen, N = S.length, SUB = potongSub(d, 60), DUR = d.durasi;
 
   // ---------- tangga warna ----------
@@ -182,7 +182,7 @@ export function buatLentera(g: G, d: DataLemo): Style {
   function subtitle(t: number) {
     const s = subPada(SUB, t); if (!s) return;
     const a = ramp(t, s.t0 - .15, s.t0 + .15) * (1 - ramp(t, s.t1 - .15, s.t1));
-    g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = a; g.font = `500 44px ${FT}, Amiri`; g.textAlign = 'center';
+    g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = a; g.font = `500 44px ${FT}`; g.textAlign = 'center';
     const baris = bungkus(g, s.text, 940), y0 = 1660 - (baris.length - 1) * 56;
     g.fillStyle = 'rgba(5,6,16,.35)'; g.fillRect(0, y0 - 60, W, baris.length * 56 + 60);
     g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 12; g.fillStyle = '#f6ead2'; baris.forEach((l, i) => g.fillText(l, W / 2, y0 + i * 56));

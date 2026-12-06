@@ -9,7 +9,7 @@ import {
 export const FONT_EMAS = { judul: 'Fraunces', teks: 'Lora' };
 
 export function buatEmas(g: G, d: DataLemo): Style {
-  const FJ = FONT_EMAS.judul, FT = FONT_EMAS.teks;
+  const FJ = `${FONT_EMAS.judul}, Amiri`, FT = `${FONT_EMAS.teks}, Amiri`; // Amiri: cadangan untuk ﷺ
   const P = {
     ultra: ['#22379a', '#16246b', '#c9d4ff'], ultraDeep: '#0f1a52', verm: ['#c8321f', '#8a1e12', '#ffd9c8'],
     verd: ['#3f8f7a', '#285e50', '#d8f2e6'], rose: ['#d97a8a', '#9c4a58', '#ffe6ea'], azure: ['#4f86c6', '#2f5a8e', '#e4f0ff'],
@@ -274,14 +274,14 @@ export function buatEmas(g: G, d: DataLemo): Style {
     const sub = subPada(SUB, t);
     const pr = SUB.reduce((m, s) => Math.max(m, ramp(t, s.t0 - .35, s.t0 - .05) * (1 - ramp(t, s.t1 + .2, s.t1 + .5))), 0);
     if (pr <= 0) return;
-    g.font = `400 42px ${FT}, Amiri`;
+    g.font = `400 42px ${FT}`;
     const baris = sub ? bungkus(g, sub.text, SW - 120) : [''];
     const SH = Math.max(170, 70 + baris.length * 54);
     gulungan(W / 2, SY, SW, SH, pr);
     if (!sub) return;
     const pw = ramp(t, sub.t0, sub.t0 + .35), fade = 1 - ramp(t, sub.t1 - .12, sub.t1), n = baris.length, yy = SY - (n - 1) * 27;
     g.save(); g.globalAlpha = fade;
-    baris.forEach((l, i) => tulisWipe(l, W / 2, yy + i * 54, `400 42px ${FT}, Amiri`, P.ink, clamp(pw * n - i)));
+    baris.forEach((l, i) => tulisWipe(l, W / 2, yy + i * 54, `400 42px ${FT}`, P.ink, clamp(pw * n - i)));
     g.restore();
   }
   function penutup(t: number) {

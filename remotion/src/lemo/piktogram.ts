@@ -19,7 +19,7 @@ const HUE: Record<string, string[]> = {
 const CREAM = '#f6efe0', INK = '#161616';
 
 export function buatPiktogram(g: G, d: DataLemo): Style {
-  const F = FONT_PIKTOGRAM, FJ = `${F.judulBerat} {s}px ${F.judul}`;
+  const F = FONT_PIKTOGRAM, FJ = `${F.judulBerat} {s}px ${F.judul}, Amiri`;
   const S = d.segmen, N = S.length, SUB = potongSub(d, 62);
   const ROTASI_POIN = ['pasir', 'bata', 'daun', 'fajar'];
   const hueSeg = S.map((s) => (s.jenis === 'hook' || s.jenis === 'penutup' ? 'malam' : s.jenis === 'dalil' ? 'netral' : s.jenis === 'faedah' ? 'pasir' : ROTASI_POIN[((s.no || 1) - 1) % 4]));
