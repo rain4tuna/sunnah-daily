@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 225 video. Waktu dalam WIB, terbaru di atas.
+Total: 226 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 06 Dec 2026 18.55 | h053 | Waktu Doa yang Tak Ditolak | HR. Tirmidzi no. 212 dan Abu Dawud no. 521 (shahih) | [IG](https://www.instagram.com/reel/Dgmy0bKR9TA/) · [YouTube](https://youtube.com/shorts/vioLXsTG3WE) · [FB](https://www.facebook.com/reel/1635191164370612) |
 | 06 Dec 2026 15.48 | ep027-02 | Bahaya Menyembunyikan Kebenaran Demi Dunia | QS. Ali 'Imran: 187 | [IG](https://www.instagram.com/reel/DgmdZVjhszE/) · [YouTube](https://youtube.com/shorts/TxvcIDK_2d0) · [FB](https://www.facebook.com/reel/1946839206294547) |
 | 06 Dec 2026 11.56 | h052 | Raih Syafaat Lewat Adzan | HR. Bukhari no. 614 (shahih) | [IG](https://www.instagram.com/reel/DgmC2OPgtMU/) · [YouTube](https://youtube.com/shorts/DTJh4rV6AuI) · [FB](https://www.facebook.com/reel/1463904962525861) |
 | 06 Dec 2026 10.20 | ep027-01 | Ketika Dengki Menutup Pintu Hidayah | QS. Al-Baqarah: 89 | [IG](https://www.instagram.com/reel/Dgl35dwonF3/) · [YouTube](https://youtube.com/shorts/oCXL1G4imTI) · [FB](https://www.facebook.com/reel/1058124187313573) |

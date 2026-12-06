@@ -6140,7 +6140,7 @@
    ],
    "id": "h053",
    "topik": "Berdoa di antara adzan dan iqamah",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -6148,7 +6148,85 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Ada jeda singkat setiap hari saat semua doa tidak akan pernah ditolak.",
+     "ikon": [
+      "jam"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdoa",
+     "stiker": [
+      "clock",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Waktu istimewa itu adalah jeda antara adzan dan iqamah, baik di masjid maupun di rumah.",
+      "label": "Antara Adzan dan Iqamah",
+      "ikon": [
+       "masjid",
+       "jam"
+      ],
+      "ilustrasi": "masjid",
+      "tokoh": "berdiri",
+      "stiker": [
+       "mosque",
+       "clock"
+      ]
+     },
+     {
+      "narasi": "Daripada mengobrol atau sibuk dengan ponsel, gunakan waktu hening ini untuk berdoa dengan sungguh-sungguh.",
+      "label": "Gunakan untuk Berdoa",
+      "ikon": [
+       "hati",
+       "sajadah"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "prayer mat",
+       "heart"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda bahwa doa di waktu ini tidak ditolak, maka mintalah kebaikan dunia serta akhirat.",
+      "label": "Doa Pasti Dikabulkan",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "light",
+       "star"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Isilah jeda adzan dan iqamah dengan doa terbaik, jangan biarkan waktu emas ini berlalu sia-sia.",
+     "ikon": [
+      "tasbih"
+     ],
+     "ilustrasi": "waktu_subuh",
+     "tokoh": "berdoa",
+     "stiker": [
+      "prayer beads",
+      "mosque"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan, dan raih waktu doa mustajab ini setiap hari. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/Dgmy0bKR9TA/",
+   "fb": "https://www.facebook.com/reel/1635191164370612",
+   "yt": "https://youtube.com/shorts/vioLXsTG3WE",
+   "waktu_posting": "2026-12-06T11:55:23"
   },
   {
    "judul_hook": "Saat Allah Menawarkan Ampunan",
