@@ -1,1 +1,9 @@
-{"urutan": ["emas", "piktogram", "lentera"], "berikut": 0}
+{
+ "urutan": [
+  "emas",
+  "piktogram",
+  "lentera"
+ ],
+ "berikut": 1,
+ "terakhir": "emas"
+}

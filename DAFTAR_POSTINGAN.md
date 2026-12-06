@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 222 video. Waktu dalam WIB, terbaru di atas.
+Total: 223 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 06 Dec 2026 10.20 | ep027-01 | Ketika Dengki Menutup Pintu Hidayah | QS. Al-Baqarah: 89 | [IG](https://www.instagram.com/reel/Dgl35dwonF3/) · [YouTube](https://youtube.com/shorts/oCXL1G4imTI) · [FB](https://www.facebook.com/reel/1058124187313573) |
 | 05 Dec 2026 21.03 | ep026-02 | Wajah Ini Bukan Wajah Pendusta | HR. Ibnu Majah no. 3251, Tirmidzi no. 2485, dan Ahmad no. 23784 (shahih) | [IG](https://www.instagram.com/reel/DgkcqfeKNTN/) · [YouTube](https://youtube.com/shorts/rYwKQR-j9bE) · [FB](https://www.facebook.com/reel/1880750946277742) |
 | 05 Dec 2026 18.58 | h051 | Bingung Memilih? Ini Sunnahnya | HR. Bukhari no. 1166 (shahih) | [IG](https://www.instagram.com/reel/DgkOXTIomtG/) · [YouTube](https://youtube.com/shorts/wsWf6Z_IfyA) · [FB](https://www.facebook.com/reel/1444327927786719) |
 | 05 Dec 2026 15.47 | ep025-08 | Saksi Abadi di Hari Kiamat | HR. Bukhari no. 609 (shahih) | [IG](https://www.instagram.com/reel/Dgj4hT_qrGE/) · [YouTube](https://youtube.com/shorts/NVnhwjhmNmQ) · [FB](https://www.facebook.com/reel/1200926809028603) |
