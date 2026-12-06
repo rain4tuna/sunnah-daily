@@ -843,11 +843,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Maka Nabi ﷺ meredakan mereka hingga mereka terdiam, kemudian Nabi ﷺ menaiki hewannya dan melanjutkan perjalanan, lalu memaafkannya.",
-    "sumber": "HR. Al-Bukhari no. 2987 & Muslim no. 1798",
-    "derajat_kata_ustadz": "Shahih Bukhari dan Muslim",
-    "dari_video": true
+    "arab": "«...فَلَمْ يَزَلِ النَّبِيُّ ﷺ يُخَفِّضُهُمْ حَتَّى سَكَنُوا، ثُمَّ رَكِبَ دَابَّتَهُ... فَعَفَا عَنْهُ رَسُولُ اللَّهِ ﷺ»",
+    "terjemah": "Maka Nabi ﷺ terus menenangkan mereka hingga mereka tenang (terdiam), kemudian beliau menaiki hewannya (melanjutkan perjalanan)... lalu Rasulullah ﷺ memaafkannya.",
+    "sumber": "HR. Al-Bukhari no. 4566 & Muslim no. 1798",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/muslim:1798a"
    },
    "faedah": "Balaslah celaan orang lain dengan kesabaran, maaf, dan kelembutan akhlak mulia.",
    "latar_faedah": "lentera",
@@ -857,7 +858,103 @@
     "memaafkan"
    ],
    "id": "ep027-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini sahih (Muttafaq 'alaih). Catatan koreksi penomoran: Bukhari no. 2987 hanya memuat riwayat ringkas satu kalimat tentang membonceng Usamah di atas keledai; adapun kisah dialog utuh dan lafaz pemafaan terdapat pada no. 4566 (juga no. 5663, 6254) dan Muslim no. 1798. Catatan latar historis: peristiwa ini terjadi sebelum Perang Badar ketika Abdullah bin Ubay belum pura-pura masuk Islam (masih musyrik terang-terangan), dan Nabi ﷺ memaafkannya setelah mendengar masukan dari Sa'ad bin 'Ubadah.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoWebbeFIIjsmBgpuhNM6sYrUsfSOjP_5nt9MBznc8PWlfJ4FToK7alJ0IdoyI9pRESLweQY98Sr_aPHlFQ3GA3UZkxXx_s-8eohW1iFGIYZnL_JfYQC9VV_qvLfQ=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoG6q2GcHykgiaWLPZmWykFhlc1SAob1jRLF0Nc_UhF4ugbzzGaAUCj0n205so0B3uJ87N-Ds9xKgkgtUjxD2vAjONwh8UWRRfNhKc4bQh8j98fIJGGB84mzYbNw==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEONX_569GQQio4tKGmJC8JMeAEMJIuBHxO7hPYHlBl_DKoy44cjZ3vLmaOMCDoea3gJ85gIanzDO1vAzOmb2mMn0ALj1v_Ob7ax3VsaTHM2wp0yd7yP3jzdw==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcoTwbGrhgMX6Y2RFBRqhvAInGh-7xBn_k2b-VyED9pqJCgLTyZEwT3MtbTXoqFwoPBabjDdzRpIxpQvDzE1KXzVz6ArjYsxn2rOFf7aKddzzyYBzV8qFPhtUhaQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoWebbeFIIjsmBgpuhNM6sYrUsfSOjP_5nt9MBznc8PWlfJ4FToK7alJ0IdoyI9pRESLweQY98Sr_aPHlFQ3GA3UZkxXx_s-8eohW1iFGIYZnL_JfYQC9VV_qvLfQ=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoWebbeFIIjsmBgpuhNM6sYrUsfSOjP_5nt9MBznc8PWlfJ4FToK7alJ0IdoyI9pRESLweQY98Sr_aPHlFQ3GA3UZkxXx_s-8eohW1iFGIYZnL_JfYQC9VV_qvLfQ="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana kelembutan Rasulullah ﷺ saat dihina secara terang-terangan di hadapan umum?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Ketika melintasi sebuah majelis, Rasulullah ﷺ membacakan ayat suci Al-Qur'an.",
+      "label": "Membacakan Al-Qur'an di Majelis",
+      "ikon": [
+       "quran"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "book",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Abdullah bin Ubay menutup hidungnya, lalu mencela dan menyuruh beliau ﷺ pergi.",
+      "label": "Hinaan Tokoh Munafik",
+      "ikon": [
+       "tenda"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "desert",
+       "tent"
+      ]
+     },
+     {
+      "narasi": "Pertengkaran para sahabat nyaris pecah, namun beliau ﷺ menenangkan mereka hingga reda.",
+      "label": "Meredakan Pertengkaran",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "cloud",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Tanpa rasa amarah, Rasulullah ﷺ dengan lapang dada memaafkan perlakuan kasar tersebut.",
+      "label": "Memaafkan dengan Lapang Dada",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "sunrise"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Balaslah celaan orang lain dengan kesabaran, maaf, dan kelembutan akhlak mulia.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "stream"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Teladani kelembutan Rasulullah ﷺ saat menghadapi celaan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/Dgn7M7TtZgW/",
+   "fb": "https://www.facebook.com/reel/1479976527670109",
+   "yt": "https://youtube.com/shorts/86UfBV3l62c",
+   "waktu_posting": "2026-12-06T22:28:06"
   }
  ]
 }
