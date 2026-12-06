@@ -269,11 +269,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "آمِنُوا بِالَّذِي أُنزِلَ عَلَى الَّذِينَ آمَنُوا وَجْهَ النَّهَارِ وَاكْفُرُوا آخِرَهُ لَعَلَّهُمْ يَرْجِعُونَ",
-    "terjemah": "Perlihatkanlah bahwa kamu beriman kepada apa yang diturunkan kepada orang-orang beriman pada awal siang dan ingkarilah pada akhirnya, agar mereka kembali.",
+    "arab": "وَقَالَتْ طَائِفَةٌ مِنْ أَهْلِ الْكِتَابِ آمِنُوا بِالَّذِي أُنْزِلَ عَلَى الَّذِينَ آمَنُوا وَجْهَ النَّهَارِ وَاكْفُرُوا آخِرَهُ لَعَلَّهُمْ يَرْجِعُونَ",
+    "terjemah": "Dan segolongan Ahli Kitab berkata (kepada sesamanya), 'Berimanlah kamu kepada apa yang diturunkan kepada orang-orang beriman pada awal siang dan ingkarilah pada akhirnya, agar mereka kembali (kepada kekafiran).'",
     "sumber": "QS. Ali 'Imran: 72",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/3?from=72&to=72"
    },
    "faedah": "Kuatkan iman dan ilmu agar tidak mudah terombang-ambing oleh syubhat keraguan.",
    "latar_faedah": "lentera",
@@ -283,7 +284,88 @@
     "dakwah"
    ],
    "id": "ep027-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah Anda mendengar siasat licik berpura-pura masuk Islam hanya selama satu hari?",
+     "ikon": [
+      "jam"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "clock",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sebagian musuh dakwah bersiasat pura-pura beriman kepada ajaran Nabi ﷺ di pagi hari, lalu murtad saat petang.",
+      "label": "Makar Beriman Sehari",
+      "ikon": [
+       "matahari",
+       "jam"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "clock"
+      ]
+     },
+     {
+      "narasi": "Tujuan mereka demi menyebarkan keraguan dan mengguncang keyakinan kaum mukminin baru di Madinah.",
+      "label": "Menebar Keraguan Umat",
+      "ikon": [
+       "hati",
+       "masjid"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "heart",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Al-Qur'an membongkar makar ini, saat mereka berusaha memalingkan orang beriman kembali pada kekafiran.",
+      "label": "Kedok Mereka Terbongkar",
+      "ikon": [
+       "quran",
+       "gulungan"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "book",
+       "scroll"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kuatkan iman dan ilmu agar kita tidak mudah terombang-ambing oleh syubhat keraguan.",
+     "ikon": [
+      "kitab"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "book",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jangan biarkan siasat keraguan mempermainkan iman kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgnBzdHuNKY/",
+   "fb": "https://www.facebook.com/reel/1113994374971419",
+   "yt": "https://youtube.com/shorts/xQxv6hLjuKY",
+   "waktu_posting": "2026-12-06T14:06:24"
   },
   {
    "menit": "13:30",
