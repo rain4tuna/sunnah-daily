@@ -616,11 +616,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "قُلْ مَن كَانَ عَدُوًّا لِّجِبْرِيلَ فَإِنَّهُ نَزَّلَهُ عَلَىٰ قَلْبِكَ بِإِذْنِ اللَّهِ",
-    "terjemah": "Katakanlah: 'Barang siapa yang menjadi musuh Jibril, maka sesungguhnya Jibril itu telah menurunkannya ke dalam hatimu dengan izin Allah'.",
+    "arab": "قُلْ مَن كَانَ عَدُوًّا لِّجِبْرِيلَ فَإِنَّهُ نَزَّلَهُ عَلَىٰ قَلْبِكَ بِإِذْنِ اللَّهِ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ وَهُدًى وَبُشْرَىٰ لِلْمُؤْمِنِينَ",
+    "terjemah": "Katakanlah (Muhammad): 'Barang siapa menjadi musuh Jibril, maka ketahuilah sesungguhnya dialah yang telah menurunkannya (Al-Qur'an) ke dalam hatimu dengan izin Allah, membenarkan apa (kitab-kitab) yang terdahulu, serta menjadi petunjuk dan kabar gembira bagi orang-orang beriman.'",
     "sumber": "QS. Al-Baqarah: 97",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/2?from=97&to=97"
    },
    "faedah": "Jangan biarkan kebencian pribadi menolak kebenaran nyata yang ada di depan mata.",
    "latar_faedah": "lentera",
@@ -630,7 +631,89 @@
     "keikhlasan"
    ],
    "id": "ep027-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Dapatkah rasa benci pribadi membuat seseorang menolak kebenaran yang nyata di depan mata?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdiri",
+     "stiker": [
+      "lantern",
+      "light",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Para pemuka Yahudi pernah mendatangi Rasulullah ﷺ dan menguji beliau dengan empat pertanyaan rahasia. Pertanyaan itu hanya bisa dijawab oleh seorang nabi sejati.",
+      "label": "Ujian Empat Pertanyaan Rahasia",
+      "ikon": [
+       "gulungan",
+       "pena"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "scroll",
+       "quill"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ menjawab seluruh pertanyaan tersebut dengan sangat tepat hingga kebenarannya mereka akui sendiri.",
+      "label": "Jawaban Tepat Terbukti Benar",
+      "ikon": [
+       "cahaya",
+       "kunci"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "key",
+       "book"
+      ]
+     },
+     {
+      "narasi": "Namun, mereka tetap menolak beriman hanya karena wahyu tersebut dibawa oleh Malaikat Jibril 'alaihissalam.",
+      "label": "Menolak Karena Membenci Jibril",
+      "ikon": [
+       "quran"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "cloud",
+       "storm"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan biarkan rasa benci menutup hati kita dari menerima kebenaran yang jelas di depan mata.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini agar bermanfaat",
+     "narasi": "Simpan video ini agar bermanfaat. Bukalah hati agar kebencian tidak membutakan kita dari kebenaran. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgnnyVTB1JI/",
+   "fb": "https://www.facebook.com/reel/988779213954780",
+   "yt": "https://youtube.com/shorts/Pk6Ve9qiS24",
+   "waktu_posting": "2026-12-06T19:38:16"
   },
   {
    "menit": "24:25",
