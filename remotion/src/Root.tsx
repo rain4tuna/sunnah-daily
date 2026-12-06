@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { AbsoluteFill, Audio, Composition, Sequence, cancelRender, continueRender, delayRender, staticFile } from "remotion";
 import { FONTS } from "./fontdata";
 import data from "./data.json";
@@ -10,17 +10,20 @@ import contohPanjang from "./contoh_panjang.json";
 import { DataClay, VideoClay } from "./Clay";
 import contohClay from "./contoh_clay.json";
 import { DataKaya, GaleriKaya, SunnahMotion } from "./SunnahMotion";
+import { LemoEmas, LemoLentera, LemoPiktogram } from "./lemo/LemoKanvas";
+import { DataLemo } from "./lemo/umum";
 
 const FPS = 30;
 
 // Font dimuat dari data yang ditanam (bukan lewat jaringan): pemuatan lewat URL kadang menggantung saat render.
-const tunggu = delayRender("font");
-Promise.all(FONTS.map(({ family, weight, b64 }) => {
+// Handle delayRender dibuat di dalam komponen Root, bukan di tingkat modul: handle tingkat modul dibuat sebelum Remotion
+// siap, sehingga continueRender tidak menghentikan timernya dan render yang lebih lama dari batas waktu ikut gagal.
+const fontSiap = Promise.all(FONTS.map(({ family, weight, b64 }) => {
   const biner = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
   const f = new FontFace(family, biner.buffer, { weight });
   document.fonts.add(f);
   return f.load();
-})).then(() => continueRender(tunggu), (e) => cancelRender(e));
+}));
 
 type Data = { kicker: string; handle?: string; durasi: number; frame?: number; audio?: string; segmen: Segmen[] };
 
@@ -62,7 +65,13 @@ const Galeri: React.FC = () => (
   </AbsoluteFill>
 );
 
-export const Root: React.FC = () => (
+export const Root: React.FC = () => {
+  const [tunggu] = useState(() => delayRender("font"));
+  useEffect(() => { fontSiap.then(() => continueRender(tunggu), (e) => cancelRender(e)); }, [tunggu]);
+  return <Daftar />;
+};
+
+const Daftar: React.FC = () => (
   <>
     <Composition
       id="SunnahDaily"
@@ -104,6 +113,19 @@ export const Root: React.FC = () => (
       defaultProps={data as DataKaya}
       calculateMetadata={({ props }) => ({ durationInFrames: props.frame ?? Math.ceil(props.durasi * FPS) })}
     />
+    {([["LemoEmas", LemoEmas], ["LemoPiktogram", LemoPiktogram], ["LemoLentera", LemoLentera]] as const).map(([id, K]) => (
+      <Composition
+        key={id}
+        id={id}
+        component={K}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={Math.ceil((data as DataLemo).durasi * FPS)}
+        defaultProps={data as DataLemo}
+        calculateMetadata={({ props }) => ({ durationInFrames: props.frame ?? Math.ceil(props.durasi * FPS) })}
+      />
+    ))}
     <Composition id="Galeri" component={Galeri} width={1080} height={1920} fps={FPS} durationInFrames={300} />
     <Composition id="GaleriKaya" component={GaleriKaya} width={1080} height={1920} fps={FPS} durationInFrames={180} />
   </>

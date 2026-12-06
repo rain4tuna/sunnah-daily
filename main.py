@@ -205,6 +205,34 @@ def pilih_seri():
     return 'harian' if jam in (11, 12, 18, 19) else 'sirah'
 
 
+ROTASI_GAYA = os.path.join(ROOT, 'data', 'kisah', 'rotasi_gaya.json')
+
+
+def pilih_style_lemo(k, uji=False):
+    """Style Lemo untuk video ini: 1 video 1 style, bergiliran; setelah style terakhir kembali ke yang pertama.
+    GAYA_LEMO memaksa satu style (untuk uji, penunjuk tidak maju). Render ulang kisah yang sama (KISAH) memakai style lamanya.
+    Uji (uji=true) tidak memajukan penunjuk supaya giliran posting asli tidak terlewat."""
+    daftar = remotion_video.STYLE_LEMO
+    paksa = (os.environ.get('GAYA_LEMO') or '').strip().lower()
+    if paksa in daftar:
+        return paksa
+    if os.environ.get('KISAH') and k.get('gaya_video') in daftar:
+        return k['gaya_video']
+    try:
+        with open(ROTASI_GAYA, encoding='utf-8') as f:
+            st = json.load(f)
+    except (OSError, ValueError):
+        st = {}
+    urutan = [x for x in st.get('urutan') or [] if x in daftar] or list(daftar)
+    i = int(st.get('berikut') or 0) % len(urutan)
+    style = urutan[i]
+    if not uji:
+        st.update(urutan=st.get('urutan') or urutan, berikut=(i + 1) % len(urutan), terakhir=style)
+        with open(ROTASI_GAYA, 'w', encoding='utf-8') as f:
+            json.dump(st, f, ensure_ascii=False, indent=1)
+    return style
+
+
 def gaya_ikon(k):
     g = (os.environ.get('GAYA_IKON') or '').lower()
     return g if g in animasi_ikon.URUTAN_GAYA else animasi_ikon.URUTAN_GAYA[sum(map(ord, k['id'])) % 3]
@@ -250,7 +278,7 @@ def main():
 
     ep = {'judul': data['judul'], 'url': data['url']}
     gaya_v = os.environ.get('GAYA', 'ikon') or 'ikon'
-    if gaya_v in ('ikon', 'remotion', 'motion_kaya'):
+    if gaya_v in ('ikon', 'remotion', 'motion_kaya', 'rotasi'):
         gv = gaya_ikon(k)
         if seri_v == 'harian':
             segmen = storyboard_ikon.segmen(k, 'SUNNAH HARIAN', narasi_dalil, seri='Sunnah Harian', lanjut='sunnah')
@@ -260,7 +288,22 @@ def main():
             segmen = storyboard_ikon.segmen(k, kicker, narasi_dalil, seri=seri(data['judul']),
                                             kredit=f"Faedah dari kajian {data['judul']}\nUst. Dr. Firanda Andirja, M.A.")
         simpan(data)
-        if gaya_v == 'motion_kaya':
+        if gaya_v == 'rotasi':
+            style = pilih_style_lemo(k, uji)
+            k['gaya_video'] = style
+            simpan(data)
+            log(f'   template: rotasi Lemo -> {style} — ' + ', '.join(
+                f"{s.get('ilustrasi')}{'+' + s['tokoh'] if s.get('tokoh') else ''}" for s in segmen if s.get('ilustrasi')))
+
+            def pembuat(sg, tm, mp4, jpg, style=style):
+                try:
+                    return remotion_video.buat_video_lemo(sg, tm, mp4, jpg, style=style)
+                except Exception as e:
+                    # slot posting tidak boleh hilang: buat ulang dengan template motion_kaya
+                    log(f'::warning::Render style Lemo {style} gagal, pakai motion_kaya: {e}'[:900])
+                    k['gaya_video'] = f'motion_kaya (cadangan {style})'
+                    return remotion_video.buat_video_kaya(sg, tm, mp4, jpg)
+        elif gaya_v == 'motion_kaya':
             log('   template: motion_kaya (SunnahMotion) — ' + ', '.join(
                 f"{s.get('ilustrasi')}{'+' + s['tokoh'] if s.get('tokoh') else ''}"
                 for s in segmen if s.get('ilustrasi')))

@@ -43,7 +43,7 @@ def isyarat(props, komposisi='SunnahDaily'):
     adegan = props.get('adegan') or []
     clay = komposisi == 'SunnahClay'
     kaya = komposisi == 'SunnahMotion'
-    panjang = komposisi not in ('SunnahDaily', 'SunnahMotion')
+    panjang = komposisi not in ('SunnahDaily', 'SunnahMotion') and not komposisi.startswith('Lemo')
     hasil = []
 
     def tambah(t, sid, db=0.0, maks=None):

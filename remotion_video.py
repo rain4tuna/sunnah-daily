@@ -58,12 +58,15 @@ def susun_props(segmen, komposisi='SunnahDaily'):
     hasil, no = [], 0
     dipakai = set()
     benih = segmen[0].get('judul') or segmen[0].get('ucap') or ''
-    kaya = komposisi == 'SunnahMotion'
+    lemo = komposisi.startswith('Lemo')            # style Lemo (canvas): 21 ilustrasi baru, tanpa stiker, subtitle dari ucapan
+    kaya = komposisi == 'SunnahMotion' or lemo
     for i, s in enumerate(segmen):
         mulai, durasi = s['mulai'], s['durasi']
         suara = min(durasi, _panjang_suara(s['wav'], durasi - video.JEDA))
         b = {'jenis': s['jenis'], 'mulai': round(mulai, 3), 'akhir': round(mulai + durasi, 3),
              'ucapMulai': round(mulai + 0.1, 3), 'ucapAkhir': round(mulai + suara, 3)}
+        if lemo:
+            b.update(ucap=s.get('ucap') or '', subMulai=round(mulai + 0.1, 3), subAkhir=round(mulai + suara, 3))
         if s.get('ilustrasi'):
             il = s['ilustrasi']
             tk = s.get('tokoh') or ''
@@ -83,7 +86,7 @@ def susun_props(segmen, komposisi='SunnahDaily'):
             b['loopEcho'] = s['loopEcho']
         if s.get('bab'):
             b['bab'] = s['bab']
-        if s['jenis'] in ('hook', 'bab', 'poin', 'faedah'):
+        if s['jenis'] in ('hook', 'bab', 'poin', 'faedah') and not lemo:
             teks = ' '.join(x for x in (s.get('narasi') or '', s['ucap']) if x)
             st = stiker.props(s['ucap'] if s['jenis'] != 'poin' else teks, s.get('ilustrasi') or '', s.get('stiker_en') or (),
                               f'{benih}|{i}', n=3, sudah=dipakai)
@@ -193,6 +196,15 @@ def buat_video(segmen, tema, out_mp4, contoh_jpg=None, komposisi='SunnahDaily', 
             except Exception as e:
                 log(f'   cuplikan dilewati: {e}')
     return total
+
+
+# Style Lemo (canvas) yang sudah jadi template: nama rotasi -> id komposisi Remotion. Gelombang baru cukup menambah baris.
+STYLE_LEMO = {'emas': 'LemoEmas', 'piktogram': 'LemoPiktogram', 'lentera': 'LemoLentera'}
+
+
+def buat_video_lemo(segmen, tema, out_mp4, contoh_jpg=None, style='emas'):
+    """Render satu style Lemo 9:16. Cuplikan diambil di detik 3 (judul hook sudah tampil)."""
+    return buat_video(segmen, tema, out_mp4, contoh_jpg=contoh_jpg, komposisi=STYLE_LEMO[style], frame_cuplikan=3.0)
 
 
 def buat_video_kaya(segmen, tema, out_mp4, contoh_jpg=None):
