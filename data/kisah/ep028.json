@@ -146,11 +146,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَجَاءُوا أَبَاهُمْ عِشَاءً يَبْكُونَ",
+    "arab": "وَجَاءُو أَبَاهُمْ عِشَاءً يَبْكُونَ",
     "terjemah": "Kemudian mereka datang kepada ayah mereka pada petang hari sambil menangis.",
     "sumber": "QS. Yusuf: 16",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/12?from=16&to=16"
    },
    "faedah": "Jangan mudah terperdaya tangisan seseorang sebelum memeriksa fakta dan bukti yang nyata.",
    "latar_faedah": "lentera",
@@ -160,7 +161,91 @@
     "kisah Nabi Ya'qub"
    ],
    "id": "ep028-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apakah air mata seseorang selalu menjadi tanda bahwa dirinya berkata jujur?",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "water drop",
+      "night",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Usai memasukkan Nabi Yusuf ‘alaihissalam ke dalam sumur, saudara-saudaranya sengaja pulang saat malam tiba demi menambah kesan dramatis.",
+      "label": "Pulang di Kegelapan Malam",
+      "ikon": [
+       "sumur",
+       "bulan_bintang"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "well",
+       "night",
+       "moon"
+      ]
+     },
+     {
+      "narasi": "Sambil menangis tersedu-sedu, mereka membawa baju berlumur darah palsu dan mengarang dusta bahwa Yusuf diterkam serigala.",
+      "label": "Sandiwara Air Mata Palsu",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "fabric",
+       "blood",
+       "tears"
+      ]
+     },
+     {
+      "narasi": "Namun Nabi Ya'qub tak terpedaya, sebab baju itu berlumur darah tetapi sama sekali tidak terkoyak.",
+      "label": "Bukti Nyata Membongkar Kepalsuan",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "cloth",
+       "light",
+       "scale"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan mudah terperdaya oleh tangisan siapa pun sebelum memeriksa fakta serta bukti yang nyata.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "scale",
+      "book",
+      "lamp"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Tetaplah bijak melihat bukti di balik setiap air mata. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/DgpCD9PhPqE/",
+   "fb": "https://www.facebook.com/reel/1205936718676902",
+   "yt": "https://youtube.com/shorts/nXO8dxrsMcQ",
+   "waktu_posting": "2026-12-07T08:47:19"
   },
   {
    "menit": "30:25",
