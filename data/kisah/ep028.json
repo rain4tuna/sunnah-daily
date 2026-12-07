@@ -628,11 +628,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَاسْتَبَقَا الْبَابَ وَقَدَّتْ قَمِيصَهُ مِن دُبُرٍ",
-    "terjemah": "Dan keduanya berlomba-lomba menuju pintu dan wanita itu menarik baju gamis Yusuf dari belakang hingga koyak.",
+    "arab": "وَاسْتَبَقَا الْبَابَ وَقَدَّتْ قَمِيصَهُ مِنْ دُبُرٍ...",
+    "terjemah": "Dan keduanya berlomba-lomba menuju pintu dan perempuan itu menarik baju gamisnya (Yusuf) dari belakang hingga koyak...",
     "sumber": "QS. Yusuf: 25",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/12?from=25&to=25"
    },
    "faedah": "Segeralah menjauh dan lari dari tempat yang membuka peluang berbuat dosa.",
    "latar_faedah": "kota",
@@ -642,7 +643,89 @@
     "menjaga diri"
    ],
    "id": "ep028-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Ke mana kamu harus berlari saat godaan maksiat begitu memuncak di depan mata?",
+     "ikon": [
+      "pintu"
+     ],
+     "ilustrasi": "pintu",
+     "tokoh": "takut",
+     "stiker": [
+      "door",
+      "room"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Dalam ruangan yang terkunci rapat dari segala sisi, pintu maksiat terpampang nyata di depan Nabi Yusuf ‘alaihissalam.",
+      "label": "Pintu Maksiat Terbuka Nyata",
+      "ikon": [
+       "kunci",
+       "pintu"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "key",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Beliau tidak menguji keimanan, melainkan langsung berbalik dan berlari sekuat tenaga menuju pintu keluar meski bajunya ditarik hingga koyak.",
+      "label": "Berlari Menyelamatkan Diri",
+      "ikon": [
+       "jejak",
+       "pintu"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "door",
+       "clothes"
+      ]
+     },
+     {
+      "narasi": "Di ruangan yang sama, satu orang berlari mengejar ketaatan kepada Rabb-nya, sedangkan yang lain memburu hawa nafsu.",
+      "label": "Mengejar Ketaatan Kepada Rabb",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Segeralah menjauh dan lari dari tempat yang membuka peluang berbuat dosa.",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "fajar",
+     "tokoh": "berjalan",
+     "stiker": [
+      "path",
+      "sunrise"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jangan uji imanmu, segeralah lari menjauhi jeratan dosa. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgqgKHOI7i1/",
+   "fb": "https://www.facebook.com/reel/1880369933381035",
+   "yt": "https://youtube.com/shorts/S2CN126dQXk",
+   "waktu_posting": "2026-12-07T22:29:28"
   },
   {
    "menit": "40:35",
