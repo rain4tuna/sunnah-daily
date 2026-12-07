@@ -6263,7 +6263,7 @@
    ],
    "id": "h054",
    "topik": "Berdoa di sepertiga malam terakhir",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -6271,7 +6271,102 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Ada waktu istimewa setiap malam ketika Allah menawarkan ampunan dan mengabulkan segala doa.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "kota_malam",
+     "tokoh": "berdoa",
+     "stiker": [
+      "night sky",
+      "prayer mat",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Waktu itu adalah sepertiga malam terakhir menjelang subuh, saat kebanyakan orang masih terlelap tidur.",
+      "label": "Sepertiga Malam Terakhir",
+      "ikon": [
+       "jam",
+       "bulan_bintang"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "clock",
+       "night sky",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda, Rabb kita turun ke langit dunia setiap sepertiga malam terakhir.",
+      "label": "Rabb Turun ke Langit",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "sky",
+       "stars"
+      ]
+     },
+     {
+      "narasi": "Allah berfirman, siapa yang memohon ampun akan diampuni, dan siapa yang berdoa akan dikabulkan.",
+      "label": "Tawaran Pengabulan Doa",
+      "ikon": [
+       "hati",
+       "sajadah"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "prayer mat",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Kesempatan mulia ini datang setiap malam sepanjang masa, bukan hanya di bulan Ramadhan.",
+      "label": "Hadir Setiap Malam",
+      "ikon": [
+       "kalender",
+       "bulan_bintang"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "stiker": [
+       "calendar",
+       "crescent moon",
+       "dawn"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Coba bangun sebelum waktu subuh, lalu bersimpuh berdoa dan mohon ampun kepada Allah.",
+     "ikon": [
+      "sajadah"
+     ],
+     "ilustrasi": "doa_malam",
+     "tokoh": "berdoa",
+     "stiker": [
+      "prayer mat",
+      "lantern",
+      "dawn"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Sambut ampunan Allah setiap malam. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/Dgon5pGhuLg/",
+   "fb": "https://www.facebook.com/reel/1484923759632428",
+   "yt": "https://youtube.com/shorts/EWcURZ4StF4",
+   "waktu_posting": "2026-12-07T04:58:37"
   },
   {
    "judul_hook": "Hujan Turun, Ucapkan Ini",
