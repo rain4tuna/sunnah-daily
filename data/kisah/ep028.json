@@ -388,11 +388,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "فَاصْفَحِ الصَّفْحَ الْجَمِيلَ",
-    "terjemah": "Maka maafkanlah (mereka) dengan cara yang baik.",
+    "arab": "...فَاصْفَحِ الصَّفْحَ الْجَمِيلَ",
+    "terjemah": "...maka maafkanlah (mereka) dengan cara yang baik.",
     "sumber": "QS. Al-Hijr: 85",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/15?from=85&to=85"
    },
    "faedah": "Hadapilah keburukan orang lain dengan kesabaran, memaafkan tanpa mencela, dan menjauhi permusuhan.",
    "latar_faedah": "kitab",
@@ -402,7 +403,88 @@
     "sabar"
    ],
    "id": "ep028-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Inilah tiga perhiasan akhlak mulia Al-Qur'an saat dirimu dizalimi orang lain.",
+     "ikon": [
+      "quran"
+     ],
+     "ilustrasi": "quran",
+     "tokoh": "berdiri",
+     "stiker": [
+      "book",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Pertama adalah ash-shabrul jamil, yaitu bersabar menghadapi cobaan berat tanpa pernah mengeluh kepada manusia.",
+      "label": "Sabar Tanpa Mengeluh",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdoa",
+      "stiker": [
+       "lantern",
+       "heart"
+      ]
+     },
+     {
+      "narasi": "Kedua adalah al-hajrul jamil, menjaga jarak atau meninggalkan orang jahat tanpa membalas dengan keburukan serupa.",
+      "label": "Menjauh Tanpa Membalas",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "tokoh": "berjalan",
+      "stiker": [
+       "footprint",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Ketiga adalah ash-shafhul jamil, berlapang dada memaafkan kesalahan tanpa mencela, mengungkit, ataupun mempermalukan pelaku.",
+      "label": "Memaafkan Tanpa Mencela",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "tokoh": "berdiri",
+      "stiker": [
+       "sun",
+       "dawn"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Hadapilah keburukan sesama dengan kesabaran penuh, memaafkan tanpa mencela, dan senantiasa menjauhi permusuhan.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "stream"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Hiasi jiwamu dengan tiga mutiara akhlak pengusir luka ini. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/Dgp3Si3wD9A/",
+   "fb": "https://www.facebook.com/reel/917366871398956",
+   "yt": "https://youtube.com/shorts/r3PafT_tMOc",
+   "waktu_posting": "2026-12-07T16:32:23"
   },
   {
    "menit": "34:45",
