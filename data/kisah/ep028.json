@@ -268,11 +268,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "فَصَبْرٌ جَمِيلٌ ۖ وَاللَّهُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
-    "terjemah": "Maka kesabaran yang baik itulah kesabaranku. Dan Allah sajalah yang dimohonkan pertolongan-Nya terhadap apa yang kamu ceritakan.",
+    "arab": "...فَصَبْرٌ جَمِيلٌ ۖ وَاللَّهُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+    "terjemah": "...Maka kesabaran yang baik itulah (kesabaranku). Dan hanya kepada Allah memohon pertolongan terhadap apa yang kamu ceritakan.",
     "sumber": "QS. Yusuf: 18",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/12?from=18&to=18"
    },
    "faedah": "Adukanlah segala kesedihan hanya kepada Allah, tanpa mengeluh kepada sesama manusia.",
    "latar_faedah": "lentera",
@@ -282,7 +283,89 @@
     "akhlak"
    ],
    "id": "ep028-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah kamu rahasia kesabaran yang paling indah saat menghadapi ujian terberat?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat diuji tipu daya anak-anaknya, Nabi Ya'qub ‘alaihissalam tidak membalas dengan amukan murka. Beliau memilih jalan kesabaran yang indah.",
+      "label": "Kesabaran Nabi Ya'qub",
+      "ikon": [
+       "gunung",
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Para ulama menjelaskan, sabar yang indah adalah menahan lisan dari meratap dan bersih dari keluhan kepada sesama manusia.",
+      "label": "Bersih Dari Keluhan",
+      "ikon": [
+       "kunci",
+       "hati"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "tokoh": "duduk_membaca",
+      "stiker": [
+       "book",
+       "key"
+      ]
+     },
+     {
+      "narasi": "Puncak ketegaran seorang mukmin adalah menumpahkan seluruh duka hanya kepada Allah, tanpa pernah menyalahkan takdir.",
+      "label": "Mengadu Hanya Kepada Allah",
+      "ikon": [
+       "sajadah",
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "prayer mat",
+       "night sky"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Adukanlah segala kesedihan hanya kepada Allah, tanpa mengeluh kepada sesama manusia.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini agar bermanfaat",
+     "narasi": "Simpan video ini agar bermanfaat. Milikilah sabar terindah saat duka menerpa. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgpolDJyQZS/",
+   "fb": "https://www.facebook.com/reel/4728993240684200",
+   "yt": "https://youtube.com/shorts/AjjNnSa0OQQ",
+   "waktu_posting": "2026-12-07T14:23:46"
   },
   {
    "menit": "31:15",
