@@ -507,11 +507,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "قَالَ مَعَاذَ اللَّهِ ۖ إِنَّهُ رَبِّي أَحْسَنَ مَثْوَايَ ۖ إِنَّهُ لَا يُفْلِحُ الظَّالِمُونَ",
-    "terjemah": "Yusuf berkata: 'Aku berlindung kepada Allah, sungguh tuanku telah memperlakukan aku dengan baik.' Sesungguhnya orang-orang yang zalim tiada akan beruntung.",
+    "arab": "... قَالَ مَعَاذَ اللَّهِ ۖ إِنَّهُ رَبِّي أَحْسَنَ مَثْوَايَ ۖ إِنَّهُ لَا يُفْلِحُ الظَّالِمُونَ",
+    "terjemah": "... Yusuf berkata, 'Aku berlindung kepada Allah. Sungguh, tuanku telah memperlakukanku dengan baik.' Sesungguhnya orang-orang yang zalim tidak akan beruntung.",
     "sumber": "QS. Yusuf: 23",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/12?from=23&to=23"
    },
    "faedah": "Ingatlah limpahan nikmat Allah agar hati terhindar dari dorongan berbuat maksiat.",
    "latar_faedah": "lentera",
@@ -521,7 +522,90 @@
     "syukur"
    ],
    "id": "ep028-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana cara Nabi Yusuf membentengi diri saat pintu maksiat tertutup rapat?",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "pintu",
+     "stiker": [
+      "door",
+      "key"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Ketika diajak berbuat dosa di kamar terkunci, Nabi Yusuf langsung berucap, 'Ma'adzallah', aku berlindung kepada Allah.",
+      "label": "Berlindung Kepada Allah",
+      "ikon": [
+       "pintu",
+       "kunci"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "door",
+       "key",
+       "room"
+      ]
+     },
+     {
+      "narasi": "Beliau mengingat kebaikan tuannya yang merawatnya, dan terlebih lagi limpahan nikmat Allah yang tak terhitung.",
+      "label": "Mengingat Limpahan Nikmat",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "light",
+       "home"
+      ]
+     },
+     {
+      "narasi": "Mengingat kasih sayang dan nikmat Allah adalah senjata paling ampuh untuk menundukkan hawa nafsu kita.",
+      "label": "Menundukkan Hawa Nafsu",
+      "ikon": [
+       "hati",
+       "timbangan"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "heart",
+       "night"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Ingatlah limpahan nikmat Allah agar hati kita terhindar dari dorongan berbuat maksiat.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Kuatkan benteng hati dengan mengingat nikmat-Nya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgqeCI0NyX3/",
+   "fb": "https://www.facebook.com/reel/2481303125738622",
+   "yt": "https://youtube.com/shorts/gpggP9beL5E",
+   "waktu_posting": "2026-12-07T22:10:36"
   },
   {
    "menit": "34:40",
