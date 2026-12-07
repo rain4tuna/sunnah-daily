@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 232 video. Waktu dalam WIB, terbaru di atas.
+Total: 233 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 07 Dec 2026 10.34 | ep028-01 | Jangan Umbar Semua Nikmat Hidupmu | QS. Yusuf: 5 | [IG](https://www.instagram.com/reel/DgoeQzrzG3a/) · [YouTube](https://youtube.com/shorts/oJSEvln-USQ) · [FB](https://www.facebook.com/reel/1151500704188210) |
 | 07 Dec 2026 05.28 | ep027-08 | Kesabaran Menghadapi Celaan Tokoh Munafik | HR. Al-Bukhari no. 4566 & Muslim no. 1798 (shahih) | [IG](https://www.instagram.com/reel/Dgn7M7TtZgW/) · [YouTube](https://youtube.com/shorts/86UfBV3l62c) · [FB](https://www.facebook.com/reel/1479976527670109) |
 | 07 Dec 2026 04.58 | ep027-07 | Trik Menutup Ayat Terbongkar Seketika | HR. Al-Bukhari no. 3635 & Muslim no. 1699 (shahih) | [IG](https://www.instagram.com/reel/Dgn303fBwek/) · [YouTube](https://youtube.com/shorts/HAY7DQpwL8E) · [FB](https://www.facebook.com/reel/917775098030089) |
 | 07 Dec 2026 02.38 | ep027-06 | Menolak Hidayah Karena Benci Malaikat | QS. Al-Baqarah: 97 | [IG](https://www.instagram.com/reel/DgnnyVTB1JI/) · [YouTube](https://youtube.com/shorts/Pk6Ve9qiS24) · [FB](https://www.facebook.com/reel/988779213954780) |
