@@ -6403,7 +6403,7 @@
    ],
    "id": "h055",
    "topik": "Doa ketika turun hujan",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -6411,7 +6411,83 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Saat hujan turun deras, apa kalimat pertama yang biasanya kamu ucapkan?",
+     "ikon": [
+      "awan_hujan"
+     ],
+     "ilustrasi": "badai",
+     "tokoh": "berdiri",
+     "stiker": [
+      "rain",
+      "cloud"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Hujan adalah rahmat Allah penghidup bumi, maka jangan mengeluh dan gantilah dengan doa tuntunan Rasulullah ﷺ.",
+      "label": "Hujan Adalah Rahmat",
+      "ikon": [
+       "awan_hujan",
+       "tetes_air"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "rain",
+       "plant"
+      ]
+     },
+     {
+      "narasi": "Aisyah radhiyallahu 'anha menceritakan, jika Nabi ﷺ melihat hujan, beliau mengucapkan: Shayyiban nafi'a.",
+      "label": "Doa Saat Hujan",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "water",
+       "droplet"
+      ]
+     },
+     {
+      "narasi": "Artinya semoga menjadi hujan lebat dan bermanfaat, doa pendek yang mudah diajarkan kepada keluarga di rumah.",
+      "label": "Lebat Dan Bermanfaat",
+      "ikon": [
+       "rumah",
+       "hati"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "tokoh": "berdoa",
+      "stiker": [
+       "house",
+       "window"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Hafalkan doa pendek ini dan ucapkan setiap kali hujan turun.",
+     "ikon": [
+      "tasbih"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdoa",
+     "stiker": [
+      "rain",
+      "beads"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Sambut guyuran hujan dengan doa penuh berkah. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgpXs8Nh0Mw/",
+   "fb": "https://www.facebook.com/reel/1060988583685993",
+   "yt": "https://youtube.com/shorts/To5kpN9x_Qs",
+   "waktu_posting": "2026-12-07T11:56:14"
   },
   {
    "judul_hook": "Baju Baru? Jangan Lupa Doanya",

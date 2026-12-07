@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 235 video. Waktu dalam WIB, terbaru di atas.
+Total: 236 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 07 Dec 2026 18.56 | h055 | Hujan Turun, Ucapkan Ini | HR. Bukhari no. 1032 (shahih) | [IG](https://www.instagram.com/reel/DgpXs8Nh0Mw/) · [YouTube](https://youtube.com/shorts/To5kpN9x_Qs) · [FB](https://www.facebook.com/reel/1060988583685993) |
 | 07 Dec 2026 15.47 | ep028-02 | Waspada Terhadap Tangisan Penuh Kepalsuan | QS. Yusuf: 16 | [IG](https://www.instagram.com/reel/DgpCD9PhPqE/) · [YouTube](https://youtube.com/shorts/nXO8dxrsMcQ) · [FB](https://www.facebook.com/reel/1205936718676902) |
 | 07 Dec 2026 11.58 | h054 | Saat Allah Menawarkan Ampunan | HR. Bukhari no. 1145 dan Muslim no. 758 (shahih) | [IG](https://www.instagram.com/reel/Dgon5pGhuLg/) · [YouTube](https://youtube.com/shorts/EWcURZ4StF4) · [FB](https://www.facebook.com/reel/1484923759632428) |
 | 07 Dec 2026 10.34 | ep028-01 | Jangan Umbar Semua Nikmat Hidupmu | QS. Yusuf: 5 | [IG](https://www.instagram.com/reel/DgoeQzrzG3a/) · [YouTube](https://youtube.com/shorts/oJSEvln-USQ) · [FB](https://www.facebook.com/reel/1151500704188210) |
