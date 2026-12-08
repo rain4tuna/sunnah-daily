@@ -6646,7 +6646,7 @@
    ],
    "id": "h057",
    "topik": "Doa ketika tertimpa musibah",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -6654,7 +6654,82 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Ketika hati terasa begitu berat karena musibah, bacalah doa penenang ini.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "tokoh": "takut",
+     "stiker": [
+      "storm",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Pertama, ucapkan inna lillahi wa inna ilaihi raji'un, menyadari sepenuhnya bahwa kita milik Allah.",
+      "label": "Kembalikan Semua Kepada Allah",
+      "ikon": [
+       "tasbih"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdoa",
+      "stiker": [
+       "prayer beads",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Lalu lanjutkan doa, memohon pahala atas musibah dan meminta ganti yang jauh lebih baik kepada-Nya.",
+      "label": "Doa Memohon Ganti Terbaik",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "prayer rug",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ berjanji Allah pasti menggantinya, sebagaimana Ummu Salamah yang membuktikannya langsung.",
+      "label": "Janji Pengganti Lebih Baik",
+      "ikon": [
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "star",
+       "garden"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Saat musibah menyapa, panjatkan doa ini dengan hati yang penuh harap kepada Allah.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "fajar",
+     "tokoh": "berdoa",
+     "stiker": [
+      "sun",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan saat musibah datang menimpa. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/Dgr8oYay2AK/",
+   "fb": "https://www.facebook.com/reel/2167085840843455",
+   "yt": "https://youtube.com/shorts/fzL-eZsodsw",
+   "waktu_posting": "2026-12-08T11:57:32"
   },
   {
    "judul_hook": "Doa Diam-Diam untuk Saudaramu",
