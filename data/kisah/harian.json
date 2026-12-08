@@ -6524,7 +6524,7 @@
    ],
    "id": "h056",
    "topik": "Doa memakai pakaian baru",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -6532,7 +6532,84 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Punya baju baru dan ingin langsung memakainya? Ada sunnah indah saat pertama mengenakannya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "pintu",
+     "tokoh": "berdiri",
+     "stiker": [
+      "clothes",
+      "door",
+      "sunlight"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Abu Sa'id Al-Khudri menceritakan, ketika Rasulullah ﷺ memakai pakaian baru, beliau menyebut namanya, seperti gamis atau sorban.",
+      "label": "Sebut Nama Pakaian Baru",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "robe",
+       "turban",
+       "scroll"
+      ]
+     },
+     {
+      "narasi": "Beliau lalu memuji Allah karena pakaian baru adalah nikmat yang patut disambut dengan rasa syukur.",
+      "label": "Bersyukur Atas Nikmat Pakaian",
+      "ikon": [
+       "cahaya",
+       "tasbih"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "light",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Beliau memohon kebaikan pakaian dan tujuan pembuatannya, serta memohon perlindungan dari segala keburukannya.",
+      "label": "Memohon Kebaikan dan Perlindungan",
+      "ikon": [
+       "kunci",
+       "bintang"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer mat",
+       "night sky"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Setiap kali mengenakan pakaian baru, pujilah Allah dan bacalah doa penuh berkah ini.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berdoa",
+     "stiker": [
+      "clothes",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Sambut pakaian barumu dengan doa penuh syukur. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgrMq-ZtdOY/",
+   "fb": "https://www.facebook.com/reel/1131641476355141",
+   "yt": "https://youtube.com/shorts/CHPF0iy0UhE",
+   "waktu_posting": "2026-12-08T04:58:27"
   },
   {
    "judul_hook": "Doa Saat Hati Terluka",

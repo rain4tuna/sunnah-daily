@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 242 video. Waktu dalam WIB, terbaru di atas.
+Total: 243 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 08 Dec 2026 11.58 | h056 | Baju Baru? Jangan Lupa Doanya | HR. Abu Dawud no. 4020 (shahih) | [IG](https://www.instagram.com/reel/DgrMq-ZtdOY/) · [YouTube](https://youtube.com/shorts/CHPF0iy0UhE) · [FB](https://www.facebook.com/reel/1131641476355141) |
 | 08 Dec 2026 10.37 | ep028-08 | Hukum Menolong Orang Saat Darurat | QS. Al-Baqarah: 173 | [IG](https://www.instagram.com/reel/DgrDZwPzDmG/) · [YouTube](https://youtube.com/shorts/8I_MYGymOqo) · [FB](https://www.facebook.com/reel/1201085672656355) |
 | 08 Dec 2026 07.56 | ep028-07 | Separuh Ketampanan Manusia di Dunia | HR. Muslim no. 162 (shahih) | [IG](https://www.instagram.com/reel/DgqxActM1TS/) · [YouTube](https://youtube.com/shorts/a5rQ1mlEZY8) · [FB](https://www.facebook.com/reel/2618510425314533) |
 | 08 Dec 2026 05.29 | ep028-06 | Berlari Menjauh dari Jeratan Dosa | QS. Yusuf: 25 | [IG](https://www.instagram.com/reel/DgqgKHOI7i1/) · [YouTube](https://youtube.com/shorts/S2CN126dQXk) · [FB](https://www.facebook.com/reel/1880369933381035) |
