@@ -375,11 +375,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "قَالَ تَزْرَعُونَ سَبْعَ سِنِينَ دَأَبًا فَمَا حَصَدتُّمْ فَذَرُوهُ فِى سُنۢبُلِهِۦٓ إِلَّا قَلِيلًا مِّمَّا تَأْكُلُونَ",
-    "terjemah": "Dia (Yusuf) berkata: 'Bercocok tanamlah kamu tujuh tahun berturut-turut; kemudian apa yang kamu tuai biarkanlah di tangkainya kecuali sedikit untuk kamu makan.'",
+    "arab": "قَالَ تَزْرَعُونَ سَبْعَ سِنِينَ دَأَبًا فَمَا حَصَدْتُمْ فَذَرُوهُ فِي سُنْبُلِهِ إِلَّا قَلِيلًا مِمَّا تَأْكُلُونَ",
+    "terjemah": "Dia (Yusuf) berkata, 'Bercocok tanamlah kamu tujuh tahun berturut-turut; kemudian apa yang kamu tuai biarkanlah di tangkainya, kecuali sedikit untuk kamu makan.'",
     "sumber": "QS. Yusuf: 47",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/12?from=47&to=47"
    },
    "faedah": "Bantulah sesama dengan tulus dan solutif walau mereka pernah melupakan kebaikanmu.",
    "latar_faedah": "kebun",
@@ -389,7 +390,87 @@
     "solutif"
    ],
    "id": "ep029-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu dilupakan orang yang pernah kamu tolong saat ia butuh bantuan?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "shadow"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Ketika pelayan kembali ke penjara menanyakan mimpi raja, Nabi Yusuf menyambutnya dengan lapang dada.",
+      "label": "Menyambut dengan Lapang Dada",
+      "ikon": [
+       "pintu",
+       "lentera"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Tanpa mengungkit kekecewaan masa lalu, beliau menafsirkan mimpi sekaligus merancang strategi pangan demi menyelamatkan negeri.",
+      "label": "Merancang Strategi Pangan",
+      "ikon": [
+       "gulungan",
+       "kalender"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "scroll",
+       "calendar"
+      ]
+     },
+     {
+      "narasi": "Jiwa beliau begitu tulus membantu sesama keluar dari kelaparan tanpa memikirkan sakit hati pribadi.",
+      "label": "Tulus Membantu Sesama",
+      "ikon": [
+       "roti",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "bread",
+       "sunlight"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Bantulah sesama dengan tulus dan solutif, meski mereka pernah melupakan kebaikanmu.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "scale",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan.",
+     "narasi": "Simpan agar mudah diamalkan. Kebaikan sejati tak pernah menuntut balas jasa. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgsZQk1usrp/",
+   "fb": "https://www.facebook.com/reel/1734677358334236",
+   "yt": "https://youtube.com/shorts/2f3i7XrGnkU",
+   "waktu_posting": "2026-12-08T16:07:41"
   },
   {
    "menit": "24:45",
