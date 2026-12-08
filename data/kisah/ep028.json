@@ -748,11 +748,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "فَإِذَا هُوَ قَدْ أُعْطِيَ شَطْرَ الْحُسْنِ",
-    "terjemah": "Ternyata Yusuf telah dianugerahi separuh dari keelokan (ketampanan).",
+    "arab": "«...فَإِذَا أَنَا بِيُوسُفَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، إِذَا هُوَ قَدْ أُعْطِيَ شَطْرَ الْحُسْنِ...»",
+    "terjemah": "...Tiba-tiba aku bertemu Yusuf shallallahu 'alaihi wa sallam, ternyata sungguh ia telah dianugerahi separuh keelokan (ketampanan)...",
     "sumber": "HR. Muslim no. 162",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:162a"
    },
    "faedah": "Keelokan rupa adalah karunia Allah yang wajib dijaga dengan ketakwaan dan kesucian.",
    "latar_faedah": "lentera",
@@ -762,7 +763,86 @@
     "kisah Nabi Yusuf"
    ],
    "id": "ep028-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Benarkah ada sosok yang begitu rupawan hingga membuat jemari para wanita teriris?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "light",
+      "knife"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Wanita-wanita kota mencela istri Al-Aziz, hingga ia mengundang mereka dalam perjamuan dan membagikan buah serta pisau tajam.",
+      "label": "Undangan Perjamuan Al-Aziz",
+      "ikon": [
+       "piring"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "fruit",
+       "dish",
+       "knife"
+      ]
+     },
+     {
+      "narasi": "Saat Nabi Yusuf ‘alaihissalam diperintahkan lewat, mereka terpesona seketika dan tanpa sadar mengiris jemari tangan sendiri karena takjub.",
+      "label": "Terpesona Mengiris Jemari",
+      "ikon": [
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "knife"
+      ]
+     },
+     {
+      "narasi": "Mereka mengira beliau malaikat mulia, dan Rasulullah ﷺ membenarkan bahwa Nabi Yusuf dianugerahi separuh ketampanan seluruh manusia.",
+      "label": "Separuh Ketampanan Manusia",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "light",
+       "star"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Keelokan rupa adalah karunia Allah yang wajib kita jaga dengan ketakwaan dan kesucian diri.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini",
+     "narasi": "Simpan video penuh hikmah ini. Ingatlah keindahan sejati bermula dari kesucian hati. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/DgqxActM1TS/",
+   "fb": "https://www.facebook.com/reel/2618510425314533",
+   "yt": "https://youtube.com/shorts/a5rQ1mlEZY8",
+   "waktu_posting": "2026-12-08T00:56:34"
   },
   {
    "menit": "44:30",
