@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 246 video. Waktu dalam WIB, terbaru di atas.
+Total: 247 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 08 Dec 2026 21.22 | ep029-03 | Hikmah Indah di Balik Kelupaan | QS. Yusuf: 42 | [IG](https://www.instagram.com/reel/DgsNQ4Ji7FF/) · [YouTube](https://youtube.com/shorts/FaZOhyzKMII) · [FB](https://www.facebook.com/reel/1221681693857686) |
 | 08 Dec 2026 18.57 | h057 | Doa Saat Hati Terluka | HR. Muslim no. 918 (shahih) | [IG](https://www.instagram.com/reel/Dgr8oYay2AK/) · [YouTube](https://youtube.com/shorts/fzL-eZsodsw) · [FB](https://www.facebook.com/reel/2167085840843455) |
 | 08 Dec 2026 15.44 | ep029-02 | Dakwah Tauhid di Dalam Penjara | QS. Yusuf: 39 | [IG](https://www.instagram.com/reel/DgrmkYRuA7p/) · [YouTube](https://youtube.com/shorts/W6G_nBziSPg) · [FB](https://www.facebook.com/reel/3265088947034964) |
 | 08 Dec 2026 14.48 | ep029-01 | Lebih Memilih Penjara Demi Menjaga Kesucian | QS. Yusuf: 33 | [IG](https://www.instagram.com/reel/DgrgGl8NbQ3/) · [YouTube](https://youtube.com/shorts/Ipfg1Fe4k2g) · [FB](https://www.facebook.com/reel/1169700019151137) |

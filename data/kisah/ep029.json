@@ -256,11 +256,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "فَأَنسَىٰهُ ٱلشَّيْطَـٰنُ ذِكْرَ رَبِّهِۦ فَلَبِثَ فِى ٱلسِّجْنِ بِضْعَ سِنِينَ",
-    "terjemah": "Maka setan menjadikannya lupa mengingat tuannya, sehingga dia tetap berada dalam penjara beberapa tahun.",
+    "arab": "وَقَالَ لِلَّذِي ظَنَّ أَنَّهُ نَاجٍ مِّنْهُمَا اذْكُرْنِي عِندَ رَبِّكَ فَأَنسَاهُ الشَّيْطَانُ ذِكْرَ رَبِّهِ فَلَبِثَ فِي السِّجْنِ بِضْعَ سِنِينَ",
+    "terjemah": "Dan dia (Yusuf) berkata kepada orang yang diketahuinya akan selamat di antara mereka berdua, 'Sebutkanlah keadaanku kepada tuanmu.' Namun setan menjadikannya lupa untuk menceritakan (Yusuf) kepada tuannya, sehingga dia (Yusuf) tetap mendekam di dalam penjara beberapa tahun lamanya.",
     "sumber": "QS. Yusuf: 42",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/12?from=42&to=42"
    },
    "faedah": "Yakinlah bahwa penundaan takdir dari Allah selalu menyimpan hikmah yang jauh lebih mulia.",
    "latar_faedah": "kitab",
@@ -270,7 +271,88 @@
     "kesabaran"
    ],
    "id": "ep029-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu bertanya-tanya, mengapa Allah menunda kebebasan Nabi Yusuf dari penjara?",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "key",
+      "lock",
+      "prison"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Pelayan raja berjanji menceritakan kebaikan beliau, namun setan membuatnya lupa bertahun-tahun lamanya.",
+      "label": "Pelayan Dibuat Lupa",
+      "ikon": [
+       "jam",
+       "kalender"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "berjalan",
+      "stiker": [
+       "hourglass",
+       "calendar"
+      ]
+     },
+     {
+      "narasi": "Andai ia ingat lebih awal, Nabi Yusuf mungkin hanya bebas biasa tanpa kemuliaan besar.",
+      "label": "Bukan Sekadar Bebas Biasa",
+      "ikon": [
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "gate"
+      ]
+     },
+     {
+      "narasi": "Allah menahannya sampai sang raja bermimpi, hingga beliau dijemput dengan kehormatan dan kedudukan tinggi.",
+      "label": "Dipanggil Penuh Kehormatan",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "light",
+       "sun"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Yakinlah, setiap penundaan takdir dari Allah selalu menyimpan rencana yang jauh lebih mulia.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "sparkle"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Rencana Allah selalu hadir di saat yang paling indah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/DgsNQ4Ji7FF/",
+   "fb": "https://www.facebook.com/reel/1221681693857686",
+   "yt": "https://youtube.com/shorts/FaZOhyzKMII",
+   "waktu_posting": "2026-12-08T14:22:47"
   },
   {
    "menit": "21:30",
