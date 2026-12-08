@@ -614,11 +614,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "قَالَ إِنَّمَآ أَشْكُوا۟ بَثِّى وَحُزْنِىٓ إِلَى ٱللَّهِ وَأَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ",
-    "terjemah": "Dia (Ya'qub) menjawab: 'Hanya kepada Allah aku mengadukan kesusahan dan kesedihanku, dan aku mengetahui dari Allah apa yang tidak kamu ketahui.'",
+    "arab": "قَالَ إِنَّمَآ أَشْكُوا۟ بَثِّى وَحُزْنِىٓ إِلَى ٱللَّهِ وَأَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ",
+    "terjemah": "Dia (Ya'qub) menjawab, 'Hanya kepada Allah aku mengadukan kesusahan dan kesedihanku, dan aku mengetahui dari Allah apa yang tidak kamu ketahui.'",
     "sumber": "QS. Yusuf: 86",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/sura/12/86"
    },
    "faedah": "Tumpahkan seluruh kepedihan hanya kepada Allah melalui doa dan prasangka yang baik.",
    "latar_faedah": "langit",
@@ -628,7 +629,88 @@
     "husnuzan"
    ],
    "id": "ep029-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Kepada siapa sebenarnya tempat terbaik untuk menumpahkan seluruh kesedihan hidup kita?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdoa",
+     "stiker": [
+      "lantern",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat putra bungsunya ditahan di Mesir menyusul hilangnya Yusuf bertahun-tahun silam, hati Nabi Ya'qub kembali tersayat hebat.",
+      "label": "Ujian Bertubi Menimpa",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "storm",
+       "cloud"
+      ]
+     },
+     {
+      "narasi": "Beliau menangis siang dan malam hingga kedua matanya memutih, namun lisannya pantang mengeluh kepada makhluk.",
+      "label": "Menangis Tanpa Mengeluh",
+      "ikon": [
+       "tetes_air",
+       "jam"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "water drop",
+       "clock"
+      ]
+     },
+     {
+      "narasi": "Dengan penuh keyakinan beliau memasrahkan seluruh asa kepada Allah, menanti mukjizat yang mempertemukan kembali semua putranya.",
+      "label": "Pasrah Penuh Keyakinan",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunrise",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tumpahkan seluruh kepedihan hanya kepada Allah lewat doa dan prasangka yang baik.",
+     "ikon": [
+      "sajadah"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "prayer mat",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Adukanlah setiap duka hanya kepada-Nya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/DgtF5_ST2V8/",
+   "fb": "https://www.facebook.com/reel/1145762854750536",
+   "yt": "https://youtube.com/shorts/SPwADbU3pnc",
+   "waktu_posting": "2026-12-08T22:38:12"
   },
   {
    "menit": "43:30",
