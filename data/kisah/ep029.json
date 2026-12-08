@@ -493,11 +493,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "قَالَ ٱرْجِعْ إِلَىٰ رَبِّكَ فَسْـَٔلْهُ مَا بَالُ ٱلنِّسْوَةِ ٱلَّـٰتِى قَطَّعْنَ أَيْدِيَهُنَّ",
-    "terjemah": "Yusuf berkata: 'Kembalilah kepada tuanmu dan tanyakan kepadanya bagaimana halnya wanita-wanita yang telah melukai tangannya.'",
+    "arab": "...قَالَ ارْجِعْ إِلَىٰ رَبِّكَ فَاسْأَلْهُ مَا بَالُ النِّسْوَةِ اللَّاتِي قَطَّعْنَ أَيْدِيَهُنَّ...",
+    "terjemah": "...Dia (Yusuf) berkata, 'Kembalilah kepada tuanmu dan tanyakan kepadanya bagaimana halnya wanita-wanita yang telah melukai tangannya...'",
     "sumber": "QS. Yusuf: 50",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/12?from=50&to=50"
    },
    "faedah": "Jaga nama baik dan integritas diri agar kebenaran terpancar dengan nyata.",
    "latar_faedah": "kitab",
@@ -507,7 +508,90 @@
     "kebenaran"
    ],
    "id": "ep029-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Nabi Yusuf justru menolak keluar saat pintu penjara dibukakan untuknya?",
+     "ikon": [
+      "pintu"
+     ],
+     "ilustrasi": "pintu",
+     "stiker": [
+      "door",
+      "key",
+      "lock"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat utusan raja membawa perintah pembebasan, Nabi Yusuf 'alaihissalam tidak langsung melangkah keluar begitu saja.",
+      "label": "Menolak Bebas Terburu-buru",
+      "ikon": [
+       "kunci",
+       "pintu"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "scroll",
+       "key",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Beliau meminta kasus fitnah masa lalunya diusut tuntas, agar kebenaran terbukti nyata di hadapan khalayak ramai.",
+      "label": "Menuntut Penyelidikan Tuntas",
+      "ikon": [
+       "timbangan",
+       "gulungan"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "scale",
+       "scroll",
+       "court"
+      ]
+     },
+     {
+      "narasi": "Setelah para wanita dan istri pejabat mengakui kesuciannya, barulah beliau keluar dengan nama yang bersih.",
+      "label": "Keluar dengan Kehormatan",
+      "ikon": [
+       "cahaya",
+       "jejak"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunlight",
+       "footsteps"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari jaga integritas dan nama baik kita, karena kebebasan sejati lahir dari kehormatan yang terjaga.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Kebebasan tanpa kehormatan tidak ada artinya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/Dgs6dY4BsMk/",
+   "fb": "https://www.facebook.com/reel/4125816777725598",
+   "yt": "https://youtube.com/shorts/LeTbsC0hu5c",
+   "waktu_posting": "2026-12-08T20:57:52"
   },
   {
    "menit": "40:20",
