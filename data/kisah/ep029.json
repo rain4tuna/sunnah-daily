@@ -140,11 +140,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "يَـٰصَـٰحِبَىِ ٱلسِّجْنِ ءَأَرْبَابٌ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ",
+    "arab": "يٰصَاحِبَيِ السِّجْنِ ءَاَرْبَابٌ مُّتَفَرِّقُوْنَ خَيْرٌ اَمِ اللّٰهُ الْوَاحِدُ الْقَهَّارُ",
     "terjemah": "Wahai kedua penghuni penjara, manakah yang lebih baik, tuhan-tuhan yang bermacam-macam itu ataukah Allah Yang Maha Esa lagi Maha Perkasa?",
     "sumber": "QS. Yusuf: 39",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/12?from=39&to=39"
    },
    "faedah": "Gunakan setiap kesempatan untuk mengenalkan tauhid dan kebaikan dengan tutur kata santun.",
    "latar_faedah": "lentera",
@@ -154,7 +155,85 @@
     "kesabaran"
    ],
    "id": "ep029-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Di balik jeruji penjara yang sempit, pintu dakwah tauhid justru terbuka sangat luas.",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "pintu",
+     "stiker": [
+      "key",
+      "door",
+      "prison"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Dua pemuda penjara mendatangi Nabi Yusuf 'alaihissalam karena terpikat kemuliaan akhlaknya untuk meminta tafsir mimpi.",
+      "label": "Meminta Tafsir Mimpi",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "dream"
+      ]
+     },
+     {
+      "narasi": "Sebelum menafsirkan mimpi, Nabi Yusuf memanfaatkan momen ini untuk mengajak mereka mengesakan Allah dan meninggalkan syirik.",
+      "label": "Mengajak Kepada Tauhid",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Beliau menegaskan bahwa tiada tuhan beraneka ragam yang lebih baik dari Allah Yang Maha Esa lagi Perkasa.",
+      "label": "Allah Yang Maha Esa",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "light",
+       "sun"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Manfaatkanlah setiap kesempatan untuk mengenalkan tauhid dan menebarkan kebaikan dengan tutur kata yang santun.",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "star",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini untuk diamalkan.",
+     "narasi": "Simpan video ini untuk diamalkan. Peluang dakwah selalu ada di mana pun kita berada. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgrmkYRuA7p/",
+   "fb": "https://www.facebook.com/reel/3265088947034964",
+   "yt": "https://youtube.com/shorts/W6G_nBziSPg",
+   "waktu_posting": "2026-12-08T08:44:30"
   },
   {
    "menit": "19:15",
