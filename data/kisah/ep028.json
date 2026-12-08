@@ -865,11 +865,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "فَمَنِ اضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَا إِثْمَ عَلَيْهِ ۚ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ",
-    "terjemah": "Tetapi barangsiapa dalam keadaan terpaksa (memakannya) sedang dia tidak menginginkannya dan tidak (pula) melampaui batas, maka tidak ada dosa baginya. Sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.",
+    "arab": "... فَمَنِ اضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَا إِثْمَ عَلَيْهِ ۚ إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ",
+    "terjemah": "... Tetapi barang siapa terpaksa (memakannya), bukan karena menginginkannya dan tidak (pula) melampaui batas, maka tidak ada dosa baginya. Sungguh, Allah Maha Pengampun, Maha Penyayang.",
     "sumber": "QS. Al-Baqarah: 173",
-    "derajat_kata_ustadz": "",
-    "dari_video": false
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/2?from=173&to=173"
    },
    "faedah": "Kondisi darurat demi menyelamatkan sesama membolehkan tindakan yang asalnya terlarang dalam syariat.",
    "latar_faedah": "masjid",
@@ -879,7 +880,90 @@
     "kemudahan syariat"
    ],
    "id": "ep028-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bolehkah menyentuh lawan jenis demi menyelamatkannya saat keadaan darurat?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "panik",
+     "stiker": [
+      "heart",
+      "road"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Seorang pemuda bertanya tentang menolong wanita tua bukan mahram yang menjadi korban kejahatan di jalan.",
+      "label": "Pertanyaan Tentang Keadaan Darurat",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "kota_malam",
+      "tokoh": "berjalan",
+      "stiker": [
+       "road",
+       "street"
+      ]
+     },
+     {
+      "narasi": "Ustadz menjelaskan, syariat mewajibkan pertolongan segera saat ada korban celaka, tertabrak, atau tenggelam tanpa perlu ragu.",
+      "label": "Wajib Segera Menolong Korban",
+      "ikon": [
+       "jam",
+       "tetes_air"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "panik",
+      "stiker": [
+       "clock",
+       "water"
+      ]
+     },
+     {
+      "narasi": "Kaidah syariat menegaskan kondisi darurat membolehkan larangan, karena menyelamatkan jiwa manusia jauh lebih utama.",
+      "label": "Darurat Membolehkan Larangan",
+      "ikon": [
+       "timbangan",
+       "kitab"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "tokoh": "duduk_membaca",
+      "stiker": [
+       "scale",
+       "book"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kondisi darurat demi menyelamatkan sesama membolehkan tindakan yang asalnya terlarang dalam syariat.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "sunlight",
+      "dawn"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Menyelamatkan nyawa selalu didahulukan dalam syariat Islam. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgrDZwPzDmG/",
+   "fb": "https://www.facebook.com/reel/1201085672656355",
+   "yt": "https://youtube.com/shorts/8I_MYGymOqo",
+   "waktu_posting": "2026-12-08T03:37:23"
   }
  ]
 }
