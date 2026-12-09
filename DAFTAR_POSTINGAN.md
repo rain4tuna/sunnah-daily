@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 251 video. Waktu dalam WIB, terbaru di atas.
+Total: 252 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 09 Dec 2026 11.58 | h058 | Doa Diam-Diam untuk Saudaramu | HR. Muslim no. 2732 (shahih) | [IG](https://www.instagram.com/reel/DgtxgUSBGtF/) · [YouTube](https://youtube.com/shorts/pRZFY71PJmU) · [FB](https://www.facebook.com/reel/1164524369276205) |
 | 09 Dec 2026 07.51 | ep030-01 | Bayi Dihanyutkan Justru Selamat | QS. Al-Qashash: 7 | [IG](https://www.instagram.com/reel/DgtVMHUB-D-/) · [YouTube](https://youtube.com/shorts/iuMzZf_vQOg) · [FB](https://www.facebook.com/reel/4591611597780580) |
 | 09 Dec 2026 05.38 | ep029-06 | Sabar Indah di Tengah Ujian | QS. Yusuf: 86 | [IG](https://www.instagram.com/reel/DgtF5_ST2V8/) · [YouTube](https://youtube.com/shorts/SPwADbU3pnc) · [FB](https://www.facebook.com/reel/1145762854750536) |
 | 09 Dec 2026 03.57 | ep029-05 | Menjaga Kehormatan di Atas Segalanya | QS. Yusuf: 50 | [IG](https://www.instagram.com/reel/Dgs6dY4BsMk/) · [YouTube](https://youtube.com/shorts/LeTbsC0hu5c) · [FB](https://www.facebook.com/reel/4125816777725598) |

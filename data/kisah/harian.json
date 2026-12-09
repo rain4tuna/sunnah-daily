@@ -6766,7 +6766,7 @@
    ],
    "id": "h058",
    "topik": "Mendoakan saudara tanpa sepengetahuannya",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -6774,7 +6774,84 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu mendoakan kebaikan untuk temanmu tanpa pernah ia mengetahuinya?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdoa",
+     "stiker": [
+      "prayer rug",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Mendoakan saudara muslim saat ia tidak tahu adalah amalan mulia yang sangat dekat dengan keikhlasan.",
+      "label": "Ikhlas Mendoakan Saudara",
+      "ikon": [
+       "hati",
+       "lentera"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "night",
+       "prayer rug"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda, saat kita mendoakan saudara dari kejauhan, malaikat mendoakan hal serupa untuk kita.",
+      "label": "Malaikat Mengaminkan Doamu",
+      "ikon": [
+       "bintang",
+       "cahaya"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "stars",
+       "night sky"
+      ]
+     },
+     {
+      "narasi": "Setiap doa tulus untuk saudaramu ternyata akan kembali menjadi kebaikan bagi dirimu sendiri.",
+      "label": "Kebaikan Kembali Kepadamu",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "garden",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Malam ini, sebutlah nama saudaramu dalam sujud dan doa tanpa perlu ia mengetahuinya.",
+     "ikon": [
+      "sajadah"
+     ],
+     "ilustrasi": "doa_malam",
+     "tokoh": "berdoa",
+     "stiker": [
+      "prayer rug",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Mendoakan orang lain diam-diam sesungguhnya mendatangkan kebaikan bagi diri sendiri. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgtxgUSBGtF/",
+   "fb": "https://www.facebook.com/reel/1164524369276205",
+   "yt": "https://youtube.com/shorts/pRZFY71PJmU",
+   "waktu_posting": "2026-12-09T04:58:44"
   },
   {
    "judul_hook": "Jabat Tangan Penggugur Dosa",
