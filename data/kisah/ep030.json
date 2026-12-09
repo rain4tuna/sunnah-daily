@@ -258,11 +258,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَحَرَّمْنَا عَلَيْهِ الْمَرَاضِعَ مِن قَبْلُ",
-    "terjemah": "Dan Kami cegah dia menyusu kepada perempuan-perempuan yang menyusui sebelum itu.",
+    "arab": "وَحَرَّمْنَا عَلَيْهِ الْمَرَاضِعَ مِنْ قَبْلُ فَقَالَتْ هَلْ أَدُلُّكُمْ عَلَىٰ أَهْلِ بَيْتٍ يَكْفُلُونَهُ لَكُمْ وَهُمْ لَهُ نَاصِحُونَ",
+    "terjemah": "Dan Kami cegah dia (Musa) menyusu kepada perempuan-perempuan yang mau menyusui(-nya) sebelum itu; maka berkatalah dia (saudara perempuan Musa), 'Maukah aku tunjukkan kepadamu keluarga yang akan memeliharanya untukmu dan mereka dapat berlaku baik kepadanya?'",
     "sumber": "QS. Al-Qashash: 12",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/28?from=12&to=12"
    },
    "faedah": "Rencana Allah amat sempurna dan janji-Nya pasti ditepati dengan cara tak terduga.",
    "latar_faedah": "kitab",
@@ -272,7 +273,94 @@
     "kesabaran ibu"
    ],
    "id": "ep030-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "https://akubelajarmengerti.blogspot.com/2013/"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa bayi Musa menolak menyusu kepada seluruh wanita di seantero istana Mesir?",
+     "ikon": [
+      "rumah"
+     ],
+     "ilustrasi": "pintu",
+     "stiker": [
+      "palace",
+      "door",
+      "cup"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Bayi Musa menangis kencang kelaparan di istana, namun menolak air susu wanita mana pun.",
+      "label": "Musa Menolak Disusui Istana",
+      "ikon": [
+       "gelas",
+       "tetes_air"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "milk",
+       "cup",
+       "palace"
+      ]
+     },
+     {
+      "narasi": "Allah mengharamkan air susu wanita lain demi menepati janji-Nya kepada sang ibu kandung.",
+      "label": "Ketetapan dan Janji Allah",
+      "ikon": [
+       "kunci",
+       "hati"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "key",
+       "lock",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Lewat petunjuk kakaknya, sang ibu dipanggil hingga Musa kembali menyusu bahkan digaji istana.",
+      "label": "Kembali ke Ibu Kandung",
+      "ikon": [
+       "koin",
+       "rumah"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "coins",
+       "house",
+       "door"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Rencana Allah amat sempurna dan janji-Nya pasti ditepati dengan cara tak terduga.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "sunrise",
+      "light",
+      "sun"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Janji Allah tak pernah meleset sedikit pun. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DguLj-Nh97F/",
+   "fb": "https://www.facebook.com/reel/1052202674566464",
+   "yt": "https://youtube.com/shorts/2yAskXsUWNo",
+   "waktu_posting": "2026-12-09T08:46:28"
   },
   {
    "menit": "16:38",

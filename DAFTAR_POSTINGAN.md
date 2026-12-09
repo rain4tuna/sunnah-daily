@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 253 video. Waktu dalam WIB, terbaru di atas.
+Total: 254 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 09 Dec 2026 15.46 | ep030-03 | Menolak Susu Setiap Wanita | QS. Al-Qashash: 12 | [IG](https://www.instagram.com/reel/DguLj-Nh97F/) · [YouTube](https://youtube.com/shorts/2yAskXsUWNo) · [FB](https://www.facebook.com/reel/1052202674566464) |
 | 09 Dec 2026 13.49 | ep030-02 | Musuh Menyayangi Anak Musuhnya | QS. Thaha: 39 | [IG](https://www.instagram.com/reel/Dgt-MHJRXYi/) · [YouTube](https://youtube.com/shorts/soZZyVt_NJU) · [FB](https://www.facebook.com/reel/2400179987415990) |
 | 09 Dec 2026 11.58 | h058 | Doa Diam-Diam untuk Saudaramu | HR. Muslim no. 2732 (shahih) | [IG](https://www.instagram.com/reel/DgtxgUSBGtF/) · [YouTube](https://youtube.com/shorts/pRZFY71PJmU) · [FB](https://www.facebook.com/reel/1164524369276205) |
 | 09 Dec 2026 07.51 | ep030-01 | Bayi Dihanyutkan Justru Selamat | QS. Al-Qashash: 7 | [IG](https://www.instagram.com/reel/DgtVMHUB-D-/) · [YouTube](https://youtube.com/shorts/iuMzZf_vQOg) · [FB](https://www.facebook.com/reel/4591611597780580) |
