@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 254 video. Waktu dalam WIB, terbaru di atas.
+Total: 255 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 09 Dec 2026 18.57 | h059 | Jabat Tangan Penggugur Dosa | HR. Abu Dawud no. 5212 dan Tirmidzi no. 2727 (shahih) | [IG](https://www.instagram.com/reel/DguheCxSc1Y/) · [YouTube](https://youtube.com/shorts/gW0FaeJzBR4) · [FB](https://www.facebook.com/reel/1848659833116376) |
 | 09 Dec 2026 15.46 | ep030-03 | Menolak Susu Setiap Wanita | QS. Al-Qashash: 12 | [IG](https://www.instagram.com/reel/DguLj-Nh97F/) · [YouTube](https://youtube.com/shorts/2yAskXsUWNo) · [FB](https://www.facebook.com/reel/1052202674566464) |
 | 09 Dec 2026 13.49 | ep030-02 | Musuh Menyayangi Anak Musuhnya | QS. Thaha: 39 | [IG](https://www.instagram.com/reel/Dgt-MHJRXYi/) · [YouTube](https://youtube.com/shorts/soZZyVt_NJU) · [FB](https://www.facebook.com/reel/2400179987415990) |
 | 09 Dec 2026 11.58 | h058 | Doa Diam-Diam untuk Saudaramu | HR. Muslim no. 2732 (shahih) | [IG](https://www.instagram.com/reel/DgtxgUSBGtF/) · [YouTube](https://youtube.com/shorts/pRZFY71PJmU) · [FB](https://www.facebook.com/reel/1164524369276205) |

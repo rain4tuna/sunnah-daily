@@ -6888,7 +6888,7 @@
    ],
    "id": "h059",
    "topik": "Berjabat tangan ketika bertemu",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Sebagian peneliti (mis. Zubair Ali Zai) melemahkan sanad ini karena perawi Al-Ajlah, namun Al-Albani menshahihkannya dan Al-Arnauth menilainya shahih lighairihi karena jalur-jalur lain.",
@@ -6896,7 +6896,84 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Sering kita anggap basa-basi, padahal jabat tangan bisa menggugurkan dosa dalam sekejap.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdiri",
+     "stiker": [
+      "heart",
+      "sunlight"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sunnahnya saat bertemu, kita saling mengucap salam lalu berjabat tangan dengan hangat dan tulus.",
+      "label": "Ucapkan Salam dan Jabat Tangan",
+      "ikon": [
+       "pintu",
+       "cahaya"
+      ],
+      "ilustrasi": "pintu",
+      "tokoh": "berjalan",
+      "stiker": [
+       "door",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda, dua muslim yang berjabat tangan akan diampuni sebelum mereka berpisah.",
+      "label": "Dosa Diampuni Sebelum Berpisah",
+      "ikon": [
+       "kitab",
+       "timbangan"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "scales"
+      ]
+     },
+     {
+      "narasi": "Amalan ringan ini menumbuhkan rasa sayang, apalagi jika disertai senyuman dan sapaan kabar yang tulus.",
+      "label": "Eratkan Kasih Sayang Sesama Muslim",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "tokoh": "berbagi",
+      "stiker": [
+       "heart",
+       "window"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mulai hari ini, sapa saudaramu dengan salam dan sambut tangannya penuh kehangatan.",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berjalan",
+     "stiker": [
+      "garden",
+      "star"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jangan lewatkan gugurnya dosa di setiap pertemuan. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DguheCxSc1Y/",
+   "fb": "https://www.facebook.com/reel/1848659833116376",
+   "yt": "https://youtube.com/shorts/gW0FaeJzBR4",
+   "waktu_posting": "2026-12-09T11:57:58"
   },
   {
    "judul_hook": "Diundang? Ini Sunnahnya",
