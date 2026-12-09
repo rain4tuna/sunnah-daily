@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 256 video. Waktu dalam WIB, terbaru di atas.
+Total: 257 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 10 Dec 2026 01.37 | ep030-05 | Adab Wanita Mulia Menjaga Diri | QS. Al-Qashash: 23 | [IG](https://www.instagram.com/reel/DgvPNFFSItM/) · [YouTube](https://youtube.com/shorts/jh4D3pCMwC8) · [FB](https://www.facebook.com/reel/1148229781440906) |
 | 09 Dec 2026 21.22 | ep030-04 | Penolong Tanpa Nama Diabadikan | QS. Al-Qashash: 20 | [IG](https://www.instagram.com/reel/DguyADqJmsh/) · [YouTube](https://youtube.com/shorts/9aLpxa6SIew) · [FB](https://www.facebook.com/reel/1127983020049676) |
 | 09 Dec 2026 18.57 | h059 | Jabat Tangan Penggugur Dosa | HR. Abu Dawud no. 5212 dan Tirmidzi no. 2727 (shahih) | [IG](https://www.instagram.com/reel/DguheCxSc1Y/) · [YouTube](https://youtube.com/shorts/gW0FaeJzBR4) · [FB](https://www.facebook.com/reel/1848659833116376) |
 | 09 Dec 2026 15.46 | ep030-03 | Menolak Susu Setiap Wanita | QS. Al-Qashash: 12 | [IG](https://www.instagram.com/reel/DguLj-Nh97F/) · [YouTube](https://youtube.com/shorts/2yAskXsUWNo) · [FB](https://www.facebook.com/reel/1052202674566464) |

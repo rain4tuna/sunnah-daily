@@ -501,11 +501,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "قَالَتَا لَا نَسْقِي حَتَّىٰ يُصْدِرَ الرِّعَاءُ ۖ وَأَبُونَا شَيْخٌ كَبِيرٌ",
-    "terjemah": "Kedua wanita itu berkata: Kami tidak dapat memberi minum sampai para penggembala itu memulangkan ternaknya, sedang ayah kami adalah orang tua yang telah lanjut usia.",
+    "arab": "...قَالَتَا لَا نَسْقِي حَتَّىٰ يُصْدِرَ الرِّعَاءُ ۖ وَأَبُونَا شَيْخٌ كَبِيرٌ",
+    "terjemah": "Kedua wanita itu berkata, 'Kami tidak dapat memberi minum (ternak kami) sampai para penggembala itu memulangkan (ternaknya), sedang ayah kami adalah orang tua yang telah lanjut usia.'",
     "sumber": "QS. Al-Qashash: 23",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/28?from=23&to=23"
    },
    "faedah": "Menjaga rasa malu dan adab pergaulan adalah perhiasan terbaik bagi seorang muslimah.",
    "latar_faedah": "lentera",
@@ -515,7 +516,89 @@
     "kehormatan diri"
    ],
    "id": "ep030-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana wanita salehah menjaga diri saat harus mengantre air di tengah kerumunan lelaki?",
+     "ikon": [
+      "sumur"
+     ],
+     "ilustrasi": "air",
+     "tokoh": "berdiri",
+     "stiker": [
+      "well",
+      "water"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Tiba di Madyan dengan lelah, Nabi Musa melihat orang-orang berebut mengambil air dari sumur.",
+      "label": "Berebut Air di Madyan",
+      "ikon": [
+       "sumur",
+       "tetes_air"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "desert",
+       "well"
+      ]
+     },
+     {
+      "narasi": "Di belakang kerumunan, dua wanita menahan ternaknya agar tidak bercampur baur dengan kaum lelaki.",
+      "label": "Menjaga Jarak dan Malu",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "tokoh": "berdiri",
+      "stiker": [
+       "ground",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Mereka sabar menunggu sisa air, terpaksa keluar karena ayah mereka telah lanjut usia.",
+      "label": "Sabar Menanti Giliran",
+      "ikon": [
+       "jam",
+       "tetes_air"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "tokoh": "berdiri",
+      "stiker": [
+       "water drop",
+       "home"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Menjaga rasa malu dan adab pergaulan adalah perhiasan terbaik bagi seorang muslimah.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "light",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Teladani kemuliaan adab wanita salehah dalam menjaga kehormatan diri. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgvPNFFSItM/",
+   "fb": "https://www.facebook.com/reel/1148229781440906",
+   "yt": "https://youtube.com/shorts/jh4D3pCMwC8",
+   "waktu_posting": "2026-12-09T18:37:23"
   },
   {
    "menit": "18:58",
