@@ -141,11 +141,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَأَلْقَيْتُ عَلَيْكَ مَحَبَّةً مِّنِّي",
+    "arab": "... وَأَلْقَيْتُ عَلَيْكَ مَحَبَّةً مِّنِّي ...",
     "terjemah": "Dan Aku telah melimpahkan kepadamu kasih sayang yang datang dari-Ku.",
     "sumber": "QS. Thaha: 39",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/surah/20/39"
    },
    "faedah": "Jika Allah berkehendak melindungi seorang hamba, musuh pun dijadikan-Nya penyayang.",
    "latar_faedah": "langit",
@@ -155,7 +156,86 @@
     "pertolongan Allah"
    ],
    "id": "ep030-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana bisa bayi Musa selamat justru di dalam istana musuh terbesarnya?",
+     "ikon": [
+      "rumah"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "palace",
+      "river"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Peti bayi Musa hanyut hingga terdampar, lalu ditemukan istri Fir'aun yang mendambakan anak.",
+      "label": "Peti Terdampar di Istana",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "river",
+       "box"
+      ]
+     },
+     {
+      "narasi": "Allah menanamkan rasa cinta mendalam ke setiap hati yang memandang wajah mungilnya.",
+      "label": "Rasa Cinta dari Allah",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Bahkan Fir'aun yang kejam luluh oleh permohonan istrinya untuk menjadikannya anak angkat.",
+      "label": "Hati Musuh yang Luluh",
+      "ikon": [
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "tokoh": "berdiri",
+      "stiker": [
+       "palace",
+       "door"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Saat Allah berkehendak melindungi hamba-Nya, musuh paling kejam pun dijadikan-Nya penyayang.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "light",
+      "shield"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang.",
+     "narasi": "Simpan video ini sekarang. Perlindungan Allah selalu hadir dengan cara tak terduga. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/Dgt-MHJRXYi/",
+   "fb": "https://www.facebook.com/reel/2400179987415990",
+   "yt": "https://youtube.com/shorts/soZZyVt_NJU",
+   "waktu_posting": "2026-12-09T06:49:14"
   },
   {
    "menit": "10:28",
