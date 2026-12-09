@@ -1,0 +1,383 @@
+{
+ "episode": 30,
+ "judul": "Sirah Nabawiyah #30 - Kisah Bani Israil 3",
+ "url": "https://www.youtube.com/watch?v=jYFWDgwlhMM",
+ "kisah": [
+  {
+   "menit": "05:20",
+   "judul_hook": "Bayi Dihanyutkan Justru Selamat",
+   "narasi_hook": "Bagaimana mungkin seorang bayi dihanyutkan ke sungai deras demi menyelamatkannya dari kekejaman Fir'aun?",
+   "latar_hook": "laut",
+   "adegan": [
+    {
+     "narasi": "Saat Fir'aun membantai setiap bayi laki-laki Bani Israil, ibunda Nabi Musa diilhamkan oleh Allah untuk menyusuinya terlebih dahulu.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Ketika rasa takut mencekam, sang ibu meletakkan bayinya ke dalam peti lalu menghanyutkannya ke Sungai Nil dengan keyakinan penuh kepada janji Allah.",
+     "latar": "laut"
+    },
+    {
+     "narasi": "Allah berjanji akan mengembalikan bayi itu ke pangkuannya dan menjadikannya salah seorang rasul utusan-Nya.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَأَوْحَيْنَا إِلَىٰ أُمِّ مُوسَىٰ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِي الْيَمِّ وَلَا تَخَافِي وَلَا تَحْزَنِي ۖ إِنَّا رَادُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ الْمُرْسَلِينَ",
+    "terjemah": "Dan Kami ilhamkan kepada ibunda Musa, 'Susuilah dia (Musa). Apabila engkau khawatir terhadapnya, hanyutkanlah dia ke sungai (Nil). Janganlah engkau takut dan janganlah bersedih hati, sesungguhnya Kami akan mengembalikannya kepadamu dan menjadikannya salah seorang rasul.'",
+    "sumber": "QS. Al-Qashash: 7",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/28?from=7&to=7"
+   },
+   "faedah": "Tawakal kepada ketetapan Allah mendatangkan jalan keluar dari ketakutan paling besar.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "tawakal",
+    "janji Allah",
+    "kisah Nabi Musa"
+   ],
+   "id": "ep030-01",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana mungkin seorang bayi dihanyutkan ke sungai deras justru diselamatkan oleh Allah?",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "air",
+     "stiker": [
+      "river",
+      "water"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat Fir'aun membantai setiap bayi laki-laki Bani Israil, Allah mengilhamkan ibunda Nabi Musa untuk menyusuinya terlebih dahulu.",
+      "label": "Ilham Menyusui Bayi",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "house",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Ketika rasa takut mencekam, sang ibu meletakkannya ke dalam peti, lalu menghanyutkannya ke Sungai Nil dengan penuh keyakinan.",
+      "label": "Dihanyutkan ke Sungai Nil",
+      "ikon": [
+       "tetes_air",
+       "hati"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "river",
+       "water"
+      ]
+     },
+     {
+      "narasi": "Allah berjanji akan mengembalikan bayi itu ke pangkuannya, bahkan menjadikannya salah seorang rasul utusan-Nya.",
+      "label": "Janji Pemulangan dan Kerasulan",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tawakal kepada ketetapan Allah pasti mendatangkan jalan keluar dari ketakutan paling besar.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Tulis Aamiin di komentar",
+     "narasi": "Tulis Aamiin di komentar. Keyakinan kepada janji Allah selalu membawa keselamatan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgtVMHUB-D-/",
+   "fb": "https://www.facebook.com/reel/4591611597780580",
+   "yt": "https://youtube.com/shorts/iuMzZf_vQOg",
+   "waktu_posting": "2026-12-09T00:51:26"
+  },
+  {
+   "menit": "07:14",
+   "judul_hook": "Musuh Menyayangi Anak Musuhnya",
+   "narasi_hook": "Tahukah Anda rahasia bagaimana bayi Musa bisa selamat di pangkuan musuh terbesarnya?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Peti bayi Musa hanyut dan terdampar di dekat istana Fir'aun, lalu ditemukan oleh istri Fir'aun yang merindukan anak.",
+     "latar": "laut"
+    },
+    {
+     "narasi": "Allah menanamkan rasa cinta yang luar biasa ke dalam hati siapa pun yang memandang wajah mungil Nabi Musa.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Bahkan Fir'aun yang amat kejam pun luluh oleh permohonan istrinya agar anak ini tidak dibunuh dan dijadikan anak angkat.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَأَلْقَيْتُ عَلَيْكَ مَحَبَّةً مِّنِّي",
+    "terjemah": "Dan Aku telah melimpahkan kepadamu kasih sayang yang datang dari-Ku.",
+    "sumber": "QS. Thaha: 39",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Jika Allah berkehendak melindungi seorang hamba, musuh pun dijadikan-Nya penyayang.",
+   "latar_faedah": "langit",
+   "tema": [
+    "kasih sayang Allah",
+    "takdir",
+    "pertolongan Allah"
+   ],
+   "id": "ep030-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "10:28",
+   "judul_hook": "Menolak Susu Setiap Wanita",
+   "narasi_hook": "Mengapa bayi Musa menolak menyusu kepada seluruh wanita di seantero istana Mesir?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Bayi Musa menangis kencang kelaparan di dalam istana, namun ia menolak air susu dari wanita mana pun yang dipanggil istana.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Allah telah mengharamkan bagi Musa air susu wanita-wanita lain demi menepati janji-Nya kepada sang ibu kandung.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Lewat petunjuk kakak perempuannya, ibunda Musa dipanggil dan akhirnya Musa menyusu kembali kepada ibunya sendiri bahkan digaji oleh istana.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَحَرَّمْنَا عَلَيْهِ الْمَرَاضِعَ مِن قَبْلُ",
+    "terjemah": "Dan Kami cegah dia menyusu kepada perempuan-perempuan yang menyusui sebelum itu.",
+    "sumber": "QS. Al-Qashash: 12",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Rencana Allah amat sempurna dan janji-Nya pasti ditepati dengan cara tak terduga.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "janji Allah",
+    "hikmah ilahi",
+    "kesabaran ibu"
+   ],
+   "id": "ep030-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "16:38",
+   "judul_hook": "Penolong Tanpa Nama Diabadikan",
+   "narasi_hook": "Nama lelaki ini tak pernah disebut Al-Qur'an, tapi kisahnya dibaca sepanjang masa.",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Ketika rencana pembunuhan Nabi Musa dimusyawarahkan oleh para pembesar Mesir, datanglah seorang lelaki bergegas dari ujung kota.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Lelaki ini memberi peringatan tulus agar Musa segera keluar dari kota demi menyelamatkan jiwanya dari kezaliman penguasa.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Al-Qur'an tidak menyebutkan namanya, karena yang utama di sisi Allah adalah kebaikan amal yang diperbuatnya.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَجَاءَ رَجُلٌ مِّنْ أَقْصَى الْمَدِينَةِ يَسْعَىٰ قَالَ يَا مُوسَىٰ إِنَّ الْمَلَأَ يَأْتَمِرُونَ بِكَ لِيَقْتُلُوكَ فَاخْرُجْ إِنِّي لَكَ مِنَ النَّاصِحِينَ",
+    "terjemah": "Dan datanglah seorang laki-laki dari ujung kota bergegas seraya berkata: Wahai Musa, sesungguhnya para pembesar sedang berunding tentang kamu untuk membunuhmu, maka keluarlah, sesungguhnya aku termasuk orang yang memberi nasihat kepadamu.",
+    "sumber": "QS. Al-Qashash: 20",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Berbuat baiklah dengan ikhlas tanpa perlu mengejar pengakuan nama dan ketenaran.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "keikhlasan",
+    "nasihat",
+    "amal saleh"
+   ],
+   "id": "ep030-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "18:08",
+   "judul_hook": "Adab Wanita Mulia Menjaga Diri",
+   "narasi_hook": "Bagaimana sikap dua wanita salehah di Madyan saat harus memberi minum ternak?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Tiba di Madyan dalam keadaan lelah dan lapar, Nabi Musa melihat orang-orang berebut mengambil air dari sumur.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Di belakang kerumunan itu, tampak dua orang wanita menahan kambing-kambingnya agar tidak bercampur baur dengan kaum lelaki.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Mereka sabar menunggu giliran dan hanya mengambil sisa air karena ayah mereka sudah sangat tua dan tak mampu datang.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "قَالَتَا لَا نَسْقِي حَتَّىٰ يُصْدِرَ الرِّعَاءُ ۖ وَأَبُونَا شَيْخٌ كَبِيرٌ",
+    "terjemah": "Kedua wanita itu berkata: Kami tidak dapat memberi minum sampai para penggembala itu memulangkan ternaknya, sedang ayah kami adalah orang tua yang telah lanjut usia.",
+    "sumber": "QS. Al-Qashash: 23",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Menjaga rasa malu dan adab pergaulan adalah perhiasan terbaik bagi seorang muslimah.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "adab",
+    "rasa malu",
+    "kehormatan diri"
+   ],
+   "id": "ep030-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "18:58",
+   "judul_hook": "Doa Mengetuk Pintu Kebaikan",
+   "narasi_hook": "Doa singkat apa yang dipanjatkan Nabi Musa ketika lapar dan tak berdaya?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Setelah membantu kedua wanita Madyan mengambil air sumur sendirian, Nabi Musa berteduh di bawah naungan pohon.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Dalam kondisi perut kosong berhari-hari tanpa bekal, beliau tidak meminta-minta kepada manusia melainkan mengadu kepada Rabb-nya.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Musa berdoa memohon kebaikan apa pun yang Allah turunkan baginya, dan Allah membukakan rezeki, tempat tinggal, serta jodoh.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+    "terjemah": "Ya Tuhanku, sesungguhnya aku sangat memerlukan sesuatu kebaikan yang Engkau turunkan kepadaku.",
+    "sumber": "QS. Al-Qashash: 24",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Mengadukan segala kesulitan hanya kepada Allah mendatangkan jalan keluar penuh keberkahan.",
+   "latar_faedah": "langit",
+   "tema": [
+    "doa",
+    "bertawakal",
+    "rezeki"
+   ],
+   "id": "ep030-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "22:34",
+   "judul_hook": "Dua Kriteria Pegawai Terbaik",
+   "narasi_hook": "Apa dua sifat utama yang membuat seorang pekerja layak diandalkan sepenuhnya?",
+   "latar_hook": "tenda",
+   "adegan": [
+    {
+     "narasi": "Putri orang saleh di Madyan mengusulkan kepada ayahnya agar mempekerjakan Nabi Musa untuk menggembala ternak mereka.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Ia melihat dua sifat istimewa pada diri Musa: al-qawiyyu yakni kuat dan ahli di bidangnya, serta al-amin yakni amanah dan dapat dipercaya.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Kekuatan tanpa amanah memicu pengkhianatan, sedangkan amanah tanpa keahlian membuat pekerjaan terlantar.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "يَا أَبَتِ اسْتَأْجِرْهُ ۖ إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ الْأَمِينُ",
+    "terjemah": "Wahai ayahku, ambillah ia sebagai orang yang bekerja pada kita, karena sesungguhnya orang yang paling baik yang engkau ambil untuk bekerja ialah orang yang kuat lagi dapat dipercaya.",
+    "sumber": "QS. Al-Qashash: 26",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Keberhasilan amanah dunia maupun akhirat bertumpu pada kompetensi dan kejujuran.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "amanah",
+    "profesionalisme",
+    "akhlak mulia"
+   ],
+   "id": "ep030-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "38:40",
+   "judul_hook": "Dakwah Lembut Kepada Penguasa",
+   "narasi_hook": "Mengapa Allah memerintahkan Musa berucap lembut kepada Fir'aun yang amat lalim?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Allah mengutus Nabi Musa dan Nabi Harun kepada Fir'aun yang telah melampaui batas dan mengaku sebagai tuhan.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Meski menghadapi penjahat terbesar di bumi, Allah tetap memerintahkan keduanya untuk menyampaikan dakwah dengan tutur kata yang lemah lembut.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Tujuan utama dakwah adalah memberi kesempatan kepada orang lain untuk ingat dan takut kepada Allah, bukan mencari permusuhan.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "فَقُولَا لَهُ قَوْلًا لَّيِّنًا لَّعَلَّهُ يَتَذَكَّرُ أَوْ يَخْشَىٰ",
+    "terjemah": "Maka berbicaralah kamu berdua kepadanya dengan kata-kata yang lemah lembut, mudah-mudahan ia ingat atau takut.",
+    "sumber": "QS. Thaha: 44",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Sampaikanlah kebenaran dengan kelembutan akhlak agar hati terbuka menerima hidayah.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "adab dakwah",
+    "kelembutan",
+    "hikmah"
+   ],
+   "id": "ep030-08",
+   "status": "Belum"
+  }
+ ]
+}

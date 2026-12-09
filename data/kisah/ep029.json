@@ -747,7 +747,8 @@
     "persaudaraan"
    ],
    "id": "ep029-07",
-   "status": "Belum"
+   "status": "Dilewati",
+   "layak": false
   },
   {
    "menit": "46:00",
@@ -770,11 +771,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "فَلَمَّآ أَن جَآءَ ٱلْبَشِيرُ أَلْقَىٰهُ عَلَىٰ وَجْهِهِۦ فَٱرْتَدَّ بَصِيرًا",
-    "terjemah": "Maka ketika telah tiba pembawa kabar gembira itu, diusapkannya baju itu ke wajahnya, lalu kembalilah penglihatannya.",
+    "arab": "فَلَمَّا أَنْ جَاءَ الْبَشِيرُ أَلْقَاهُ عَلَىٰ وَجْهِهِ فَارْتَدَّ بَصِيرًا...",
+    "terjemah": "Maka ketika telah tiba pembawa kabar gembira itu, diusapkannya baju itu ke wajahnya (Ya'qub), lalu kembalilah penglihatannya.",
     "sumber": "QS. Yusuf: 96",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/12?from=96&to=96"
    },
    "faedah": "Kesabaran panjang dalam ketaatan kelak berbuah kebahagiaan yang menghapus segala air mata.",
    "latar_faedah": "kitab",
@@ -784,7 +786,13 @@
     "syukur"
    ],
    "id": "ep029-08",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Ada dua kekeliruan dalam kalimat penutup: (1) Peristiwa pulihnya penglihatan Nabi Ya'qub terjadi di kediamannya di Kan'an (Palestina), bukan langsung bersujud di Mesir. Mereka baru berangkat dan berkumpul di Mesir pada fase berikutnya (QS. Yusuf: 99-100). (2) Sujud yang dilakukan keluarga di Mesir (QS. Yusuf: 100: {وَخَرُّوا لَهُ سُجَّدًا}) menurut kesepakatan mufassir adalah sujud penghormatan dan pemuliaan (sujud tahiyyah wa ikram) kepada Nabi Yusuf sebagai pemenuhan takwil mimpinya di masa kecil, bukan sekadar 'sujud syukur'.",
+    "sumber_cek": []
+   },
+   "layak": false
   }
  ]
 }
