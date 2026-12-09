@@ -383,11 +383,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَجَاءَ رَجُلٌ مِّنْ أَقْصَى الْمَدِينَةِ يَسْعَىٰ قَالَ يَا مُوسَىٰ إِنَّ الْمَلَأَ يَأْتَمِرُونَ بِكَ لِيَقْتُلُوكَ فَاخْرُجْ إِنِّي لَكَ مِنَ النَّاصِحِينَ",
-    "terjemah": "Dan datanglah seorang laki-laki dari ujung kota bergegas seraya berkata: Wahai Musa, sesungguhnya para pembesar sedang berunding tentang kamu untuk membunuhmu, maka keluarlah, sesungguhnya aku termasuk orang yang memberi nasihat kepadamu.",
+    "arab": "وَجَاءَ رَجُلٌ مِّنْ أَقْصَى الْمَدِينَةِ يَسْعَىٰ قَالَ يَا مُوسَىٰ إِنَّ الْمَلَأَ يَأْتَمِرُونَ بِكَ لِيَقْتُلُوكَ فَاخْرُجْ إِنِّي لَكَ مِنَ النَّاصِحِينَ",
+    "terjemah": "Dan datanglah seorang laki-laki bergegas dari ujung kota seraya berkata, 'Wahai Musa, sesungguhnya para pembesar sedang berunding tentang dirimu untuk membunuhmu. Maka, keluarlah (dari kota ini)! Sesungguhnya aku termasuk orang yang memberi nasihat kepadamu.'",
     "sumber": "QS. Al-Qashash: 20",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/28?from=20&to=20"
    },
    "faedah": "Berbuat baiklah dengan ikhlas tanpa perlu mengejar pengakuan nama dan ketenaran.",
    "latar_faedah": "kitab",
@@ -397,7 +398,87 @@
     "amal saleh"
    ],
    "id": "ep030-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Lelaki ini kisahnya abadi di Al-Qur'an, meski namanya tak pernah disebutkan sama sekali.",
+     "ikon": [
+      "quran"
+     ],
+     "ilustrasi": "quran",
+     "stiker": [
+      "holy book",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat para pembesar Mesir bermusyawarah membunuh Nabi Musa, seorang lelaki bergegas dari ujung kota.",
+      "label": "Rencana Keji Pembesar Mesir",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "city",
+       "footprints"
+      ]
+     },
+     {
+      "narasi": "Dengan tulus, ia memberi peringatan agar Musa segera keluar demi menyelamatkan diri dari kezaliman.",
+      "label": "Peringatan Tulus Penyelamat Jiwa",
+      "ikon": [
+       "pintu"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "door",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Namanya tak pernah dituliskan, karena di sisi Allah ketulusan amal jauh melampaui sebuah nama.",
+      "label": "Kebaikan Amal Paling Utama",
+      "ikon": [
+       "timbangan",
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "tokoh": "berdiri",
+      "stiker": [
+       "scale",
+       "heart"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Berbuat baiklah dengan ikhlas tanpa perlu mengejar pengakuan nama dan ketenaran manusia.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berbagi",
+     "stiker": [
+      "lantern",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini pengingat ikhlas",
+     "narasi": "Simpan video ini pengingat ikhlas. Kebaikan yang tulus akan selalu abadi di sisi Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/DguyADqJmsh/",
+   "fb": "https://www.facebook.com/reel/1127983020049676",
+   "yt": "https://youtube.com/shorts/9aLpxa6SIew",
+   "waktu_posting": "2026-12-09T14:22:09"
   },
   {
    "menit": "18:08",
