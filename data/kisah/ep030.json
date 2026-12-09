@@ -621,11 +621,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
-    "terjemah": "Ya Tuhanku, sesungguhnya aku sangat memerlukan sesuatu kebaikan yang Engkau turunkan kepadaku.",
+    "arab": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰ إِلَى الظِّلِّ فَقَالَ رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+    "terjemah": "Maka dia (Musa) memberi minum (ternak) kedua perempuan itu, kemudian dia berpindah ke tempat yang teduh lalu berdoa, 'Ya Tuhanku, sesungguhnya aku sangat memerlukan suatu kebaikan (rezeki) yang Engkau turunkan kepadaku.'",
     "sumber": "QS. Al-Qashash: 24",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/surah/28?verse=24"
    },
    "faedah": "Mengadukan segala kesulitan hanya kepada Allah mendatangkan jalan keluar penuh keberkahan.",
    "latar_faedah": "langit",
@@ -635,7 +636,88 @@
     "rezeki"
    ],
    "id": "ep030-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Doa singkat apa yang dipanjatkan Nabi Musa ketika lapar dan tak berdaya?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "night",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Usai membantu mengambilkan air dari sumur, Nabi Musa berteduh di bawah naungan pohon.",
+      "label": "Berteduh di Bawah Pohon",
+      "ikon": [
+       "sumur",
+       "pohon_kurma"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "well",
+       "tree",
+       "water"
+      ]
+     },
+     {
+      "narasi": "Perutnya kosong berhari-hari tanpa bekal, namun beliau tidak meminta kepada manusia melainkan mengadu kepada Rabb-nya.",
+      "label": "Mengadu Hanya Kepada Allah",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "night",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Musa memohon kebaikan apa pun yang diturunkan-Nya, lalu Allah membukakan rezeki, tempat tinggal, hingga jodoh.",
+      "label": "Pintu Kebaikan Terbuka",
+      "ikon": [
+       "pintu",
+       "rumah"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "house",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mengadukan kesulitan hanya kepada Allah pasti mendatangkan jalan keluar yang penuh keberkahan.",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "key"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Bersandarlah kepada Allah saat lapar dan tak berdaya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgvpdgKv1uL/",
+   "fb": "https://www.facebook.com/reel/1500378005333457",
+   "yt": "https://youtube.com/shorts/3dPlKmpsUVE",
+   "waktu_posting": "2026-12-09T22:26:44"
   },
   {
    "menit": "22:34",
