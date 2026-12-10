@@ -146,11 +146,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "قَالَ رَبُّكُمْ وَرَبُّ آبَائِكُمُ الْأَوَّلِينَ",
-    "terjemah": "Musa berkata: Dia adalah Tuhanmu dan Tuhan nenek moyangmu yang terdahulu.",
+    "arab": "قَالَ رَبُّكُمْ وَرَبُّ آبَائِكُمُ الْأَوَّلِينَ",
+    "terjemah": "Dia (Musa) berkata, 'Tuhanmu dan Tuhan nenek moyangmu yang terdahulu.'",
     "sumber": "QS. Asy-Syu'ara: 26",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/26?from=26&to=26"
    },
    "faedah": "Gunakan logika sehat dan kebenaran fitrah saat menjelaskan ajaran tauhid kepada orang lain.",
    "latar_faedah": "kitab",
@@ -160,7 +161,89 @@
     "logika fitrah"
    ],
    "id": "ep031-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Narasi kisah bersumber langsung dari Al-Qur'an (QS. Asy-Syu'ara: 23–29). Sebagai catatan konteks, Fir'aun 'terbungkam' secara hujah/argumen akal sehat, sehingga ia kemudian beralih mencela Nabi Musa sebagai orang gila (ayat 27) dan mengancam akan memenjarakannya (ayat 29).",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRJ22Dlm9LO6Ye4TcxysM5FQrp7UZ3kVoZpji-an5oGwK9Z_Qoa3RHYtaS8ZNHuC2q1CuTd8Hx9fpgNwFxIdkQRXqFRcOaMGQMA_hQ5e7A0O2pYsnBp1E6mLK3A8jGkcqnHVnr4WxNMSY665VeGev3",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzBiYTvl6lqLvqAqS4WaJX3gFGyEo92Hxv2QVfY6CP2is5aBAIr4e5QiLASp7eHN5a3aaRXKNxTY3wQoPOKong7sbUKvwvTUfYED3OapcP7GzN36rZiBeiYUBKB5NAPjvtmY7chbFMubhpRQ=="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana cara Nabi Musa mematahkan pengakuan Fir'aun sebagai tuhan semesta alam?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "majelis",
+     "stiker": [
+      "mountain",
+      "sky"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Fir'aun dengan angkuh bertanya kepada Nabi Musa, apa sebenarnya yang dimaksud dengan Rabbul 'Alamin.",
+      "label": "Pertanyaan Angkuh Fir'aun",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "scroll",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Nabi Musa menyajikan argumen nyata bahwa Rabbul 'Alamin adalah Penguasa langit, bumi, dan seisinya.",
+      "label": "Penguasa Semesta Alam",
+      "ikon": [
+       "matahari",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "star"
+      ]
+     },
+     {
+      "narasi": "Musa menegaskan Allah adalah Pencipta nenek moyang Fir'aun terdahulu, hingga ia terbungkam.",
+      "label": "Argumen Yang Membungkam",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "scale",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Gunakan logika sehat dan kebenaran fitrah saat menjelaskan ajaran tauhid kepada orang lain.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Begitulah kebenaran fitrah membungkam keangkuhan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgxWffHuWHt/",
+   "fb": "https://www.facebook.com/reel/3777503679068973",
+   "yt": "https://youtube.com/shorts/GS-D7L-WUsE",
+   "waktu_posting": "2026-12-10T14:19:19"
   },
   {
    "menit": "17:05",
