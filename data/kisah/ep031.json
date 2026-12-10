@@ -281,7 +281,7 @@
     "mukjizat"
    ],
    "id": "ep031-03",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -289,7 +289,81 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa para penyihir terhebat Mesir mendadak bersujud di hadapan Nabi Musa?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "sun",
+      "ground"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Fir'aun mengumpulkan para tukang sihir terbaik untuk menandingi mukjizat Nabi Musa di hadapan khalayak ramai pada hari perayaan.",
+      "label": "Tantangan Terbuka Hari Perayaan",
+      "ikon": [
+       "kalender"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "calendar",
+       "ground"
+      ]
+     },
+     {
+      "narasi": "Mereka melempar tali dan tongkat, lalu menyihir pandangan khalayak seolah menjadi ular yang merayap cepat.",
+      "label": "Sihir Memperdaya Pandangan",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "rope",
+       "stick",
+       "dust"
+      ]
+     },
+     {
+      "narasi": "Namun ketika tongkat Nabi Musa berubah nyata dan melahap semuanya, mereka sadar ini mukjizat lalu seketika bersujud.",
+      "label": "Seketika Bersujud Mengakui Kebenaran",
+      "ikon": [
+       "sajadah"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "stick",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Segeralah tunduk dan berlapang dada menerima kebenaran begitu dalil yang jelas telah nyata.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan.",
+     "narasi": "Simpan agar mudah diamalkan. Bersiaplah selalu tunduk pada kebenaran. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/DgyAiYyIi3i/",
+   "fb": "https://www.facebook.com/reel/1590286759572089",
+   "yt": "https://youtube.com/shorts/GWUqAIAi2EM",
+   "waktu_posting": "2026-12-10T20:27:11"
   },
   {
    "menit": "20:30",

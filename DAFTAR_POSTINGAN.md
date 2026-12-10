@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 264 video. Waktu dalam WIB, terbaru di atas.
+Total: 265 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 11 Dec 2026 03.27 | ep031-03 | Seketika Tunduk di Hadapan Kebenaran | QS. Asy-Syu'ara: 46-47 | [IG](https://www.instagram.com/reel/DgyAiYyIi3i/) · [YouTube](https://youtube.com/shorts/GWUqAIAi2EM) · [FB](https://www.facebook.com/reel/1590286759572089) |
 | 10 Dec 2026 21.19 | ep031-02 | Logika Sederhana Membungkam Sang Diktator | QS. Asy-Syu'ara: 26 | [IG](https://www.instagram.com/reel/DgxWffHuWHt/) · [YouTube](https://youtube.com/shorts/GS-D7L-WUsE) · [FB](https://www.facebook.com/reel/3777503679068973) |
 | 10 Dec 2026 18.55 | h061 | Tamu Datang, Tanda Iman | HR. Bukhari no. 6019 (shahih) | [IG](https://www.instagram.com/reel/DgxGBJBhRhN/) · [YouTube](https://youtube.com/shorts/0ZCPa3OxkRs) · [FB](https://www.facebook.com/reel/1561222512556185) |
 | 10 Dec 2026 17.31 | ep031-01 | Mengakui Kesalahan Tanpa Banyak Alasan | QS. Asy-Syu'ara': 20 | [IG](https://www.instagram.com/reel/Dgw8UXAujfD/) · [YouTube](https://youtube.com/shorts/xtVajhW-ekg) · [FB](https://www.facebook.com/reel/1058715127283458) |
