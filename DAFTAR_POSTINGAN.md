@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 262 video. Waktu dalam WIB, terbaru di atas.
+Total: 263 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 10 Dec 2026 18.55 | h061 | Tamu Datang, Tanda Iman | HR. Bukhari no. 6019 (shahih) | [IG](https://www.instagram.com/reel/DgxGBJBhRhN/) · [YouTube](https://youtube.com/shorts/0ZCPa3OxkRs) · [FB](https://www.facebook.com/reel/1561222512556185) |
 | 10 Dec 2026 17.31 | ep031-01 | Mengakui Kesalahan Tanpa Banyak Alasan | QS. Asy-Syu'ara': 20 | [IG](https://www.instagram.com/reel/Dgw8UXAujfD/) · [YouTube](https://youtube.com/shorts/xtVajhW-ekg) · [FB](https://www.facebook.com/reel/1058715127283458) |
 | 10 Dec 2026 15.48 | ep030-08 | Dakwah Lembut Kepada Penguasa | QS. Thaha: 44 | [IG](https://www.instagram.com/reel/DgwwpArhdmT/) · [YouTube](https://youtube.com/shorts/-Z0zHvOTMVs) · [FB](https://www.facebook.com/reel/1863747848000687) |
 | 10 Dec 2026 11.53 | h060 | Diundang? Ini Sunnahnya | HR. Bukhari no. 5173 (shahih) | [IG](https://www.instagram.com/reel/DgwVvchpPcJ/) · [YouTube](https://youtube.com/shorts/P1WV3oMTcdw) · [FB](https://www.facebook.com/reel/1930616041242226) |

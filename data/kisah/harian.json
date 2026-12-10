@@ -7131,7 +7131,7 @@
    ],
    "id": "h061",
    "topik": "Memuliakan tamu",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -7139,7 +7139,84 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah kamu, cara kita menyambut tamu ternyata berkaitan langsung dengan keimanan?",
+     "ikon": [
+      "pintu"
+     ],
+     "ilustrasi": "pintu",
+     "tokoh": "berdiri",
+     "stiker": [
+      "door",
+      "house"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ bersabda, siapa yang beriman kepada Allah dan hari akhir, hendaklah memuliakan tamunya.",
+      "label": "Cerminan Iman Seseorang",
+      "ikon": [
+       "hati",
+       "rumah"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "home"
+      ]
+     },
+     {
+      "narasi": "Beliau menjelaskan, jamuan istimewa berlangsung sehari semalam, dan hak bertamu adalah tiga hari. Selebihnya bernilai sedekah.",
+      "label": "Hak Menjamu Tamu",
+      "ikon": [
+       "jam",
+       "koin"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "clock",
+       "coins"
+      ]
+     },
+     {
+      "narasi": "Sambutlah dengan ramah dan hidangkan sajian semampunya tanpa memaksakan diri, agar tamu merasa dihargai.",
+      "label": "Sajikan Sesuai Kemampuan",
+      "ikon": [
+       "piring",
+       "roti"
+      ],
+      "ilustrasi": "hidangan",
+      "tokoh": "berbagi",
+      "stiker": [
+       "plate",
+       "bread"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Muliakan setiap tamu yang hadir, sebagai bukti keimanan kita kepada Allah dan hari akhir.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "tokoh": "berdiri",
+     "stiker": [
+      "light",
+      "carpet"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Sambutlah tamu dengan pemuliaan terbaik. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgxGBJBhRhN/",
+   "fb": "https://www.facebook.com/reel/1561222512556185",
+   "yt": "https://youtube.com/shorts/0ZCPa3OxkRs",
+   "waktu_posting": "2026-12-10T11:55:52"
   },
   {
    "judul_hook": "Tetangga Hampir Jadi Ahli Waris",
