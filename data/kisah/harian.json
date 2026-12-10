@@ -7010,7 +7010,7 @@
    ],
    "id": "h060",
    "topik": "Memenuhi undangan",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -7018,7 +7018,83 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernah dapat undangan walimah tapi rasanya malas untuk datang?",
+     "ikon": [
+      "rumah"
+     ],
+     "ilustrasi": "pintu",
+     "tokoh": "berdiri",
+     "stiker": [
+      "door",
+      "house"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Memenuhi undangan walimah pernikahan adalah perintah Rasulullah ﷺ, selama tidak ada halangan atau kemungkaran di dalamnya.",
+      "label": "Perintah Memenuhi Undangan",
+      "ikon": [
+       "kitab",
+       "pintu"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Beliau bersabda tegas, jika diundang hendaklah mendatanginya, sehingga hadir bukanlah sekadar basa-basi sosial semata.",
+      "label": "Bukan Basa-Basi Sosial",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "lamp",
+       "carpet"
+      ]
+     },
+     {
+      "narasi": "Kehadiran kita adalah hadiah berharga yang menggembirakan saudara, menjaga hubungan baik, serta mendatangkan doa keberkahan.",
+      "label": "Hadiah Bagi Tuan Rumah",
+      "ikon": [
+       "hati",
+       "piring"
+      ],
+      "ilustrasi": "hidangan",
+      "tokoh": "berbagi",
+      "stiker": [
+       "plate",
+       "heart"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jika diundang walimah dan tidak ada halangan, datanglah dan doakan tuan rumah.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berdoa",
+     "stiker": [
+      "light",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jangan malas lagi menghadiri undangan kebaikan. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgwVvchpPcJ/",
+   "fb": "https://www.facebook.com/reel/1930616041242226",
+   "yt": "https://youtube.com/shorts/P1WV3oMTcdw",
+   "waktu_posting": "2026-12-10T04:53:38"
   },
   {
    "judul_hook": "Tamu Datang, Tanda Iman",
