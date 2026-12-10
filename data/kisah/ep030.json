@@ -740,11 +740,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "يَا أَبَتِ اسْتَأْجِرْهُ ۖ إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ الْأَمِينُ",
-    "terjemah": "Wahai ayahku, ambillah ia sebagai orang yang bekerja pada kita, karena sesungguhnya orang yang paling baik yang engkau ambil untuk bekerja ialah orang yang kuat lagi dapat dipercaya.",
+    "arab": "قَالَتْ إِحْدَاهُمَا يَا أَبَتِ اسْتَأْجِرْهُ ۖ إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ الْأَمِينُ",
+    "terjemah": "Salah seorang dari kedua (perempuan) itu berkata, 'Wahai ayahku, pekerjakanlah dia! Sesungguhnya orang yang paling baik yang engkau pekerjakan ialah orang yang kuat lagi dapat dipercaya.'",
     "sumber": "QS. Al-Qashash: 26",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/28?from=26&to=26"
    },
    "faedah": "Keberhasilan amanah dunia maupun akhirat bertumpu pada kompetensi dan kejujuran.",
    "latar_faedah": "kitab",
@@ -754,7 +755,87 @@
     "akhlak mulia"
    ],
    "id": "ep030-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apa dua sifat utama yang membuat seorang pekerja layak diandalkan sepenuhnya?",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "key",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Putri orang saleh di Madyan mengusulkan kepada ayahnya agar mempekerjakan Nabi Musa untuk menggembala ternak.",
+      "label": "Usulan Putri Saleh Madyan",
+      "ikon": [
+       "tenda",
+       "sumur"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "tent",
+       "well"
+      ]
+     },
+     {
+      "narasi": "Ia melihat dua sifat istimewa pada Musa: kuat dan ahli, serta amanah dan dapat dipercaya.",
+      "label": "Kuat dan Dapat Dipercaya",
+      "ikon": [
+       "timbangan",
+       "hati"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "scale",
+       "sunrise"
+      ]
+     },
+     {
+      "narasi": "Kekuatan tanpa amanah memicu pengkhianatan, sedangkan amanah tanpa keahlian membuat pekerjaan terlantar.",
+      "label": "Pentingnya Keseimbangan Sifat",
+      "ikon": [
+       "jam",
+       "timbangan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "storm",
+       "scale"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Keberhasilan amanah dunia maupun akhirat bertumpu pada kompetensi dan kejujuran.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "light",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan dua kriteria pekerja terbaik ini. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/DgwBHRatCAj/",
+   "fb": "https://www.facebook.com/reel/1831347551320515",
+   "yt": "https://youtube.com/shorts/1Jx5liywOAE",
+   "waktu_posting": "2026-12-10T01:53:36"
   },
   {
    "menit": "38:40",
