@@ -859,10 +859,11 @@
    "dalil": {
     "jenis": "ayat",
     "arab": "فَقُولَا لَهُ قَوْلًا لَّيِّنًا لَّعَلَّهُ يَتَذَكَّرُ أَوْ يَخْشَىٰ",
-    "terjemah": "Maka berbicaralah kamu berdua kepadanya dengan kata-kata yang lemah lembut, mudah-mudahan ia ingat atau takut.",
+    "terjemah": "Maka berbicaralah kamu berdua kepadanya (Fir'aun) dengan tutur kata yang lemah lembut, mudah-mudahan dia sadar atau takut.",
     "sumber": "QS. Thaha: 44",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/20?from=44&to=44"
    },
    "faedah": "Sampaikanlah kebenaran dengan kelembutan akhlak agar hati terbuka menerima hidayah.",
    "latar_faedah": "lentera",
@@ -872,7 +873,84 @@
     "hikmah"
    ],
    "id": "ep030-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Allah tetap memerintahkan Nabi Musa berucap lembut kepada Fir'aun yang amat lalim?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "mountain",
+      "storm"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Allah mengutus Nabi Musa dan Nabi Harun menghadapi Fir'aun yang melampaui batas dan mengaku sebagai tuhan.",
+      "label": "Mengutus Musa dan Harun",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "sand",
+       "scroll"
+      ]
+     },
+     {
+      "narasi": "Meski menghadapi penjahat terbesar di bumi, Allah tetap memerintahkan keduanya berdakwah dengan tutur kata lemah lembut.",
+      "label": "Perintah Berucap Lemah Lembut",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lamp",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Sebab tujuan utama dakwah adalah memberi kesempatan agar ia sadar dan takut kepada Allah, bukan mencari permusuhan.",
+      "label": "Tujuan Dakwah Sejati",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "scale",
+       "heart"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Sampaikanlah kebenaran dengan kelembutan akhlak agar hati terbuka menerima hidayah.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "river"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Kelembutan tutur kata adalah kunci dakwah yang menyentuh hati. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgwwpArhdmT/",
+   "fb": "https://www.facebook.com/reel/1863747848000687",
+   "yt": "https://youtube.com/shorts/-Z0zHvOTMVs",
+   "waktu_posting": "2026-12-10T08:48:45"
   }
  ]
 }

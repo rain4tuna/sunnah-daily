@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 260 video. Waktu dalam WIB, terbaru di atas.
+Total: 261 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 10 Dec 2026 15.48 | ep030-08 | Dakwah Lembut Kepada Penguasa | QS. Thaha: 44 | [IG](https://www.instagram.com/reel/DgwwpArhdmT/) · [YouTube](https://youtube.com/shorts/-Z0zHvOTMVs) · [FB](https://www.facebook.com/reel/1863747848000687) |
 | 10 Dec 2026 11.53 | h060 | Diundang? Ini Sunnahnya | HR. Bukhari no. 5173 (shahih) | [IG](https://www.instagram.com/reel/DgwVvchpPcJ/) · [YouTube](https://youtube.com/shorts/P1WV3oMTcdw) · [FB](https://www.facebook.com/reel/1930616041242226) |
 | 10 Dec 2026 08.53 | ep030-07 | Dua Kriteria Pegawai Terbaik | QS. Al-Qashash: 26 | [IG](https://www.instagram.com/reel/DgwBHRatCAj/) · [YouTube](https://youtube.com/shorts/1Jx5liywOAE) · [FB](https://www.facebook.com/reel/1831347551320515) |
 | 10 Dec 2026 05.26 | ep030-06 | Doa Mengetuk Pintu Kebaikan | QS. Al-Qashash: 24 | [IG](https://www.instagram.com/reel/DgvpdgKv1uL/) · [YouTube](https://youtube.com/shorts/3dPlKmpsUVE) · [FB](https://www.facebook.com/reel/1500378005333457) |
