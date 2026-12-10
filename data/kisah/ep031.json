@@ -267,10 +267,11 @@
    "dalil": {
     "jenis": "ayat",
     "arab": "فَأُلْقِيَ السَّحَرَةُ سَاجِدِينَ ۝ قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ",
-    "terjemah": "Lalu menyungkurlah para penyihir itu seraya bersujud. Mereka berkata: Kami beriman kepada Tuhan semesta alam.",
+    "terjemah": "Lalu para penyihir itu tersungkur bersujud. Mereka berkata, \"Kami beriman kepada Tuhan semesta alam.\"",
     "sumber": "QS. Asy-Syu'ara: 46-47",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.com/26/46-47"
    },
    "faedah": "Segeralah tunduk dan berlapang dada menerima kebenaran begitu dalil yang jelas telah nyata.",
    "latar_faedah": "kitab",
@@ -280,7 +281,15 @@
     "mukjizat"
    ],
    "id": "ep031-03",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   },
   {
    "menit": "20:30",
@@ -304,10 +313,11 @@
    "dalil": {
     "jenis": "ayat",
     "arab": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
-    "terjemah": "Ya Tuhan kami, limpahkanlah kesabaran kepada kami dan wafatkanlah kami dalam keadaan berserah diri (kepada-Mu).",
+    "terjemah": "Ya Tuhan kami, limpahkanlah kesabaran kepada kami dan wafatkanlah kami dalam keadaan berserah diri (muslim).",
     "sumber": "QS. Al-A'raf: 126",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.com/7/126"
    },
    "faedah": "Mintalah curahan kesabaran dari Allah saat menghadapi cobaan berat agar iman tetap teguh.",
    "latar_faedah": "lentera",
@@ -317,7 +327,15 @@
     "doa"
    ],
    "id": "ep031-04",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   },
   {
    "menit": "27:05",
@@ -340,11 +358,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَإِن تُصِبْهُمْ سَيِّئَةٌ يَطَّيَّرُوا بِمُوسَىٰ وَمَن مَّعَهُ",
-    "terjemah": "Dan jika mereka ditimpa kesusahan, mereka lemparkan sebab kesialan itu kepada Musa dan orang-orang yang besertanya.",
+    "arab": "فَإِذَا جَاءَتْهُمُ الْحَسَنَةُ قَالُوا لَنَا هَٰذِهِ ۖ وَإِن تُصِبْهُمْ سَيِّئَةٌ يَطَّيَّرُوا بِمُوسَىٰ وَمَن مَّعَهُ",
+    "terjemah": "Apabila datang kemakmuran kepada mereka, mereka berkata, \"Ini karena (usaha) kami.\" Dan jika mereka ditimpa kesusahan, mereka menganggapnya sebagai kesialan karena Musa dan orang-orang yang bersamanya.",
     "sumber": "QS. Al-A'raf: 131",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.com/7/131"
    },
    "faedah": "Lakukan introspeksi dosa sendiri saat musibah tiba, jangan melemparkan kesalahan kepada orang shalih.",
    "latar_faedah": "lentera",
@@ -354,7 +373,15 @@
     "introspeksi"
    ],
    "id": "ep031-05",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kekeringan sesuai QS. Al-A'raf: 130 (paceklik dan kekurangan buah-buahan).",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   },
   {
    "menit": "28:30",
@@ -363,25 +390,26 @@
    "latar_hook": "kebun",
    "adegan": [
     {
-     "narasi": "Allah menimpakan azab beruntun kepada kaum Fir'aun berupa banjir besar, belalang, kutu busuk, katak, hingga air menjadi darah.",
+     "narasi": "Allah menimpakan azab beruntun kepada kaum Fir'aun berupa topan, belalang, kutu, katak, hingga air menjadi darah.",
      "latar": "kota"
     },
     {
-     "narasi": "Setiap bencana datang menyiksa, mereka memelas meminta Nabi Musa berdoa kepada Allah dan berjanji akan beriman bila azab diangkat.",
+     "narasi": "Setiap kali azab datang, mereka meminta Nabi Musa berdoa kepada Allah dan berjanji akan beriman bila azab itu diangkat.",
      "latar": "kitab"
     },
     {
-     "narasi": "Namun tiap kali azab dilenyapkan, mereka kembali melanggar sumpah dan menganggap peristiwa itu hanya siklus alam belaka.",
+     "narasi": "Namun tiap kali azab dilenyapkan, mereka kembali mengingkari janjinya dan tetap sombong dalam kekafiran.",
      "latar": "gurun"
     }
    ],
    "dalil": {
     "jenis": "ayat",
     "arab": "فَأَرْسَلْنَا عَلَيْهِمُ الطُّوفَانَ وَالْجَرَادَ وَالْقُمَّلَ وَالضَّفَادِعَ وَالدَّمَ آيَاتٍ مُّفَصَّلَاتٍ",
-    "terjemah": "Maka Kami kirimkan kepada mereka taufan, belalang, kutu, katak, dan darah sebagai bukti-bukti yang jelas.",
+    "terjemah": "Maka Kami kirimkan kepada mereka topan, belalang, kutu, katak, dan darah sebagai bukti-bukti yang jelas.",
     "sumber": "QS. Al-A'raf: 133",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.com/7/133"
    },
    "faedah": "Tepati setiap janji kepada Allah tatkala musibah reda dan jangan kembali berbuat maksiat.",
    "latar_faedah": "kitab",
@@ -391,7 +419,15 @@
     "syukur"
    ],
    "id": "ep031-06",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kalimat 'menganggap peristiwa itu hanya siklus alam' tidak ada dasarnya di ayat; diganti sesuai QS. Al-A'raf: 134-135 (mereka mengingkari janji).",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   },
   {
    "menit": "39:20",
@@ -415,10 +451,11 @@
    "dalil": {
     "jenis": "ayat",
     "arab": "قَالَ كَلَّا ۖ إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ",
-    "terjemah": "Musa menjawab: Sekali-kali tidak akan tersusul; sesungguhnya Tuhanku besertaku, Dia akan memberi petunjuk kepadaku.",
+    "terjemah": "Musa menjawab, \"Sekali-kali tidak (akan tersusul); sesungguhnya Tuhanku bersamaku, Dia akan memberi petunjuk kepadaku.\"",
     "sumber": "QS. Asy-Syu'ara: 62",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.com/26/62"
    },
    "faedah": "Tawakal penuh kepada pertolongan Allah akan melahirkan ketenangan di tengah situasi paling genting.",
    "latar_faedah": "laut",
@@ -428,7 +465,15 @@
     "yakin"
    ],
    "id": "ep031-07",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   },
   {
    "menit": "43:05",
@@ -437,25 +482,26 @@
    "latar_hook": "laut",
    "adegan": [
     {
-     "narasi": "Tongkat Nabi Musa membelah Laut Merah menjadi dua belas lorong kering, lalu Fir'aun dan seluruh tentaranya nekat masuk mengejar.",
+     "narasi": "Atas perintah Allah, Nabi Musa memukulkan tongkatnya ke laut hingga terbelah dan terbuka jalan kering, lalu Fir'aun dan tentaranya nekat masuk mengejar.",
      "latar": "laut"
     },
     {
-     "narasi": "Ketika seluruh pasukan musuh berada di tengah palung laut, Allah meruntuhkan kembali dinding air hingga menenggelamkan mereka semua.",
+     "narasi": "Ketika pasukan musuh berada di tengah laut, Allah menyatukan kembali air laut hingga menenggelamkan mereka semua.",
      "latar": "laut"
     },
     {
-     "narasi": "Di ambang sakratul maut Fir'aun berteriak menyatakan iman, namun taubatnya ditolak mentah-mentah dan jasadnya diawetkan sebagai peringatan.",
+     "narasi": "Saat hampir tenggelam Fir'aun menyatakan iman, namun iman itu tidak diterima, dan jasadnya diselamatkan sebagai pelajaran bagi generasi sesudahnya.",
      "latar": "laut"
     }
    ],
    "dalil": {
     "jenis": "ayat",
     "arab": "آلْآنَ وَقَدْ عَصَيْتَ قَبْلُ وَكُنتَ مِنَ الْمُفْسِدِينَ",
-    "terjemah": "Apakah baru sekarang (kamu beriman), padahal sesungguhnya kamu telah durhaka sejak dahulu dan kamu termasuk orang-orang yang berbuat kerusakan?",
+    "terjemah": "Apakah baru sekarang (kamu beriman), padahal sebelumnya kamu telah durhaka dan kamu termasuk orang-orang yang berbuat kerusakan?",
     "sumber": "QS. Yunus: 91",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.com/10/91"
    },
    "faedah": "Segerakan taubat selagi sehat dan bernyawa, sebab penyesalan saat sakratul maut tiada berguna.",
    "latar_faedah": "laut",
@@ -465,7 +511,15 @@
     "akibat kesombongan"
    ],
    "id": "ep031-08",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "'Dua belas lorong' tidak disebut Al-Qur'an (hanya riwayat tafsir yang tidak dipastikan); 'jasadnya diawetkan' keliru, QS. Yunus: 92 menyebut badannya diselamatkan/didamparkan agar menjadi pelajaran. Narasi diperbaiki.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   }
  ]
 }

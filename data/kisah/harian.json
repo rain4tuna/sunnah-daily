@@ -7307,6 +7307,681 @@
     ]
    },
    "layak": true
+  },
+  {
+   "judul_hook": "Sifat yang Bikin Iman Bersinar",
+   "narasi_hook": "Pernah dinasihati karena dianggap terlalu pemalu? Ternyata Rasulullah ﷺ justru membela sifat itu.",
+   "adegan": [
+    {
+     "narasi": "Suatu hari Rasulullah ﷺ melewati seorang Anshar yang sedang menasihati saudaranya agar tidak terlalu pemalu."
+    },
+    {
+     "narasi": "Beliau ﷺ bersabda, biarkan dia, karena sesungguhnya malu itu bagian dari iman."
+    },
+    {
+     "narasi": "Malu yang terpuji adalah malu yang mencegah kita dari maksiat dan perbuatan buruk, baik di depan manusia maupun saat sendirian."
+    },
+    {
+     "narasi": "Jadi jangan malu berbuat baik, tapi milikilah rasa malu untuk berbuat dosa, karena rasa malu seperti ini termasuk bagian dari iman kita."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "دَعْهُ فَإِنَّ الْحَيَاءَ مِنَ الْإِيمَانِ",
+    "terjemah": "Biarkan dia, karena sesungguhnya malu itu bagian dari iman.",
+    "sumber": "HR. Bukhari no. 24",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:24"
+   },
+   "faedah": "Jaga rasa malu kepada Allah, agar ia menahan kita dari perbuatan dosa.",
+   "tema": [
+    "malu",
+    "iman",
+    "akhlak"
+   ],
+   "alasan": "Hadits Abdullah bin Umar dalam Shahih Bukhari (Kitab Al-Iman), juga diriwayatkan Muslim.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h064",
+   "topik": "Malu sebagian dari iman",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Jalan Pintas Menuju Surga?",
+   "narasi_hook": "Mau tahu satu kebiasaan sederhana yang ujungnya bisa mengantar ke surga?",
+   "adegan": [
+    {
+     "narasi": "Kebiasaan itu adalah jujur dalam setiap perkataan, kepada siapa pun dan dalam keadaan apa pun, baik urusan kecil maupun besar."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, sesungguhnya kejujuran menuntun kepada kebaikan, dan kebaikan menuntun ke surga."
+    },
+    {
+     "narasi": "Dan seseorang yang terus berlaku jujur, akhirnya ditulis di sisi Allah sebagai orang yang sangat jujur."
+    },
+    {
+     "narasi": "Sebaliknya, dusta menuntun kepada keburukan, dan keburukan menuntun ke neraka. Maka pilihlah jalan kejujuran sejak sekarang."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، وَإِنَّ الرَّجُلَ لَيَصْدُقُ حَتَّى يَكُونَ صِدِّيقًا",
+    "terjemah": "Sesungguhnya kejujuran menuntun kepada kebaikan, dan kebaikan menuntun ke surga. Seseorang terus berlaku jujur hingga menjadi orang yang sangat jujur.",
+    "sumber": "HR. Bukhari no. 6094 dan Muslim no. 2607",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:6094"
+   },
+   "faedah": "Biasakan jujur mulai hari ini, walau terasa berat dan tidak ada yang melihat.",
+   "tema": [
+    "jujur",
+    "akhlak",
+    "surga"
+   ],
+   "alasan": "Hadits Ibnu Mas'ud, muttafaq 'alaih.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h065",
+   "topik": "Jujur dalam perkataan",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Rincian 'saat bercanda dan berjualan' tidak ada di dalil utama; diganti kalimat umum.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Ucapan Paling Dusta Itu...",
+   "narasi_hook": "Ternyata ada ucapan paling dusta yang sering tidak terucap, cuma tersimpan di dalam hati.",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ bersabda, jauhilah prasangka, karena prasangka adalah ucapan yang paling dusta."
+    },
+    {
+     "narasi": "Prasangka buruk muncul saat kita menuduh orang lain dalam hati tanpa bukti yang jelas."
+    },
+    {
+     "narasi": "Dalam hadits yang sama, beliau ﷺ juga melarang mencari-cari kesalahan orang lain, saling hasad, dan saling membenci."
+    },
+    {
+     "narasi": "Maka saat melihat hal yang meragukan dari saudara kita, carilah kemungkinan yang baik dan jangan terburu menuduh."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِيَّاكُمْ وَالظَّنَّ، فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ، وَلَا تَحَسَّسُوا، وَلَا تَجَسَّسُوا",
+    "terjemah": "Jauhilah prasangka, karena prasangka adalah ucapan yang paling dusta. Janganlah kalian mencari-cari kesalahan dan memata-matai.",
+    "sumber": "HR. Bukhari no. 6064 dan Muslim no. 2563",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:6064"
+   },
+   "faedah": "Bersihkan hati dari prasangka buruk, dan berbaik sangkalah kepada sesama muslim.",
+   "tema": [
+    "prasangka",
+    "akhlak",
+    "hati"
+   ],
+   "alasan": "Hadits Abu Hurairah, muttafaq 'alaih.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h066",
+   "topik": "Menjauhi prasangka buruk",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Salam yang Sering Terlupa",
+   "narasi_hook": "Kita biasa mengucapkan salam saat datang, tapi bagaimana saat mau pamit pulang?",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ mengajarkan, jika seseorang tiba di sebuah majelis, hendaknya ia mengucapkan salam."
+    },
+    {
+     "narasi": "Dan jika ia hendak berdiri meninggalkan majelis, hendaknya ia juga mengucapkan salam."
+    },
+    {
+     "narasi": "Beliau ﷺ menegaskan, salam yang pertama tidaklah lebih utama daripada salam yang terakhir."
+    },
+    {
+     "narasi": "Jadi saat pamit dari kumpulan teman, keluarga, atau pengajian, jangan lupa ucapkan assalamu'alaikum."
+    },
+    {
+     "narasi": "Sunnah ini ringan diamalkan, menebarkan doa keselamatan, dan membuat kita berpisah dengan cara yang baik."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِذَا انْتَهَى أَحَدُكُمْ إِلَى الْمَجْلِسِ فَلْيُسَلِّمْ، فَإِذَا أَرَادَ أَنْ يَقُومَ فَلْيُسَلِّمْ، فَلَيْسَتِ الْأُولَى بِأَحَقَّ مِنَ الْآخِرَةِ",
+    "terjemah": "Jika salah seorang dari kalian sampai di suatu majelis, hendaklah ia mengucapkan salam. Jika ia hendak berdiri (pergi), hendaklah ia mengucapkan salam. Salam yang pertama tidaklah lebih berhak daripada yang terakhir.",
+    "sumber": "HR. Abu Dawud no. 5208 dan Tirmidzi no. 2706",
+    "derajat": "hasan",
+    "penilai": "Tirmidzi: hasan; dishahihkan Syaikh Al-Albani (Shahih Sunan Abi Dawud) dan Ibnu Hibban",
+    "rujukan": "https://sunnah.com/abudawud:5208"
+   },
+   "faedah": "Ucapkan salam saat datang dan juga saat pamit dari setiap majelis.",
+   "tema": [
+    "salam",
+    "adab majelis",
+    "adab"
+   ],
+   "alasan": "Hadits Abu Hurairah; Tirmidzi menilainya hasan, dishahihkan Syaikh Al-Albani dalam Shahih Sunan Abi Dawud dan Ibnu Hibban.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h067",
+   "topik": "Mengucapkan salam saat datang dan pergi dari majelis",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Dua Ayat Penutup Malam",
+   "narasi_hook": "Ada dua ayat pendek yang kalau dibaca di malam hari, Rasulullah ﷺ katakan sudah mencukupi.",
+   "adegan": [
+    {
+     "narasi": "Dua ayat itu adalah dua ayat terakhir surat Al-Baqarah, yaitu ayat 285 dan 286, mulai dari aamanar rasuul."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, siapa yang membaca dua ayat terakhir surat Al-Baqarah pada suatu malam, maka keduanya akan mencukupinya."
+    },
+    {
+     "narasi": "Bacalah kapan saja di waktu malam, misalnya sebelum tidur, agar tidak terlewat."
+    },
+    {
+     "narasi": "Hafalkan pelan-pelan, karena isinya juga penuh doa memohon ampunan dan pertolongan Allah."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ قَرَأَ بِالْآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ",
+    "terjemah": "Barang siapa membaca dua ayat terakhir surat Al-Baqarah pada suatu malam, maka keduanya mencukupinya.",
+    "sumber": "HR. Bukhari no. 5009 dan Muslim no. 808",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:5009"
+   },
+   "faedah": "Yuk biasakan membaca dua ayat terakhir Al-Baqarah setiap malam sebelum tidur.",
+   "tema": [
+    "Al-Baqarah",
+    "dzikir malam",
+    "Al-Qur'an"
+   ],
+   "alasan": "Hadits Abu Mas'ud Al-Badri, muttafaq 'alaih.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h068",
+   "topik": "Membaca dua ayat terakhir Al-Baqarah di malam hari",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Pahala Membebaskan Sepuluh Budak",
+   "narasi_hook": "Bayangkan pahala membebaskan sepuluh budak, cukup dengan dzikir di rumah.",
+   "adegan": [
+    {
+     "narasi": "Dzikirnya: laa ilaaha illallah wahdahu laa syariika lah, lahul mulku wa lahul hamdu wa huwa 'alaa kulli syai-in qodiir."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, siapa membacanya seratus kali dalam sehari, pahalanya setara membebaskan sepuluh budak."
+    },
+    {
+     "narasi": "Ditulis baginya seratus kebaikan, dihapus darinya seratus keburukan, dan ia terlindungi dari setan pada hari itu hingga sore."
+    },
+    {
+     "narasi": "Kamu bisa mencicilnya di sela aktivitas, yang penting genap seratus kali dalam sehari."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ قَالَ: لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، فِي يَوْمٍ مِائَةَ مَرَّةٍ، كَانَتْ لَهُ عَدْلَ عَشْرِ رِقَابٍ",
+    "terjemah": "Barang siapa mengucapkan: Tidak ada sesembahan yang berhak disembah selain Allah semata, tiada sekutu bagi-Nya, milik-Nya kerajaan dan pujian, dan Dia Mahakuasa atas segala sesuatu, seratus kali dalam sehari, maka baginya pahala setara membebaskan sepuluh budak.",
+    "sumber": "HR. Bukhari no. 6403 dan Muslim no. 2691",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:6403"
+   },
+   "faedah": "Sempatkan membaca dzikir tahlil ini seratus kali setiap hari.",
+   "tema": [
+    "dzikir",
+    "tahlil",
+    "pahala"
+   ],
+   "alasan": "Hadits Abu Hurairah, muttafaq 'alaih; keutamaan seratus kebaikan, penghapusan seratus keburukan dan perlindungan dari setan ada dalam lanjutan hadits yang sama.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h069",
+   "topik": "Dzikir laa ilaaha illallah wahdahu laa syariika lah",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Dosa Sebanyak Buih Lautan",
+   "narasi_hook": "Dosa kita mungkin sudah menumpuk, tapi ada dzikir ringan yang bisa menggugurkannya.",
+   "adegan": [
+    {
+     "narasi": "Dzikir itu adalah subhanallah wa bihamdih, artinya Mahasuci Allah dan segala puji bagi-Nya."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, siapa mengucapkannya seratus kali dalam sehari, maka kesalahannya digugurkan."
+    },
+    {
+     "narasi": "Walaupun kesalahan itu sebanyak buih di lautan. Bayangkan, betapa luasnya ampunan Allah bagi hamba yang mau berdzikir."
+    },
+    {
+     "narasi": "Ucapkan sambil berjalan, menunggu, atau sebelum tidur, sampai genap seratus kali dalam sehari. Kalimatnya pendek dan ringan di lisan."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ قَالَ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، فِي يَوْمٍ مِائَةَ مَرَّةٍ، حُطَّتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ",
+    "terjemah": "Barang siapa mengucapkan subhanallah wa bihamdih seratus kali dalam sehari, maka kesalahan-kesalahannya digugurkan walaupun sebanyak buih di lautan.",
+    "sumber": "HR. Bukhari no. 6405 dan Muslim no. 2691",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:6405"
+   },
+   "faedah": "Basahi lisan dengan subhanallah wa bihamdih seratus kali setiap hari.",
+   "tema": [
+    "dzikir",
+    "tasbih",
+    "ampunan"
+   ],
+   "alasan": "Hadits Abu Hurairah, muttafaq 'alaih.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h070",
+   "topik": "Membaca subhanallah wa bihamdih",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Sebelum Berangkat Jumatan",
+   "narasi_hook": "Sebelum berangkat shalat Jumat, ada satu sunnah yang sering terlewat.",
+   "adegan": [
+    {
+     "narasi": "Sunnah itu adalah mandi pada hari Jumat sebelum berangkat ke masjid."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, apabila salah seorang dari kalian hendak mendatangi shalat Jumat, hendaklah ia mandi."
+    },
+    {
+     "narasi": "Mandilah seperti mandi biasa yang membersihkan seluruh badan, lalu kenakan pakaian yang bersih."
+    },
+    {
+     "narasi": "Dengan begitu kita datang dalam keadaan segar dan tidak mengganggu jamaah lain dengan bau badan. Inilah adab yang diajarkan Rasulullah ﷺ untuk menyambut hari Jumat."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِذَا جَاءَ أَحَدُكُمُ الْجُمُعَةَ فَلْيَغْتَسِلْ",
+    "terjemah": "Apabila salah seorang dari kalian mendatangi shalat Jumat, hendaklah ia mandi.",
+    "sumber": "HR. Bukhari no. 877 dan Muslim no. 844",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:877"
+   },
+   "faedah": "Jangan lewatkan mandi sebelum berangkat shalat Jumat pekan ini.",
+   "tema": [
+    "hari Jumat",
+    "mandi",
+    "kebersihan"
+   ],
+   "alasan": "Hadits Abdullah bin Umar, muttafaq 'alaih.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h071",
+   "topik": "Mandi pada hari Jumat",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Berangkat Jumatan Seperti Berkurban Unta",
+   "narasi_hook": "Datang Jumatan di menit-menit terakhir? Coba dengar pahala yang terlewat.",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ bersabda, siapa mandi di hari Jumat lalu berangkat di waktu pertama, seakan-akan ia berkurban seekor unta."
+    },
+    {
+     "narasi": "Yang datang di waktu kedua seakan berkurban sapi, waktu ketiga domba bertanduk, waktu keempat ayam, dan waktu kelima sebutir telur."
+    },
+    {
+     "narasi": "Saat imam keluar untuk berkhutbah, para malaikat hadir mendengarkan dzikir."
+    },
+    {
+     "narasi": "Maka bersegeralah, semakin awal datang semakin besar pahalanya. Jangan sampai kita baru tiba saat khutbah sudah berjalan."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنِ اغْتَسَلَ يَوْمَ الْجُمُعَةِ غُسْلَ الْجَنَابَةِ ثُمَّ رَاحَ، فَكَأَنَّمَا قَرَّبَ بَدَنَةً، وَمَنْ رَاحَ فِي السَّاعَةِ الثَّانِيَةِ فَكَأَنَّمَا قَرَّبَ بَقَرَةً",
+    "terjemah": "Barang siapa mandi pada hari Jumat seperti mandi janabah lalu berangkat (di waktu pertama), seakan-akan ia berkurban seekor unta. Dan siapa berangkat di waktu kedua, seakan-akan ia berkurban seekor sapi.",
+    "sumber": "HR. Bukhari no. 881 dan Muslim no. 850",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:881"
+   },
+   "faedah": "Jumat ini, yuk berangkat lebih awal ke masjid.",
+   "tema": [
+    "hari Jumat",
+    "bersegera",
+    "pahala"
+   ],
+   "alasan": "Hadits Abu Hurairah, muttafaq 'alaih.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h072",
+   "topik": "Bersegera berangkat shalat Jumat",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Waktu Singkat Doa Dikabulkan",
+   "narasi_hook": "Di hari Jumat ada satu waktu singkat yang sayang sekali kalau terlewat.",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ menyebutkan bahwa di hari Jumat ada satu saat yang istimewa."
+    },
+    {
+     "narasi": "Tidaklah seorang muslim bertepatan dengan saat itu sambil shalat dan memohon sesuatu kepada Allah, melainkan Allah akan memberinya."
+    },
+    {
+     "narasi": "Beliau ﷺ memberi isyarat dengan tangannya bahwa waktu itu sangat singkat."
+    },
+    {
+     "narasi": "Karena itu, perbanyaklah doa di hari Jumat, siapa tahu doa kita bertepatan dengan saat tersebut. Mintalah kebaikan dunia dan akhirat untuk diri sendiri, keluarga, dan kaum muslimin."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "فِيهِ سَاعَةٌ لَا يُوَافِقُهَا عَبْدٌ مُسْلِمٌ وَهُوَ قَائِمٌ يُصَلِّي، يَسْأَلُ اللَّهَ تَعَالَى شَيْئًا، إِلَّا أَعْطَاهُ إِيَّاهُ",
+    "terjemah": "Pada hari itu ada satu saat yang tidaklah seorang hamba muslim bertepatan dengannya, sedang ia berdiri shalat memohon sesuatu kepada Allah, melainkan Allah akan memberikannya.",
+    "sumber": "HR. Bukhari no. 935 dan Muslim no. 852",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:935"
+   },
+   "faedah": "Perbanyak doa di hari Jumat, jangan sia-siakan waktu mustajabnya.",
+   "tema": [
+    "hari Jumat",
+    "doa",
+    "waktu mustajab"
+   ],
+   "alasan": "Hadits Abu Hurairah, muttafaq 'alaih.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h073",
+   "topik": "Waktu mustajab di hari Jumat",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Satu Hari, Dosa Dua Tahun",
+   "narasi_hook": "Ada satu hari puasa yang keutamaannya mencakup dua tahun sekaligus.",
+   "adegan": [
+    {
+     "narasi": "Hari itu adalah hari Arafah, tanggal sembilan Dzulhijjah, saat jamaah haji wukuf di Arafah."
+    },
+    {
+     "narasi": "Bagi yang tidak berhaji, disunnahkan berpuasa pada hari itu."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, puasa hari Arafah, aku berharap kepada Allah agar menghapus dosa setahun sebelumnya dan setahun sesudahnya."
+    },
+    {
+     "narasi": "Siapkan niat sejak malamnya dan ajak keluarga ikut berpuasa. Isi hari itu juga dengan dzikir, doa, dan amal saleh lainnya."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "صِيَامُ يَوْمِ عَرَفَةَ أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ وَالسَّنَةَ الَّتِي بَعْدَهُ",
+    "terjemah": "Puasa hari Arafah, aku berharap kepada Allah agar menghapus (dosa) setahun sebelumnya dan setahun sesudahnya.",
+    "sumber": "HR. Muslim no. 1162",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/muslim:1162b"
+   },
+   "faedah": "Tandai kalender, jangan lewatkan puasa Arafah tahun ini.",
+   "tema": [
+    "puasa Arafah",
+    "Dzulhijjah",
+    "ampunan"
+   ],
+   "alasan": "Hadits Abu Qatadah dalam Shahih Muslim.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h074",
+   "topik": "Puasa Arafah",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Puasa Sehari, Dosa Setahun",
+   "narasi_hook": "Satu hari puasa di bulan Muharram ini punya keutamaan yang luar biasa.",
+   "adegan": [
+    {
+     "narasi": "Puasa itu adalah puasa Asyura, yaitu tanggal sepuluh Muharram dalam kalender hijriah."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, puasa hari Asyura, aku berharap kepada Allah agar menghapus dosa setahun sebelumnya."
+    },
+    {
+     "narasi": "Rasulullah ﷺ sendiri berpuasa pada hari itu dan memerintahkan para sahabat untuk ikut berpuasa juga."
+    },
+    {
+     "narasi": "Jadi saat sepuluh Muharram tiba, niatkan puasa dan ajak orang-orang terdekat agar sama-sama meraih keutamaannya."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "وَصِيَامُ يَوْمِ عَاشُورَاءَ أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ",
+    "terjemah": "Dan puasa hari Asyura, aku berharap kepada Allah agar menghapus (dosa) setahun sebelumnya.",
+    "sumber": "HR. Muslim no. 1162",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/muslim:1162b"
+   },
+   "faedah": "Jangan lewatkan puasa Asyura tanggal sepuluh Muharram nanti.",
+   "tema": [
+    "puasa Asyura",
+    "Muharram",
+    "ampunan"
+   ],
+   "alasan": "Hadits Abu Qatadah dalam Shahih Muslim; Nabi ﷺ berpuasa Asyura dan memerintahkannya (Bukhari dan Muslim dari Ibnu Abbas).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h075",
+   "topik": "Puasa Asyura",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Pahala Puasa Setahun Penuh",
+   "narasi_hook": "Ramadhan sudah selesai, tapi ada bonus pahala yang masih bisa dikejar.",
+   "adegan": [
+    {
+     "narasi": "Bonus itu adalah puasa enam hari di bulan Syawal setelah puasa Ramadhan."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda, siapa berpuasa Ramadhan lalu mengiringinya dengan enam hari dari bulan Syawal, maka seperti puasa setahun penuh."
+    },
+    {
+     "narasi": "Puasanya boleh dikerjakan berurutan atau dipisah-pisah, selama masih di bulan Syawal."
+    },
+    {
+     "narasi": "Kerjakan sedikit demi sedikit agar terasa ringan, dan semoga Allah memudahkan kita menyempurnakannya sebelum Syawal berakhir."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ صَامَ رَمَضَانَ ثُمَّ أَتْبَعَهُ سِتًّا مِنْ شَوَّالٍ كَانَ كَصِيَامِ الدَّهْرِ",
+    "terjemah": "Barang siapa berpuasa Ramadhan lalu mengiringinya dengan enam hari dari bulan Syawal, maka seperti puasa setahun penuh.",
+    "sumber": "HR. Muslim no. 1164",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/muslim:1164a"
+   },
+   "faedah": "Selepas Ramadhan, kejar pahala setahun dengan puasa enam hari Syawal.",
+   "tema": [
+    "puasa Syawal",
+    "Ramadhan",
+    "puasa sunnah"
+   ],
+   "alasan": "Hadits Abu Ayyub Al-Anshari dalam Shahih Muslim.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h076",
+   "topik": "Puasa enam hari di bulan Syawal",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kalimat tentang urutan qadha dan puasa Syawal menyentuh perbedaan pendapat fikih; disederhanakan.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Tanda Umat Ini Masih Baik",
+   "narasi_hook": "Ternyata kebaikan sebuah umat bisa dilihat dari kapan mereka berbuka puasa.",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ bersabda, manusia senantiasa dalam kebaikan selama mereka menyegerakan berbuka."
+    },
+    {
+     "narasi": "Artinya, begitu matahari sudah benar-benar terbenam, langsung berbuka, tidak ditunda-tunda."
+    },
+    {
+     "narasi": "Cukup awali dengan yang ada, misalnya kurma atau seteguk air, lalu tunaikan shalat Maghrib. Tidak perlu menunggu hidangan lengkap tersaji."
+    },
+    {
+     "narasi": "Sunnah ini ringan, tapi menjadi tanda kita mengikuti petunjuk Nabi ﷺ. Ajak keluarga di rumah untuk mengamalkannya bersama."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "لَا يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْفِطْرَ",
+    "terjemah": "Manusia senantiasa dalam kebaikan selama mereka menyegerakan berbuka.",
+    "sumber": "HR. Bukhari no. 1957 dan Muslim no. 1098",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:1957"
+   },
+   "faedah": "Saat waktu berbuka tiba, segerakan berbuka, jangan ditunda.",
+   "tema": [
+    "berbuka puasa",
+    "puasa",
+    "sunnah"
+   ],
+   "alasan": "Hadits Sahl bin Sa'd, muttafaq 'alaih.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h077",
+   "topik": "Menyegerakan berbuka puasa",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   }
  ]
 }
