@@ -401,7 +401,7 @@
     "doa"
    ],
    "id": "ep031-04",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -409,7 +409,80 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana iman yang baru lahir sesaat bisa begitu kokoh menghadapi ancaman maut?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Melihat para penyihirnya beriman, Fir'aun murka dan menuduh mereka bersekongkol dengan Nabi Musa demi merebut kekuasaan.",
+      "label": "Tuduhan Palsu Sang Tiran",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "scroll",
+       "cloud"
+      ]
+     },
+     {
+      "narasi": "Sang tiran lalu menjatuhkan vonis kejam, memotong tangan dan kaki mereka secara bersilang, lalu menyalibnya di pohon kurma.",
+      "label": "Vonis Keji Pohon Kurma",
+      "ikon": [
+       "pohon_kurma"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "palm tree",
+       "lightning"
+      ]
+     },
+     {
+      "narasi": "Namun ancaman itu tak menggoyahkan iman mereka, mereka justru memohon curahan kesabaran agar wafat di atas Islam.",
+      "label": "Doa Memohon Keteguhan Iman",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "water drop",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mintalah limpahan kesabaran kepada Allah saat menghadapi cobaan berat agar iman kita tetap teguh.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "sunrise",
+      "mountain"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar iman tetap teguh",
+     "narasi": "Simpan agar iman tetap teguh. Keteguhan sejati lahir dari doa dan pasrah kepada-Nya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/DgyOQgPud4X/",
+   "fb": "https://www.facebook.com/reel/1509391387720367",
+   "yt": "https://youtube.com/shorts/SV3vXgS8iSs",
+   "waktu_posting": "2026-12-10T22:26:52"
   },
   {
    "menit": "27:05",
