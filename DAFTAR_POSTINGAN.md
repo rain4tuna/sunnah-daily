@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 272 video. Waktu dalam WIB, terbaru di atas.
+Total: 273 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 11 Dec 2026 18.57 | h065 | Jalan Pintas Menuju Surga? | HR. Bukhari no. 6094 dan Muslim no. 2607 (shahih) | [IG](https://www.instagram.com/reel/DgzrDhooyMc/) · [YouTube](https://youtube.com/shorts/GyZYEiS5fqE) · [FB](https://www.facebook.com/reel/1470655084607555) |
 | 11 Dec 2026 18.39 | h064 | Sifat yang Bikin Iman Bersinar | HR. Bukhari no. 24 (shahih) | [IG](https://www.instagram.com/reel/DgzpAKavy_x/) · [YouTube](https://youtube.com/shorts/iy6nYGT6NBA) · [FB](https://www.facebook.com/reel/3758872754259993) |
 | 11 Dec 2026 15.47 | ep031-07 | Rabb-ku Pasti Menunjuki Jalanku | QS. Asy-Syu'ara: 62 | [IG](https://www.instagram.com/reel/DgzVT3qR0bk/) · [YouTube](https://youtube.com/shorts/epTJXEM-BMo) · [FB](https://www.facebook.com/reel/1849918129667009) |
 | 11 Dec 2026 14.12 | ep031-06 | Janji Manis yang Terus Dikhianati | QS. Al-A'raf: 133 | [IG](https://www.instagram.com/reel/DgzKaTJBICX/) · [YouTube](https://youtube.com/shorts/0VKiobEXLiQ) · [FB](https://www.facebook.com/reel/1632871538161004) |

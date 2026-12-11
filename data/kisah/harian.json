@@ -7652,7 +7652,7 @@
    ],
    "id": "h065",
    "topik": "Jujur dalam perkataan",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Rincian 'saat bercanda dan berjualan' tidak ada di dalil utama; diganti kalimat umum.",
@@ -7660,7 +7660,96 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mau tahu kebiasaan sederhana yang ujungnya bisa mengantar kita ke surga?",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berjalan",
+     "stiker": [
+      "key",
+      "path"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Kebiasaan itu adalah jujur dalam setiap perkataan, baik urusan kecil maupun besar.",
+      "label": "Jujur Dalam Setiap Perkataan",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "tokoh": "berdiri",
+      "stiker": [
+       "heart",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda, kejujuran menuntun kepada kebaikan, dan kebaikan menuntun ke surga.",
+      "label": "Kejujuran Menuntun Ke Surga",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Seseorang yang terus berlaku jujur, dicatat di sisi Allah sebagai orang yang sangat jujur.",
+      "label": "Tercatat Sebagai Orang Jujur",
+      "ikon": [
+       "pena",
+       "gulungan"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "tokoh": "duduk_membaca",
+      "stiker": [
+       "pen",
+       "scroll"
+      ]
+     },
+     {
+      "narasi": "Sebaliknya, dusta menuntun ke neraka, maka pilihlah jalan kejujuran sejak sekarang.",
+      "label": "Jauhi Bahaya Dusta",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "takut",
+      "stiker": [
+       "storm",
+       "cloud"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Biasakan jujur mulai hari ini, walau terasa berat dan tiada yang melihat.",
+     "ikon": [
+      "matahari"
+     ],
+     "ilustrasi": "fajar",
+     "tokoh": "berdoa",
+     "stiker": [
+      "sun",
+      "sunrise"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Mulailah jujur demi meraih surga-Nya. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgzrDhooyMc/",
+   "fb": "https://www.facebook.com/reel/1470655084607555",
+   "yt": "https://youtube.com/shorts/GyZYEiS5fqE",
+   "waktu_posting": "2026-12-11T11:57:50"
   },
   {
    "judul_hook": "Ucapan Paling Dusta Itu...",
