@@ -768,7 +768,7 @@
     "yakin"
    ],
    "id": "ep031-07",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -776,7 +776,86 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana menjaga harapan saat seluruh jalan keluar terlihat mustahil dan tertutup?",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "pintu",
+     "stiker": [
+      "door",
+      "key",
+      "road"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Nabi Musa membawa Bani Israil berjalan di keheningan malam, hingga fajar menyingsing di depan hamparan laut yang luas.",
+      "label": "Terhalang Hamparan Laut Merah",
+      "ikon": [
+       "jejak",
+       "tetes_air"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "footprint",
+       "sea",
+       "desert",
+       "dawn"
+      ]
+     },
+     {
+      "narasi": "Melihat kejaran bala tentara Fir'aun dari belakang, Bani Israil dilanda histeria dan ketakutan akan kebinasaan.",
+      "label": "Kepanikan Dikepung Bala Tentara",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "panik",
+      "stiker": [
+       "storm",
+       "cloud",
+       "dust"
+      ]
+     },
+     {
+      "narasi": "Di tengah kegentingan massal itu, Nabi Musa berseru dengan keteguhan iman bahwa Rabb-nya pasti memberi jalan keluar.",
+      "label": "Keyakinan Pertolongan Allah",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "light",
+       "sun",
+       "heart"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tawakal penuh kepada pertolongan Allah akan selalu melahirkan ketenangan di tengah situasi paling genting.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini pengingat tawakal",
+     "narasi": "Simpan video ini pengingat tawakal. Saat jalan terasa tertutup, yakinlah Allah selalu menyertai hamba-Nya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/DgzVT3qR0bk/",
+   "fb": "https://www.facebook.com/reel/1849918129667009",
+   "yt": "https://youtube.com/shorts/epTJXEM-BMo",
+   "waktu_posting": "2026-12-11T08:47:56"
   },
   {
    "menit": "43:05",
