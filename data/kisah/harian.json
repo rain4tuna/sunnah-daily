@@ -7386,7 +7386,7 @@
    ],
    "id": "h063",
    "topik": "Menyayangi yang muda dan menghormati yang tua",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -7394,7 +7394,83 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Ada satu sikap yang jika kita abaikan, Rasulullah ﷺ tidak menganggap kita golongannya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "lamp"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sikap itu adalah menyayangi yang lebih muda dan memuliakan yang lebih tua.",
+      "label": "Sayangi Muda, Hormati Tua",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "tokoh": "berbagi",
+      "stiker": [
+       "carpet",
+       "window"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda, bukan golongan kami yang tak menyayangi anak kecil dan tak menghormati orang tua.",
+      "label": "Peringatan Dari Nabi ﷺ",
+      "ikon": [
+       "kitab",
+       "gulungan"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "scroll"
+      ]
+     },
+     {
+      "narasi": "Wujudnya dengan bersikap lemah lembut pada anak-anak, bertutur sopan, serta mendahulukan tempat duduk bagi orang tua.",
+      "label": "Wujud Lembut dan Sopan",
+      "ikon": [
+       "rumah",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "tokoh": "berdiri",
+      "stiker": [
+       "door",
+       "bench"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Sayangi yang muda dan hormati yang tua, mulai dari dalam rumah kita sendiri.",
+     "ikon": [
+      "rumah"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "home",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Mari jaga sikap ini agar diakui sebagai umat beliau. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/Dgy7JeZo5XM/",
+   "fb": "https://www.facebook.com/reel/1181656634396978",
+   "yt": "https://youtube.com/shorts/2adhmMEzo9g",
+   "waktu_posting": "2026-12-11T04:59:08"
   },
   {
    "judul_hook": "Sifat yang Bikin Iman Bersinar",
