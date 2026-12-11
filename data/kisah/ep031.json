@@ -645,7 +645,7 @@
     "syukur"
    ],
    "id": "ep031-06",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Kalimat 'menganggap peristiwa itu hanya siklus alam' tidak ada dasarnya di ayat; diganti sesuai QS. Al-A'raf: 134-135 (mereka mengingkari janji).",
@@ -653,7 +653,84 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa seseorang begitu mudah melupakan janjinya kepada Allah saat ujian hidupnya mereda?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "takut",
+     "stiker": [
+      "heart",
+      "cloud"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Dahulu, Allah menimpakan azab beruntun kepada kaum Fir'aun berupa topan hingga air menjadi darah.",
+      "label": "Azab beruntun kaum Fir'aun",
+      "ikon": [
+       "awan_hujan",
+       "tetes_air"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "panik",
+      "stiker": [
+       "storm",
+       "water",
+       "rain"
+      ]
+     },
+     {
+      "narasi": "Setiap azab datang, mereka meminta Nabi Musa berdoa dan berjanji akan beriman jika terbebas.",
+      "label": "Janji beriman kepada Allah",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lamp",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Namun saat azab diangkat, mereka selalu mengingkari janji dan kembali sombong dalam kekafiran.",
+      "label": "Mengingkari janji kembali sombong",
+      "ikon": [
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "tokoh": "berdiri",
+      "stiker": [
+       "door",
+       "gate"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tepati setiap janjimu kepada Allah tatkala musibah reda, dan jangan pernah kembali bermaksiat.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "scale",
+      "book"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini untuk pengingat",
+     "narasi": "Simpan video ini untuk pengingat. Jangan sampai kita melupakan ikrar saat badai telah berlalu. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgzKaTJBICX/",
+   "fb": "https://www.facebook.com/reel/1632871538161004",
+   "yt": "https://youtube.com/shorts/0VKiobEXLiQ",
+   "waktu_posting": "2026-12-11T07:12:18"
   },
   {
    "menit": "39:20",
