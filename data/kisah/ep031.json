@@ -893,7 +893,7 @@
     "akibat kesombongan"
    ],
    "id": "ep031-08",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "'Dua belas lorong' tidak disebut Al-Qur'an (hanya riwayat tafsir yang tidak dipastikan); 'jasadnya diawetkan' keliru, QS. Yunus: 92 menyebut badannya diselamatkan/didamparkan agar menjadi pelajaran. Narasi diperbaiki.",
@@ -901,7 +901,88 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Kapankah pintu taubat seorang hamba tertutup rapat tanpa ada lagi ampunan?",
+     "ikon": [
+      "pintu"
+     ],
+     "ilustrasi": "pintu",
+     "stiker": [
+      "door",
+      "lock",
+      "sea"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Atas perintah Allah, Nabi Musa membelah lautan menjadi jalan kering, namun Fir'aun nekat mengejarnya.",
+      "label": "Laut Terbelah Kering",
+      "ikon": [
+       "jejak",
+       "tetes_air"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "sea",
+       "path",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Ketika seluruh pasukan musuh berada di tengah laut, Allah menyatukan kembali air hingga menenggelamkan mereka.",
+      "label": "Tenggelam di Tengah Laut",
+      "ikon": [
+       "tetes_air",
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "panik",
+      "stiker": [
+       "storm",
+       "water",
+       "sea"
+      ]
+     },
+     {
+      "narasi": "Fir'aun baru menyatakan iman saat sakratul maut, namun taubatnya ditolak dan jasadnya diselamatkan sebagai pelajaran.",
+      "label": "Pintu Taubat Tertutup",
+      "ikon": [
+       "kunci",
+       "hati"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "takut",
+      "stiker": [
+       "sea",
+       "wave",
+       "lock"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Segerakanlah bertaubat selagi masih sehat dan bernyawa, karena penyesalan di ujung maut tiada berguna.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "clock",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan video pengingat ini",
+     "narasi": "Bagikan video pengingat ini. Jangan tunda taubat sebelum pintu ampunan benar-benar tertutup rapat. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/Dgz7fm9hcZb/",
+   "fb": "https://www.facebook.com/reel/1223125576957064",
+   "yt": "https://youtube.com/shorts/rLU2aU-4YtU",
+   "waktu_posting": "2026-12-11T14:21:25"
   }
  ]
 }
