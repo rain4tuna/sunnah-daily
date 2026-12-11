@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 275 video. Waktu dalam WIB, terbaru di atas.
+Total: 276 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 12 Dec 2026 05.28 | ep032-02 | Baru Selamat, Kok Minta Berhala? | QS. Al-A'raf: 138 | [IG](https://www.instagram.com/reel/Dg0zLrKhRu4/) · [YouTube](https://youtube.com/shorts/nqguG40u-a4) · [FB](https://www.facebook.com/reel/28634429906230988) |
 | 12 Dec 2026 04.38 | ep032-01 | Mengapa Jasad Firaun Tetap Utuh? | QS. Yunus: 92 | [IG](https://www.instagram.com/reel/Dg0tjHrAmMl/) · [YouTube](https://youtube.com/shorts/r4cW7fQmmtY) · [FB](https://www.facebook.com/reel/3536691366504391) |
 | 11 Dec 2026 21.21 | ep031-08 | Penyesalan yang Terlambat di Lautan | QS. Yunus: 91 | [IG](https://www.instagram.com/reel/Dgz7fm9hcZb/) · [YouTube](https://youtube.com/shorts/rLU2aU-4YtU) · [FB](https://www.facebook.com/reel/1223125576957064) |
 | 11 Dec 2026 18.57 | h065 | Jalan Pintas Menuju Surga? | HR. Bukhari no. 6094 dan Muslim no. 2607 (shahih) | [IG](https://www.instagram.com/reel/DgzrDhooyMc/) · [YouTube](https://youtube.com/shorts/GyZYEiS5fqE) · [FB](https://www.facebook.com/reel/1470655084607555) |

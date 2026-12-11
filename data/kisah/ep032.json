@@ -148,11 +148,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "قَالُوا يَا مُوسَى اجْعَل لَّنَا إِلَٰهًا كَمَا لَهُمْ آلِهَةٌ ۚ قَالَ إِنَّكُمْ قَوْمٌ تَجْهَلُونَ",
-    "terjemah": "Mereka berkata: Wahai Musa, buatkanlah untuk kami sebuah tuhan sebagaimana mereka mempunyai beberapa tuhan. Musa menjawab: Sungguh, kamu adalah kaum yang bodoh.",
+    "arab": "وَجَاوَزْنَا بِبَنِي إِسْرَائِيلَ الْبَحْرَ فَأَتَوْا عَلَىٰ قَوْمٍ يَعْكُفُونَ عَلَىٰ أَصْنَامٍ لَّهُمْ ۚ قَالُوا يَا مُوسَى اجْعَل لَّنَا إِلَٰهًا كَمَا لَهُمْ آلِهَةٌ ۚ قَالَ إِنَّكُمْ قَوْمٌ تَجْهَلُونَ",
+    "terjemah": "Dan Kami seberangkan Bani Israil melintasi laut itu (dengan selamat). Ketika mereka sampai kepada suatu kaum yang tekun menyembah berhala, mereka berkata, 'Wahai Musa, buatkanlah untuk kami tuhan (sesembahan) sebagaimana mereka mempunyai tuhan-tuhan.' Musa menjawab, 'Sungguh, kamu adalah kaum yang bodoh.'",
     "sumber": "QS. Al-A'raf: 138",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/7?from=138&to=138"
    },
    "faedah": "Hindari lingkungan buruk agar hati tidak mudah terpengaruh kebiasaan maksiat dan syirik.",
    "latar_faedah": "lentera",
@@ -162,7 +163,85 @@
     "Bani Israil"
    ],
    "id": "ep032-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana mungkin kaum yang baru diselamatkan dari laut justru meminta berhala sesembahan?",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "sea",
+      "wave"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Setelah selamat menyeberangi laut, Bani Israil berjalan dan menjumpai suatu kaum yang tekun menyembah berhala.",
+      "label": "Melihat Penyembah Berhala",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "kafilah",
+      "tokoh": "berjalan",
+      "stiker": [
+       "desert",
+       "footstep"
+      ]
+     },
+     {
+      "narasi": "Bukannya bersyukur atas mukjizat agung, mereka malah meminta kepada Nabi Musa dibuatkan tuhan sesembahan serupa.",
+      "label": "Meminta Sesembahan Serupa",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "heart",
+       "rock"
+      ]
+     },
+     {
+      "narasi": "Nabi Musa menegur keras bahwa mereka kaum jahil akibat pengaruh buruk perbudakan yang mendarah daging.",
+      "label": "Teguran Keras Nabi Musa",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari jauhi lingkungan yang buruk agar hati kita tidak mudah meniru maksiat dan syirik.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jangan biarkan lingkungan buruk merusak kemurnian iman kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/Dg0zLrKhRu4/",
+   "fb": "https://www.facebook.com/reel/28634429906230988",
+   "yt": "https://youtube.com/shorts/nqguG40u-a4",
+   "waktu_posting": "2026-12-11T22:28:09"
   },
   {
    "menit": "12:00",
