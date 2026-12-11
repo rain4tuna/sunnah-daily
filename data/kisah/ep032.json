@@ -1,0 +1,390 @@
+{
+ "episode": 32,
+ "judul": "Sirah Nabawiyah #32 - Kisah Bani Israil 5",
+ "url": "https://www.youtube.com/watch?v=j11KxbD98CY",
+ "kisah": [
+  {
+   "menit": "01:20",
+   "judul_hook": "Mengapa Jasad Firaun Tetap Utuh?",
+   "narasi_hook": "Tahukah kamu mengapa jasad Firaun tetap utuh meski tenggelam di laut?",
+   "latar_hook": "laut",
+   "adegan": [
+    {
+     "narasi": "Firaun dan seluruh tentaranya ditenggelamkan Allah di Laut Merah pada tanggal sepuluh Muharram.",
+     "latar": "laut"
+    },
+    {
+     "narasi": "Langit dan bumi sama sekali tidak menangisi kebinasaan mereka karena kezhaliman yang telah melampaui batas.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Bani Israil sempat meragukan kematian raja lalim itu, maka Allah mengeluarkan jasad Firaun ke daratan dengan jubah kebesarannya agar menjadi pelajaran abadi.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "فَالْيَوْمَ نُنَجِّيكَ بِبَدَنِكَ لِتَكُونَ لِمَنْ خَلْفَكَ آيَةً ۚ وَإِنَّ كَثِيرًا مِّنَ النَّاسِ عَنْ آيَاتِنَا لَغَافِلُونَ",
+    "terjemah": "Maka pada hari ini Kami selamatkan jasadmu agar engkau menjadi pelajaran bagi orang-orang yang datang setelahmu, dan sesungguhnya kebanyakan manusia benar-benar lengah dari tanda-tanda (kekuasaan) Kami.",
+    "sumber": "QS. Yunus: 92",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/10?from=92&to=92"
+   },
+   "faedah": "Jangan tertipu kekuasaan duniawi karena kehinaan menanti orang yang sombong kepada Allah.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "kebinasaan Firaun",
+    "tanda kekuasaan Allah",
+    "kesombongan"
+   ],
+   "id": "ep032-01",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa jasad Firaun tetap utuh meski telah tenggelam di dasar lautan?",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "air",
+     "tokoh": "takut",
+     "stiker": [
+      "sea water",
+      "ocean wave"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Pada sepuluh Muharram, Allah menenggelamkan Firaun bersama seluruh bala tentaranya di Laut Merah.",
+      "label": "Tenggelam di Laut Merah",
+      "ikon": [
+       "kalender",
+       "tetes_air"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "panik",
+      "stiker": [
+       "calendar",
+       "sea",
+       "water drops"
+      ]
+     },
+     {
+      "narasi": "Langit dan bumi sama sekali tidak menangisi kebinasaan mereka akibat kezhaliman yang telah melampaui batas.",
+      "label": "Langit Bumi Tak Menangisi",
+      "ikon": [
+       "matahari",
+       "awan_hujan"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "night sky",
+       "storm cloud",
+       "earth"
+      ]
+     },
+     {
+      "narasi": "Karena Bani Israil sempat meragukan kematiannya, Allah mendamparkan jasad Firaun bersama jubah kebesarannya ke daratan sebagai pelajaran abadi.",
+      "label": "Jasad Terdampar Jadi Pelajaran",
+      "ikon": [
+       "jejak",
+       "cahaya"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "shore",
+       "robe",
+       "sand"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan pernah tertipu oleh kekuasaan duniawi, sebab kehinaan pasti menanti setiap orang yang bersikap sombong kepada Allah.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "heart",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sebagai pengingat",
+     "narasi": "Simpan video ini sebagai pengingat. Jasad Firaun diabadikan agar manusia sadar akan kekuasaan Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/Dg0tjHrAmMl/",
+   "fb": "https://www.facebook.com/reel/3536691366504391",
+   "yt": "https://youtube.com/shorts/r4cW7fQmmtY",
+   "waktu_posting": "2026-12-11T21:38:52"
+  },
+  {
+   "menit": "03:30",
+   "judul_hook": "Baru Selamat, Kok Minta Berhala?",
+   "narasi_hook": "Bagaimana mungkin kaum yang baru diselamatkan dari laut langsung meminta berhala?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Setelah selamat menyeberangi Laut Merah, Bani Israil berjalan dan melewati suatu kaum yang sedang tekun menyembah berhala.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Bukannya bersyukur atas mukjizat agung, mereka malah meminta kepada Nabi Musa agar dibuatkan tuhan sembahan serupa.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Nabi Musa menegur keras bahwa mereka adalah kaum yang jahil akibat pengaruh buruk perbudakan bangsa Mesir yang mendarah daging.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "قَالُوا يَا مُوسَى اجْعَل لَّنَا إِلَٰهًا كَمَا لَهُمْ آلِهَةٌ ۚ قَالَ إِنَّكُمْ قَوْمٌ تَجْهَلُونَ",
+    "terjemah": "Mereka berkata: Wahai Musa, buatkanlah untuk kami sebuah tuhan sebagaimana mereka mempunyai beberapa tuhan. Musa menjawab: Sungguh, kamu adalah kaum yang bodoh.",
+    "sumber": "QS. Al-A'raf: 138",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Hindari lingkungan buruk agar hati tidak mudah terpengaruh kebiasaan maksiat dan syirik.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "bahaya syirik",
+    "pengaruh lingkungan",
+    "Bani Israil"
+   ],
+   "id": "ep032-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "12:00",
+   "judul_hook": "Ketika Gunung Hancur Lebur Seketika!",
+   "narasi_hook": "Pernahkah kamu membayangkan apa yang terjadi saat gunung melihat keagungan Allah?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Saat bermunajat di Bukit Tursina, Nabi Musa diliputi kerinduan mendalam lalu memohon untuk melihat Allah secara langsung.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Allah menegaskan bahwa manusia tidak akan sanggup melihat-Nya di dunia dan menyuruh Nabi Musa menatap sebuah gunung.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Tatkala Allah menampakkan sedikit keagungan-Nya, gunung itu langsung hancur lebur dan Nabi Musa seketika jatuh pingsan tak berdaya.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "فَلَمَّا تَجَلَّىٰ رَبُّهُ لِلْجَبَلِ جَعَلَهُ دَكًّا وَخَرَّ مُوسَىٰ صَعِقًا",
+    "terjemah": "Maka ketika Tuhannya menampakkan (keagungan-Nya) kepada gunung itu, gunung itu hancur luluh dan Musa pun jatuh pingsan.",
+    "sumber": "QS. Al-A'raf: 143",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Keagungan Allah tiada tara, tundukkan hati dengan rasa takut dan kagum kepada-Nya.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "keagungan Allah",
+    "Nabi Musa",
+    "Bukit Tursina"
+   ],
+   "id": "ep032-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "15:20",
+   "judul_hook": "Jangan Rendahkan Nabi yang Lain!",
+   "narasi_hook": "Mengapa Rasulullah ﷺ melarang kita membandingkan para nabi hingga merendahkan?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Seorang sahabat memukul seorang Yahudi yang bersumpah bahwa Nabi Musa adalah manusia pilihan di atas semesta alam.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Mengetahui perselisihan itu, Rasulullah ﷺ menegur dan melarang umatnya melebih-lebihkan beliau bila didasari fanatisme yang merendahkan nabi lain.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Beliau mengabarkan kelak di hari kiamat manusia pingsan, dan beliau melihat Nabi Musa telah sadar lebih dahulu memegang tiang Arsy.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "لَا تُخَيِّرُونِي عَلَى مُوسَى",
+    "terjemah": "Janganlah kalian melebih-lebihkan diriku atas Musa.",
+    "sumber": "HR. Bukhari no. 2411 dan Muslim no. 2373",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Hormati seluruh nabi dan hindari sikap fanatisme yang memicu perselisihan sesama manusia.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "adab kepada nabi",
+    "larangan fanatisme",
+    "kemuliaan Musa"
+   ],
+   "id": "ep032-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "18:15",
+   "judul_hook": "Fitnah Patung Anak Sapi Samiri!",
+   "narasi_hook": "Tahukah kamu bagaimana Bani Israil disesatkan oleh sebuah patung sapi?",
+   "latar_hook": "tenda",
+   "adegan": [
+    {
+     "narasi": "Ketika Nabi Musa pergi bermunajat ke Tursina, Samiri mengumpulkan perhiasan emas curian milik Bani Israil.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Emas itu dilebur menjadi patung anak sapi dan ditaburi tanah bekas jejak kuda Malaikat Jibril hingga dapat bersuara.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Samiri menghasut kaum itu bahwa patung tersebut adalah tuhan mereka, lalu Bani Israil yang lemah iman pun sujud menyembahnya.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "فَأَخْرَجَ لَهُمْ عِجْلًا جَسَدًا لَّهُ خُوَارٌ فَقَالُوا هَٰذَا إِلَٰهُكُمْ وَإِلَٰهُ مُوسَىٰ فَنَسِيَ",
+    "terjemah": "Kemudian Samiri mengeluarkan untuk mereka patung anak sapi yang bertubuh dan dapat bersuara, lalu mereka berkata: Inilah tuhanmu dan tuhannya Musa, tetapi Musa telah lupa.",
+    "sumber": "QS. Thaha: 88",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Waspadalah terhadap tipu daya syirik yang dibungkus dengan keajaiban semu yang memikat.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "fitnah Samiri",
+    "penyembahan patung",
+    "syirik"
+   ],
+   "id": "ep032-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "28:30",
+   "judul_hook": "Tujuh Puluh Orang Disambar Petir!",
+   "narasi_hook": "Apa akibatnya jika manusia menuntut melihat Allah secara terang-terangan?",
+   "latar_hook": "langit",
+   "adegan": [
+    {
+     "narasi": "Nabi Musa memilih tujuh puluh orang terbaik dari kalangan Bani Israil untuk bertaubat bersama di Bukit Tursina.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Setelah mendengar kalam Allah, orang-orang terpilih ini justru bersikap sangat sombong dan menolak beriman sebelum melihat Allah secara nyata.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Akibat kelancangan itu, petir halilintar seketika menyambar dan mematikan mereka semua sebelum akhirnya dihidupkan kembali berkat doa Nabi Musa.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَإِذْ قُلْتُمْ يَا مُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً فَأَخَذَتْكُمُ الصَّاعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+    "terjemah": "Dan ingatlah ketika kamu berkata: Wahai Musa, kami tidak akan beriman kepadamu sebelum kami melihat Allah dengan jelas, maka halilintar menyambarmu, sedang kamu menyaksikannya.",
+    "sumber": "QS. Al-Baqarah: 55",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Jangan menuntut hal di luar batas kemampuan akal, cukupkan diri dengan keimanan tulus.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kelancangan Bani Israil",
+    "adab beriman",
+    "azab petir"
+   ],
+   "id": "ep032-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "33:40",
+   "judul_hook": "Jawaban Paling Lancang Bani Israil!",
+   "narasi_hook": "Tahukah kamu perkataan paling lancang Bani Israil saat diperintah berjihad?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Allah memerintahkan Bani Israil memasuki tanah suci Palestina dan mengusir orang-orang zhalim dengan jaminan kemenangan.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Bukannya berani berjuang, mereka justru membangkang dan berkata pengecut: pergilah engkau bersama Tuhanmu untuk berperang, kami duduk menunggu di sini.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Akibat pembangkangan yang kurang ajar itu, Allah menghukum Bani Israil tersesat berputar-putar di padang pasir selama empat puluh tahun.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "فَاذْهَبْ أَنتَ وَرَبُّكَ فَقَاتِلَا إِنَّا هَاهُنَا قَاعِدُونَ",
+    "terjemah": "Maka pergilah engkau bersama Tuhanmu dan berperanglah kamu berdua, sungguh kami hanya duduk menunggu di sini.",
+    "sumber": "QS. Al-Ma'idah: 24",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Taatilah perintah Allah dengan sungguh-sungguh dan jauhi sifat pengecut dalam membela kebenaran.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "pembangkangan",
+    "tanah suci",
+    "masa tersesat"
+   ],
+   "id": "ep032-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "42:00",
+   "judul_hook": "Misteri Terungkap Lewat Sapi Betina!",
+   "narasi_hook": "Bagaimana seekor sapi betina membongkar pembunuhan misterius Bani Israil?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Terjadi pembunuhan misterius di kalangan Bani Israil yang memicu pertengkaran hebat dan saling menuduh.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Allah memerintahkan menyembelih seekor sapi, namun mereka terus berbelit-belit menanyakan sifatnya hingga syaratnya menjadi sangat rumit dan mahal.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Setelah disembelih dan bagian sapi dipukulkan ke mayat, orang mati itu hidup kembali lalu membongkar identitas pembunuhnya.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "فَقُلْنَا اضْرِبُوهُ بِبَعْضِهَا ۚ كَذَٰلِكَ يُحْيِي اللَّهُ الْمَوْتَىٰ وَيُرِيكُمْ آيَاتِهِ لَعَلَّكُمْ تَعْقِلُونَ",
+    "terjemah": "Lalu Kami berfirman: Pukullah (mayat) itu dengan sebagian anggota sapi itu! Demikianlah Allah menghidupkan kembali orang-orang yang telah mati.",
+    "sumber": "QS. Al-Baqarah: 73",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Jangan mempersulit syariat dengan banyak bertanya yang tidak perlu agar urusanmu dimudahkan.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "kisah sapi betina",
+    "kebangkitan orang mati",
+    "ketaatan"
+   ],
+   "id": "ep032-08",
+   "status": "Belum"
+  }
+ ]
+}
