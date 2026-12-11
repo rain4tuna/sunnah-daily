@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 267 video. Waktu dalam WIB, terbaru di atas.
+Total: 268 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 11 Dec 2026 11.52 | h062 | Tetangga Hampir Jadi Ahli Waris | HR. Bukhari no. 6015 (shahih) | [IG](https://www.instagram.com/reel/Dgy6bC_PZwo/) · [YouTube](https://youtube.com/shorts/Pyi5nogvVCU) · [FB](https://www.facebook.com/reel/3421199331601633) |
 | 11 Dec 2026 09.03 | ep031-05 | Menyalahkan Kebaikan saat Ditimpa Musibah | QS. Al-A'raf: 131 | [IG](https://www.instagram.com/reel/DgynDECB0Fg/) · [YouTube](https://youtube.com/shorts/rBtUTa1pJhQ) · [FB](https://www.facebook.com/reel/1900191127955928) |
 | 11 Dec 2026 05.26 | ep031-04 | Tetap Teguh Meski Diancam Maut | QS. Al-A'raf: 126 | [IG](https://www.instagram.com/reel/DgyOQgPud4X/) · [YouTube](https://youtube.com/shorts/SV3vXgS8iSs) · [FB](https://www.facebook.com/reel/1509391387720367) |
 | 11 Dec 2026 03.27 | ep031-03 | Seketika Tunduk di Hadapan Kebenaran | QS. Asy-Syu'ara: 46-47 | [IG](https://www.instagram.com/reel/DgyAiYyIi3i/) · [YouTube](https://youtube.com/shorts/GWUqAIAi2EM) · [FB](https://www.facebook.com/reel/1590286759572089) |

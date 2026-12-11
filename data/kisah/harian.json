@@ -7253,7 +7253,7 @@
    ],
    "id": "h062",
    "topik": "Memuliakan tetangga",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -7261,7 +7261,95 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Seberapa penting tetangga dalam Islam? Jawabannya mungkin akan mengejutkanmu.",
+     "ikon": [
+      "rumah"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "house",
+      "door"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ bersabda bahwa Malaikat Jibril terus-menerus berpesan agar memperhatikan hak tetangga.",
+      "label": "Pesan Berulang Dari Jibril",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "scroll",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Saking seringnya pesan itu disampaikan, beliau sampai mengira tetangga akan dijadikan ahli waris.",
+      "label": "Hampir Menjadi Ahli Waris",
+      "ikon": [
+       "kunci",
+       "rumah"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "key"
+      ]
+     },
+     {
+      "narasi": "Ini menunjukkan betapa agungnya hak tetangga yang harus senantiasa kita jaga.",
+      "label": "Hak Tetangga Sangat Besar",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "tokoh": "berdiri",
+      "stiker": [
+       "heart",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Muliakanlah mereka dengan sapaan ramah, berbagi makanan, tanpa bising, dan siap menolong.",
+      "label": "Adab Memuliakan Tetangga Sekitar",
+      "ikon": [
+       "piring",
+       "roti"
+      ],
+      "ilustrasi": "hidangan",
+      "tokoh": "berbagi",
+      "stiker": [
+       "bread",
+       "plate"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Hari ini, lakukanlah satu kebaikan kecil untuk tetanggamu.",
+     "ikon": [
+      "koin"
+     ],
+     "ilustrasi": "sedekah",
+     "tokoh": "berbagi",
+     "stiker": [
+      "coins",
+      "gift"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Hak tetangga sangatlah agung. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/Dgy6bC_PZwo/",
+   "fb": "https://www.facebook.com/reel/3421199331601633",
+   "yt": "https://youtube.com/shorts/Pyi5nogvVCU",
+   "waktu_posting": "2026-12-11T04:52:39"
   },
   {
    "judul_hook": "Bukan Golongan Kami Jika...",
