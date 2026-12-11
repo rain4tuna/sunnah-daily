@@ -520,7 +520,7 @@
     "introspeksi"
    ],
    "id": "ep031-05",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Kekeringan sesuai QS. Al-A'raf: 130 (paceklik dan kekurangan buah-buahan).",
@@ -528,7 +528,86 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu menyalahkan orang lain atas musibah yang menimpa dirimu sendiri?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdiri",
+     "stiker": [
+      "heart",
+      "shadow"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Kaum Fir'aun terbiasa menikmati kemewahan dan hasil bumi yang melimpah tanpa bersyukur kepada Allah.",
+      "label": "Kufur Nikmat Kaum Fir'aun",
+      "ikon": [
+       "pohon_kurma",
+       "piring"
+      ],
+      "ilustrasi": "taman_berkah",
+      "tokoh": "berdiri",
+      "stiker": [
+       "palm tree",
+       "fruit",
+       "river"
+      ]
+     },
+     {
+      "narasi": "Saat kemakmuran datang, mereka dengan sombong mengklaim bahwa kenikmatan itu adalah hak mutlak mereka.",
+      "label": "Klaim Sombong Kemakmuran",
+      "ikon": [
+       "koin"
+      ],
+      "ilustrasi": "sedekah",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "coins",
+       "gold"
+      ]
+     },
+     {
+      "narasi": "Namun ketika kekeringan melanda, mereka menuduh Nabi Musa pembawa sial atas dosa mereka sendiri.",
+      "label": "Menyalahkan Kebaikan Saat Musibah",
+      "ikon": [
+       "matahari",
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "sun",
+       "cloud",
+       "lightning"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari selalu introspeksi dosa sendiri saat musibah tiba tanpa menyalahkan orang shalih.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdoa",
+     "stiker": [
+      "lantern",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jangan biarkan kesombongan membutakan diri dari introspeksi. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/DgynDECB0Fg/",
+   "fb": "https://www.facebook.com/reel/1900191127955928",
+   "yt": "https://youtube.com/shorts/rBtUTa1pJhQ",
+   "waktu_posting": "2026-12-11T02:03:37"
   },
   {
    "menit": "28:30",
