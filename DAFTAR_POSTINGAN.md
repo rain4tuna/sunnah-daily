@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 276 video. Waktu dalam WIB, terbaru di atas.
+Total: 277 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 12 Dec 2026 08.58 | ep032-03 | Ketika Gunung Hancur Lebur Seketika! | QS. Al-A'raf: 143 | [IG](https://www.instagram.com/reel/Dg1LTFVILjD/) · [YouTube](https://youtube.com/shorts/cAatXvs6KVs) · [FB](https://www.facebook.com/reel/1441025971127246) |
 | 12 Dec 2026 05.28 | ep032-02 | Baru Selamat, Kok Minta Berhala? | QS. Al-A'raf: 138 | [IG](https://www.instagram.com/reel/Dg0zLrKhRu4/) · [YouTube](https://youtube.com/shorts/nqguG40u-a4) · [FB](https://www.facebook.com/reel/28634429906230988) |
 | 12 Dec 2026 04.38 | ep032-01 | Mengapa Jasad Firaun Tetap Utuh? | QS. Yunus: 92 | [IG](https://www.instagram.com/reel/Dg0tjHrAmMl/) · [YouTube](https://youtube.com/shorts/r4cW7fQmmtY) · [FB](https://www.facebook.com/reel/3536691366504391) |
 | 11 Dec 2026 21.21 | ep031-08 | Penyesalan yang Terlambat di Lautan | QS. Yunus: 91 | [IG](https://www.instagram.com/reel/Dgz7fm9hcZb/) · [YouTube](https://youtube.com/shorts/rLU2aU-4YtU) · [FB](https://www.facebook.com/reel/1223125576957064) |

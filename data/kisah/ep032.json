@@ -264,11 +264,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "فَلَمَّا تَجَلَّىٰ رَبُّهُ لِلْجَبَلِ جَعَلَهُ دَكًّا وَخَرَّ مُوسَىٰ صَعِقًا",
-    "terjemah": "Maka ketika Tuhannya menampakkan (keagungan-Nya) kepada gunung itu, gunung itu hancur luluh dan Musa pun jatuh pingsan.",
+    "arab": "...فَلَمَّا تَجَلَّىٰ رَبُّهُ لِلْجَبَلِ جَعَلَهُ دَكًّا وَخَرَّ مُوسَىٰ صَعِقًا...",
+    "terjemah": "...Maka ketika Tuhannya menampakkan (keagungan-Nya) kepada gunung itu, gunung itu hancur luluh dan Musa pun jatuh pingsan...",
     "sumber": "QS. Al-A'raf: 143",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.com/id/al-araf/143"
    },
    "faedah": "Keagungan Allah tiada tara, tundukkan hati dengan rasa takut dan kagum kepada-Nya.",
    "latar_faedah": "kitab",
@@ -278,7 +279,89 @@
     "Bukit Tursina"
    ],
    "id": "ep032-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah bersumber shahih dari Al-Qur'an (QS. Al-A'raf: 143) dan rincian 'menampakkan sedikit keagungan-Nya' didukung hadits shahih (HR. Tirmidzi no. 3074). Catatan redaksional ringan: kalimat pembuka 'saat gunung melihat' sebaiknya dipahami/diungkapkan sebagai 'saat Allah menampakkan keagungan-Nya kepada gunung' (tajalli).",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu membayangkan apa yang terjadi saat sebuah gunung melihat keagungan Allah?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "gua",
+     "stiker": [
+      "mountain",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat bermunajat di Bukit Tursina, Nabi Musa memohon dengan penuh kerinduan untuk melihat Allah secara langsung.",
+      "label": "Permohonan Nabi Musa",
+      "ikon": [
+       "gunung",
+       "lentera"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "mountain",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Namun Allah menegaskan manusia takkan sanggup di dunia, lalu menyuruh beliau menatap ke arah gunung.",
+      "label": "Menatap ke Arah Gunung",
+      "ikon": [
+       "gunung",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "mountain",
+       "sun"
+      ]
+     },
+     {
+      "narasi": "Seketika Allah menampakkan sedikit keagungan-Nya, gunung itu hancur lebur dan Nabi Musa pun pingsan.",
+      "label": "Gunung Hancur Lebur",
+      "ikon": [
+       "gunung",
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "mountain",
+       "storm",
+       "rock"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari tundukkan hati kita dengan rasa takut dan kagum atas keagungan Allah yang tiada tara.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Renungkan betapa agungnya Rabb kita semesta alam. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/Dg1LTFVILjD/",
+   "fb": "https://www.facebook.com/reel/1441025971127246",
+   "yt": "https://youtube.com/shorts/cAatXvs6KVs",
+   "waktu_posting": "2026-12-12T01:58:42"
   },
   {
    "menit": "15:20",
