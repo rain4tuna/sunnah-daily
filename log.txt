@@ -1,0 +1,37 @@
+Seri: sirah
+Kisah ep032-06: Tujuh Puluh Orang Disambar Petir!
+   Google Search: 2 kueri, 0 sitasi
+   template: rotasi Lemo -> emas — badai, hijrah_perjalanan, majelis+menunjuk, badai, lentera
+   babak: hook, poin, poin, poin, dalil, faedah, penutup
+   TTS 1/7
+   TTS 2/7
+   TTS 3/7
+   TTS 4/7
+   TTS 5/7
+   TTS 6/7
+   TTS 7/7
+   SFX: 7 efek dipasang
+   Remotion 300/1880 frame
+   Remotion 600/1880 frame
+   Remotion 900/1880 frame
+   Remotion 1200/1880 frame
+   Remotion 1500/1880 frame
+   Remotion 1800/1880 frame
+   Remotion 1880/1880 frame
+Video 62.7 detik -> hasil/ep032-06.mp4
+   percobaan 1: curl HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+   percobaan 2: HTTP 400 b'{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+   upload langsung gagal, coba lewat URL: upload gagal: percobaan 1: curl HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} | percobaan 2: HTTP 400 b'{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+Diposting ke IG: https://www.instagram.com/reel/Dg2gb1Xz3jg/
+Diposting ke Facebook: https://www.facebook.com/reel/1699055178478684
+Diposting ke YouTube: https://youtube.com/shorts/bdfHC1WOhB8
+
+Simpan agar menguatkan iman. Tujuh Puluh Orang Disambar Petir!
+
+Inti faedah: Jangan menuntut hal di luar batas kemampuan akal, cukupkan diri dengan keimanan tulus.
+
+Dalil: "Dan (ingatlah) ketika kamu berkata, "Wahai Musa, kami tidak akan beriman kepadamu sebelum kami melihat Allah secara jelas," maka halilintar menyambarmu, sedang kamu menyaksikannya." (QS. Al-Baqarah: 55)
+
+Disarikan dari kajian Sirah Nabawiyah Bagian 32 - Kisah Bani Israil 5 bersama Ust. Dr. Firanda Andirja, M.A.. Topik: sirah nabawiyah, kisah Rasulullah ﷺ, kelancangan Bani Israil, adab beriman, azab petir.
+
+#sunnahdaily #sirahnabawiyah #kisahnabi #kelancanganbaniisrail #adabberiman
