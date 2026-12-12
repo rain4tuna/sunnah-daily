@@ -7926,7 +7926,7 @@
    ],
    "id": "h067",
    "topik": "Mengucapkan salam saat datang dan pergi dari majelis",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -7934,7 +7934,83 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Kita sering mengucap salam saat datang, tapi bagaimana saat mau pamit pulang?",
+     "ikon": [
+      "pintu"
+     ],
+     "ilustrasi": "pintu",
+     "tokoh": "berdiri",
+     "stiker": [
+      "door",
+      "room"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ mengajarkan, saat tiba di majelis ucapkanlah salam, dan ketika hendak pergi ucapkanlah salam kembali.",
+      "label": "Ucapkan salam saat berpisah",
+      "ikon": [
+       "masjid",
+       "jejak"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "carpet",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Beliau ﷺ menegaskan bahwa salam yang pertama tidaklah lebih utama daripada salam yang terakhir.",
+      "label": "Salam akhir sama utamanya",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "scale",
+       "scroll"
+      ]
+     },
+     {
+      "narasi": "Saat pamit dari teman, keluarga, atau pengajian, sunnah ringan ini menebarkan doa dan menyempurnakan perpisahan kita.",
+      "label": "Tebarkan doa keselamatan",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "tokoh": "berjalan",
+      "stiker": [
+       "home",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Biasakan selalu mengucapkan salam, baik ketika tiba maupun saat pamit beranjak dari majelis.",
+     "ikon": [
+      "kitab"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "book",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan.",
+     "narasi": "Simpan agar mudah diamalkan. Jangan biarkan salam penutup terlupakan. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/Dg1fu_wx3JD/",
+   "fb": "https://www.facebook.com/reel/2644185076096414",
+   "yt": "https://youtube.com/shorts/Oem8z67ky5I",
+   "waktu_posting": "2026-12-12T04:57:13"
   },
   {
    "judul_hook": "Dua Ayat Penutup Malam",

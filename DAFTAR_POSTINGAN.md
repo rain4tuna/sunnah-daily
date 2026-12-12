@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 278 video. Waktu dalam WIB, terbaru di atas.
+Total: 279 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 12 Dec 2026 11.57 | h067 | Salam yang Sering Terlupa | HR. Abu Dawud no. 5208 dan Tirmidzi no. 2706 (hasan) | [IG](https://www.instagram.com/reel/Dg1fu_wx3JD/) · [YouTube](https://youtube.com/shorts/Oem8z67ky5I) · [FB](https://www.facebook.com/reel/2644185076096414) |
 | 12 Dec 2026 11.40 | h066 | Ucapan Paling Dusta Itu... | HR. Bukhari no. 6064 dan Muslim no. 2563 (shahih) | [IG](https://www.instagram.com/reel/Dg1dxUGNVk8/) · [YouTube](https://youtube.com/shorts/gLIIgqVYMK8) · [FB](https://www.facebook.com/reel/1133840286286659) |
 | 12 Dec 2026 08.58 | ep032-03 | Ketika Gunung Hancur Lebur Seketika! | QS. Al-A'raf: 143 | [IG](https://www.instagram.com/reel/Dg1LTFVILjD/) · [YouTube](https://youtube.com/shorts/cAatXvs6KVs) · [FB](https://www.facebook.com/reel/1441025971127246) |
 | 12 Dec 2026 05.28 | ep032-02 | Baru Selamat, Kok Minta Berhala? | QS. Al-A'raf: 138 | [IG](https://www.instagram.com/reel/Dg0zLrKhRu4/) · [YouTube](https://youtube.com/shorts/nqguG40u-a4) · [FB](https://www.facebook.com/reel/28634429906230988) |
