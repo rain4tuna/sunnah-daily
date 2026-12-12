@@ -622,10 +622,11 @@
    "dalil": {
     "jenis": "ayat",
     "arab": "وَإِذْ قُلْتُمْ يَا مُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً فَأَخَذَتْكُمُ الصَّاعِقَةُ وَأَنتُمْ تَنظُرُونَ",
-    "terjemah": "Dan ingatlah ketika kamu berkata: Wahai Musa, kami tidak akan beriman kepadamu sebelum kami melihat Allah dengan jelas, maka halilintar menyambarmu, sedang kamu menyaksikannya.",
+    "terjemah": "Dan (ingatlah) ketika kamu berkata, \"Wahai Musa, kami tidak akan beriman kepadamu sebelum kami melihat Allah secara jelas,\" maka halilintar menyambarmu, sedang kamu menyaksikannya.",
     "sumber": "QS. Al-Baqarah: 55",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.com/id/al-baqarah/55"
    },
    "faedah": "Jangan menuntut hal di luar batas kemampuan akal, cukupkan diri dengan keimanan tulus.",
    "latar_faedah": "lentera",
@@ -635,7 +636,91 @@
     "azab petir"
    ],
    "id": "ep032-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apa akibatnya saat manusia bersikeras menuntut melihat Allah secara terang-terangan?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "cloud",
+      "lightning",
+      "sky"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Nabi Musa mengajak tujuh puluh orang terpilih Bani Israil untuk bertaubat di Bukit Tursina.",
+      "label": "Taubat di Bukit Tursina",
+      "ikon": [
+       "gunung",
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "mountain",
+       "path",
+       "stone"
+      ]
+     },
+     {
+      "narasi": "Namun setelah mendengar kalam Allah, mereka sombong dan menolak beriman sebelum melihat-Nya langsung.",
+      "label": "Kesombongan Kaum Terpilih",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "ground",
+       "dust",
+       "stone"
+      ]
+     },
+     {
+      "narasi": "Seketika petir halilintar menyambar mematikan mereka, sebelum akhirnya dihidupkan kembali berkat doa Nabi Musa.",
+      "label": "Sambaran Halilintar Tiba",
+      "ikon": [
+       "awan_hujan",
+       "cahaya"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "lightning",
+       "storm",
+       "cloud"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan menuntut hal di luar batas akal, cukupkan diri dengan keimanan yang tulus.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar menguatkan iman",
+     "narasi": "Simpan agar menguatkan iman. Sungguh, kebesaran Allah melampaui batas pandangan kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/Dg2gb1Xz3jg/",
+   "fb": "https://www.facebook.com/reel/1699055178478684",
+   "yt": "https://youtube.com/shorts/bdfHC1WOhB8",
+   "waktu_posting": "2026-12-12T14:22:48"
   },
   {
    "menit": "33:40",

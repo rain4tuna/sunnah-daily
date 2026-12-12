@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 282 video. Waktu dalam WIB, terbaru di atas.
+Total: 283 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 12 Dec 2026 21.22 | ep032-06 | Tujuh Puluh Orang Disambar Petir! | QS. Al-Baqarah: 55 | [IG](https://www.instagram.com/reel/Dg2gb1Xz3jg/) · [YouTube](https://youtube.com/shorts/bdfHC1WOhB8) · [FB](https://www.facebook.com/reel/1699055178478684) |
 | 12 Dec 2026 18.56 | h068 | Dua Ayat Penutup Malam | HR. Bukhari no. 5009 dan Muslim no. 808 (shahih) | [IG](https://www.instagram.com/reel/Dg2PqbahmJP/) · [YouTube](https://youtube.com/shorts/dblpkqedwuI) · [FB](https://www.facebook.com/reel/1084099661361516) |
 | 12 Dec 2026 15.47 | ep032-05 | Fitnah Patung Anak Sapi Samiri! | QS. Thaha: 88 | [IG](https://www.instagram.com/reel/Dg16C90zybR/) · [YouTube](https://youtube.com/shorts/SmdlmcIfJdA) · [FB](https://www.facebook.com/reel/1447644890691807) |
 | 12 Dec 2026 14.10 | ep032-04 | Jangan Rendahkan Nabi yang Lain! | HR. Bukhari no. 2411 dan Muslim no. 2373 (shahih) | [IG](https://www.instagram.com/reel/Dg1u7-dBipV/) · [YouTube](https://youtube.com/shorts/WTmXYb_vZPg) · [FB](https://www.facebook.com/reel/1184829460606689) |
