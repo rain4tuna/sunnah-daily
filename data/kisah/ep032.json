@@ -743,11 +743,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "فَاذْهَبْ أَنتَ وَرَبُّكَ فَقَاتِلَا إِنَّا هَاهُنَا قَاعِدُونَ",
-    "terjemah": "Maka pergilah engkau bersama Tuhanmu dan berperanglah kamu berdua, sungguh kami hanya duduk menunggu di sini.",
+    "arab": "قَالُوا يَا مُوسَىٰ إِنَّا لَنْ نَدْخُلَهَا أَبَدًا مَا دَامُوا فِيهَا ۖ فَاذْهَبْ أَنْتَ وَرَبُّكَ فَقَاتِلَا إِنَّا هَاهُنَا قَاعِدُونَ",
+    "terjemah": "Mereka berkata, 'Wahai Musa! Sesungguhnya kami sampai kapan pun tidak akan memasukinya selama mereka masih ada di dalamnya. Maka pergilah engkau bersama Tuhanmu, lalu berperanglah kamu berdua. Sesungguhnya kami hanya duduk menunggu di sini.'",
     "sumber": "QS. Al-Ma'idah: 24",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/5?from=24&to=24"
    },
    "faedah": "Taatilah perintah Allah dengan sungguh-sungguh dan jauhi sifat pengecut dalam membela kebenaran.",
    "latar_faedah": "kitab",
@@ -757,7 +758,93 @@
     "masa tersesat"
    ],
    "id": "ep032-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Inilah perkataan paling lancang yang pernah diucapkan suatu kaum kepada utusan Allah.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "tokoh": "menunjuk",
+     "stiker": [
+      "desert",
+      "storm",
+      "rock"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Allah memerintahkan Bani Israil memasuki tanah suci Palestina dan mengusir orang zhalim dengan jaminan kemenangan.",
+      "label": "Perintah Masuk Tanah Suci",
+      "ikon": [
+       "pintu",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "tokoh": "berdiri",
+      "stiker": [
+       "door",
+       "light",
+       "sun"
+      ]
+     },
+     {
+      "narasi": "Bukannya berjuang, mereka justru membangkang dan menyuruh nabinya berperang berdua saja bersama Tuhannya.",
+      "label": "Pembangkangan yang Lancang",
+      "ikon": [
+       "tenda"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "tent",
+       "mountain"
+      ]
+     },
+     {
+      "narasi": "Akibat pembangkangan itu, Allah menghukum mereka tersesat berputar-putar di padang pasir selama empat puluh tahun.",
+      "label": "Hukuman Tersesat Empat Puluh Tahun",
+      "ikon": [
+       "jejak",
+       "jam"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "tokoh": "berjalan",
+      "stiker": [
+       "desert",
+       "footsteps",
+       "sand"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Taatilah perintah Allah dengan sungguh-sungguh dan jauhi sifat pengecut dalam membela kebenaran.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "book",
+      "lamp"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini untuk renungan",
+     "narasi": "Simpan video ini untuk renungan. Jangan sampai kita meniru kelancangan kaum terdahulu. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/Dg3JZ37P7EB/",
+   "fb": "https://www.facebook.com/reel/1648906983590418",
+   "yt": "https://youtube.com/shorts/NHMNjfn1vU4",
+   "waktu_posting": "2026-12-12T20:20:31"
   },
   {
    "menit": "42:00",
