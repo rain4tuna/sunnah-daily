@@ -7789,7 +7789,7 @@
    ],
    "id": "h066",
    "topik": "Menjauhi prasangka buruk",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -7797,7 +7797,93 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Ternyata ada ucapan paling dusta yang sering tidak terucap, cuma tersimpan di dalam hati.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "heart",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ mengingatkan kita untuk menjauhi prasangka, karena prasangka adalah ucapan yang paling dusta.",
+      "label": "Jauhilah Prasangka Buruk",
+      "ikon": [
+       "kitab"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "scroll"
+      ]
+     },
+     {
+      "narasi": "Prasangka buruk ini hadir ketika kita menuduh orang lain dalam hati tanpa bukti yang jelas.",
+      "label": "Menuduh Tanpa Bukti Jelas",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "takut",
+      "stiker": [
+       "storm",
+       "rain"
+      ]
+     },
+     {
+      "narasi": "Beliau ﷺ juga melarang kita mencari-cari kesalahan sesama, saling hasad, ataupun saling membenci.",
+      "label": "Jangan Cari Kesalahan Sesama",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "scales",
+       "rug"
+      ]
+     },
+     {
+      "narasi": "Saat melihat hal yang meragukan dari saudara kita, carilah kemungkinan baik dan jangan terburu menuduh.",
+      "label": "Cari Kemungkinan yang Baik",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "pintu",
+      "tokoh": "berjalan",
+      "stiker": [
+       "door",
+       "sunlight"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari bersihkan hati dari prasangka buruk dan selalu berbaik sangka kepada sesama muslim.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan.",
+     "narasi": "Simpan agar mudah diamalkan. Jagalah hati kita dari ucapan paling dusta ini. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/Dg1dxUGNVk8/",
+   "fb": "https://www.facebook.com/reel/1133840286286659",
+   "yt": "https://youtube.com/shorts/gLIIgqVYMK8",
+   "waktu_posting": "2026-12-12T04:40:15"
   },
   {
    "judul_hook": "Salam yang Sering Terlupa",
