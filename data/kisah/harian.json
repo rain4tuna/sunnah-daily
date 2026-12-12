@@ -8050,7 +8050,7 @@
    ],
    "id": "h068",
    "topik": "Membaca dua ayat terakhir Al-Baqarah di malam hari",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -8058,7 +8058,83 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Dua ayat pendek di malam hari ini ternyata sudah mencukupi segala kebutuhan kita.",
+     "ikon": [
+      "bulan_bintang"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "moon",
+      "night",
+      "stars"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Ayat tersebut adalah dua ayat terakhir surat Al-Baqarah, dimulai dari bacaan aamanar rasuul.",
+      "label": "Dua Ayat Terakhir Al-Baqarah",
+      "ikon": [
+       "quran"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "quran",
+       "book"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda, siapa yang membacanya di suatu malam, maka keduanya akan mencukupinya.",
+      "label": "Keduanya Akan Mencukupinya",
+      "ikon": [
+       "lentera",
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Bacalah sebelum tidur dan hafalkan pelan-pelan, karena isinya penuh doa memohon ampunan dan pertolongan Allah.",
+      "label": "Penuh Doa dan Perlindungan",
+      "ikon": [
+       "hati",
+       "jam"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "duduk_membaca",
+      "stiker": [
+       "prayer mat",
+       "clock"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Yuk, biasakan membaca dua ayat terakhir Al-Baqarah ini setiap malam sebelum tidur.",
+     "ikon": [
+      "pintu"
+     ],
+     "ilustrasi": "pintu",
+     "tokoh": "berdoa",
+     "stiker": [
+      "door",
+      "bed"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Cukup baca dua ayat ini setiap malam. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/Dg2PqbahmJP/",
+   "fb": "https://www.facebook.com/reel/1084099661361516",
+   "yt": "https://youtube.com/shorts/dblpkqedwuI",
+   "waktu_posting": "2026-12-12T11:56:12"
   },
   {
    "judul_hook": "Pahala Membebaskan Sepuluh Budak",
