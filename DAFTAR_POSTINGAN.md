@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 284 video. Waktu dalam WIB, terbaru di atas.
+Total: 285 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 13 Dec 2026 05.28 | ep032-08 | Misteri Terungkap Lewat Sapi Betina! | QS. Al-Baqarah: 73 | [IG](https://www.instagram.com/reel/Dg3YBBzhGKm/) · [YouTube](https://youtube.com/shorts/Xv03zoyPPt0) · [FB](https://www.facebook.com/reel/1432811925329832) |
 | 13 Dec 2026 03.20 | ep032-07 | Jawaban Paling Lancang Bani Israil! | QS. Al-Ma'idah: 24 | [IG](https://www.instagram.com/reel/Dg3JZ37P7EB/) · [YouTube](https://youtube.com/shorts/NHMNjfn1vU4) · [FB](https://www.facebook.com/reel/1648906983590418) |
 | 12 Dec 2026 21.22 | ep032-06 | Tujuh Puluh Orang Disambar Petir! | QS. Al-Baqarah: 55 | [IG](https://www.instagram.com/reel/Dg2gb1Xz3jg/) · [YouTube](https://youtube.com/shorts/bdfHC1WOhB8) · [FB](https://www.facebook.com/reel/1699055178478684) |
 | 12 Dec 2026 18.56 | h068 | Dua Ayat Penutup Malam | HR. Bukhari no. 5009 dan Muslim no. 808 (shahih) | [IG](https://www.instagram.com/reel/Dg2PqbahmJP/) · [YouTube](https://youtube.com/shorts/dblpkqedwuI) · [FB](https://www.facebook.com/reel/1084099661361516) |

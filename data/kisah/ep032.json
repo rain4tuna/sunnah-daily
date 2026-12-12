@@ -868,10 +868,11 @@
    "dalil": {
     "jenis": "ayat",
     "arab": "فَقُلْنَا اضْرِبُوهُ بِبَعْضِهَا ۚ كَذَٰلِكَ يُحْيِي اللَّهُ الْمَوْتَىٰ وَيُرِيكُمْ آيَاتِهِ لَعَلَّكُمْ تَعْقِلُونَ",
-    "terjemah": "Lalu Kami berfirman: Pukullah (mayat) itu dengan sebagian anggota sapi itu! Demikianlah Allah menghidupkan kembali orang-orang yang telah mati.",
+    "terjemah": "Lalu Kami berfirman, 'Pukullah (mayat) itu dengan sebagian (anggota) sapi itu!' Demikianlah Allah menghidupkan kembali orang-orang yang telah mati, dan Dia memperlihatkan kepadamu tanda-tanda (kekuasaan-Nya) agar kamu mengerti.",
     "sumber": "QS. Al-Baqarah: 73",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/2?ayat=73"
    },
    "faedah": "Jangan mempersulit syariat dengan banyak bertanya yang tidak perlu agar urusanmu dimudahkan.",
    "latar_faedah": "kitab",
@@ -881,7 +882,94 @@
     "ketaatan"
    ],
    "id": "ep032-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana seekor sapi betina bisa membongkar misteri pembunuhan yang mengguncang Bani Israil?",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "kota_malam",
+     "tokoh": "panik",
+     "stiker": [
+      "night",
+      "key",
+      "town"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Suatu ketika, pembunuhan misterius terjadi hingga memicu pertengkaran hebat dan saling menuduh di antara mereka.",
+      "label": "Misteri Pembunuhan Bani Israil",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "storm",
+       "lightning",
+       "ground"
+      ]
+     },
+     {
+      "narasi": "Allah memerintahkan menyembelih sapi, namun mereka berbelit-belit bertanya hingga syaratnya menjadi rumit dan mahal.",
+      "label": "Pertanyaan yang Mempersulit Diri",
+      "ikon": [
+       "gulungan",
+       "koin"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "berdiri",
+      "stiker": [
+       "scroll",
+       "coins",
+       "gold"
+      ]
+     },
+     {
+      "narasi": "Saat bagian sapi dipukulkan ke mayat, orang itu hidup kembali dan langsung membongkar pembunuhnya.",
+      "label": "Kebenaran Akhirnya Terbongkar",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "sunlight",
+       "dawn",
+       "ground"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan mempersulit syariat dengan banyak bertanya yang tidak perlu agar urusan kita selalu dimudahkan.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "book",
+      "lamp",
+      "path"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini",
+     "narasi": "Simpan video penuh hikmah ini. Kebenaran pasti terungkap dengan cara yang Allah kehendaki. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/Dg3YBBzhGKm/",
+   "fb": "https://www.facebook.com/reel/1432811925329832",
+   "yt": "https://youtube.com/shorts/Xv03zoyPPt0",
+   "waktu_posting": "2026-12-12T22:28:24"
   }
  ]
 }
