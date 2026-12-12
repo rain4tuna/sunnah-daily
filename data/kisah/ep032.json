@@ -501,11 +501,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "فَأَخْرَجَ لَهُمْ عِجْلًا جَسَدًا لَّهُ خُوَارٌ فَقَالُوا هَٰذَا إِلَٰهُكُمْ وَإِلَٰهُ مُوسَىٰ فَنَسِيَ",
-    "terjemah": "Kemudian Samiri mengeluarkan untuk mereka patung anak sapi yang bertubuh dan dapat bersuara, lalu mereka berkata: Inilah tuhanmu dan tuhannya Musa, tetapi Musa telah lupa.",
+    "arab": "فَأَخْرَجَ لَهُمْ عِجْلًا جَسَدًا لَهُ خُوَارٌ فَقَالُوا هَٰذَا إِلَٰهُكُمْ وَإِلَٰهُ مُوسَىٰ فَنَسِيَ",
+    "terjemah": "Kemudian dia (Samiri) mengeluarkan untuk mereka (dari perapian itu) patung anak sapi yang bertubuh dan dapat bersuara, lalu mereka berkata, 'Inilah tuhanmu dan tuhannya Musa, tetapi Musa telah lupa.'",
     "sumber": "QS. Thaha: 88",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/20?from=88&to=88"
    },
    "faedah": "Waspadalah terhadap tipu daya syirik yang dibungkus dengan keajaiban semu yang memikat.",
    "latar_faedah": "kitab",
@@ -515,7 +516,89 @@
     "syirik"
    ],
    "id": "ep032-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Penyebutan 'perhiasan emas curian milik Bani Israil' keliru. Berdasarkan Al-Qur'an (QS. Thaha: 87) dan penjelasan para mufassir, emas tersebut adalah perhiasan milik kaum Fir'aun (orang Qibthi) yang dipinjam atau terbawa oleh Bani Israil saat eksodus dari Mesir. Bani Israil merasa perhiasan itu adalah beban dosa, lalu mereka sendiri yang melemparkannya ke perapian atas bujukan Samiri, bukan Samiri mencuri emas milik Bani Israil.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana sebuah patung emas bisa menipu dan menyesatkan iman satu kaum?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "tokoh": "panik",
+     "stiker": [
+      "gold",
+      "dust"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat Nabi Musa bermunajat ke Tursina, Samiri mengumpulkan perhiasan emas milik Bani Israil.",
+      "label": "Perhiasan Emas Dikumpulkan",
+      "ikon": [
+       "gunung",
+       "koin"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "mountain",
+       "gold"
+      ]
+     },
+     {
+      "narasi": "Emas itu dilebur dan ditaburi tanah bekas jejak Malaikat Jibril hingga dapat bersuara.",
+      "label": "Patung Yang Bersuara",
+      "ikon": [
+       "jejak",
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "footprint",
+       "dust"
+      ]
+     },
+     {
+      "narasi": "Samiri menghasut bahwa itulah tuhan mereka, lalu Bani Israil yang lemah iman pun sujud menyembahnya.",
+      "label": "Tergelincir Dalam Syirik",
+      "ikon": [
+       "hati",
+       "timbangan"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "heart",
+       "coins"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Waspadalah terhadap tipu daya syirik yang dibungkus dengan keajaiban semu yang memikat hati.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini pengingat tauhid",
+     "narasi": "Simpan video ini pengingat tauhid. Jagalah iman kita dari fitnah kesyirikan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/Dg16C90zybR/",
+   "fb": "https://www.facebook.com/reel/1447644890691807",
+   "yt": "https://youtube.com/shorts/SmdlmcIfJdA",
+   "waktu_posting": "2026-12-12T08:47:10"
   },
   {
    "menit": "28:30",
