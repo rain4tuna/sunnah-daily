@@ -384,11 +384,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "لَا تُخَيِّرُونِي عَلَى مُوسَى",
-    "terjemah": "Janganlah kalian melebih-lebihkan diriku atas Musa.",
+    "arab": "لَا تُخَيِّرُونِي عَلَى مُوسَى؛ فَإِنَّ النَّاسَ يَصْعَقُونَ يَوْمَ الْقِيَامَةِ، فَأَصْعَقُ مَعَهُمْ، فَأَكُونُ أَوَّلَ مَنْ يُفِيقُ، فَإِذَا مُوسَى بَاطِشٌ جَانِبَ الْعَرْشِ...",
+    "terjemah": "Janganlah kalian melebih-lebihkan aku atas Musa. Sesungguhnya seluruh manusia pada hari kiamat akan pingsan, dan aku pun pingsan bersama mereka. Lalu aku adalah orang yang pertama kali sadar, tetapi ternyata Musa telah berpegangan pada sisi Arsy...",
     "sumber": "HR. Bukhari no. 2411 dan Muslim no. 2373",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:2411"
    },
    "faedah": "Hormati seluruh nabi dan hindari sikap fanatisme yang memicu perselisihan sesama manusia.",
    "latar_faedah": "lentera",
@@ -398,7 +399,86 @@
     "kemuliaan Musa"
    ],
    "id": "ep032-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Rasulullah ﷺ melarang kita membandingkan para nabi hingga merendahkan yang lain?",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "scale",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Suatu hari, seorang sahabat berselisih dengan orang Yahudi yang bersumpah memuliakan Nabi Musa di atas semesta alam.",
+      "label": "Perselisihan Karena Membandingkan Nabi",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "scroll",
+       "ground"
+      ]
+     },
+     {
+      "narasi": "Mendengar hal itu, Rasulullah ﷺ menegur dan melarang sikap fanatisme yang merendahkan nabi lain.",
+      "label": "Larangan Fanatisme Berlebihan",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "heart",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Beliau mengabarkan bahwa di hari kiamat kelak, Nabi Musa telah sadar lebih dahulu memegang tiang Arsy.",
+      "label": "Kemuliaan Nabi Musa",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "light",
+       "cloud"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari hormati seluruh nabi dan jauhi fanatisme yang memicu perselisihan sesama manusia.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berdiri",
+     "stiker": [
+      "lantern",
+      "river"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang agar selalu menghormati semua utusan Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/Dg1u7-dBipV/",
+   "fb": "https://www.facebook.com/reel/1184829460606689",
+   "yt": "https://youtube.com/shorts/WTmXYb_vZPg",
+   "waktu_posting": "2026-12-12T07:10:15"
   },
   {
    "menit": "18:15",
