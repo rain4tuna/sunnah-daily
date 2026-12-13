@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 286 video. Waktu dalam WIB, terbaru di atas.
+Total: 287 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 13 Dec 2026 10.26 | ep033-02 | Nabi Sekaligus Raja yang Mulia | QS. Sad: 30 | [IG](https://www.instagram.com/reel/Dg36LAVhFyK/) · [YouTube](https://youtube.com/shorts/hm9uSk0G2-Q) · [FB](https://www.facebook.com/reel/2223852451498425) |
 | 13 Dec 2026 07.37 | ep033-01 | Mengapa Pemimpin Miskin Ini Dipilih? | QS. Al-Baqarah: 247 | [IG](https://www.instagram.com/reel/Dg3myK9TKZn/) · [YouTube](https://youtube.com/shorts/aCn4JlRahwQ) · [FB](https://www.facebook.com/reel/1767405258114469) |
 | 13 Dec 2026 05.28 | ep032-08 | Misteri Terungkap Lewat Sapi Betina! | QS. Al-Baqarah: 73 | [IG](https://www.instagram.com/reel/Dg3YBBzhGKm/) · [YouTube](https://youtube.com/shorts/Xv03zoyPPt0) · [FB](https://www.facebook.com/reel/1432811925329832) |
 | 13 Dec 2026 03.20 | ep032-07 | Jawaban Paling Lancang Bani Israil! | QS. Al-Ma'idah: 24 | [IG](https://www.instagram.com/reel/Dg3JZ37P7EB/) · [YouTube](https://youtube.com/shorts/NHMNjfn1vU4) · [FB](https://www.facebook.com/reel/1648906983590418) |

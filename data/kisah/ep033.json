@@ -135,10 +135,11 @@
    "dalil": {
     "jenis": "ayat",
     "arab": "وَوَهَبْنَا لِدَاوُودَ سُلَيْمَانَ ۚ نِعْمَ الْعَبْدُ ۖ إِنَّهُ أَوَّابٌ",
-    "terjemah": "Dan Kami karuniakan kepada Daud, Sulaiman, dia adalah sebaik-baik hamba. Sungguh dia sangat taat.",
-    "sumber": "QS. Shaad: 30",
-    "derajat_kata_ustadz": "",
-    "dari_video": false
+    "terjemah": "Dan Kami karuniakan kepada Daud (seorang anak bernama) Sulaiman. Dia adalah sebaik-baik hamba. Sungguh, dia sangat taat (selalu kembali kepada Allah).",
+    "sumber": "QS. Sad: 30",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/38?from=30&to=30"
    },
    "faedah": "Kekuasaan duniawi hendaknya menjadi sarana mendekatkan diri kepada Allah, bukan merusak akhlak.",
    "latar_faedah": "lentera",
@@ -148,7 +149,85 @@
     "kemuliaan nabi"
    ],
    "id": "ep033-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana mungkin seorang raja dengan kekuasaan agung tetap menjadi hamba yang paling bertakwa?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Nabi Daud 'alaihissalam pertama kali memadukan kenabian dan kekuasaan raja yang adil di kalangan Bani Israil.",
+      "label": "Padukan Kenabian dan Kerajaan",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "scales",
+       "garden"
+      ]
+     },
+     {
+      "narasi": "Kerajaan megah tiada tandingan diwariskan kepada putranya, Nabi Sulaiman 'alaihissalam, yang menyempurnakan pembangunan rumah ibadah bagi Allah.",
+      "label": "Menyempurnakan Rumah Ibadah",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "building"
+      ]
+     },
+     {
+      "narasi": "Para nabi adalah teladan agung yang maksum. Segala kekuasaan mereka persembahkan semata-mata untuk meninggikan tauhid dan melayani umat.",
+      "label": "Teladan Maksum Menjaga Amanah",
+      "ikon": [
+       "cahaya",
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jadikan kekuasaan duniawi sebagai sarana mendekatkan diri kepada Allah, bukan untuk merusak akhlak.",
+     "ikon": [
+      "sajadah"
+     ],
+     "ilustrasi": "doa_malam",
+     "stiker": [
+      "prayer rug",
+      "night"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Teladani kemuliaan para nabi dalam memegang amanah dunia. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/Dg36LAVhFyK/",
+   "fb": "https://www.facebook.com/reel/2223852451498425",
+   "yt": "https://youtube.com/shorts/hm9uSk0G2-Q",
+   "waktu_posting": "2026-12-13T03:26:53"
   },
   {
    "menit": "14:40",
