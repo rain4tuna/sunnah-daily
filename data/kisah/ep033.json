@@ -631,7 +631,8 @@
     "kesetaraan"
    ],
    "id": "ep033-06",
-   "status": "Belum"
+   "status": "Dilewati",
+   "layak": false
   },
   {
    "menit": "52:10",
@@ -651,10 +652,11 @@
    "dalil": {
     "jenis": "hadits",
     "arab": "لَا إِلَهَ إِلَّا اللَّهُ، إِنَّ لِلْمَوْتِ سَكَرَاتٍ",
-    "terjemah": "Tiada ilah yang berhak disembah selain Allah, sungguh pada kematian itu terdapat sakarat (kepedihan).",
+    "terjemah": "Tiada ilah yang berhak disembah selain Allah, sesungguhnya kematian itu memiliki sakarat (rasa sakit/kepedihan).",
     "sumber": "HR. Bukhari no. 4449",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:4449"
    },
    "faedah": "Kesulitan saat ajal merupakan pembersih dosa dan pengangkat derajat bagi hamba yang beriman.",
    "latar_faedah": "lentera",
@@ -664,7 +666,89 @@
     "hikmah ujian"
    ],
    "id": "ep033-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Narasi selaras dengan riwayat shahih. Secara lebih rinci, Rasulullah ﷺ mencelupkan kedua tangannya ke dalam bejana berisi air di samping beliau lalu mengusapkannya ke wajah seraya mengucap tahlil dan pengakuan beratnya sakaratul maut (HR. Bukhari no. 4449), serta memohon ampunan, rahmat, dan Ar-Rafiq Al-A'la (HR. Bukhari no. 4440). Beratnya rasa sakit demam beliau juga shahih untuk melipatgandakan pahala dan menggugurkan dosa (HR. Bukhari no. 5648).",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa orang beriman bahkan para nabi merasakan dahsyatnya kepedihan sakaratul maut?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "storm",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasa berat saat ajal tiba bukanlah pertanda bahwa seorang hamba sedang dimurkai Allah.",
+      "label": "Bukan Tanda Murka Allah",
+      "ikon": [
+       "hati",
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdoa",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ sendiri merasakan sakit demam dahsyat menjelang wafat seraya berdoa memohon keteguhan.",
+      "label": "Keteguhan Rasulullah ﷺ",
+      "ikon": [
+       "tetes_air",
+       "sajadah"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "water drop",
+       "prayer mat"
+      ]
+     },
+     {
+      "narasi": "Ujian terakhir ini adalah kasih sayang Allah untuk menghapuskan dosa dan mengangkat derajat ke surga.",
+      "label": "Pembersih Dosa dan Derajat",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "garden",
+       "scales"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Yakinlah bahwa kesulitan saat ajal merupakan pembersih dosa dan pemulia kedudukan seorang mukmin.",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "fajar",
+     "tokoh": "berdoa",
+     "stiker": [
+      "sunrise",
+      "star"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan pengingat berharga ini",
+     "narasi": "Simpan pengingat berharga ini. Sakaratul maut adalah pembersih dosa dan pengangkat derajat. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/Dg58tVoNp9K/",
+   "fb": "https://www.facebook.com/reel/2540770626451876",
+   "yt": "https://youtube.com/shorts/cmMD_1P2d-s",
+   "waktu_posting": "2026-12-13T22:27:28"
   },
   {
    "menit": "53:45",

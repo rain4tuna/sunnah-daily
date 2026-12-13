@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 292 video. Waktu dalam WIB, terbaru di atas.
+Total: 293 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 14 Dec 2026 05.27 | ep033-07 | Hikmah Sakaratul Maut Bagi Mukmin | HR. Bukhari no. 4449 (shahih) | [IG](https://www.instagram.com/reel/Dg58tVoNp9K/) · [YouTube](https://youtube.com/shorts/cmMD_1P2d-s) · [FB](https://www.facebook.com/reel/2540770626451876) |
 | 14 Dec 2026 03.10 | ep033-05 | Akibat Melupakan Janji Pada Allah | QS. Al-A'raf: 167 | [IG](https://www.instagram.com/reel/Dg5tETmKVV6/) · [YouTube](https://youtube.com/shorts/f5ezB5zfOFY) · [FB](https://www.facebook.com/reel/1783218340477950) |
 | 13 Dec 2026 21.23 | ep033-04 | Ketika Kebenaran Ditolak Hawa Nafsu | QS. Al-Ma'idah: 70 | [IG](https://www.instagram.com/reel/Dg5FYBAsUIo/) · [YouTube](https://youtube.com/shorts/2CbYKNAxbOo) · [FB](https://www.facebook.com/reel/1941919570126000) |
 | 13 Dec 2026 18.56 | h070 | Dosa Sebanyak Buih Lautan | HR. Bukhari no. 6405 dan Muslim no. 2691 (shahih) | [IG](https://www.instagram.com/reel/Dg40eOaqOGv/) · [YouTube](https://youtube.com/shorts/n-USAbVK_q4) · [FB](https://www.facebook.com/reel/1509275724464242) |
