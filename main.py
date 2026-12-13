@@ -299,7 +299,15 @@ def main():
                 try:
                     return remotion_video.buat_video_lemo(sg, tm, mp4, jpg, style=style)
                 except Exception as e:
-                    # slot posting tidak boleh hilang: buat ulang dengan template motion_kaya
+                    # slot posting tidak boleh hilang: template WebGL yang gagal/terlalu lama diganti Sketsa (ringan),
+                    # bila itu pun gagal baru motion_kaya
+                    if style in remotion_video.STYLE_WEBGL:
+                        log(f'::warning::Render style Lemo {style} gagal, pakai sketsa: {e}'[:900])
+                        try:
+                            k['gaya_video'] = f'sketsa (cadangan {style})'
+                            return remotion_video.buat_video_lemo(sg, tm, mp4, jpg, style='sketsa')
+                        except Exception as e2:
+                            e = e2
                     log(f'::warning::Render style Lemo {style} gagal, pakai motion_kaya: {e}'[:900])
                     k['gaya_video'] = f'motion_kaya (cadangan {style})'
                     return remotion_video.buat_video_kaya(sg, tm, mp4, jpg)

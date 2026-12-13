@@ -14,6 +14,7 @@ import { VignetteShader } from 'three/examples/jsm/shaders/VignetteShader.js';
 import { AbsoluteFill, continueRender, delayRender, useCurrentFrame, useVideoConfig } from 'remotion';
 import { Dunia, buatDunia } from './dunia';
 import { ilustrasiSegmen } from '../lemo/lafaz';
+import { tanpaGPU } from '../lemo/gpu';
 import { gambarTeks } from '../lowpoly/LemoLowPoly';
 import { DataLemo, H, W, clamp, potongSub, segmenPada } from '../lemo/umum';
 
@@ -21,7 +22,8 @@ type Mesin = { r: THREE.WebGLRenderer; cam: THREE.PerspectiveCamera; kom: Effect
 
 function siapkan(c: HTMLCanvasElement, d: DataLemo): Mesin {
   const r = new THREE.WebGLRenderer({ canvas: c, antialias: false, preserveDrawingBuffer: true });
-  r.setPixelRatio(1); r.setSize(W, H, false);
+  const cpu = tanpaGPU(r), sk = cpu ? .7 : 1, w = Math.round(W * sk), h = Math.round(H * sk);
+  r.setPixelRatio(1); r.setSize(w, h, false);
   r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap; r.outputColorSpace = THREE.SRGBColorSpace;
   const S = d.segmen, adegan: Dunia[] = [];
   S.forEach((s, i) => {
@@ -30,11 +32,11 @@ function siapkan(c: HTMLCanvasElement, d: DataLemo): Mesin {
     else adegan.push(buatDunia(ilustrasiSegmen(s)));
   });
   const cam = new THREE.PerspectiveCamera(30, W / H, .1, 120);
-  const kom = new EffectComposer(r); kom.setPixelRatio(1); kom.setSize(W, H);
+  const kom = new EffectComposer(r); kom.setPixelRatio(1); kom.setSize(w, h);
   const lintas = new RenderPass(adegan[0].scene, cam); kom.addPass(lintas);
-  kom.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), .55, .5, .86));
-  const th = new ShaderPass(HorizontalTiltShiftShader); th.uniforms.h.value = 5 / W; th.uniforms.r.value = .5; kom.addPass(th);
-  const tv = new ShaderPass(VerticalTiltShiftShader); tv.uniforms.v.value = 5 / H; tv.uniforms.r.value = .5; kom.addPass(tv);
+  kom.addPass(new UnrealBloomPass(new THREE.Vector2(w / 2, h / 2), .55, .5, .86));
+  const th = new ShaderPass(HorizontalTiltShiftShader); th.uniforms.h.value = 5 / w; th.uniforms.r.value = .5; kom.addPass(th);
+  const tv = new ShaderPass(VerticalTiltShiftShader); tv.uniforms.v.value = 5 / h; tv.uniforms.r.value = .5; kom.addPass(tv);
   const vg = new ShaderPass(VignetteShader); vg.uniforms.offset.value = .95; vg.uniforms.darkness.value = 1.05; kom.addPass(vg);
   kom.addPass(new OutputPass());
   return { r, cam, kom, lintas, adegan };

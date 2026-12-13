@@ -9,6 +9,7 @@ import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 import { AbsoluteFill, continueRender, delayRender, useCurrentFrame, useVideoConfig } from 'remotion';
 import { Dunia, buatDunia } from './dunia';
 import { ilustrasiSegmen } from '../lemo/lafaz';
+import { tanpaGPU } from '../lemo/gpu';
 import { gambarTeks } from '../lowpoly/LemoLowPoly';
 import { DataLemo, H, W, clamp, potongSub, segmenPada } from '../lemo/umum';
 
@@ -16,14 +17,16 @@ type Mesin = { cam: THREE.PerspectiveCamera; kom: EffectComposer; lintas: Render
 
 function siapkan(c: HTMLCanvasElement, d: DataLemo): Mesin {
   const r = new THREE.WebGLRenderer({ canvas: c, antialias: true, preserveDrawingBuffer: true });
-  r.setPixelRatio(1); r.setSize(W, H, false);
+  // Tanpa GPU (runner CI): resolusi 3D 70% tanpa MSAA; teks tetap tajam karena di kanvas terpisah.
+  const cpu = tanpaGPU(r), sk = cpu ? .7 : 1, w = Math.round(W * sk), h = Math.round(H * sk);
+  r.setPixelRatio(1); r.setSize(w, h, false);
   r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = .9;
   const S = d.segmen, adegan = S.map((s) => buatDunia(r, ilustrasiSegmen(s.jenis === 'penutup' ? S[0] : s)));
   const cam = new THREE.PerspectiveCamera(32, W / H, .1, 120);
-  const rt = new THREE.WebGLRenderTarget(W, H, { samples: 4, type: THREE.HalfFloatType });
-  const kom = new EffectComposer(r, rt); kom.setPixelRatio(1); kom.setSize(W, H);
+  const rt = new THREE.WebGLRenderTarget(w, h, { samples: cpu ? 0 : 4, type: THREE.HalfFloatType });
+  const kom = new EffectComposer(r, rt); kom.setPixelRatio(1); kom.setSize(w, h);
   const lintas = new RenderPass(adegan[0].scene, cam); kom.addPass(lintas);
-  kom.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), .45, .45, 1.0));
+  kom.addPass(new UnrealBloomPass(new THREE.Vector2(w / 2, h / 2), .45, .45, 1.0));
   kom.addPass(new OutputPass());
   return { cam, kom, lintas, adegan };
 }

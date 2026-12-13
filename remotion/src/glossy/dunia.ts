@@ -21,7 +21,8 @@ export function kilap(warna: string, kasar = .22) {
   return cache.get(k)!;
 }
 function logam(warna: string) { return new THREE.MeshPhysicalMaterial({ color: warna, roughness: .25, metalness: .85, clearcoat: .6 }); }
-function kaca(warna = '#FFFFFF') { return new THREE.MeshPhysicalMaterial({ color: warna, roughness: .04, metalness: 0, transmission: .92, thickness: .4, ior: 1.45, clearcoat: 1, transparent: true }); }
+// Kaca tanpa transmission (transmission menggambar ulang seluruh adegan: terlalu berat untuk render tanpa GPU).
+function kaca(warna = '#FFFFFF') { return new THREE.MeshPhysicalMaterial({ color: warna, roughness: .05, metalness: 0, clearcoat: 1, transparent: true, opacity: .32, depthWrite: false }); }
 function nyala(warna: string, kuat = 1) { return new THREE.MeshBasicMaterial({ color: new THREE.Color(warna).multiplyScalar(kuat) }); }
 function m(g: THREE.BufferGeometry, mat: THREE.Material, x = 0, y = 0, z = 0) { const o = new THREE.Mesh(g, mat); o.position.set(x, y, z); return o; }
 
