@@ -365,11 +365,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "كُلَّمَا جَاءَهُمْ رَسُولٌ بِمَا لَا تَهْوَىٰ أَنفُسُهُمْ فَرِيقًا كَذَّبُوا وَفَرِيقًا يَقْتُلُونَ",
-    "terjemah": "Setiap kali datang seorang rasul kepada mereka membawa apa yang tidak disukai hawa nafsu mereka, sebagian mereka dustakan dan sebagian mereka bunuh.",
-    "sumber": "QS. Al-Maidah: 70",
-    "derajat_kata_ustadz": "",
-    "dari_video": false
+    "arab": "لَقَدْ أَخَذْنَا مِيثَاقَ بَنِي إِسْرَائِيلَ وَأَرْسَلْنَا إِلَيْهِمْ رُسُلًا ۖ كُلَّمَا جَاءَهُمْ رَسُولٌ بِمَا لَا تَهْوَىٰ أَنْفُسُهُمْ فَرِيقًا كَذَّبُوا وَفَرِيقًا يَقْتُلُونَ",
+    "terjemah": "Sesungguhnya Kami telah mengambil perjanjian dari Bani Israil, dan telah Kami utus kepada mereka rasul-rasul. Setiap kali datang seorang rasul kepada mereka membawa apa yang tidak disukai hawa nafsu mereka, sebagian (dari rasul itu) mereka dustakan dan sebagian (yang lain) mereka bunuh.",
+    "sumber": "QS. Al-Ma'idah: 70",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/sura/5/70"
    },
    "faedah": "Terimalah kebenaran agama dengan lapang dada meskipun tidak sesuai dengan selera nafsu kita.",
    "latar_faedah": "kitab",
@@ -379,7 +380,91 @@
     "kebenaran"
    ],
    "id": "ep033-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa sebuah kebenaran yang begitu jelas justru sering kali ditolak mentah-mentah oleh manusia?",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdiri",
+     "stiker": [
+      "lantern",
+      "night",
+      "road"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Nabi Isa 'alaihissalam diutus memperbaiki akhlak dan akidah Bani Israil dari kerusakan yang parah. Beliau mendakwahkan keikhlasan hati serta ketaatan hakiki kepada syariat Allah.",
+      "label": "Dakwah Pembersihan Jiwa",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Namun kaumnya menolak dakwah luhur tersebut karena mereka hanya menginginkan sosok raja penakluk demi ambisi politik duniawi.",
+      "label": "Ambisi Menolak Kebenaran",
+      "ikon": [
+       "koin"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "coins",
+       "court"
+      ]
+     },
+     {
+      "narasi": "Mereka membenci sang nabi semata-mata karena ajaran beliau bertentangan dengan hawa nafsu dan kesombongan mereka.",
+      "label": "Kalah Oleh Hawa Nafsu",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "berdiri",
+      "stiker": [
+       "storm",
+       "scale",
+       "cloud"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Terimalah kebenaran agama dengan lapang dada meskipun tidak sesuai dengan selera nafsu kita.",
+     "ikon": [
+      "kitab"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "book",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar menjadi pengingat diri",
+     "narasi": "Simpan agar menjadi pengingat diri. Jangan biarkan hawa nafsu membutakan hati kita dari kebenaran. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/Dg5FYBAsUIo/",
+   "fb": "https://www.facebook.com/reel/1941919570126000",
+   "yt": "https://youtube.com/shorts/2CbYKNAxbOo",
+   "waktu_posting": "2026-12-13T14:23:59"
   },
   {
    "menit": "24:20",

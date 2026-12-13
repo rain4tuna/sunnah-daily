@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 290 video. Waktu dalam WIB, terbaru di atas.
+Total: 291 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 13 Dec 2026 21.23 | ep033-04 | Ketika Kebenaran Ditolak Hawa Nafsu | QS. Al-Ma'idah: 70 | [IG](https://www.instagram.com/reel/Dg5FYBAsUIo/) · [YouTube](https://youtube.com/shorts/2CbYKNAxbOo) · [FB](https://www.facebook.com/reel/1941919570126000) |
 | 13 Dec 2026 18.56 | h070 | Dosa Sebanyak Buih Lautan | HR. Bukhari no. 6405 dan Muslim no. 2691 (shahih) | [IG](https://www.instagram.com/reel/Dg40eOaqOGv/) · [YouTube](https://youtube.com/shorts/n-USAbVK_q4) · [FB](https://www.facebook.com/reel/1509275724464242) |
 | 13 Dec 2026 15.44 | ep033-03 | Bahaya Mengkultuskan Orang Shalih Berlebihan | QS. At-Taubah: 30 | [IG](https://www.instagram.com/reel/Dg4ehLWOuY8/) · [YouTube](https://youtube.com/shorts/gYYntoG5zJ0) · [FB](https://www.facebook.com/reel/1972792047030988) |
 | 13 Dec 2026 11.59 | h069 | Pahala Membebaskan Sepuluh Budak | HR. Bukhari no. 6403 dan Muslim no. 2691 (shahih) | [IG](https://www.instagram.com/reel/Dg4EvOGODPm/) · [YouTube](https://youtube.com/shorts/-6NKa9DIkRg) · [FB](https://www.facebook.com/reel/1512221354205843) |
