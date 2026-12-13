@@ -8539,38 +8539,35 @@
    "layak": true
   },
   {
-   "judul_hook": "Shalat Sunnah Paling Utama Apa?",
-   "narasi_hook": "Pernahkah kamu penasaran, shalat sunnah apa yang paling utama dan dicintai oleh Allah?",
+   "judul_hook": "Rahasia Istimewa Sepertiga Malam Terakhir",
+   "narasi_hook": "Pernahkah kamu merasa punya hajat besar dan beban hidup berat, tapi bingung mau mengadu ke mana?",
    "adegan": [
     {
-     "narasi": "Jawabannya adalah shalat malam atau tahajud, yaitu shalat sunnah yang dikerjakan setelah kita bangun dari tidur malam."
+     "narasi": "Cobalah bangun di waktu malam dan tunaikan shalat tahajud, khususnya pada sepertiga malam terakhir saat suasana sunyi."
     },
     {
-     "narasi": "Waktu terbaik untuk melaksanakannya adalah di sepertiga malam terakhir, cukup mulai dari dua rakaat yang khusyuk."
+     "narasi": "Setelah bangun dari tidurmu, mulailah dengan dua rakaat ringan, lalu tumpahkan segala isi hatimu dalam sujud yang khusyuk."
     },
     {
-     "narasi": "Rasulullah ﷺ secara tegas menyebutkan bahwa shalat yang paling utama setelah shalat fardhu adalah shalat malam."
-    },
-    {
-     "narasi": "Amalan hening ini adalah bukti cinta seorang hamba yang bangun demi bermunajat kepada Rabb-nya."
+     "narasi": "Rasulullah ﷺ mengabarkan bahwa pada waktu ini, Allah mengabulkan doa orang yang memohon, mencukupi orang yang meminta, dan mengampuni siapa saja yang beristighfar."
     }
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "... وَأَفْضَلُ الصَّلَاةِ بَعْدَ الْفَرِيضَةِ صَلَاةُ اللَّيْلِ",
-    "terjemah": "... dan shalat yang paling utama setelah shalat fardhu adalah shalat malam.",
-    "sumber": "HR. Muslim no. 1163",
+    "arab": "يَنْزِلُ رَبُّنَا تَبَارَكَ وَتَعَالَى كُلَّ لَيْلَةٍ إِلَى السَّمَاءِ الدُّنْيَا حِينَ يَبْقَى ثُلُثُ اللَّيْلِ الآخِرُ يَقُولُ: مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ، مَنْ يَسْأَلُنِي فَأُعْطِيَهُ، مَنْ يَسْتَغْفِرُنِي فَأَغْفِرَ لَهُ",
+    "terjemah": "Rabb kita Tabaraka wa Ta’ala turun ke langit dunia setiap malam ketika tersisa sepertiga malam terakhir, lalu berfirman: 'Siapa yang berdoa kepada-Ku niscaya Aku kabulkan, siapa yang meminta kepada-Ku niscaya Aku beri, dan siapa yang memohon ampun kepada-Ku niscaya Aku ampuni.'",
+    "sumber": "HR. Bukhari no. 1145 dan Muslim no. 758",
     "derajat": "shahih",
-    "penilai": "Imam Muslim",
-    "rujukan": "https://sunnah.com/muslim:1163a"
+    "penilai": "Imam Al-Bukhari dan Imam Muslim",
+    "rujukan": "https://sunnah.com/bukhari:1145"
    },
-   "faedah": "Malam ini, pasang alarm dan langkahkan kaki untuk mendirikan shalat tahajud.",
+   "faedah": "Yuk, biasakan pasang alarm dan luangkan waktu untuk bersujud di sepertiga malam terakhir!",
    "tema": [
-    "shalat malam",
-    "tahajud",
-    "shalat sunnah"
+    "shalat tahajud",
+    "sepertiga malam",
+    "keutamaan doa"
    ],
-   "alasan": "Hadits shahih diriwayatkan oleh Imam Muslim (no. 1163) yang secara tegas menerangkan keutamaan shalat malam sebagai shalat terbaik setelah shalat wajib.",
+   "alasan": "Dalil bersumber dari hadits Muttafaqun 'Alaih (HR. Bukhari dan Muslim) dengan derajat shahih yang secara tegas menjelaskan keutamaan beribadah, berdoa, dan memohon ampun di sepertiga malam terakhir.",
    "sumber_riset": [],
    "id": "h036",
    "topik": "Bangun malam untuk tahajud",
@@ -8583,88 +8580,78 @@
    "layak": true,
    "storyboard_ikon": {
     "hook": {
-     "narasi": "Tahukah kamu shalat sunnah apa yang paling utama dan paling dicintai Allah?",
+     "narasi": "Punya hajat besar dan beban berat tapi bingung harus mengadu ke mana?",
      "ikon": [
-      "bulan_bintang"
+      "hati"
      ],
      "ilustrasi": "kota_malam",
+     "tokoh": "berdoa",
      "stiker": [
-      "night sky",
-      "crescent moon"
+      "night",
+      "heart"
      ]
     },
     "poin": [
      {
-      "narasi": "Jawabannya adalah shalat malam atau tahajud, yang dikerjakan usai terbangun dari tidur malam.",
-      "label": "Shalat Sunnah Paling Utama",
+      "narasi": "Cobalah bangun dan tunaikan shalat tahajud pada sepertiga malam terakhir saat suasana sunyi.",
+      "label": "Tahajud di Keheningan Malam",
+      "ikon": [
+       "jam",
+       "bulan_bintang"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdiri",
+      "stiker": [
+       "clock",
+       "lantern",
+       "moon"
+      ]
+     },
+     {
+      "narasi": "Mulailah dengan dua rakaat ringan, lalu tumpahkan segala isi hatimu dalam sujud yang khusyuk.",
+      "label": "Sujud Khusyuk Dua Rakaat",
       "ikon": [
        "sajadah"
       ],
       "ilustrasi": "doa_malam",
-      "tokoh": "berdiri",
-      "stiker": [
-       "prayer rug",
-       "night"
-      ]
-     },
-     {
-      "narasi": "Waktu terbaiknya pada sepertiga malam terakhir, cukup mulai dari dua rakaat yang khusyuk.",
-      "label": "Sepertiga Malam Terakhir",
-      "ikon": [
-       "jam",
-       "lentera"
-      ],
-      "ilustrasi": "lentera",
       "tokoh": "berdoa",
       "stiker": [
-       "clock",
-       "lantern"
+       "prayer mat",
+       "carpet"
       ]
      },
      {
-      "narasi": "Rasulullah ﷺ menegaskan bahwa shalat paling utama setelah fardhu adalah shalat malam.",
-      "label": "Sabda Rasulullah ﷺ",
+      "narasi": "Rasulullah ﷺ mengabarkan bahwa Allah mengabulkan permohonan, mencukupi permintaan, dan mengampuni orang yang beristighfar.",
+      "label": "Waktu Terkabulnya Doa",
       "ikon": [
-       "kitab"
+       "cahaya",
+       "tasbih"
       ],
-      "ilustrasi": "masjid",
+      "ilustrasi": "taman_berkah",
       "stiker": [
-       "mosque",
-       "book"
-      ]
-     },
-     {
-      "narasi": "Amalan hening ini menjadi bukti cinta seorang hamba yang bangun bermunajat kepada Rabb-nya.",
-      "label": "Bukti Cinta Hamba",
-      "ikon": [
-       "hati"
-      ],
-      "ilustrasi": "hati",
-      "tokoh": "berdoa",
-      "stiker": [
-       "heart",
-       "prayer rug"
+       "light",
+       "sky"
       ]
      }
     ],
     "faedah": {
-     "narasi": "Malam ini, pasang alarm dan langkahkan kakimu untuk mendirikan shalat tahajud.",
+     "narasi": "Biasakan pasang alarm dan luangkan waktu untuk bersujud di sepertiga malam terakhir.",
      "ikon": [
       "jam"
      ],
-     "ilustrasi": "pintu",
-     "tokoh": "berjalan",
+     "ilustrasi": "waktu_subuh",
+     "tokoh": "berdiri",
      "stiker": [
       "clock",
-      "door"
+      "bed"
      ]
     },
     "penutup": {
-     "ajakan": "Simpan video ini sekarang",
-     "narasi": "Simpan video ini sekarang. Raih keutamaan shalat sunnah terbaik ini. Ikuti Sunnah Daily untuk sunnah berikutnya."
+     "ajakan": "Simpan video ini sekarang.",
+     "narasi": "Simpan video ini sekarang. Jangan biarkan bebanmu dipikul sendiri tanpa bersujud kepada-Nya. Ikuti Sunnah Daily untuk sunnah berikutnya."
     }
    },
-   "gaya_video": "glossy"
+   "gaya_video": "pixel"
   }
  ]
 }
