@@ -35,7 +35,7 @@ GL = os.environ.get('REMOTION_GL', 'angle' if os.name == 'nt' else '')
 GL_WEBGL = os.environ.get('REMOTION_GL_WEBGL') or ('angle' if os.name == 'nt' else 'swangle')
 # Batas waktu render template WebGL di runner tanpa GPU (detik). Bila perkiraan dari potongan pertama melewatinya,
 # render dihentikan lebih awal supaya masih ada waktu membuat video cadangan sebelum job dihentikan GitHub.
-BATAS_WEBGL = int(os.environ.get('REMOTION_BATAS_WEBGL') or (0 if os.name == 'nt' else 1800))
+BATAS_WEBGL = int(os.environ.get('REMOTION_BATAS_WEBGL') or (0 if os.name == 'nt' else 2400))
 TIMEOUT = os.environ.get('REMOTION_TIMEOUT') or '60000'   # ms; font kadang lambat dimuat saat mesin sibuk
 LABEL_DALIL = {'ayat': "AL-QUR'AN", 'hadits': 'HADITS', 'atsar': 'ATSAR', 'ulama': 'PERKATAAN ULAMA'}
 
