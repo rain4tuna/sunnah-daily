@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 287 video. Waktu dalam WIB, terbaru di atas.
+Total: 288 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 13 Dec 2026 11.59 | h069 | Pahala Membebaskan Sepuluh Budak | HR. Bukhari no. 6403 dan Muslim no. 2691 (shahih) | [IG](https://www.instagram.com/reel/Dg4EvOGODPm/) · [YouTube](https://youtube.com/shorts/-6NKa9DIkRg) · [FB](https://www.facebook.com/reel/1512221354205843) |
 | 13 Dec 2026 10.26 | ep033-02 | Nabi Sekaligus Raja yang Mulia | QS. Sad: 30 | [IG](https://www.instagram.com/reel/Dg36LAVhFyK/) · [YouTube](https://youtube.com/shorts/hm9uSk0G2-Q) · [FB](https://www.facebook.com/reel/2223852451498425) |
 | 13 Dec 2026 07.37 | ep033-01 | Mengapa Pemimpin Miskin Ini Dipilih? | QS. Al-Baqarah: 247 | [IG](https://www.instagram.com/reel/Dg3myK9TKZn/) · [YouTube](https://youtube.com/shorts/aCn4JlRahwQ) · [FB](https://www.facebook.com/reel/1767405258114469) |
 | 13 Dec 2026 05.28 | ep032-08 | Misteri Terungkap Lewat Sapi Betina! | QS. Al-Baqarah: 73 | [IG](https://www.instagram.com/reel/Dg3YBBzhGKm/) · [YouTube](https://youtube.com/shorts/Xv03zoyPPt0) · [FB](https://www.facebook.com/reel/1432811925329832) |

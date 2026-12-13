@@ -8174,7 +8174,7 @@
    ],
    "id": "h069",
    "topik": "Dzikir laa ilaaha illallah wahdahu laa syariika lah",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -8182,7 +8182,97 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pahala membebaskan sepuluh budak ternyata bisa kita raih cukup dengan dzikir di rumah.",
+     "ikon": [
+      "rumah"
+     ],
+     "ilustrasi": "pintu",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "home",
+      "door"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Cukup ucapkan: laa ilaaha illallah wahdahu laa syariika lah, lahul mulku wa lahul hamdu wa huwa 'alaa kulli syai-in qodiir.",
+      "label": "Lafadz Dzikir Tahlil",
+      "ikon": [
+       "tasbih",
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdoa",
+      "stiker": [
+       "prayer beads",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda, membacanya seratus kali sehari ganjarannya setara membebaskan sepuluh budak.",
+      "label": "Setara Sepuluh Budak",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "scale",
+       "scroll"
+      ]
+     },
+     {
+      "narasi": "Ditulis seratus kebaikan, dihapus seratus keburukan, serta terlindung dari setan hingga sore hari.",
+      "label": "Limpahan Kebaikan dan Perlindungan",
+      "ikon": [
+       "kunci",
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "key",
+       "star"
+      ]
+     },
+     {
+      "narasi": "Kamu bisa mencicilnya di sela aktivitas, asalkan genap seratus kali dalam sehari.",
+      "label": "Cicil di Sela Waktu",
+      "ikon": [
+       "jam",
+       "kalender"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "tokoh": "berjalan",
+      "stiker": [
+       "clock",
+       "calendar"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Sempatkanlah membaca dzikir tahlil ini seratus kali setiap hari.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "heart",
+      "book"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang.",
+     "narasi": "Simpan video ini sekarang agar tidak lupa meraih pahala membebaskan sepuluh budak. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "lentera",
+   "ig": "https://www.instagram.com/reel/Dg4EvOGODPm/",
+   "fb": "https://www.facebook.com/reel/1512221354205843",
+   "yt": "https://youtube.com/shorts/-6NKa9DIkRg",
+   "waktu_posting": "2026-12-13T04:59:18"
   },
   {
    "judul_hook": "Dosa Sebanyak Buih Lautan",
