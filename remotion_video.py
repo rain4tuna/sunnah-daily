@@ -30,6 +30,8 @@ NPX = 'npx.cmd' if os.name == 'nt' else 'npx'
 POTONG = int(os.environ.get('REMOTION_POTONG') or (150 if os.name == 'nt' else 300))
 KONKURENSI = os.environ.get('REMOTION_KONKURENSI') or ('1' if os.name == 'nt' else '2')
 GL = os.environ.get('REMOTION_GL', 'angle' if os.name == 'nt' else '')
+# Template WebGL (three.js) butuh GL yang pasti tersedia di runner tanpa GPU: SwiftShader lewat ANGLE.
+GL_WEBGL = os.environ.get('REMOTION_GL_WEBGL') or ('angle' if os.name == 'nt' else 'swangle')
 TIMEOUT = os.environ.get('REMOTION_TIMEOUT') or '60000'   # ms; font kadang lambat dimuat saat mesin sibuk
 LABEL_DALIL = {'ayat': "AL-QUR'AN", 'hadits': 'HADITS', 'atsar': 'ATSAR', 'ulama': 'PERKATAAN ULAMA'}
 
@@ -139,7 +141,7 @@ def _remotion(args, batas=900):
 
 
 def buat_video(segmen, tema, out_mp4, contoh_jpg=None, komposisi='SunnahDaily', props_tambahan=None, potong=None,
-               skala_cuplikan=0.34, frame_cuplikan=1.5, public_dir=None):
+               skala_cuplikan=0.34, frame_cuplikan=1.5, public_dir=None, gl=None):
     """komposisi/props_tambahan/potong dipakai video panjang 16:9 (video_panjang.py); default = Shorts."""
     if not os.path.isdir(os.path.join(RDIR, 'node_modules')):
         raise RuntimeError('Remotion belum terpasang: jalankan "npm ci" di folder remotion/.')
@@ -158,7 +160,7 @@ def buat_video(segmen, tema, out_mp4, contoh_jpg=None, komposisi='SunnahDaily', 
         with open(props, 'w', encoding='utf-8') as f:
             json.dump(isi, f, ensure_ascii=False)
         umum = ['src/index.ts', komposisi, f'--props={props}', '--log=error', f'--timeout={TIMEOUT}',
-                f'--concurrency={KONKURENSI}'] + ([f'--gl={GL}'] if GL else []) +                ([f'--public-dir={public_dir}'] if public_dir else [])
+                f'--concurrency={KONKURENSI}'] + ([f'--gl={gl or GL}'] if (gl or GL) else []) +                ([f'--public-dir={public_dir}'] if public_dir else [])
         n = math.ceil(total * FPS)
         daftar = os.path.join(tmp, 'daftar.txt')
         with open(daftar, 'w', encoding='utf-8') as lst:
@@ -199,12 +201,14 @@ def buat_video(segmen, tema, out_mp4, contoh_jpg=None, komposisi='SunnahDaily', 
 
 
 # Style Lemo (canvas) yang sudah jadi template: nama rotasi -> id komposisi Remotion. Gelombang baru cukup menambah baris.
-STYLE_LEMO = {'emas': 'LemoEmas', 'piktogram': 'LemoPiktogram', 'lentera': 'LemoLentera'}
+STYLE_LEMO = {'emas': 'LemoEmas', 'piktogram': 'LemoPiktogram', 'lentera': 'LemoLentera', 'pixel': 'LemoPixel', 'sketsa': 'LemoSketsa', 'glossy': 'LemoGlossy'}
+STYLE_WEBGL = {'pixel', 'glossy'}
 
 
 def buat_video_lemo(segmen, tema, out_mp4, contoh_jpg=None, style='emas'):
     """Render satu style Lemo 9:16. Cuplikan diambil di detik 3 (judul hook sudah tampil)."""
-    return buat_video(segmen, tema, out_mp4, contoh_jpg=contoh_jpg, komposisi=STYLE_LEMO[style], frame_cuplikan=3.0)
+    return buat_video(segmen, tema, out_mp4, contoh_jpg=contoh_jpg, komposisi=STYLE_LEMO[style], frame_cuplikan=3.0,
+                      gl=GL_WEBGL if style in STYLE_WEBGL else None)
 
 
 def buat_video_kaya(segmen, tema, out_mp4, contoh_jpg=None):

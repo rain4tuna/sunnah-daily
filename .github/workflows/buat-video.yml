@@ -30,7 +30,7 @@ on:
         required: false
         default: ''
       gaya_lemo:
-        description: 'Khusus gaya rotasi: paksa satu style (emas | piktogram | lentera); kosong = giliran berikutnya'
+        description: 'Khusus gaya rotasi: paksa satu style (pixel | sketsa | glossy | emas | piktogram | lentera); kosong = giliran berikutnya'
         required: false
         default: ''
       gaya_ikon:

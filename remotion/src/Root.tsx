@@ -12,6 +12,9 @@ import contohClay from "./contoh_clay.json";
 import { DataKaya, GaleriKaya, SunnahMotion } from "./SunnahMotion";
 import { LemoEmas, LemoLentera, LemoPiktogram } from "./lemo/LemoKanvas";
 import { DataLemo } from "./lemo/umum";
+import { LemoPixel } from "./pixel/LemoPixel";
+import { LemoSketsa } from "./sketsa/LemoSketsa";
+import { LemoGlossy } from "./glossy/LemoGlossy";
 
 const FPS = 30;
 
@@ -113,7 +116,7 @@ const Daftar: React.FC = () => (
       defaultProps={data as DataKaya}
       calculateMetadata={({ props }) => ({ durationInFrames: props.frame ?? Math.ceil(props.durasi * FPS) })}
     />
-    {([["LemoEmas", LemoEmas], ["LemoPiktogram", LemoPiktogram], ["LemoLentera", LemoLentera]] as const).map(([id, K]) => (
+    {([["LemoEmas", LemoEmas], ["LemoPiktogram", LemoPiktogram], ["LemoLentera", LemoLentera], ["LemoPixel", LemoPixel], ["LemoSketsa", LemoSketsa], ["LemoGlossy", LemoGlossy]] as const).map(([id, K]) => (
       <Composition
         key={id}
         id={id}

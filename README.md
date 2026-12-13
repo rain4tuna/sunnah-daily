@@ -14,6 +14,21 @@ Alur satu video (`main.py`):
 4. `video.py` + `ilustrasi.py`: video 1080x1920 sesuai brand guideline (Pastel Minimalis), tanpa musik
    instrumen dan tanpa menggambar Nabi ﷺ, sahabat, maupun malaikat.
 
+### Aturan busana tokoh (template 3D)
+
+- Wajah tokoh selalu polos (tanpa mata, hidung, mulut). Nabi ﷺ, sahabat dan malaikat tidak digambar.
+- Pria dewasa: jubah sampai mata kaki, badan tegap, kepala bersorban (bukan peci).
+- Wanita: gamis longgar sampai mata kaki, hijab panjang sampai sejajar telapak tangan (bukan sebatas dada)
+  menutup lengan, dan bercadar.
+- Anak: versi kecil dari busana yang sama; anak perempuan berhijab panjang.
+
+### Aturan lafaz Allah & Muhammad ﷺ (template Pixel, Sketsa, Glossy)
+
+- Segmen yang narasinya menyebut Allah (atau "Rabb") selalu menampilkan lafaz 3D **الله جَلَّ جَلَالُهُ**, bukan gambar hati.
+- Segmen yang menyebut Rasulullah / Nabi / Muhammad / ﷺ selalu menampilkan lafaz 3D **محمد ﷺ**, bukan gambar lentera.
+- Bila keduanya disebut, yang disebut lebih dulu yang dipakai. Segmen dalil tetap menampilkan kartu dalil.
+- Aturan dibaca dari teks narasi saat render (`remotion/src/lemo/lafaz.ts`), tidak tergantung pilihan ilustrasi Gemini.
+
 Menjalankan: tab Actions → "Buat Video Sunnah Daily" → Run workflow (uji = true hanya membuat video).
 
 Secrets: `GEMINI_API_KEY`.
