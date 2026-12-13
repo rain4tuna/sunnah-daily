@@ -15,6 +15,7 @@ import os
 import shutil
 import subprocess
 import tempfile
+import time
 import wave
 
 import sfx
@@ -32,6 +33,9 @@ KONKURENSI = os.environ.get('REMOTION_KONKURENSI') or ('1' if os.name == 'nt' el
 GL = os.environ.get('REMOTION_GL', 'angle' if os.name == 'nt' else '')
 # Template WebGL (three.js) butuh GL yang pasti tersedia di runner tanpa GPU: SwiftShader lewat ANGLE.
 GL_WEBGL = os.environ.get('REMOTION_GL_WEBGL') or ('angle' if os.name == 'nt' else 'swangle')
+# Batas waktu render template WebGL di runner tanpa GPU (detik). Bila perkiraan dari potongan pertama melewatinya,
+# render dihentikan lebih awal supaya masih ada waktu membuat video cadangan sebelum job dihentikan GitHub.
+BATAS_WEBGL = int(os.environ.get('REMOTION_BATAS_WEBGL') or (0 if os.name == 'nt' else 1800))
 TIMEOUT = os.environ.get('REMOTION_TIMEOUT') or '60000'   # ms; font kadang lambat dimuat saat mesin sibuk
 LABEL_DALIL = {'ayat': "AL-QUR'AN", 'hadits': 'HADITS', 'atsar': 'ATSAR', 'ulama': 'PERKATAAN ULAMA'}
 
@@ -141,7 +145,7 @@ def _remotion(args, batas=900):
 
 
 def buat_video(segmen, tema, out_mp4, contoh_jpg=None, komposisi='SunnahDaily', props_tambahan=None, potong=None,
-               skala_cuplikan=0.34, frame_cuplikan=1.5, public_dir=None, gl=None):
+               skala_cuplikan=0.34, frame_cuplikan=1.5, public_dir=None, gl=None, batas_detik=0):
     """komposisi/props_tambahan/potong dipakai video panjang 16:9 (video_panjang.py); default = Shorts."""
     if not os.path.isdir(os.path.join(RDIR, 'node_modules')):
         raise RuntimeError('Remotion belum terpasang: jalankan "npm ci" di folder remotion/.')
@@ -162,6 +166,7 @@ def buat_video(segmen, tema, out_mp4, contoh_jpg=None, komposisi='SunnahDaily', 
         umum = ['src/index.ts', komposisi, f'--props={props}', '--log=error', f'--timeout={TIMEOUT}',
                 f'--concurrency={KONKURENSI}'] + ([f'--gl={gl or GL}'] if (gl or GL) else []) +                ([f'--public-dir={public_dir}'] if public_dir else [])
         n = math.ceil(total * FPS)
+        t_mulai = time.time()
         daftar = os.path.join(tmp, 'daftar.txt')
         with open(daftar, 'w', encoding='utf-8') as lst:
             langkah = potong or POTONG
@@ -180,6 +185,10 @@ def buat_video(segmen, tema, out_mp4, contoh_jpg=None, komposisi='SunnahDaily', 
                 else:
                     raise RuntimeError(f'Remotion gagal merender frame {a}-{b}')
                 log(f'   Remotion {b + 1}/{n} frame')
+                if batas_detik and b + 1 < n:
+                    kira = (time.time() - t_mulai) / (b + 1) * n
+                    if kira > batas_detik:
+                        raise RuntimeError(f'perkiraan render {kira / 60:.0f} menit melewati batas {batas_detik / 60:.0f} menit')
                 lst.write(f"file '{pot.replace(os.sep, '/')}'\n")
         # Encode ulang ke yuv420p rentang standar (tv), format paling aman untuk IG/FB/YouTube; berkas juga jadi
         # sekitar separuhnya.
@@ -208,7 +217,8 @@ STYLE_WEBGL = {'pixel', 'glossy'}
 def buat_video_lemo(segmen, tema, out_mp4, contoh_jpg=None, style='emas'):
     """Render satu style Lemo 9:16. Cuplikan diambil di detik 3 (judul hook sudah tampil)."""
     return buat_video(segmen, tema, out_mp4, contoh_jpg=contoh_jpg, komposisi=STYLE_LEMO[style], frame_cuplikan=3.0,
-                      gl=GL_WEBGL if style in STYLE_WEBGL else None)
+                      gl=GL_WEBGL if style in STYLE_WEBGL else None,
+                      batas_detik=BATAS_WEBGL if style in STYLE_WEBGL else 0)
 
 
 def buat_video_kaya(segmen, tema, out_mp4, contoh_jpg=None):
