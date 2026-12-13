@@ -246,11 +246,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَقَالَتِ الْيَهُودُ عُزَيْرٌ ابْنُ اللَّهِ",
-    "terjemah": "Dan orang-orang Yahudi berkata, 'Uzair adalah putra Allah.'",
+    "arab": "وَقَالَتِ الْيَهُودُ عُزَيْرٌ ابْنُ اللَّهِ...",
+    "terjemah": "Dan orang-orang Yahudi berkata, \"Uzair putra Allah\"...",
     "sumber": "QS. At-Taubah: 30",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/9?from=30&to=30"
    },
    "faedah": "Cintailah orang saleh secara wajar tanpa mengkultuskannya melampaui batasan syariat tauhid.",
    "latar_faedah": "kitab",
@@ -260,7 +261,92 @@
     "tauhid"
    ],
    "id": "ep033-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Rincian bahwa Uzair mendiktekan kembali seluruh isi Taurat setelah naskahnya musnah bersumber dari riwayat atsar/Isra'iliyyat yang dibawakan para mufassir (seperti Ath-Thabari dan Ibnu Katsir saat menafsirkan QS. At-Taubah: 30) sebagai penjelasan latar belakang pengkultusan tersebut. Adapun pokok peristiwanya, yaitu klaim sebagian kaum Yahudi bahwa Uzair adalah anak Allah, berkedudukan qath'i (pasti) karena ditegaskan langsung dalam Al-Qur'an.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoDJU2aX5m-9yEWoz-kjKv2XCntM3n7k3EWD9Yz6JkT99YDRb9L82U-1qQXAq6EBRdflan8OGlfUZ36r62-HlJs-MyU5kWAwrbx6KnkQcjKlARWpQnfMGw8M0YKiDFGCWJo08je0ok1nN7m5YA",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0bv_gEzGS3RViVGKyehsBAKiXf2R_EXvxPwFDrVERpUQYjgLNI0_ZTl1vOm2TuPTrQVfhMpENavO4-GD3bLsXE2-SlMMgalEtkDrPKsLYGMcna6Hj846cG4Rve7kkQbLRqQK8DzQODYfbh8erdhjeLNy7Nkx3iMVUgu4xHgE=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoDJU2aX5m-9yEWoz-kjKv2XCntM3n7k3EWD9Yz6JkT99YDRb9L82U-1qQXAq6EBRdflan8OGlfUZ36r62-HlJs-MyU5kWAwrbx6KnkQcjKlARWpQnfMGw8M0YKiDFGCWJo08je0ok1nN7m5YA"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana seorang alim yang sangat berjasa justru disembah oleh kaumnya sendiri?",
+     "ikon": [
+      "kitab"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "book",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat kitab Taurat musnah dan tiada penghafalnya, Allah memberi ilham kepada Uzair untuk mendiktekan kembali seluruh isinya secara sempurna.",
+      "label": "Mendiktekan Kembali Kitab Taurat",
+      "ikon": [
+       "pena",
+       "gulungan"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "scroll",
+       "pen"
+      ]
+     },
+     {
+      "narasi": "Bani Israil pun kembali memiliki pedoman hidup yang sempat hilang berkat pertolongan tersebut.",
+      "label": "Pedoman Hidup Kembali Ditemukan",
+      "ikon": [
+       "cahaya",
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdiri",
+      "stiker": [
+       "light",
+       "lamp"
+      ]
+     },
+     {
+      "narasi": "Sayangnya, kekaguman mereka berubah menjadi fanatisme buta, hingga mereka mengangkat Uzair sebagai anak Allah dan terjerumus dalam syirik.",
+      "label": "Kekaguman Berubah Jadi Syirik",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "takut",
+      "stiker": [
+       "storm",
+       "dark clouds"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Cintailah orang-orang saleh secara wajar tanpa mengkultuskannya melampaui batasan syariat tauhid.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "scales",
+      "glowing heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video pengingat tauhid ini",
+     "narasi": "Simpan video pengingat tauhid ini. Jangan sampai rasa kagum membuat kita tersesat dalam pengkultusan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "emas",
+   "ig": "https://www.instagram.com/reel/Dg4ehLWOuY8/",
+   "fb": "https://www.facebook.com/reel/1972792047030988",
+   "yt": "https://youtube.com/shorts/gYYntoG5zJ0",
+   "waktu_posting": "2026-12-13T08:44:13"
   },
   {
    "menit": "17:35",
