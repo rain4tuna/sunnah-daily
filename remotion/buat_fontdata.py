@@ -5,7 +5,9 @@ import os
 SINI = os.path.dirname(os.path.abspath(__file__))
 FONT = [('Fraunces', 'Fraunces-SemiBold.ttf', '600'), ('Poppins', 'Poppins-Medium.ttf', '500'),
         ('Poppins', 'Poppins-SemiBold.ttf', '600'), ('Amiri', 'Amiri-Regular.ttf', '400'),
-        ('Poppins', 'Poppins-Bold.ttf', '700'), ('Lora', 'Lora.ttf', '400 700')]
+        ('Poppins', 'Poppins-Bold.ttf', '700'), ('Lora', 'Lora.ttf', '400 700'),
+        ('Nunito', 'Nunito-Regular.ttf', '400'), ('Nunito', 'Nunito-SemiBold.ttf', '600'),
+        ('Nunito', 'Nunito-ExtraBold.ttf', '800')]
 baris = ['// Dibuat otomatis oleh buat_fontdata.py dari ../fonts: font ditanam supaya render tidak memuat apa pun lewat jaringan.',
          'export const FONTS: { family: string; weight: string; b64: string }[] = [']
 for keluarga, berkas, tebal in FONT:
