@@ -483,11 +483,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَإِذْ تَأَذَّنَ رَبُّكَ لَيَبْعَثَنَّ عَلَيْهِمْ إِلَىٰ يَوْمِ الْقِيَامَةِ مَن يَسُومُهُمْ سُوءَ الْعَذَابِ",
-    "terjemah": "Dan ingatlah ketika Rabbmu memaklumkan bahwa Dia akan mengirim kepada mereka sampai hari kiamat orang-orang yang menimpakan seburuk-buruk azab.",
+    "arab": "وَإِذْ تَأَذَّنَ رَبُّكَ لَيَبْعَثَنَّ عَلَيْهِمْ إِلَىٰ يَوْمِ الْقِيَامَةِ مَن يَسُومُهُمْ سُوءَ الْعَذَابِ ۗ إِنَّ رَبَّكَ لَسَرِيعُ الْعِقَابِ ۖ وَإِنَّهُ لَغَفُورٌ رَّحِيمٌ",
+    "terjemah": "(Ingatlah) ketika Tuhanmu memberitahukan bahwa sungguh Dia akan mengirimkan kepada mereka sampai hari Kiamat orang-orang yang menimpakan seburuk-buruk azab kepada mereka. Sesungguhnya Tuhanmu amat cepat siksaan-Nya dan sesungguhnya Dia Maha Pengampun lagi Maha Penyayang.",
     "sumber": "QS. Al-A'raf: 167",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/7?from=167&to=167"
    },
    "faedah": "Kufur nikmat dan kesombongan hanya akan mendatangkan kehinaan yang berulang sepanjang masa.",
    "latar_faedah": "lentera",
@@ -497,7 +498,107 @@
     "peringatan"
    ],
    "id": "ep033-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apakah kejayaan suatu bangsa akan bertahan jika mereka terus berbuat zalim?",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "kota_malam",
+     "tokoh": "berdiri",
+     "stiker": [
+      "city",
+      "night",
+      "scales"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Bani Israil berulang kali diselamatkan dan dilimpahi mukjizat oleh para nabi mereka.",
+      "label": "Diselamatkan Dari Kezaliman",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunrise",
+       "light",
+       "sun"
+      ]
+     },
+     {
+      "narasi": "Namun saat meraih keamanan dan kekuasaan, mereka justru melanggar janji serta membuat kerusakan.",
+      "label": "Melanggar Janji Keamanan",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "panik",
+      "stiker": [
+       "scroll",
+       "storm",
+       "cloud"
+      ]
+     },
+     {
+      "narasi": "Akibat pembangkangan tersebut, ketetapan Allah berupa kehinaan dan penindasan silih berganti menimpa mereka.",
+      "label": "Kehinaan Silih Berganti",
+      "ikon": [
+       "jam",
+       "timbangan"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "takut",
+      "stiker": [
+       "clock",
+       "lantern",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Tidak ada kemuliaan abadi bagi siapa pun yang mendurhakai ketetapan Allah dan menzalimi sesama manusia.",
+      "label": "Tiada Kemuliaan Abadi",
+      "ikon": [
+       "kunci"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "tokoh": "duduk_membaca",
+      "stiker": [
+       "book",
+       "key",
+       "lamp"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kufur nikmat dan kesombongan hanya akan mendatangkan kehinaan yang berulang sepanjang masa.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video pengingat ini",
+     "narasi": "Simpan video pengingat ini. Kejayaan sejati tidak akan pernah bertahan di atas kezaliman. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dg5tETmKVV6/",
+   "fb": "https://www.facebook.com/reel/1783218340477950",
+   "yt": "https://youtube.com/shorts/f5ezB5zfOFY",
+   "waktu_posting": "2026-12-13T20:10:59"
   },
   {
    "menit": "41:00",
