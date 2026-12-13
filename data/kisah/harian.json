@@ -8312,7 +8312,7 @@
    ],
    "id": "h070",
    "topik": "Membaca subhanallah wa bihamdih",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -8320,7 +8320,98 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Dosa kita mungkin sudah menumpuk, tapi dzikir ringan ini sanggup menggugurkannya seketika.",
+     "ikon": [
+      "awan_hujan"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "takut",
+     "stiker": [
+      "rain cloud",
+      "water"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Kalimat itu adalah subhanallah wa bihamdih, yang bermakna Mahasuci Allah dan segala puji bagi-Nya.",
+      "label": "Kalimat Penggugur Dosa",
+      "ikon": [
+       "tasbih",
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdoa",
+      "stiker": [
+       "prayer beads",
+       "oil lamp"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda, siapa membacanya seratus kali dalam sehari, seluruh kesalahannya akan digugurkan.",
+      "label": "Seratus Kali Sehari",
+      "ikon": [
+       "kalender",
+       "timbangan"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "calendar",
+       "balance scale"
+      ]
+     },
+     {
+      "narasi": "Walau dosanya sebanyak buih lautan, ampunan Allah teramat luas bagi hamba yang berdzikir.",
+      "label": "Sebanyak Buih Lautan",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "taman_berkah",
+      "tokoh": "berdoa",
+      "stiker": [
+       "water foam",
+       "ocean wave"
+      ]
+     },
+     {
+      "narasi": "Kalimatnya sangat pendek dan ringan di lisan, bisa dibaca saat berjalan, menunggu, atau sebelum tidur.",
+      "label": "Ringan Diamalkan",
+      "ikon": [
+       "jejak",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "tokoh": "berjalan",
+      "stiker": [
+       "footprints",
+       "door"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Basahi lisan kita dengan subhanallah wa bihamdih seratus kali setiap hari.",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "waktu_subuh",
+     "tokoh": "berdoa",
+     "stiker": [
+      "sunrise",
+      "prayer mat"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Gugurkan dosa yang menumpuk dengan dzikir ringan ini. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "piktogram",
+   "ig": "https://www.instagram.com/reel/Dg40eOaqOGv/",
+   "fb": "https://www.facebook.com/reel/1509275724464242",
+   "yt": "https://youtube.com/shorts/n-USAbVK_q4",
+   "waktu_posting": "2026-12-13T11:56:22"
   },
   {
    "judul_hook": "Sebelum Berangkat Jumatan",
