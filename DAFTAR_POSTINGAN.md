@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 294 video. Waktu dalam WIB, terbaru di atas.
+Total: 295 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 14 Dec 2026 16.03 | ep034-01 | Kemuliaan Luar Biasa Pasukan Badar | HR. Bukhari no. 3992 (shahih) | [IG](https://www.instagram.com/reel/Dg7Fbzrg2Af/) · [YouTube](https://youtube.com/shorts/D3AqtCdR9mk) · [FB](https://www.facebook.com/reel/1502322651324297) |
 | 14 Dec 2026 07.18 | ep033-08 | Adab Ketika Orang Tua Menasihati | QS. Luqman: 15 | [IG](https://www.instagram.com/reel/Dg6JcTNzwjg/) · [YouTube](https://youtube.com/shorts/hn3DJ8eIYoQ) · [FB](https://www.facebook.com/reel/1683317483273128) |
 | 14 Dec 2026 05.27 | ep033-07 | Hikmah Sakaratul Maut Bagi Mukmin | HR. Bukhari no. 4449 (shahih) | [IG](https://www.instagram.com/reel/Dg58tVoNp9K/) · [YouTube](https://youtube.com/shorts/cmMD_1P2d-s) · [FB](https://www.facebook.com/reel/2540770626451876) |
 | 14 Dec 2026 03.10 | ep033-05 | Akibat Melupakan Janji Pada Allah | QS. Al-A'raf: 167 | [IG](https://www.instagram.com/reel/Dg5tETmKVV6/) · [YouTube](https://youtube.com/shorts/f5ezB5zfOFY) · [FB](https://www.facebook.com/reel/1783218340477950) |
