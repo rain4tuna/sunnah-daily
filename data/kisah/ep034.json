@@ -146,11 +146,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "اعْمَلُوا مَا شِئْتُمْ فَقَدْ وَجَبَتْ لَكُمُ الْجَنَّةُ",
-    "terjemah": "Berbuatlah apa yang kalian kehendaki, sungguh surga telah dipastikan bagi kalian.",
+    "arab": "... لَعَلَّ اللَّهَ اطَّلَعَ إِلَى أَهْلِ بَدْرٍ فَقَالَ: اعْمَلُوا مَا شِئْتُمْ فَقَدْ وَجَبَتْ لَكُمُ الْجَنَّةُ -أَوْ: فَقَدْ غَفَرْتُ لَكُمْ- ...",
+    "terjemah": "...Bisa jadi Allah telah melihat kepada para pejuang Badar lalu berfirman: 'Berbuatlah sesuka kalian, sungguh surga telah dipastikan bagi kalian (atau: sungguh Aku telah mengampuni kalian)'...",
     "sumber": "HR. Bukhari no. 3983 & Muslim no. 2494",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari & Imam Muslim",
+    "rujukan": "https://sunnah.com/bukhari:3983"
    },
    "faedah": "Amal kebajikan yang amat besar dapat menghapus kekhilafan dan kesalahan di kemudian hari.",
    "latar_faedah": "lentera",
@@ -160,7 +161,91 @@
     "kasih sayang nabi"
    ],
    "id": "ep034-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa kesalahan fatal seorang sahabat yang membocorkan rahasia perang justru diampuni Allah?",
+     "ikon": [
+      "gulungan"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "scroll",
+      "storm",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Hatib bin Abi Balta'ah radhiyallahu 'anhu membocorkan rencana penaklukan kota Makkah, hingga para sahabat marah hendak menghukumnya.",
+      "label": "Kesalahan Fatal Terbongkar",
+      "ikon": [
+       "kabah",
+       "gulungan"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "city",
+       "scroll",
+       "moon"
+      ]
+     },
+     {
+      "narasi": "Namun Rasulullah ﷺ membela Hatib dan mengingatkan jasa besarnya dalam Perang Badar.",
+      "label": "Pembelaan Rasulullah ﷺ",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "heart",
+       "mountain",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Allah telah melihat pejuang Badar, lalu menetapkan surga dan ampunan bagi mereka.",
+      "label": "Jaminan Surga Ahli Badar",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "garden",
+       "light",
+       "star"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Amal kebajikan yang amat besar dapat menghapus kekhilafan dan kesalahan di kemudian hari.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "scales",
+      "lantern",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Rahmat Allah bagi ahli kebajikan begitu luas. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/Dg7s3WRsoCf/",
+   "fb": "https://www.facebook.com/reel/1505695428331085",
+   "yt": "https://youtube.com/shorts/09_rFlrQFwQ",
+   "waktu_posting": "2026-12-14T14:47:32"
   },
   {
    "menit": "08:15",
