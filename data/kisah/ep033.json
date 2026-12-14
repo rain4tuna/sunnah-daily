@@ -767,11 +767,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَصَاحِبْهُمَا فِي الدُّنْيَا مَعْرُوفًا",
-    "terjemah": "Dan pergaulilah keduanya di dunia dengan baik.",
+    "arab": "... وَصَاحِبْهُمَا فِي الدُّنْيَا مَعْرُوفًا ...",
+    "terjemah": "... dan pergaulilah keduanya di dunia dengan baik ...",
     "sumber": "QS. Luqman: 15",
-    "derajat_kata_ustadz": "",
-    "dari_video": false
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/sura/31/15"
    },
    "faedah": "Balaslah nasihat orang tua dengan kebaikan dan ajak mereka beribadah dengan penuh kelembutan.",
    "latar_faedah": "lentera",
@@ -781,7 +782,93 @@
     "kelembutan"
    ],
    "id": "ep033-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana jika orang tua menasihati kebaikan yang belum mampu mereka amalkan sendiri?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "tokoh": "berdiri",
+     "stiker": [
+      "house",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Jika diingatkan shalat, terimalah nasihat berharga itu dengan terima kasih dan prasangka baik.",
+      "label": "Terima Nasihat dengan Tulus",
+      "ikon": [
+       "sajadah",
+       "hati"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "tokoh": "duduk_membaca",
+      "stiker": [
+       "prayer rug",
+       "heart"
+      ]
+     },
+     {
+      "narasi": "Dulu mereka banting tulang membesarkan kita di tengah keterbatasan ilmu serta waktu.",
+      "label": "Kenang Pengorbanan Orang Tua",
+      "ikon": [
+       "jam",
+       "rumah"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berjalan",
+      "stiker": [
+       "clock",
+       "house",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Saatnya membalas budi dengan kelembutan akhlak, ajakan santun beribadah, dan doa tanpa henti.",
+      "label": "Balas dengan Kelembutan Akhlak",
+      "ikon": [
+       "tasbih",
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "prayer beads",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Balaslah nasihat orang tua dengan kebaikan dan ajak mereka beribadah penuh kelembutan.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berbagi",
+     "stiker": [
+      "garden",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Hormati nasihat orang tua dengan bakti dan kelembutan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/Dg6JcTNzwjg/",
+   "fb": "https://www.facebook.com/reel/1683317483273128",
+   "yt": "https://youtube.com/shorts/hn3DJ8eIYoQ",
+   "waktu_posting": "2026-12-14T00:18:49"
   }
  ]
 }
