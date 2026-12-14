@@ -268,11 +268,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا وَإِنَّ اللَّهَ عَلَى نَصْرِهِمْ لَقَدِيرٌ",
-    "terjemah": "Telah diizinkan berperang bagi orang-orang yang diperangi, karena sesungguhnya mereka telah dizalimi.",
+    "arab": "أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا ۚ وَإِنَّ اللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ",
+    "terjemah": "Diizinkan (berperang) bagi orang-orang yang diperangi karena sesungguhnya mereka dizalimi. Dan sesungguhnya Allah benar-benar Mahakuasa menolong mereka.",
     "sumber": "QS. Al-Hajj: 39",
-    "derajat_kata_ustadz": "",
-    "dari_video": false
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/22?from=39&to=39"
    },
    "faedah": "Menuntut kembali hak yang dirampas secara sah merupakan kehormatan yang dibenarkan syariat.",
    "latar_faedah": "lentera",
@@ -282,7 +283,92 @@
     "hijrah"
    ],
    "id": "ep034-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Benarkah Rasulullah ﷺ keluar mencegat kafilah dagang hanya demi merampok?",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "kafilah",
+     "stiker": [
+      "caravan",
+      "desert",
+      "scales"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat diusir berhijrah ke Madinah, seluruh rumah dan harta kaum muslimin telah dirampas habis oleh Quraisy.",
+      "label": "Harta Muslimin Dirampas",
+      "ikon": [
+       "rumah",
+       "koin"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "house",
+       "coins",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Kafilah dagang Quraisy melintas membawa kekayaan melimpah di tengah situasi perang terbuka kedua pihak.",
+      "label": "Situasi Perang Terbuka",
+      "ikon": [
+       "gunung",
+       "koin"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "coins",
+       "mountain",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Pencegatan ini bukan perampokan, melainkan upaya sah merebut kembali hak yang dirampas dalam perang.",
+      "label": "Mengambil Hak yang Dirampas",
+      "ikon": [
+       "timbangan",
+       "kunci"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "scales",
+       "key",
+       "sunrise"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Menuntut kembali hak yang dirampas secara sah adalah kehormatan yang dibenarkan dalam syariat.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "quran",
+     "stiker": [
+      "scales",
+      "book",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah bersejarah ini.",
+     "narasi": "Bagikan kisah bersejarah ini agar kita memahami kebenaran dakwah Islam. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dg8e-QZuP61/",
+   "fb": "https://www.facebook.com/reel/2055198005155974",
+   "yt": "https://youtube.com/shorts/IbeyrMHPy-U",
+   "waktu_posting": "2026-12-14T22:05:30"
   },
   {
    "menit": "14:05",
