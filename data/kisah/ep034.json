@@ -1,0 +1,384 @@
+{
+ "episode": 34,
+ "judul": "Sirah Nabawiyah #34 - Kisah Perang Badar-1",
+ "url": "https://www.youtube.com/watch?v=tr7FtMXi3sw",
+ "kisah": [
+  {
+   "menit": "03:10",
+   "judul_hook": "Kemuliaan Luar Biasa Pasukan Badar",
+   "narasi_hook": "Tahukah Anda siapa manusia dan malaikat termulia?",
+   "latar_hook": "langit",
+   "adegan": [
+    {
+     "narasi": "Malaikat Jibril 'alaihissalam pernah mendatangi Rasulullah ﷺ dan bertanya tentang kedudukan para sahabat yang ikut dalam Perang Badar di mata beliau.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Rasulullah ﷺ menjawab bahwa mereka termasuk orang-orang terbaik di kalangan kaum muslimin.",
+     "latar": "kitab"
+    },
+    {
+     "narasi": "Malaikat Jibril pun menegaskan bahwa malaikat yang ikut turun dalam Perang Badar juga merupakan malaikat-malaikat yang paling mulia di sisi Allah.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "جَاءَ جِبْرِيلُ إِلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: «مَا تَعُدُّونَ أَهْلَ بَدْرٍ فِيكُمْ؟» قَالَ: «مِنْ أَفْضَلِ الْمُسْلِمِينَ» - أَوْ كَلِمَةً نَحْوَهَا -، قَالَ: «وَكَذَلِكَ مَنْ شَهِدَ بَدْرًا مِنَ الْمَلَائِكَةِ»",
+    "terjemah": "Jibril mendatangi Nabi ﷺ dan bertanya, 'Bagaimana kalian memandang para ahli Badar di antara kalian?' Nabi ﷺ menjawab, 'Termasuk kaum muslimin yang paling utama' —atau kalimat semisal—. Jibril berkata, 'Demikian pula para malaikat yang ikut hadir dalam Perang Badar.'",
+    "sumber": "HR. Bukhari no. 3992",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:3992"
+   },
+   "faedah": "Ketaatan yang ikhlas pada saat kritis mengangkat derajat seorang hamba setinggi-tingginya.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "keutamaan perang badar",
+    "malaikat",
+    "kemuliaan sahabat"
+   ],
+   "id": "ep034-01",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah Anda siapa golongan manusia dan malaikat yang paling mulia di sisi Allah?",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "star",
+      "sky",
+      "dawn"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Suatu ketika, Malaikat Jibril mendatangi Rasulullah ﷺ dan menanyakan kedudukan para sahabat yang berjuang di Perang Badar.",
+      "label": "Pertanyaan Malaikat Jibril",
+      "ikon": [
+       "cahaya",
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "mountain",
+       "sand",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ pun menjawab bahwa ahli Badar adalah kaum muslimin yang paling utama derajatnya.",
+      "label": "Muslim Paling Utama",
+      "ikon": [
+       "hati",
+       "bintang"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Malaikat Jibril menegaskan, para malaikat yang ikut turun dalam Perang Badar pun menjadi malaikat termulia.",
+      "label": "Malaikat Paling Mulia",
+      "ikon": [
+       "cahaya",
+       "bulan_bintang"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "moon",
+       "night",
+       "cloud"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Ketaatan yang tulus di saat-saat paling kritis akan mengangkat derajat seorang hamba setinggi-tingginya.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "scale",
+      "garden",
+      "river"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah mulia ini",
+     "narasi": "Bagikan kisah mulia ini untuk mengenang kemuliaan para pejuang Badar. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel"
+  },
+  {
+   "menit": "04:55",
+   "judul_hook": "Ampunan Luar Biasa Ahli Badar",
+   "narasi_hook": "Mengapa dosa besar sahabat ini diampuni?",
+   "latar_hook": "kitab",
+   "adegan": [
+    {
+     "narasi": "Ketika Hatib bin Abi Balta'ah radhiyallahu 'anhu melakukan kesalahan fatal membocorkan rencana penaklukan kota Makkah, sebagian sahabat marah dan hendak menghukumnya.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Namun Rasulullah ﷺ membela Hatib dan mengingatkan para sahabat tentang keikutsertaannya dalam Perang Badar.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Beliau bersabda bahwa Allah telah melihat para pejuang Badar lalu berfirman agar mereka berbuat sesuka mereka karena surga telah ditetapkan dan dosa mereka telah diampuni.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "اعْمَلُوا مَا شِئْتُمْ فَقَدْ وَجَبَتْ لَكُمُ الْجَنَّةُ",
+    "terjemah": "Berbuatlah apa yang kalian kehendaki, sungguh surga telah dipastikan bagi kalian.",
+    "sumber": "HR. Bukhari no. 3983 & Muslim no. 2494",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Amal kebajikan yang amat besar dapat menghapus kekhilafan dan kesalahan di kemudian hari.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "ampunan allah",
+    "keutamaan sahabat",
+    "kasih sayang nabi"
+   ],
+   "id": "ep034-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "08:15",
+   "judul_hook": "Mengapa Kaum Muslimin Menghadang Kafilah?",
+   "narasi_hook": "Benarkah Rasulullah ﷺ keluar untuk merampok?",
+   "latar_hook": "kafilah",
+   "adegan": [
+    {
+     "narasi": "Kaum musyrikin Quraisy telah merampas seluruh harta, rumah, dan tanah kaum muslimin saat mereka diusir dan berhijrah ke Madinah.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Saat kafilah dagang Quraisy yang dipimpin Abu Sufyan melintas membawa kekayaan melimpah, kondisi kedua pihak sedang dalam keadaan perang terbuka.",
+     "latar": "kafilah"
+    },
+    {
+     "narasi": "Maka pencegatan kafilah tersebut bukanlah perampokan, melainkan upaya mengambil kembali hak kaum muslimin yang dirampas sekaligus bagian dari strategi perang yang sah.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا وَإِنَّ اللَّهَ عَلَى نَصْرِهِمْ لَقَدِيرٌ",
+    "terjemah": "Telah diizinkan berperang bagi orang-orang yang diperangi, karena sesungguhnya mereka telah dizalimi.",
+    "sumber": "QS. Al-Hajj: 39",
+    "derajat_kata_ustadz": "",
+    "dari_video": false
+   },
+   "faedah": "Menuntut kembali hak yang dirampas secara sah merupakan kehormatan yang dibenarkan syariat.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "keadilan islam",
+    "perang badar",
+    "hijrah"
+   ],
+   "id": "ep034-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "14:05",
+   "judul_hook": "Sahabat Tunanetra Jadi Pengganti Nabi",
+   "narasi_hook": "Siapakah pengganti Rasulullah ﷺ di Madinah?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Ketika Rasulullah ﷺ dan para sahabat bersiap berangkat menuju Badar, beliau menunjuk Ibnu Ummi Maktum radhiyallahu 'anhu untuk menggantikan beliau mengimami shalat di Madinah.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Ibnu Ummi Maktum adalah sahabat tunanetra yang kisahnya pernah ditegur oleh Allah dalam Surat 'Abasa.",
+     "latar": "kitab"
+    },
+    {
+     "narasi": "Rasulullah ﷺ sangat memuliakannya, menyambutnya hangat, dan mempercayakan amanah besar memimpin umat di saat beliau memimpin pasukan ke medan pertempuran.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "عَبَسَ وَتَوَلَّىٰ أَن جَاءَهُ الْأَعْمَىٰ",
+    "terjemah": "Dia (Muhammad) bermuka masam dan berpaling, karena telah datang seorang buta kepadanya.",
+    "sumber": "QS. 'Abasa: 1-2",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Keterbatasan fisik bukanlah penghalang untuk mengemban amanah besar dan meraih kemuliaan derajat.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "keteladanan nabi",
+    "memuliakan sahabat",
+    "amanah"
+   ],
+   "id": "ep034-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "23:45",
+   "judul_hook": "Nabi ﷺ Menolak Diistimewakan Sahabat",
+   "narasi_hook": "Mengapa Rasulullah ﷺ rela berjalan kaki?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Dalam perjalanan menuju Badar, perbekalan unta sangat terbatas sehingga tiga orang harus bergantian menunggangi satu ekor unta.",
+     "latar": "kafilah"
+    },
+    {
+     "narasi": "Rasulullah ﷺ satu unta bersama Ali bin Abi Thalib dan Abu Lubabah radhiyallahu 'anhuma. Ketika tiba giliran Nabi berjalan kaki, kedua sahabat meminta beliau tetap naik unta.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Namun Rasulullah ﷺ menolak dan bersabda bahwa mereka berdua tidak lebih kuat dari beliau, dan beliau pun sangat membutuhkan pahala dari Allah.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَا أَنْتُمَا بِأَقْوَى مِنِّي وَلَا أَنَا بِأَغْنَى عَنِ الْأَجْرِ مِنْكُمَا",
+    "terjemah": "Kalian berdua tidaklah lebih kuat dariku, dan aku pun tidak kalah butuhnya terhadap pahala dibanding kalian berdua.",
+    "sumber": "HR. Ahmad no. 3901",
+    "derajat_kata_ustadz": "hasan",
+    "dari_video": true
+   },
+   "faedah": "Pemimpin sejati pantang mengambil hak istimewa dan senantiasa berbagi beban bersama anggotanya.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "ketawaduan nabi",
+    "keadilan pemimpin",
+    "semangat pahala"
+   ],
+   "id": "ep034-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "25:40",
+   "judul_hook": "Lonceng Unta Diputus Jelang Perang",
+   "narasi_hook": "Mengapa Nabi ﷺ memutus lonceng unta?",
+   "latar_hook": "kafilah",
+   "adegan": [
+    {
+     "narasi": "Di tengah perjalanan menuju medan Badar, Rasulullah ﷺ memerintahkan agar seluruh lonceng yang menggantung di leher unta diputus.",
+     "latar": "kafilah"
+    },
+    {
+     "narasi": "Para ulama menjelaskan perintah ini ditujukan untuk memurnikan tauhid karena tradisi jahiliyah kerap menggantungkan benda di leher hewan sebagai jimat penangkal penyakit 'ain.",
+     "latar": "kitab"
+    },
+    {
+     "narasi": "Rasulullah ﷺ tidak menghendaki adanya sedikit pun noda kesyirikan dalam perjuangan kaum muslimin saat mengharapkan pertolongan murni dari Allah Subhanahu wa Ta'ala.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "لَا يَبْقَيَنَّ فِي رَقَبَةِ بَعِيرٍ قِلَادَةٌ مِنْ وَتَرٍ أَوْ قِلَادَةٌ إِلَّا قُطِعَتْ",
+    "terjemah": "Janganlah dibiarkan ada tali busur atau kalung apa pun di leher unta melainkan harus dipotong.",
+    "sumber": "HR. Bukhari no. 3005 & Muslim no. 2115",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": false
+   },
+   "faedah": "Menjaga kemurnian tauhid dari segala bentuk jimat adalah kunci utama turunnya pertolongan Allah.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "pemurnian tauhid",
+    "menghindari syirik",
+    "perang badar"
+   ],
+   "id": "ep034-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "28:35",
+   "judul_hook": "Tangisan Pemuda yang Ingin Syahid",
+   "narasi_hook": "Mengapa pemuda belia ini menangis tersedu-sedu?",
+   "latar_hook": "tenda",
+   "adegan": [
+    {
+     "narasi": "Saat Rasulullah ﷺ memeriksa barisan prajurit sebelum tiba di Badar, beliau menyuruh pulang anak-anak yang belum baligh dan dinilai masih kecil.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Melihat hal itu, Umair bin Abi Waqqash radhiyallahu 'anhu bersembunyi di balik barisan karena takut dipulangkan oleh Nabi ﷺ, sebab ia sangat mendambakan mati syahid.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Ketika akhirnya Nabi ﷺ melihatnya dan memintanya pulang, Umair pun menangis hingga beliau luluh dan mengizinkannya, lalu ia gugur syahid di medan Badar.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "وَأَنَا أُحِبُّ الْخُرُوجَ لَعَلَّ اللَّهَ يَرْزُقُنِي الشَّهَادَةَ",
+    "terjemah": "Aku ingin sekali keluar berangkat perang, mudah-mudahan Allah menganugerahiku mati syahid.",
+    "sumber": "HR. Al-Hakim dalam Al-Mustadrak no. 4930",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Kerinduan tulus kepada keridhaan Allah melahirkan keberanian luar biasa dalam jiwa seorang mukmin.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kerinduan syahid",
+    "semangat pemuda",
+    "sahabat nabi"
+   ],
+   "id": "ep034-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "36:10",
+   "judul_hook": "Buang Kurma Demi Mengejar Surga",
+   "narasi_hook": "Mengapa kurma lezat ini sengaja dibuang?",
+   "latar_hook": "kebun",
+   "adegan": [
+    {
+     "narasi": "Menjelang perang berkecamuk, Rasulullah ﷺ menyemangati pasukannya agar bangkit menyambut surga yang luasnya seluas langit dan bumi.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Mendengar sabda itu, Umair bin Al-Humam radhiyallahu 'anhu takjub sambil memegang beberapa butir kurma perbekalannya.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Ia berkata bahwa jika harus hidup sampai menghabiskan kurma itu, hidupnya terasa terlalu panjang. Ia segera membuang kurmanya, maju bertarung, dan meraih syahid.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "قُومُوا إِلَى جَنَّةٍ عَرْضُهَا السَّمَوَاتُ وَالأَرْضُ",
+    "terjemah": "Bangkitlah kalian menuju surga yang luasnya seluas langit dan bumi!",
+    "sumber": "HR. Muslim no. 1901",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Keyakinan yang mantap akan balasan akhirat membuat kenikmatan dunia tampak begitu remeh.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "rindu surga",
+    "pengorbanan",
+    "mati syahid"
+   ],
+   "id": "ep034-08",
+   "status": "Belum"
+  }
+ ]
+}
