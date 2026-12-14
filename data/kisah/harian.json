@@ -8459,7 +8459,93 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Sebelum berangkat shalat Jumat, ada satu sunnah penting yang sering terlewatkan.",
+     "ikon": [
+      "kalender"
+     ],
+     "ilustrasi": "masjid",
+     "tokoh": "berjalan",
+     "stiker": [
+      "mosque",
+      "calendar",
+      "footsteps"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sunnah tersebut adalah mandi pada hari Jumat sebelum berangkat ke masjid.",
+      "label": "Mandi Sebelum Jumatan",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "water drops",
+       "clean water"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ berpesan, jika hendak mendatangi shalat Jumat, hendaklah kita mandi.",
+      "label": "Perintah Rasulullah ﷺ",
+      "ikon": [
+       "kitab"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Bersihkanlah seluruh badan dan kenakan pakaian yang bersih untuk beribadah.",
+      "label": "Bersihkan Badan dan Pakaian",
+      "ikon": [
+       "tetes_air",
+       "parfum"
+      ],
+      "ilustrasi": "taman_berkah",
+      "tokoh": "berdiri",
+      "stiker": [
+       "perfume",
+       "water"
+      ]
+     },
+     {
+      "narasi": "Kita datang dengan segar tanpa mengganggu jamaah lain dengan bau badan.",
+      "label": "Segar dan Menjaga Adab",
+      "ikon": [
+       "masjid",
+       "hati"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "berdiri",
+      "stiker": [
+       "mosque",
+       "gathering"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan lewatkan mandi sebelum melangkah ke masjid pada Jumat pekan ini.",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "pintu",
+     "tokoh": "berjalan",
+     "stiker": [
+      "door",
+      "footsteps"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Mari hidupkan sunnah mandi sebelum berangkat Jumatan. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa"
   },
   {
    "judul_hook": "Berangkat Jumatan Seperti Berkurban Unta",
