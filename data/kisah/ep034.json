@@ -391,11 +391,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "عَبَسَ وَتَوَلَّىٰ أَن جَاءَهُ الْأَعْمَىٰ",
-    "terjemah": "Dia (Muhammad) bermuka masam dan berpaling, karena telah datang seorang buta kepadanya.",
+    "arab": "عَبَسَ وَتَوَلَّىٰ ۝ أَن جَاءَهُ الْأَعْمَىٰ",
+    "terjemah": "Dia (Nabi Muhammad) berwajah masam dan berpaling, karena seorang tunanetra telah datang kepadanya.",
     "sumber": "QS. 'Abasa: 1-2",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/sura/80"
    },
    "faedah": "Keterbatasan fisik bukanlah penghalang untuk mengemban amanah besar dan meraih kemuliaan derajat.",
    "latar_faedah": "lentera",
@@ -405,7 +406,91 @@
     "amanah"
    ],
    "id": "ep034-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini shahih dan masyhur dalam kitab-kitab Sirah Nabawiyah (misalnya Sirah Ibnu Hisyam) serta didukung riwayat shahih (seperti riwayat Anas bin Malik dalam Sunan Abi Dawud no. 595 yang dishahihkan Al-Albani) bahwa Nabi ﷺ menunjuk Ibnu Ummi Maktum radhiyallahu 'anhu untuk mengimami shalat di Madinah saat beliau bepergian/berperang. Catatan redaksional: yang ditegur oleh Allah dalam Surah 'Abasa adalah Nabi ﷺ berkenaan dengan sikap beliau yang sempat berpaling dari Ibnu Ummi Maktum demi mendakwahi tokoh musyrikin Quraisy, bukan Ibnu Ummi Maktum yang ditegur.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkS-nsYtnNeaV-CIGhWZcKhDL4ELeH6BV1Jzk93K16gyp6dNTDKZ7k8LwZXyqE7wZIynYm5O_sFUSpLWLBSm1k6_OCx3MVuvm5DkFeC0efxlP8GXiYLeqIV9VI42E0mZd2-Uui3tpz",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGes0ui43ozFHomrE_GSxByejY79SCPEID8aMOmxMQm2OlEIgi74hgzb5sHje2LEEB0Xif79kpTdIrgRAbGGqN7IwZsHkIja6o_eKoOUthgnDUp7t8gcZWpZyNFbWjpC9_aAzM=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBIjTgf6JA4UKpSMwdFDMjcqR1BDrN4cY3reIpy7wQNMbNTIK55PWFxa215rzfGqyPQeQJJIAlzcwRTilVQjWH4l8Y2c8ChsF8LtINZv_D-aeC4wE_3w=="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Siapakah sosok yang dipercaya menggantikan Rasulullah ﷺ memimpin Madinah saat Perang Badar?",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "mosque",
+      "city",
+      "night sky"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat bersiap menuju Badar, Rasulullah ﷺ menunjuk Ibnu Ummi Maktum radhiyallahu 'anhu untuk mengimami shalat di Madinah.",
+      "label": "Pengganti Nabi di Madinah",
+      "ikon": [
+       "sajadah",
+       "masjid"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "prayer rug",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Beliau adalah sahabat tunanetra mulia, yang kisahnya pernah diabadikan dalam teguran Surat 'Abasa.",
+      "label": "Kisah Sahabat Tunanetra",
+      "ikon": [
+       "quran"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ menyambutnya dengan hangat dan mempercayakan amanah besar memimpin umat ketika beliau berangkat bertempur.",
+      "label": "Amanah Besar Memimpin Umat",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "heart",
+       "sunrise"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Keterbatasan fisik bukanlah penghalang untuk mengemban amanah besar dan meraih kemuliaan derajat.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "scale",
+      "scroll"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang.",
+     "narasi": "Simpan video ini sekarang. Kemuliaan sejati lahir dari ketulusan dan amanah, bukan fisik semata. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/Dg8hZzEi1FG/",
+   "fb": "https://www.facebook.com/reel/4565430423772908",
+   "yt": "https://youtube.com/shorts/ob5a5Zwzx34",
+   "waktu_posting": "2026-12-14T22:26:23"
   },
   {
    "menit": "23:45",

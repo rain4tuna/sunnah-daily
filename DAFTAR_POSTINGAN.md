@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 298 video. Waktu dalam WIB, terbaru di atas.
+Total: 299 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 15 Dec 2026 05.26 | ep034-04 | Sahabat Tunanetra Jadi Pengganti Nabi | QS. 'Abasa: 1-2 | [IG](https://www.instagram.com/reel/Dg8hZzEi1FG/) · [YouTube](https://youtube.com/shorts/ob5a5Zwzx34) · [FB](https://www.facebook.com/reel/4565430423772908) |
 | 15 Dec 2026 05.05 | ep034-03 | Mengapa Kaum Muslimin Menghadang Kafilah? | QS. Al-Hajj: 39 | [IG](https://www.instagram.com/reel/Dg8e-QZuP61/) · [YouTube](https://youtube.com/shorts/IbeyrMHPy-U) · [FB](https://www.facebook.com/reel/2055198005155974) |
 | 14 Dec 2026 21.47 | ep034-02 | Ampunan Luar Biasa Ahli Badar | HR. Bukhari no. 3983 & Muslim no. 2494 (shahih) | [IG](https://www.instagram.com/reel/Dg7s3WRsoCf/) · [YouTube](https://youtube.com/shorts/09_rFlrQFwQ) · [FB](https://www.facebook.com/reel/1505695428331085) |
 | 14 Dec 2026 18.56 | h071 | Sebelum Berangkat Jumatan | HR. Bukhari no. 877 dan Muslim no. 844 (shahih) | [IG](https://www.instagram.com/reel/Dg7ZS4Btb8I/) · [YouTube](https://youtube.com/shorts/XJrWqtO5Ox4) · [FB](https://www.facebook.com/reel/1171829838573169) |
