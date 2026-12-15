@@ -8723,7 +8723,7 @@
    ],
    "id": "h073",
    "topik": "Waktu mustajab di hari Jumat",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -8731,7 +8731,84 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Ada satu waktu sangat singkat di hari Jumat yang pasti mengabulkan setiap doa.",
+     "ikon": [
+      "jam"
+     ],
+     "ilustrasi": "waktu_subuh",
+     "stiker": [
+      "clock",
+      "calendar",
+      "sun"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ mengabarkan bahwa di hari Jumat ada satu saat istimewa yang amat singkat.",
+      "label": "Waktu Istimewa Hari Jumat",
+      "ikon": [
+       "kalender",
+       "jam"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "clock",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Jika seorang muslim bertepatan shalat dan berdoa pada saat itu, Allah pasti mengabulkannya.",
+      "label": "Doa Pasti Dikabulkan",
+      "ikon": [
+       "sajadah",
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "prayer rug",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Mintalah kebaikan dunia dan akhirat untuk diri sendiri, keluarga, serta seluruh kaum muslimin.",
+      "label": "Doakan Kebaikan Dunia Akhirat",
+      "ikon": [
+       "hati",
+       "rumah"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "tokoh": "berdoa",
+      "stiker": [
+       "home",
+       "heart"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Perbanyaklah memanjatkan doa di hari Jumat dan jangan sampai menyia-nyiakan waktu mustajab ini.",
+     "ikon": [
+      "tasbih"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "prayer beads",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar tidak terlewat",
+     "narasi": "Simpan agar tidak terlewat. Manfaatkan waktu singkat penuh pengabulan doa di hari Jumat ini. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/Dg961EHMCUu/",
+   "fb": "https://www.facebook.com/reel/991933207038700",
+   "yt": "https://youtube.com/shorts/5pGLIRUMcxI",
+   "waktu_posting": "2026-12-15T11:27:49"
   },
   {
    "judul_hook": "Satu Hari, Dosa Dua Tahun",
