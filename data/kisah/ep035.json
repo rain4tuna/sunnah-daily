@@ -133,11 +133,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَإِذْ زَيَّنَ لَهُمُ الشَّيْطَانُ أَعْمَالَهُمْ وَقَالَ لَا غَالِبَ لَكُمُ الْيَوْمَ مِنَ النَّاسِ وَإِنِّي جَارٌ لَّكُمْ",
-    "terjemah": "Dan ketika setan menjadikan terasa indah perbuatan mereka dan berkata: Tidak ada seorang pun yang dapat mengalahkan kamu hari ini, dan sesungguhnya aku adalah pelindungmu.",
+    "arab": "وَإِذْ زَيَّنَ لَهُمُ الشَّيْطَانُ أَعْمَالَهُمْ وَقَالَ لَا غَالِبَ لَكُمُ الْيَوْمَ مِنَ النَّاسِ وَإِنِّي جَارٌ لَّكُمْ ۖ فَلَمَّا تَرَاءَتِ الْفِئَتَانِ نَكَصَ عَلَىٰ عَقِبَيْهِ وَقَالَ إِنِّي بَرِيءٌ مِّنكُمْ...",
+    "terjemah": "Dan (ingatlah) ketika setan menjadikan terasa indah bagi mereka perbuatan mereka dan berkata, 'Tidak ada seorang pun dari manusia yang dapat mengalahkan kamu hari ini, dan sesungguhnya aku adalah pelindungmu.' Namun ketika kedua pasukan itu saling berhadapan, setan itu berbalik ke belakang seraya berkata, 'Sesungguhnya aku berlepas diri dari kalian...'",
     "sumber": "QS. Al-Anfal: 48",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/8?from=48&to=48"
    },
    "faedah": "Jangan pernah terbujuk bisikan setan yang pasti mencampakkan pengikutnya.",
    "latar_faedah": "kitab",
@@ -147,7 +148,97 @@
     "perang badar"
    ],
    "id": "ep035-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah Iblis menyerupai Suraqah bin Malik merupakan penafsiran ma'tsur yang sangat masyhur dalam sirah (Ibnu Ishaq/Ibnu Hisyam) dan tafsir (Ath-Thabari, Ibnu Katsir) berdasarkan riwayat mursal 'Urwah bin Az-Zubair serta atsar Ibnu Abbas. Walaupun jalur sanad perincian wujud penjelmaannya mursal/lemah menurut kaidah hadits, substansi bahwa setan menggoda mereka, menjamin kemenangan, lalu kabur karena melihat malaikat telah dipastikan secara qath'i dalam nash Al-Qur'an (QS. Al-Anfal: 48).",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4QsyZbtRMR0KXRGngrbemOOaN3xM50sinmRnsDvG2te2cas70JQDAEythqAK5W4bggKf43_fbA11U14Xt3tkUeft4SgwZ3064469RuoYlKCVrdDYQNNqCeJ9B",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDa2Lgu2fm1fV_UQD8JwmlIrq9B8o0H6WqCUs0gMdzktGJ-CyscM0OU0rNtDQELZ1swa3vVnzbYRcufjN_52NCF3Zc-HiB8AtqgPLNZmxT0RziEsM=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTI7qeRiqIjqq9bVBiQ2Mf_sEvzkHwk0qHFu0h4ztxnGX70ZU7h7AS2094qWWsP6thuk72NhehO4cNlgJvMWUFp1eGckrUBXJeszZsoFO_N3YyK4FV_so=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvQUl5f8jhtVtP_A07eZ8P3vHcOP4_mLMlnZC0NhKvjbmVc7o2DwJNP-S6bjI70tIb-46vkxysvVFqRpOwUiY2qSXdqdfkb-5bLKzcuphx6BN-DaeXXfr1BtNjog=="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana iblis menipu pasukan musyrikin lalu kabur meninggalkan mereka ketakutan?",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "badai",
+     "tokoh": "takut",
+     "stiker": [
+      "dust",
+      "footprints",
+      "wind"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Kaum Quraisy sempat bimbang berangkat ke Badar karena takut diserang dari belakang oleh Bani Bakr.",
+      "label": "Kebimbangan Pasukan Quraisy",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "kota_malam",
+      "tokoh": "berdiri",
+      "stiker": [
+       "stone",
+       "wall",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Tiba-tiba iblis menjelma menjadi Suraqah bin Malik, menjamin perlindungan Makkah dan membakar nafsu mereka berperang.",
+      "label": "Tipu Muslihat Iblis",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "scroll",
+       "road",
+       "flag"
+      ]
+     },
+     {
+      "narasi": "Namun ketika berhadapan di Badar dan malaikat turun, iblis berbalik lari terbirit-birit mengaku takut kepada Allah.",
+      "label": "Iblis Berpaling Lari",
+      "ikon": [
+       "cahaya",
+       "jejak"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "cloud",
+       "light",
+       "dust"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan pernah terbujuk bisikan setan yang pasti mencampakkan para pengikutnya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "light",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang.",
+     "narasi": "Simpan video ini sekarang. Jangan pernah tertipu rayuan setan yang pasti berkhianat. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/Dg_Hw8ztXY3/",
+   "fb": "https://www.facebook.com/reel/1853469315859618",
+   "yt": "https://youtube.com/shorts/H-Zyo2TuLa8",
+   "waktu_posting": "2026-12-15T22:40:26"
   },
   {
    "menit": "18:05",
