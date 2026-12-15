@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 302 video. Waktu dalam WIB, terbaru di atas.
+Total: 303 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 15 Dec 2026 19.14 | h074 | Satu Hari, Dosa Dua Tahun | HR. Muslim no. 1162 (shahih) | [IG](https://www.instagram.com/reel/Dg-AKVTu3M0/) · [YouTube](https://youtube.com/shorts/9IIxzglL6mE) · [FB](https://www.facebook.com/reel/1747553443736857) |
 | 15 Dec 2026 18.27 | h073 | Waktu Singkat Doa Dikabulkan | HR. Bukhari no. 935 dan Muslim no. 852 (shahih) | [IG](https://www.instagram.com/reel/Dg961EHMCUu/) · [YouTube](https://youtube.com/shorts/5pGLIRUMcxI) · [FB](https://www.facebook.com/reel/991933207038700) |
 | 15 Dec 2026 16.09 | ep034-05 | Nabi ﷺ Menolak Diistimewakan Sahabat | HR. Ahmad no. 3901 (hasan) | [IG](https://www.instagram.com/reel/Dg9q_e5BI3I/) · [YouTube](https://youtube.com/shorts/MHvVbBKgkvs) · [FB](https://www.facebook.com/reel/1720521733055432) |
 | 15 Dec 2026 12.12 | h072 | Berangkat Jumatan Seperti Berkurban Unta | HR. Bukhari no. 881 dan Muslim no. 850 (shahih) | [IG](https://www.instagram.com/reel/Dg9P1dKh3ql/) · [YouTube](https://youtube.com/shorts/ZPi0bsl-oGc) · [FB](https://www.facebook.com/reel/1630634298390280) |

@@ -8848,7 +8848,7 @@
    ],
    "id": "h074",
    "topik": "Puasa Arafah",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -8856,7 +8856,85 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah kamu, ada satu hari puasa yang keutamaannya mampu menghapus dosa dua tahun sekaligus?",
+     "ikon": [
+      "kalender"
+     ],
+     "ilustrasi": "fajar",
+     "tokoh": "berdiri",
+     "stiker": [
+      "calendar",
+      "sun"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Hari itu adalah hari Arafah, tanggal sembilan Dzulhijjah, saat jamaah haji melaksanakan wukuf di Arafah.",
+      "label": "Hari Arafah 9 Dzulhijjah",
+      "ikon": [
+       "gunung",
+       "tenda"
+      ],
+      "ilustrasi": "kabah",
+      "tokoh": "berdiri",
+      "stiker": [
+       "mountain",
+       "tent"
+      ]
+     },
+     {
+      "narasi": "Bagi yang tidak berhaji, disunnahkan berpuasa. Rasulullah ﷺ bersabda bahwa puasa ini menghapus dosa setahun sebelumnya dan setahun sesudahnya.",
+      "label": "Penebus Dosa Dua Tahun",
+      "ikon": [
+       "kurma",
+       "timbangan"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "date fruit",
+       "scale"
+      ]
+     },
+     {
+      "narasi": "Siapkan niat sejak malamnya dan ajak keluarga berpuasa. Isi pula harimu dengan dzikir, doa, dan berbagai amal saleh.",
+      "label": "Maksimalkan Dzikir dan Doa",
+      "ikon": [
+       "tasbih",
+       "lentera"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "tokoh": "berdoa",
+      "stiker": [
+       "prayer beads",
+       "lantern"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tandai kalendermu sekarang, jangan lewatkan puasa Arafah tahun ini.",
+     "ikon": [
+      "kalender"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "calendar",
+      "clock"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar tidak lupa berpuasa",
+     "narasi": "Simpan agar tidak lupa berpuasa. Jangan sia-siakan ampunan dua tahun ini. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/Dg-AKVTu3M0/",
+   "fb": "https://www.facebook.com/reel/1747553443736857",
+   "yt": "https://youtube.com/shorts/9IIxzglL6mE",
+   "waktu_posting": "2026-12-15T12:14:39"
   },
   {
    "judul_hook": "Puasa Sehari, Dosa Setahun",
