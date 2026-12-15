@@ -513,11 +513,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "مَا أَنْتُمَا بِأَقْوَى مِنِّي وَلَا أَنَا بِأَغْنَى عَنِ الْأَجْرِ مِنْكُمَا",
+    "arab": "«...مَا أَنْتُمَا بِأَقْوَى مِنِّي، وَلَا أَنَا بِأَغْنَى عَنِ الْأَجْرِ مِنْكُمَا»",
     "terjemah": "Kalian berdua tidaklah lebih kuat dariku, dan aku pun tidak kalah butuhnya terhadap pahala dibanding kalian berdua.",
     "sumber": "HR. Ahmad no. 3901",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "derajat": "hasan",
+    "penilai": "Syaikh Syu'aib Al-Arnauth",
+    "rujukan": "https://dorar.net/hadith/sharh/21896"
    },
    "faedah": "Pemimpin sejati pantang mengambil hak istimewa dan senantiasa berbagi beban bersama anggotanya.",
    "latar_faedah": "lentera",
@@ -527,7 +528,93 @@
     "semangat pahala"
    ],
    "id": "ep034-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa seorang pemimpin agung rela berjalan kaki di padang pasir yang terik?",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "stiker": [
+      "desert",
+      "footprints",
+      "sun"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Menuju Badar, bekal sangat terbatas hingga tiga orang harus bergantian menunggangi satu unta.",
+      "label": "Perbekalan Terbatas Menuju Badar",
+      "ikon": [
+       "tenda",
+       "gunung"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "desert",
+       "sand",
+       "mountain"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ sekelompok bersama Ali bin Abi Thalib dan Abu Lubabah radhiyallahu 'anhuma. Saat giliran beliau berjalan kaki, para sahabat meminta Nabi ﷺ tetap berkendara.",
+      "label": "Sahabat Meminta Nabi Berkendara",
+      "ikon": [
+       "jejak",
+       "hati"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "desert",
+       "footprints",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Namun beliau menolak, menegaskan bahwa mereka berdua tidak lebih kuat dan beliau pun sangat butuh pahala dari Allah.",
+      "label": "Menolak Mengambil Hak Istimewa",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunlight",
+       "dawn",
+       "scales"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Pemimpin sejati pantang mengambil hak istimewa dan senantiasa tulus berbagi beban bersama sesama.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berbagi",
+     "stiker": [
+      "heart",
+      "garden",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Mari teladani kerendahan hati sang pemimpin sejati. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dg9q_e5BI3I/",
+   "fb": "https://www.facebook.com/reel/1720521733055432",
+   "yt": "https://youtube.com/shorts/MHvVbBKgkvs",
+   "waktu_posting": "2026-12-15T09:09:39"
   },
   {
    "menit": "25:40",
