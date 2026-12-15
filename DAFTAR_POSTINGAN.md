@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 304 video. Waktu dalam WIB, terbaru di atas.
+Total: 305 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 15 Dec 2026 23.10 | ep035-01 | Pemberitahuan Nabi Membuat Musuh Gemetar | HR. Bukhari no. 3950 (lihat juga no. 3632) (shahih) | [IG](https://www.instagram.com/reel/Dg-bIPMB1ew/) · [YouTube](https://youtube.com/shorts/GJCruI9vUso) · [FB](https://www.facebook.com/reel/2085269132185906) |
 | 15 Dec 2026 21.38 | ep034-08 | Buang Kurma Demi Mengejar Surga | HR. Muslim no. 1901 (shahih) | [IG](https://www.instagram.com/reel/Dg-QorbRhyF/) · [YouTube](https://youtube.com/shorts/2YHksr8q6QM) · [FB](https://www.facebook.com/reel/2070052120216475) |
 | 15 Dec 2026 19.14 | h074 | Satu Hari, Dosa Dua Tahun | HR. Muslim no. 1162 (shahih) | [IG](https://www.instagram.com/reel/Dg-AKVTu3M0/) · [YouTube](https://youtube.com/shorts/9IIxzglL6mE) · [FB](https://www.facebook.com/reel/1747553443736857) |
 | 15 Dec 2026 18.27 | h073 | Waktu Singkat Doa Dikabulkan | HR. Bukhari no. 935 dan Muslim no. 852 (shahih) | [IG](https://www.instagram.com/reel/Dg961EHMCUu/) · [YouTube](https://youtube.com/shorts/5pGLIRUMcxI) · [FB](https://www.facebook.com/reel/991933207038700) |

@@ -1,0 +1,351 @@
+{
+ "episode": 35,
+ "judul": "Sirah Nabawiyah #35 - Kisah Perang Badar-2",
+ "url": "https://www.youtube.com/watch?v=6Xb3yshnvr4",
+ "kisah": [
+  {
+   "menit": "06:15",
+   "judul_hook": "Pemberitahuan Nabi Membuat Musuh Gemetar",
+   "narasi_hook": "Mengapa gembong musyrik begitu takut keluar?",
+   "latar_hook": "kabah",
+   "adegan": [
+    {
+     "narasi": "Saat Sa'd bin Mu'adz radhiyallahu 'anhu thawaf di Ka'bah sebelum Perang Badar, Abu Jahl mengancamnya karena kaum Anshar melindungi Nabi ﷺ. Ketika Umayyah bin Khalaf ikut memarahi Sa'd, Sa'd memperingatkan bahwa Rasulullah ﷺ pernah mengabarkan kaum muslimin akan membunuhnya.",
+     "latar": "kabah"
+    },
+    {
+     "narasi": "Mendengar hal itu, Umayyah gemetar ketakutan dan bersumpah tidak akan pernah keluar dari kota Makkah karena yakin sabda Nabi ﷺ pasti benar.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "«...فَقَالَ سَعْدٌ: دَعْنَا عَنْكَ يَا أُمَيَّةُ، فَوَاللَّهِ لَقَدْ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: إِنَّهُمْ قَاتِلُوكَ، قَالَ: بِمَكَّةَ؟ قَالَ: لَا أَدْرِي...»",
+    "terjemah": "\"...Maka Sa'd berkata, 'Menjauhlah dariku wahai Umayyah, demi Allah sungguh aku telah mendengar Rasulullah ﷺ bersabda: 'Sesungguhnya mereka (kaum muslimin) akan membunuhmu.' Umayyah bertanya, 'Di Makkah?' Sa'd menjawab, 'Aku tidak tahu.'...\"",
+    "sumber": "HR. Bukhari no. 3950 (lihat juga no. 3632)",
+    "derajat": "shahih",
+    "penilai": "Imam al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3950"
+   },
+   "faedah": "Kebenaran sabda Nabi ﷺ diakui bahkan oleh musuh yang menentangnya.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "mukjizat kenabian",
+    "kejujuran nabi",
+    "perang badar"
+   ],
+   "id": "ep035-01",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini sepenuhnya shahih termaktub dalam Shahih al-Bukhari. Lafaz persis 'إِنَّهُمْ قَاتِلُوكَ' serta sumpah Umayyah untuk tidak keluar dari Makkah terdapat pada nomor 3950, sedangkan nomor 3632 menggunakan redaksi 'أَنَّهُ قَاتِلُكَ' (bahwa beliau ﷺ yang akan membunuhmu). Keduanya saling melengkapi dan shahih.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa seorang gembong musyrik begitu gemetar hingga bersumpah tak keluar dari Makkah?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "tokoh": "takut",
+     "stiker": [
+      "storm",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat thawaf di Ka'bah, Sa'd bin Mu'adz radhiyallahu 'anhu diancam Abu Jahl dan dimarahi Umayyah bin Khalaf.",
+      "label": "Ancaman di Ka'bah",
+      "ikon": [
+       "kabah"
+      ],
+      "ilustrasi": "kabah",
+      "stiker": [
+       "kaaba",
+       "stone"
+      ]
+     },
+     {
+      "narasi": "Sa'd lalu memperingatkan bahwa Rasulullah ﷺ pernah mengabarkan kaum muslimin akan membunuh Umayyah.",
+      "label": "Pemberitahuan dari Nabi ﷺ",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "scroll",
+       "lamp"
+      ]
+     },
+     {
+      "narasi": "Mendengar hal itu, Umayyah gemetar ketakutan dan bersumpah tidak akan pernah keluar dari Makkah.",
+      "label": "Musuh Gemetar Ketakutan",
+      "ikon": [
+       "rumah"
+      ],
+      "ilustrasi": "kota_malam",
+      "tokoh": "takut",
+      "stiker": [
+       "city",
+       "wall"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kebenaran sabda Nabi ﷺ begitu nyata, bahkan musuh yang menentangnya pun mengakuinya.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "light",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Yakinlah pada setiap kebenaran sabda beliau. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/Dg-bIPMB1ew/",
+   "fb": "https://www.facebook.com/reel/2085269132185906",
+   "yt": "https://youtube.com/shorts/GJCruI9vUso",
+   "waktu_posting": "2026-12-15T16:10:34"
+  },
+  {
+   "menit": "14:07",
+   "judul_hook": "Tipu Daya Iblis yang Berkhianat",
+   "narasi_hook": "Bagaimana iblis menipu pasukan musyrikin?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Kaum Quraisy sempat bimbang berangkat ke Badar karena takut diserang dari belakang oleh Bani Bakr. Tiba-tiba iblis menjelma menjadi Suraqah bin Malik, pemuka Bani Kinanah, dan menjamin perlindungan Makkah serta membakar nafsu mereka untuk berperang.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Namun ketika dua pasukan saling berhadapan di Badar dan para malaikat turun, iblis langsung berbalik lari terbirit-birit seraya berkata bahwa ia berlepas diri dan takut kepada Allah.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَإِذْ زَيَّنَ لَهُمُ الشَّيْطَانُ أَعْمَالَهُمْ وَقَالَ لَا غَالِبَ لَكُمُ الْيَوْمَ مِنَ النَّاسِ وَإِنِّي جَارٌ لَّكُمْ",
+    "terjemah": "Dan ketika setan menjadikan terasa indah perbuatan mereka dan berkata: Tidak ada seorang pun yang dapat mengalahkan kamu hari ini, dan sesungguhnya aku adalah pelindungmu.",
+    "sumber": "QS. Al-Anfal: 48",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Jangan pernah terbujuk bisikan setan yang pasti mencampakkan pengikutnya.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "tipu daya setan",
+    "al-qur'an",
+    "perang badar"
+   ],
+   "id": "ep035-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "18:05",
+   "judul_hook": "Harta Melimpah yang Jadi Penyesalan",
+   "narasi_hook": "Untuk apa orang musyrik berinfak?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Dalam pasukan Quraisy menuju Badar, ada dua belas konglomerat Quraisy yang bertindak sebagai penyandang dana logistik pangan. Setiap harinya mereka menyembelih sepuluh hingga sembilan ekor unta bergantian untuk memberi makan seribu lebih pasukan.",
+     "latar": "kafilah"
+    },
+    {
+     "narasi": "Mereka mengeluarkan biaya sangat besar demi memadamkan dakwah tauhid. Allah mengabadikan perbuatan mereka bahwa kelak infak tersebut hanya akan menjadi penyesalan dan kerugian besar di akhirat.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "إِنَّ الَّذِينَ كَفَرُوا يُنفِقُونَ أَمْوَالَهُمْ لِيَصُدُّوا عَن سَبِيلِ اللَّهِ فَسَيُنفِقُونَهَا ثُمَّ تَكُونُ عَلَيْهِمْ حَسْرَةً ثُمَّ يُغْلَبُونَ",
+    "terjemah": "Sesungguhnya orang-orang yang kafir menafkahkan harta mereka untuk menghalangi jalan Allah. Mereka akan menafkahkan harta itu, kemudian menjadi sesalan bagi mereka, dan akhirnya mereka akan dikalahkan.",
+    "sumber": "QS. Al-Anfal: 36",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Harta yang dihabiskan menentang kebenaran hanya berakhir dengan penyesalan pedih.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "infaq batil",
+    "bahaya riya",
+    "teguran ilahi"
+   ],
+   "id": "ep035-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "21:51",
+   "judul_hook": "Jejak Kurma Pembongkar Rahasia",
+   "narasi_hook": "Bagaimana Abu Sufyan mencium bahaya?",
+   "latar_hook": "kafilah",
+   "adegan": [
+    {
+     "narasi": "Saat mendekati mata air Badar, Abu Sufyan sangat waspada mengawal kafilah dagangnya dan bertanya kepada penduduk setempat tentang keberadaan mata-mata Madinah. Penduduk menyebutkan dua penunggang unta yang baru saja mengambil air lalu pergi.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Abu Sufyan segera memeriksa kotoran unta yang ditinggalkan lalu meremukkannya, hingga ia menemukan biji kurma khas kota Madinah. Sadar pasukan muslimin sudah sangat dekat, ia segera membelokkan rute kafilah menyusuri jalur pantai dan lolos.",
+     "latar": "kafilah"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "",
+    "terjemah": "Abu Sufyan mengambil kotoran unta lalu membelahnya, ternyata di dalamnya terdapat biji kurma. Maka ia berkata: Demi Allah, ini adalah pakan ternak dari kota Yatsrib (Madinah).",
+    "sumber": "Sirah Ibnu Hisyam",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Kewaspadaan dan kecermatan membaca situasi menyelamatkan seseorang dari marabahaya.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "strategi",
+    "sirah nabawiyah",
+    "perang badar"
+   ],
+   "id": "ep035-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "27:01",
+   "judul_hook": "Keputusan Bijak Selamatkan Tiga Ratus",
+   "narasi_hook": "Siapa yang berani menentang Abu Jahl?",
+   "latar_hook": "tenda",
+   "adegan": [
+    {
+     "narasi": "Setelah kafilah dagang Abu Sufyan dipastikan selamat, kabar tersebut sampai ke pasukan Quraisy di Juhfah. Sebagian besar orang ingin pulang, tetapi Abu Jahl dengan sombong memaksa pasukan tetap maju ke Badar untuk berpesta pora dan pamer kekuatan.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Al-Akhnas bin Syuraiq bersikap tegas menasehati sukunya, Bani Zuhrah, agar segera pulang karena harta dan kerabat mereka sudah aman. Berkat ketegasannya, sekitar tiga ratus orang Bani Zuhrah selamat dari pembantaian di Badar.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "",
+    "terjemah": "Al-Akhnas berkata: Wahai Bani Zuhrah, sungguh Allah telah menyelamatkan harta dan kawan kalian, maka pulanglah kalian dan jangan pedulikan perkataan Abu Jahl.",
+    "sumber": "Sirah Nabawiyah Ibnu Hisyam",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Pemimpin bijak berani menarik mundur pengikutnya dari kebinasaan yang sia-sia.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kebijaksanaan",
+    "kepemimpinan",
+    "perang badar"
+   ],
+   "id": "ep035-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "35:10",
+   "judul_hook": "Ikrar Menggetarkan Jiwa dari Al-Miqdad",
+   "narasi_hook": "Jawaban apa yang membahagiakan Rasulullah ﷺ?",
+   "latar_hook": "tenda",
+   "adegan": [
+    {
+     "narasi": "Ketika Rasulullah ﷺ bermusyawarah setelah mengetahui pasukan Quraisy berkekuatan penuh datang menyongsong, berdirilah Al-Miqdad bin 'Amr radhiyallahu 'anhu dari kaum Muhajirin menyampaikan kesetiaan penuh.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Al-Miqdad menegaskan bahwa kaum mukminin tidak akan pernah berkata seperti Bani Israil kepada Nabi Musa yang menolak berperang. Sebaliknya, mereka siap bertempur membela Nabi ﷺ dari segala arah, hingga membuat wajah beliau berseri-seri bahagia.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "لَا نَقُولُ لَكَ كَمَا قَالَتْ بَنُو إِسْرَائِيلَ لِمُوسَى: اذْهَبْ أَنْتَ وَرَبُّكَ فَقَاتِلَا إِنَّا هَاهُنَا قَاعِدُونَ، وَلَكِنْ نُقَاتِلُ عَنْ يَمِينِكَ وَعَنْ شِمَالِكَ وَبَيْنَ يَدَيْكَ وَخَلْفَكَ",
+    "terjemah": "Kami tidak akan mengatakan kepadamu seperti perkataan Bani Israil kepada Musa: Pergilah engkau bersama Rabbmu lalu berperanglah, sedang kami duduk di sini. Akan tetapi kami akan berperang dari kananmu, kirimu, depanmu, dan belakangmu.",
+    "sumber": "HR. Bukhari no. 4609",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Kesetiaan sejati dibuktikan dengan keteguhan membela kebenaran di saat tersulit.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "kesetiaan sahabat",
+    "keberanian",
+    "perang badar"
+   ],
+   "id": "ep035-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "37:45",
+   "judul_hook": "Sumpah Pembelaan Pemimpin Kaum Anshar",
+   "narasi_hook": "Bagaimana ketulusan janji kaum Anshar?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ terus meminta pandangan karena baiat awal kaum Anshar hanya untuk membela beliau di dalam kota Madinah. Memahami maksud Nabi ﷺ, Sa'd bin Mu'adz radhiyallahu 'anhu selaku pemimpin Anshar langsung berdiri menyampaikan ikrarnya.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Sa'd bersumpah bahwa seandainya Nabi ﷺ membawa mereka mengarungi lautan luas, mereka rela menceburkan diri bersamanya tanpa seorang pun tertinggal demi ketaatan kepada Allah dan Rasul-Nya.",
+     "latar": "laut"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "لَوْ اسْتَعْرَضْتَ بِنَا هَذَا الْبَحْرَ فَخُضْتَهُ لَخُضْنَاهُ مَعَكَ مَا تَخَلَّفَ مِنَّا رَجُلٌ وَاحِدٌ",
+    "terjemah": "Seandainya engkau membawa kami menghadap ke lautan ini lalu engkau mengarunginya, niscaya kami akan mengarunginya bersamamu tanpa ada seorang pun dari kami yang tertinggal.",
+    "sumber": "HR. Muslim no. 1779",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Keikhlasan dan ketulusan janji melahirkan pengorbanan tanpa batas di jalan Allah.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kaum anshar",
+    "pengorbanan",
+    "baiat"
+   ],
+   "id": "ep035-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "39:50",
+   "judul_hook": "Titik Kematian yang Tepat Sasaran",
+   "narasi_hook": "Tahukah Nabi letak kematian musuh?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Menjelang dimulainya pertempuran Badar, Rasulullah ﷺ berjalan di padang Badar seraya menunjuk ke tanah satu per satu sambil menyebutkan nama-nama gembong Quraisy yang akan tewas di titik tersebut.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "'Umar bin Al-Khattab radhiyallahu 'anhu meriwayatkan bahwa setelah perang usai, tidak seorang pun dari tokoh musyrik tersebut yang tewas meleset sedikit pun dari tanda yang digariskan oleh tangan Rasulullah ﷺ.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "هَذَا مَصْرَعُ فُلَانٍ، وَهَذَا مَصْرَعُ فُلَانٍ غَدًا إِنْ شَاءَ اللَّهُ",
+    "terjemah": "Ini tempat tewasnya si fulan, dan ini tempat tewasnya si fulan besok insya Allah.",
+    "sumber": "HR. Muslim no. 1779",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Ketetapan takdir Allah adalah pasti dan mukjizat Rasulullah ﷺ tak terbantahkan.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "mukjizat",
+    "takdir allah",
+    "perang badar"
+   ],
+   "id": "ep035-08",
+   "status": "Belum"
+  }
+ ]
+}
