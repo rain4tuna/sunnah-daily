@@ -637,11 +637,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "لَا يَبْقَيَنَّ فِي رَقَبَةِ بَعِيرٍ قِلَادَةٌ مِنْ وَتَرٍ أَوْ قِلَادَةٌ إِلَّا قُطِعَتْ",
-    "terjemah": "Janganlah dibiarkan ada tali busur atau kalung apa pun di leher unta melainkan harus dipotong.",
+    "arab": "لَا يَبْقَيَنَّ فِي رَقَبَةِ بَعِيرٍ قِلَادَةٌ مِنْ وَتَرٍ، أَوْ قِلَادَةٌ، إِلَّا قُطِعَتْ",
+    "terjemah": "Janganlah dibiarkan ada kalung dari tali busur (panah) atau kalung apa pun di leher unta melainkan harus dipotong.",
     "sumber": "HR. Bukhari no. 3005 & Muslim no. 2115",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": false
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:3005"
    },
    "faedah": "Menjaga kemurnian tauhid dari segala bentuk jimat adalah kunci utama turunnya pertolongan Allah.",
    "latar_faedah": "lentera",
@@ -651,7 +652,13 @@
     "perang badar"
    ],
    "id": "ep034-06",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Terdapat dua kekeliruan dalam narasi: 1) Riwayat shahih dalam Shahih Bukhari dan Muslim dari sahabat Abu Basyir Al-Anshari menyebutkan peristiwa terjadi 'dalam salah satu perjalanan beliau' (fī ba'dhi asfārihi) saat orang-orang di tempat peristirahatan malam, bukan spesifik menuju medan Badar. 2) Benda yang diperintahkan untuk diputus adalah kalung tali busur panah (watar) atau kalung jimat penangkal 'ain, bukan lonceng. Lonceng (jaras) memiliki larangan terpisah karena bunyinya disukai setan dan membuat malaikat tidak menyertai safar, bukan karena tradisi jimat penangkal 'ain.",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "28:35",
@@ -674,11 +681,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "وَأَنَا أُحِبُّ الْخُرُوجَ لَعَلَّ اللَّهَ يَرْزُقُنِي الشَّهَادَةَ",
-    "terjemah": "Aku ingin sekali keluar berangkat perang, mudah-mudahan Allah menganugerahiku mati syahid.",
-    "sumber": "HR. Al-Hakim dalam Al-Mustadrak no. 4930",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "arab": "«... وَأَنَا أُحِبُّ الْخُرُوجَ لَعَلَّ اللَّهَ يَرْزُقُنِي الشَّهَادَةَ ...»",
+    "terjemah": "\"... dan aku ingin sekali ikut berangkat, mudah-mudahan Allah menganugerahiku mati syahid ...\"",
+    "sumber": "HR. Ibnu Sa'ad dalam Ath-Thabaqat Al-Kubra (3/149 no. 3273)",
+    "derajat": "lemah",
+    "penilai": "Para ulama hadits (karena poros sanad riwayat dialog dan adegan bersembunyi ini adalah Al-Waqidi yang matruk/ditinggalkan riwayatnya)",
+    "rujukan": "https://shamela.ws/book/1686/2281"
    },
    "faedah": "Kerinduan tulus kepada keridhaan Allah melahirkan keberanian luar biasa dalam jiwa seorang mukmin.",
    "latar_faedah": "lentera",
@@ -688,7 +696,20 @@
     "sahabat nabi"
    ],
    "id": "ep034-07",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Penyebutan sumber 'Al-Mustadrak no. 4930' keliru. Al-Hakim dalam Al-Mustadrak (3/208 no. 4864/4916) meriwayatkan kisah ini secara ringkas tanpa dialog bersembunyi dan tanpa ucapan tersebut, dan sanadnya pun dilemahkan oleh Imam Adz-Dzahabi dalam Talkhis Al-Mustadrak karena ada perawi Ya'qub bin Muhammad Az-Zuhri yang dinilai 'wahin' (sangat lemah). Adapun riwayat lengkap tentang Umair bersembunyi dan mendambakan syahid hanya ada pada Ibnu Sa'ad melalui jalur Al-Waqidi yang berstatus matruk. Inti bahwa Umair bin Abi Waqqash masih belia (sekitar 16 tahun), sempat ditolak lalu menangis hingga diizinkan dan syahid di Badar, masyhur dalam literatur sirah, tetapi rincian dramatisnya berstatus lemah.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp6kl8mj8l2juBd4Zs9lDIv4lfBd0utW7MC5muoa1R9p2o4BY1NMEj8s9ikXATRJrgm0_Wod9br3nbgFOZqGzbqqmxTCDTbI2QCFRGpTfcP-7Wkj71m6ycUbRmjGgZueDxytk=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4ord6w1CfbMHAUmRO1ZGhyUqRo1FwdzRMLsCQbd_ISc25w35vfpDDgc3Q66Far1znTZDXpuuySqmupJrDKVyq9-D4GbBS2FryLcG1MBCBU-rwiONPmI9WziFkircfp6NxiXSgTxAAQJw=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMmIeg61bQaR1qLzXZjP75q_6qmZDV09CfY9UVPQqGFZ8QMhS9iyzado_MM5aDNpr1q6t1Zh9i_wuljcqy6HxS21jht0Ue76Fmy6KhQQOxTLHeLIFD3SwiZPaeNznv6AAQRJrdQ1faVIaZHxhYQNLON6ascQoLEmleZfPH0dMbRc9cJDGyeURgZedwvuLGnzEPQhiFEmyjftl7710v0LMnFem28uCLItMfom_9E97MVsdZRuHuc5EpbCRo_2M433pi2MoWCejzaDBPRbe3Qo-Z7v5lTO308kig4EzP7dSBQl_mnvbNAcaVSGOQkz2YwMGHQpH9_Y1HofO9bDvM_Qlk5eXH0h3_xFcR9Y-anE_wZKXRe0K0KT87uh3PZHgZA4QETC_7xL7RnbFkf3cFol0AOu9JFluoGPdoQKVUmwfrAsAm0pFzxh_T3jpjaGTQiQGTZt8zSK5Kn5NepwcfK_jHuQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjWImyKnzoly-tfnGLqpWPatEGtsqA5QT5xM1fPsKGyjtln7CR3Bf8vwfdNY3_IESiTehGJcxzYuy5PwIMrgPUyQ3wC2rz17ATSpMhhpurWNz8GHJ_Ls4gujp6kjBbsAMVWkHxMUsVIv5naFL8r37EXCKeOMp76cguZw1UunGHwU2r5sHGVhggjN4rLrRu9tQxwqv1oNn3JCguYsaQd0Dtb0ijN0EmADTqePyCtUfk2JB9CD-QtpeNrVUXGHivXZGU9liUdRZGyJkbt5ie5ifDGcWK3vCzpu0i_6_p05dG8pFTrgxsWq0bsVZoJN2lP68UEM03VrUqCVBkHF9AbQMwfHz4hMMQNEfecIXOTqAL127f2m1iEGdx0zdnTaz7Us3iJ5xKOFaiJWfTOFbDe0ayZxan5h9tiHwx4vl3OMNL4gJy-5UicOqf6N2NGS_N9EgbzYyhIoMi-RNTBTaUINP1_DymipvmFPbHETGJHMyLF5SMrJJgWaTFUNpHGhoSal40P33LTeh42I43c_k=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCmG300wPtj6f3sgGUUe09MOUqbgH7MeJ9GDrzglLBzrQix_hEy_RolzdFX8u1_BMSricDPQrasXurvjn54hVj9C8pEwPTOdmWtH-BeHtrL8JXC4XuUxVnYRsGW404GaI=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCmG300wPtj6f3sgGUUe09MOUqbgH7MeJ9GDrzglLBzrQix_hEy_RolzdFX8u1_BMSricDPQrasXurvjn54hVj9C8pEwPTOdmWtH-BeHtrL8JXC4XuUxVnYRsGW404GaI="
+    ]
+   },
+   "layak": false
   },
   {
    "menit": "36:10",
@@ -714,8 +735,9 @@
     "arab": "قُومُوا إِلَى جَنَّةٍ عَرْضُهَا السَّمَوَاتُ وَالأَرْضُ",
     "terjemah": "Bangkitlah kalian menuju surga yang luasnya seluas langit dan bumi!",
     "sumber": "HR. Muslim no. 1901",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:1901"
    },
    "faedah": "Keyakinan yang mantap akan balasan akhirat membuat kenikmatan dunia tampak begitu remeh.",
    "latar_faedah": "lentera",
@@ -725,7 +747,86 @@
     "mati syahid"
    ],
    "id": "ep034-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa sebutir kurma lezat sengaja dibuang saat detik-detik penentuan surga?",
+     "ikon": [
+      "kurma"
+     ],
+     "ilustrasi": "hidangan",
+     "stiker": [
+      "date fruit",
+      "plate"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat perang berkecamuk, Rasulullah ﷺ menyeru pasukannya menyambut surga yang luasnya seluas langit dan bumi.",
+      "label": "Seruan Meraih Surga Luas",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "sky",
+       "star"
+      ]
+     },
+     {
+      "narasi": "Mendengarnya, sahabat Umair bin Al-Humam radhiyallahu 'anhu takjub sambil memegang beberapa butir kurma perbekalannya.",
+      "label": "Kekaguman Umair Memegang Kurma",
+      "ikon": [
+       "kurma"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "date fruit",
+       "tent"
+      ]
+     },
+     {
+      "narasi": "Baginya, menunggu kurma habis terasa terlalu lama. Ia segera membuang kurmanya, maju bertarung, dan meraih syahid.",
+      "label": "Membuang Kurma Meraih Syahid",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "date fruit",
+       "sand",
+       "path"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Keyakinan mantap akan indahnya akhirat membuat seluruh kelezatan dunia terasa begitu remeh.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "light",
+      "mountain"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jangan biarkan manisnya dunia melalaikan surga abadi. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dg-QorbRhyF/",
+   "fb": "https://www.facebook.com/reel/2070052120216475",
+   "yt": "https://youtube.com/shorts/2YHksr8q6QM",
+   "waktu_posting": "2026-12-15T14:38:44"
   }
  ]
 }
