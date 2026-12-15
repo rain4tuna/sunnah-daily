@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 299 video. Waktu dalam WIB, terbaru di atas.
+Total: 300 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 15 Dec 2026 12.12 | h072 | Berangkat Jumatan Seperti Berkurban Unta | HR. Bukhari no. 881 dan Muslim no. 850 (shahih) | [IG](https://www.instagram.com/reel/Dg9P1dKh3ql/) · [YouTube](https://youtube.com/shorts/ZPi0bsl-oGc) · [FB](https://www.facebook.com/reel/1630634298390280) |
 | 15 Dec 2026 05.26 | ep034-04 | Sahabat Tunanetra Jadi Pengganti Nabi | QS. 'Abasa: 1-2 | [IG](https://www.instagram.com/reel/Dg8hZzEi1FG/) · [YouTube](https://youtube.com/shorts/ob5a5Zwzx34) · [FB](https://www.facebook.com/reel/4565430423772908) |
 | 15 Dec 2026 05.05 | ep034-03 | Mengapa Kaum Muslimin Menghadang Kafilah? | QS. Al-Hajj: 39 | [IG](https://www.instagram.com/reel/Dg8e-QZuP61/) · [YouTube](https://youtube.com/shorts/IbeyrMHPy-U) · [FB](https://www.facebook.com/reel/2055198005155974) |
 | 14 Dec 2026 21.47 | ep034-02 | Ampunan Luar Biasa Ahli Badar | HR. Bukhari no. 3983 & Muslim no. 2494 (shahih) | [IG](https://www.instagram.com/reel/Dg7s3WRsoCf/) · [YouTube](https://youtube.com/shorts/09_rFlrQFwQ) · [FB](https://www.facebook.com/reel/1505695428331085) |

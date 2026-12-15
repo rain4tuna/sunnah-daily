@@ -8589,7 +8589,7 @@
    ],
    "id": "h072",
    "topik": "Bersegera berangkat shalat Jumat",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -8597,7 +8597,93 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Datang Jumatan di menit-menit terakhir? Coba dengar besarnya pahala yang terlewat ini.",
+     "ikon": [
+      "jam"
+     ],
+     "ilustrasi": "fajar",
+     "tokoh": "berjalan",
+     "stiker": [
+      "clock",
+      "road"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ bersabda, siapa mandi lalu berangkat di waktu pertama, seakan-akan ia berkurban seekor unta.",
+      "label": "Pahala Waktu Pertama",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "water",
+       "sunrise"
+      ]
+     },
+     {
+      "narasi": "Yang datang di waktu berikutnya seakan berkurban sapi, domba bertanduk, ayam, hingga sebutir telur.",
+      "label": "Tingkatan Pahala Berangkat",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "scale",
+       "egg"
+      ]
+     },
+     {
+      "narasi": "Saat imam keluar untuk berkhutbah, para malaikat hadir mendengarkan dzikir.",
+      "label": "Malaikat Mendengarkan Dzikir",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "mosque",
+       "minaret"
+      ]
+     },
+     {
+      "narasi": "Maka bersegeralah, semakin awal datang semakin besar pahalanya, jangan sampai baru tiba saat khutbah berjalan.",
+      "label": "Bersegera Ke Masjid",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "masjid",
+      "tokoh": "berjalan",
+      "stiker": [
+       "footsteps",
+       "mosque"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jumat ini, yuk kita berangkat lebih awal ke masjid.",
+     "ikon": [
+      "pintu"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berjalan",
+     "stiker": [
+      "door",
+      "mosque"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang agar tak terlambat Jumatan. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/Dg9P1dKh3ql/",
+   "fb": "https://www.facebook.com/reel/1630634298390280",
+   "yt": "https://youtube.com/shorts/ZPi0bsl-oGc",
+   "waktu_posting": "2026-12-15T05:12:29"
   },
   {
    "judul_hook": "Waktu Singkat Doa Dikabulkan",
