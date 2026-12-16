@@ -257,11 +257,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "إِنَّ الَّذِينَ كَفَرُوا يُنفِقُونَ أَمْوَالَهُمْ لِيَصُدُّوا عَن سَبِيلِ اللَّهِ فَسَيُنفِقُونَهَا ثُمَّ تَكُونُ عَلَيْهِمْ حَسْرَةً ثُمَّ يُغْلَبُونَ",
-    "terjemah": "Sesungguhnya orang-orang yang kafir menafkahkan harta mereka untuk menghalangi jalan Allah. Mereka akan menafkahkan harta itu, kemudian menjadi sesalan bagi mereka, dan akhirnya mereka akan dikalahkan.",
+    "arab": "إِنَّ الَّذِينَ كَفَرُوا يُنفِقُونَ أَمْوَالَهُمْ لِيَصُدُّوا عَن سَبِيلِ اللَّهِ ۚ فَسَيُنفِقُونَهَا ثُمَّ تَكُونُ عَلَيْهِمْ حَسْرَةً ثُمَّ يُغْلَبُونَ ۗ وَالَّذِينَ كَفَرُوا إِلَىٰ جَهَنَّمَ يُحْشَرُونَ",
+    "terjemah": "Sesungguhnya orang-orang kafir itu menginfakkan harta mereka untuk menghalangi (orang) dari jalan Allah. Mereka akan (terus) menafkahkan harta itu, kemudian hal itu menjadi penyesalan bagi mereka, lalu mereka akan dikalahkan. Dan orang-orang kafir itu akan dikumpulkan ke dalam (neraka) Jahanam.",
     "sumber": "QS. Al-Anfal: 36",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/8?from=36&to=36"
    },
    "faedah": "Harta yang dihabiskan menentang kebenaran hanya berakhir dengan penyesalan pedih.",
    "latar_faedah": "lentera",
@@ -271,7 +272,101 @@
     "teguran ilahi"
    ],
    "id": "ep035-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah tentang para 'muth'imun' (12 tokoh Quraisy penyedia logistik Perang Badar yang menyembelih 9-10 ekor unta per hari) disebutkan oleh para ulama tafsir (Ath-Thabari, Al-Baghawi, Ibnu Katsir) dan dalam Sirah Nabawiyyah Ibnu Ishaq/Ibnu Hisyam sebagai latar belakang turunnya QS. Al-Anfal: 36. Nabi ﷺ memperkirakan jumlah pasukan Quraisy saat itu antara 900 hingga 1.000 orang berdasarkan jumlah unta yang disembelih setiap harinya.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu membayangkan harta melimpah yang justru berujung pada penyesalan pedih?",
+     "ikon": [
+      "koin"
+     ],
+     "ilustrasi": "sedekah",
+     "tokoh": "berdiri",
+     "stiker": [
+      "coins",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat menuju Badar, dua belas konglomerat Quraisy mendanai penuh logistik pangan ribuan pasukan.",
+      "label": "Penyandang Dana Pasukan Quraisy",
+      "ikon": [
+       "tenda"
+      ],
+      "ilustrasi": "kafilah",
+      "tokoh": "berjalan",
+      "stiker": [
+       "tent",
+       "coins"
+      ]
+     },
+     {
+      "narasi": "Tiap hari, mereka bergantian menyembelih sembilan hingga sepuluh ekor unta demi memberi makan seribu lebih prajurit.",
+      "label": "Biaya Logistik Harian Melimpah",
+      "ikon": [
+       "piring"
+      ],
+      "ilustrasi": "hidangan",
+      "tokoh": "berbagi",
+      "stiker": [
+       "plate",
+       "food"
+      ]
+     },
+     {
+      "narasi": "Biaya sebesar itu mereka keluarkan hanya demi memadamkan dakwah tauhid di muka bumi.",
+      "label": "Memadamkan Dakwah Tauhid",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "lantern",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Namun Allah menegaskan, seluruh infak tersebut kelak hanya menjadi kerugian besar dan penyesalan di akhirat.",
+      "label": "Penyesalan Besar di Akhirat",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "quran",
+      "tokoh": "takut",
+      "stiker": [
+       "scales",
+       "book"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Gunakan harta kita untuk mendukung kebaikan, bukan menghabiskannya dalam hal yang menentang kebenaran.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "coins"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jangan sampai harta yang kita kumpulkan berakhir menjadi penyesalan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dg_aQRIPSzM/",
+   "fb": "https://www.facebook.com/reel/1015255744509886",
+   "yt": "https://youtube.com/shorts/RE0Y_3UM3-I",
+   "waktu_posting": "2026-12-16T01:21:52"
   },
   {
    "menit": "21:51",

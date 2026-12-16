@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 306 video. Waktu dalam WIB, terbaru di atas.
+Total: 307 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 16 Dec 2026 08.21 | ep035-03 | Harta Melimpah yang Jadi Penyesalan | QS. Al-Anfal: 36 | [IG](https://www.instagram.com/reel/Dg_aQRIPSzM/) · [YouTube](https://youtube.com/shorts/RE0Y_3UM3-I) · [FB](https://www.facebook.com/reel/1015255744509886) |
 | 16 Dec 2026 05.40 | ep035-02 | Tipu Daya Iblis yang Berkhianat | QS. Al-Anfal: 48 | [IG](https://www.instagram.com/reel/Dg_Hw8ztXY3/) · [YouTube](https://youtube.com/shorts/H-Zyo2TuLa8) · [FB](https://www.facebook.com/reel/1853469315859618) |
 | 15 Dec 2026 23.10 | ep035-01 | Pemberitahuan Nabi Membuat Musuh Gemetar | HR. Bukhari no. 3950 (lihat juga no. 3632) (shahih) | [IG](https://www.instagram.com/reel/Dg-bIPMB1ew/) · [YouTube](https://youtube.com/shorts/GJCruI9vUso) · [FB](https://www.facebook.com/reel/2085269132185906) |
 | 15 Dec 2026 21.38 | ep034-08 | Buang Kurma Demi Mengejar Surga | HR. Muslim no. 1901 (shahih) | [IG](https://www.instagram.com/reel/Dg-QorbRhyF/) · [YouTube](https://youtube.com/shorts/2YHksr8q6QM) · [FB](https://www.facebook.com/reel/2070052120216475) |
