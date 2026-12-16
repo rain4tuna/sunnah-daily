@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 312 video. Waktu dalam WIB, terbaru di atas.
+Total: 313 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 16 Dec 2026 21.49 | ep035-07 | Sumpah Pembelaan Pemimpin Kaum Anshar | HR. Ath-Thabrani (Al-Mu'jam Al-Kabir no. 5418) & Ibnu Hisyam (As-Sirah An-Nabawiyyah 1/615); asalnya dalam HR. Muslim no. 1779 (hasan) | [IG](https://www.instagram.com/reel/DhA2sf9vNl3/) · [YouTube](https://youtube.com/shorts/aMbd_eGUD4I) · [FB](https://www.facebook.com/reel/4654427474779848) |
 | 16 Dec 2026 19.10 | h076 | Pahala Puasa Setahun Penuh | HR. Muslim no. 1164 (shahih) | [IG](https://www.instagram.com/reel/DhAkd_8sNbW/) · [YouTube](https://youtube.com/shorts/91Z4TPe0iTE) · [FB](https://www.facebook.com/reel/987154114248869) |
 | 16 Dec 2026 15.47 | ep035-06 | Ikrar Menggetarkan Jiwa dari Al-Miqdad | HR. Bukhari no. 3952 (lihat juga no. 4609) (shahih) | [IG](https://www.instagram.com/reel/DhANSXdhGD2/) · [YouTube](https://youtube.com/shorts/jXrTNwCBnEk) · [FB](https://www.facebook.com/reel/29574886605472235) |
 | 16 Dec 2026 14.22 | ep035-05 | Keputusan Bijak Selamatkan Tiga Ratus | Sirah Ibnu Hisyam (1/618); riwayat Ibnu Ishaq (lemah) | [IG](https://www.instagram.com/reel/DhADjmFi4rL/) · [YouTube](https://youtube.com/shorts/-2Z_-HoRAfo) · [FB](https://www.facebook.com/reel/2088898085149555) |

@@ -737,11 +737,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "لَوْ اسْتَعْرَضْتَ بِنَا هَذَا الْبَحْرَ فَخُضْتَهُ لَخُضْنَاهُ مَعَكَ مَا تَخَلَّفَ مِنَّا رَجُلٌ وَاحِدٌ",
-    "terjemah": "Seandainya engkau membawa kami menghadap ke lautan ini lalu engkau mengarunginya, niscaya kami akan mengarunginya bersamamu tanpa ada seorang pun dari kami yang tertinggal.",
-    "sumber": "HR. Muslim no. 1779",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "arab": "...فَوَالَّذِي بَعَثَكَ بِالْحَقِّ، لَوِ اسْتَعْرَضْتَ بِنَا هَذَا الْبَحْرَ فَخُضْتَهُ لَخُضْنَاهُ مَعَكَ، مَا تَخَلَّفَ مِنَّا رَجُلٌ وَاحِدٌ...",
+    "terjemah": "Maka demi Dzat yang mengutusmu dengan kebenaran, seandainya engkau membawa kami menghadapi lautan ini lalu engkau mengarunginya, niscaya kami akan mengarunginya bersamamu tanpa ada seorang pun dari kami yang tertinggal.",
+    "sumber": "HR. Ath-Thabrani (Al-Mu'jam Al-Kabir no. 5418) & Ibnu Hisyam (As-Sirah An-Nabawiyyah 1/615); asalnya dalam HR. Muslim no. 1779",
+    "derajat": "hasan",
+    "penilai": "Al-Haitsami (Majma' Az-Zawa'id)",
+    "rujukan": "https://sunnah.com/muslim:1779"
    },
    "faedah": "Keikhlasan dan ketulusan janji melahirkan pengorbanan tanpa batas di jalan Allah.",
    "latar_faedah": "lentera",
@@ -751,7 +752,87 @@
     "baiat"
    ],
    "id": "ep035-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah musyawarah dan ikrar kesetiaan kaum Anshar menjelang Perang Badar memiliki landasan yang sahih. Hanya saja, penyandaran lafaz persis 'لَوِ اسْتَعْرَضْتَ بِنَا...' kepada HR. Muslim no. 1779 kurang tepat. Redaksi perkataan Sa'd bin Mu'adz tersebut diriwayatkan oleh Ibnu Hisyam dalam As-Sirah An-Nabawiyyah (1/615) dan Ath-Thabrani dalam Al-Mu'jam Al-Kabir (no. 5418) dengan sanad hasan (Al-Haitsami, Majma' Az-Zawa'id 6/73). Adapun redaksi dalam HR. Muslim no. 1779 berbunyi: «وَالَّذِي نَفْسِي بِيَدِهِ لَوْ أَمَرْتَنَا أَنْ نُخِيضَهَا الْبَحْرَ لَأَخَضْنَاهَا» ('Demi Dzat yang jiwaku berada di tangan-Nya, seandainya engkau memerintahkan kami untuk menceburkan kuda kami ke lautan, niscaya kami akan menceburkannya').",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana ketulusan janji kaum Anshar saat membela Rasulullah ﷺ dalam perjuangan?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Awalnya, baiat kaum Anshar hanya untuk membela Nabi ﷺ di dalam kota Madinah.",
+      "label": "Baiat Awal Kaum Anshar",
+      "ikon": [
+       "masjid",
+       "rumah"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "city",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Memahami maksud Nabi ﷺ, Sa'd bin Mu'adz selaku pemimpin Anshar langsung berdiri menyampaikan ikrarnya.",
+      "label": "Ikrar Pemimpin Anshar",
+      "ikon": [
+       "gulungan",
+       "cahaya"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "scroll",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Sa'd bersumpah rela mengarungi lautan luas bersama beliau demi ketaatan kepada Allah.",
+      "label": "Sumpah Mengarungi Lautan",
+      "ikon": [
+       "tetes_air",
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "sea",
+       "water"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Keikhlasan dan ketulusan janji melahirkan pengorbanan tanpa batas di jalan Allah.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "heart",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini",
+     "narasi": "Simpan video penuh teladan ini agar kita meneladani janji kaum Anshar. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhA2sf9vNl3/",
+   "fb": "https://www.facebook.com/reel/4654427474779848",
+   "yt": "https://youtube.com/shorts/aMbd_eGUD4I",
+   "waktu_posting": "2026-12-16T14:49:39"
   },
   {
    "menit": "39:50",
