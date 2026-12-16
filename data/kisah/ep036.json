@@ -264,11 +264,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "مَا بَرَزَ لِي أَحَدٌ إِلَّا انْتَصَفْتُ مِنْهُ وَلَكِنَّهُ أَبُو بَكْرٍ",
-    "terjemah": "Tidaklah seorang pun berduel denganku melainkan aku membalasnya, akan tetapi manusia paling pemberani adalah Abu Bakar.",
-    "sumber": "Musnad Al-Bazzar no. 760",
-    "derajat_kata_ustadz": "Shahih",
-    "dari_video": true
+    "arab": "أَمَا إِنِّي مَا بَارَزْتُ أَحَدًا إِلَّا انْتَصَفْتُ مِنْهُ، وَلَكِنْ أَخْبِرُونِي بِأَشْجَعِ النَّاسِ؟ قَالُوا: لَا نَعْلَمُ، فَمَنْ؟ قَالَ: أَبُو بَكْرٍ...",
+    "terjemah": "Ketahuilah, tidaklah seorang pun berduel denganku melainkan aku dapat mengalahkannya, akan tetapi beritahukanlah kepadaku siapakah manusia yang paling pemberani? Mereka menjawab: Kami tidak tahu, siapakah dia? Ali berkata: Abu Bakar...",
+    "sumber": "Musnad Al-Bazzar no. 761",
+    "derajat": "lemah",
+    "penilai": "Al-Haitsami (Majma' Az-Zawa'id 9/47)",
+    "rujukan": "https://www.islamweb.net/ar/library/content/88/761/ومما-روى-محمد-بن-عقيل-عن-علي"
    },
    "faedah": "Keberanian sejati adalah keteguhan hati melindungi kebenaran di saat genting.",
    "latar_faedah": "lentera",
@@ -278,7 +279,13 @@
     "kesetiaan"
    ],
    "id": "ep036-03",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Kisah khutbah Ali bin Abi Thalib yang menyebut Abu Bakar sebagai orang paling pemberani karena mengawal tenda ('arisy) Rasulullah ﷺ di Badar berstatus lemah; Al-Haitsami menyatakan dalam sanadnya ada perawi yang tidak dikenal (فيه من لم أعرفه), dan Al-Bazzar menegaskan sanad ini gharib/tafarrud. Fakta bahwa Abu Bakar mendampingi Nabi ﷺ di tenda saat Badar memang sahih (HR. Muslim no. 1763), namun dialog Ali ini sanadnya lemah. Selain itu, secara mutlak manusia paling pemberani adalah Rasulullah ﷺ sendiri (HR. Bukhari no. 2820 dan Muslim no. 2307).",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "20:00",
@@ -301,11 +308,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "هَذَا مَصْرَعُ فُلَانٍ غَدًا إِنْ شَاءَ اللَّهُ",
-    "terjemah": "Ini adalah tempat tewasnya si fulan besok, insya Allah.",
-    "sumber": "HR. Muslim no. 1779",
-    "derajat_kata_ustadz": "Shahih",
-    "dari_video": true
+    "arab": "«هَذَا مَصْرَعُ فُلَانٍ غَدًا إِنْ شَاءَ اللَّهُ»... «فَمَا مَاطَ أَحَدُهُمْ عَنْ مَوْضِعِ يَدِ رَسُولِ اللَّهِ ﷺ»",
+    "terjemah": "\"Ini adalah tempat tewasnya si fulan besok insya Allah.\" ... \"Maka tidak ada seorang pun dari mereka yang bergeser (meleset) dari bekas tempat tangan Rasulullah ﷺ.\"",
+    "sumber": "HR. Muslim no. 2873 & no. 1779",
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:1779"
    },
    "faedah": "Kebenaran nubuat kenabian Rasulullah ﷺ terbukti nyata hingga ke detail terkecil.",
    "latar_faedah": "kitab",
@@ -315,7 +323,98 @@
     "keimanan"
    ],
    "id": "ep036-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini sepenuhnya shahih dan merupakan salah satu mukjizat nyata kenabian (Dalail an-Nubuwwah). Secara sanad di Sahih Muslim: lafaz sabda 'Ini tempat tewasnya si fulan besok insya Allah' dan kesaksian sumpah bahwa tidak ada yang meleset diriwayatkan oleh Umar bin Al-Khattab (HR. Muslim no. 2873), sedangkan adegan Nabi ﷺ meletakkan tangan di tanah (haahunaa wa haahunaa) dan perkataan 'tidak ada yang bergeser dari tempat tangan Rasulullah ﷺ' diriwayatkan langsung oleh Anas bin Malik (HR. Muslim no. 1779). Istilah 'menepuk tanah' dalam teks aslinya adalah 'meletakkan tangan beliau di atas tanah' (يضع يده على الأرض).",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCuDn2NDXBp5eUdO17-Tlm1YzFCN6pj4pbHaJZBrV6okQMs78I1PL0jyMbvnaV3PdemWDIS28yx2iu6JGGnJKWofPUgeeGDn3eMyW0Wrv41ew1rTEH0ot0MMUG1sFZoGq-",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfbIFgqBJZn173AaMhtcWz-Iw3lNNAStiCS8CCkhUcn4CrpsPL4EI8ww1ey2KYvx_y3eKHUKbBcbVA4Ocl1VnmacC1Ywe3Ow-yAUgMu_GS8vTVyVdFtNTG9SOVYQDbgg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCuDn2NDXBp5eUdO17-Tlm1YzFCN6pj4pbHaJZBrV6okQMs78I1PL0jyMbvnaV3PdemWDIS28yx2iu6JGGnJKWofPUgeeGDn3eMyW0Wrv41ew1rTEH0ot0MMUG1sFZoGq-",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETd0ryUkvsD6h51GUEDwLJbkelxwDk6r2fRhMN8HRLomcm-kVOvjfx6jcIIbispUXE94ym8-j_IpIlcY0cSDTCHzRucXiJk6NL6vgcop0vV_S0wjIlcdYkzj6_NpHVlLkdPx1tsAVHf9kd3t0DM2bHvM0N",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0n9OC8ASLQFEhrR2zHqvYAf-590AOe09ImgDqxSSvjiI630pz1L7ewprLKtNd2O0Dkoey7CXgX-EZzA2y4gP4eDxhjxvKXce0lUzb0_Z3nk5BrruhGRkuofr8e_cu17lIQKChgtWdnUeqRndmcKp2-URSXGTqOD3MNFpEi3FB4_kXMOyjlr5qAQX29Nj4dZaxsd247x4teTmNvWqcP5s0Aq_mWVxg8Q==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELO69DCd8LmOCFHiKa9zUL6_s1IHucQLI8t8A9nsvZAVhTIlCIwswbI8tqWa7QGpF9uBox0yKT_t7gnLAXNPQpdn0tZvoybRVy-skBgqwAW42fW5OBtzNBHWI5uwUmJR8="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bisakah seseorang mengetahui persis titik tewasnya musuh sebelum pertempuran dimulai?",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "ground",
+      "night",
+      "stars"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Malam menjelang Perang Badar, Rasulullah ﷺ berjalan memeriksa tanah lapang hening di depan perkemahan musuh.",
+      "label": "Malam Menjelang Perang Badar",
+      "ikon": [
+       "tenda",
+       "bulan_bintang"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "tent",
+       "camp",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Sambil menepuk tanah, beliau bersabda, besok si fulan tewas di sini insya Allah, dan si fulan di sini.",
+      "label": "Menandai Kematian Musuh",
+      "ikon": [
+       "jejak",
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "ground",
+       "earth",
+       "dust"
+      ]
+     },
+     {
+      "narasi": "Keesokan harinya, Anas bin Malik radhiyallahu 'anhu bersaksi, tak satu pun musuh tewas meleset dari tanda tangan Nabi ﷺ.",
+      "label": "Kebenaran Tanda Nabi ﷺ",
+      "ikon": [
+       "matahari",
+       "kunci"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "battlefield",
+       "soil"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari kita perteguh iman dengan meyakini seluruh kebenaran nubuat Rasulullah ﷺ hingga detail terkecil.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini",
+     "narasi": "Simpan video penuh hikmah ini. Kebenaran sabda beliau tak pernah meleset sedikit pun. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhBsslUtSXo/",
+   "fb": "https://www.facebook.com/reel/4160647457576342",
+   "yt": "https://youtube.com/shorts/YMAzEhu8hM4",
+   "waktu_posting": "2026-12-16T22:41:13"
   },
   {
    "menit": "21:13",
