@@ -141,11 +141,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَيُنَزِّلُ عَلَيْكُم مِّنَ السَّمَاءِ مَاءً لِّيُطَهِّرَكُم بِهِ وَيُذْهِبَ عَنكُمْ رِجْزَ الشَّيْطَانِ",
-    "terjemah": "Dan Allah menurunkan hujan dari langit kepadamu untuk menyucikan kamu dengannya dan menghilangkan gangguan setan darimu.",
+    "arab": "...وَيُنَزِّلُ عَلَيْكُم مِّنَ السَّمَاءِ مَاءً لِّيُطَهِّرَكُم بِهِ وَيُذْهِبَ عَنكُمْ رِجْزَ الشَّيْطَانِ وَلِيَرْبِطَ عَلَىٰ قُلُوبِكُمْ وَيُثَبِّتَ بِهِ الْأَقْدَامَ",
+    "terjemah": "...dan Dia menurunkan air (hujan) dari langit kepadamu untuk menyucikan kamu dengan (hujan) itu dan menghilangkan gangguan-gangguan setan dari dirimu dan menguatkan hatimu serta memperteguh telapak kakimu.",
     "sumber": "QS. Al-Anfal: 11",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/8?from=11&to=11"
    },
    "faedah": "Pertolongan Allah sering datang melalui peristiwa alam untuk menenangkan hati orang beriman.",
    "latar_faedah": "langit",
@@ -155,7 +156,92 @@
     "tawakal"
    ],
    "id": "ep036-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana air hujan bisa membedakan kawan dan lawan di satu malam yang sama?",
+     "ikon": [
+      "awan_hujan"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "rain",
+      "cloud",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Malam sebelum pertempuran, kaum muslimin kehausan dan diganggu bisikan setan karena berhadats tanpa air di padang pasir.",
+      "label": "Ujian Haus Padang Pasir",
+      "ikon": [
+       "tenda",
+       "bulan_bintang"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "tent",
+       "desert",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Allah menurunkan gerimis yang menyegarkan perkemahan muslimin, menyucikan jiwa mereka, serta memadatkan pasir agar kokoh dipijak.",
+      "label": "Gerimis Penenang Jiwa",
+      "ikon": [
+       "tetes_air",
+       "jejak"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "rain drops",
+       "sand",
+       "water"
+      ]
+     },
+     {
+      "narasi": "Ajaibnya, di kubu musuh yang sangat dekat, hujan turun begitu lebat dan berlumpur hingga menyusahkan gerak mereka.",
+      "label": "Hujan Lebat Menyulitkan Musuh",
+      "ikon": [
+       "awan_hujan",
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "panik",
+      "stiker": [
+       "storm",
+       "mud",
+       "rain"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Yakinlah bahwa pertolongan Allah sering datang lewat peristiwa alam untuk menenteramkan hati orang-orang beriman.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Begitulah cara Allah membedakan pertolongan bagi hamba-Nya yang beriman. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhBr3g5yd_y/",
+   "fb": "https://www.facebook.com/reel/1885194425817447",
+   "yt": "https://youtube.com/shorts/juv4kBnDVFg",
+   "waktu_posting": "2026-12-16T22:34:23"
   },
   {
    "menit": "18:05",

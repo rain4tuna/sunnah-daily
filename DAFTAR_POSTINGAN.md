@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 315 video. Waktu dalam WIB, terbaru di atas.
+Total: 316 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 17 Dec 2026 05.34 | ep036-02 | Hujan Penenang di Lembah Badar | QS. Al-Anfal: 11 | [IG](https://www.instagram.com/reel/DhBr3g5yd_y/) · [YouTube](https://youtube.com/shorts/juv4kBnDVFg) · [FB](https://www.facebook.com/reel/1885194425817447) |
 | 17 Dec 2026 03.48 | ep036-01 | Mengapa Memukul Orang yang Jujur? | HR. Abu Dawud no. 2681 (asal riwayat dalam Shahih Muslim no. 1779) (shahih) | [IG](https://www.instagram.com/reel/DhBfvQHTp5f/) · [YouTube](https://youtube.com/shorts/HCPpm5Ysgwo) · [FB](https://www.facebook.com/reel/1730126581961047) |
 | 17 Dec 2026 02.11 | ep035-08 | Titik Kematian yang Tepat Sasaran | HR. Muslim no. 2873 (lihat pula no. 1779) (shahih) | [IG](https://www.instagram.com/reel/DhBUqshgCnK/) · [YouTube](https://youtube.com/shorts/XEuFxN8nXnE) · [FB](https://www.facebook.com/reel/2726006981186254) |
 | 16 Dec 2026 21.49 | ep035-07 | Sumpah Pembelaan Pemimpin Kaum Anshar | HR. Ath-Thabrani (Al-Mu'jam Al-Kabir no. 5418) & Ibnu Hisyam (As-Sirah An-Nabawiyyah 1/615); asalnya dalam HR. Muslim no. 1779 (hasan) | [IG](https://www.instagram.com/reel/DhA2sf9vNl3/) · [YouTube](https://youtube.com/shorts/aMbd_eGUD4I) · [FB](https://www.facebook.com/reel/4654427474779848) |
