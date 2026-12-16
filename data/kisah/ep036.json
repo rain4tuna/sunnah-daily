@@ -1,0 +1,383 @@
+{
+ "episode": 36,
+ "judul": "Sirah Nabawiyah #36 - Kisah Perang Badar-3",
+ "url": "https://www.youtube.com/watch?v=7rXkxBQcYDk",
+ "kisah": [
+  {
+   "menit": "02:15",
+   "judul_hook": "Mengapa Memukul Orang yang Jujur?",
+   "narasi_hook": "Pernahkah kamu memarahi seseorang justru saat ia berkata jujur?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Sebelum Perang Badar pecah, para sahabat menangkap seorang budak Quraisy yang sedang mencari air. Mereka berharap mendengar kabar bahwa kafilah dagang Abu Sufyan yang kaya sedang mendekat.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Namun budak itu jujur mengatakan bahwa yang datang adalah seribu pasukan Abu Jahl. Merasa kecewa, para sahabat memukulnya hingga budak itu terpaksa berbohong demi selamat.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Rasulullah ﷺ yang selesai shalat segera menegur para sahabat, mengingatkan mereka bahwa mereka memukulnya saat ia jujur dan membiarkannya saat ia berdusta.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "«وَالَّذِي نَفْسِي بِيَدِهِ، إِنَّكُمْ لَتَضْرِبُونَهُ إِذَا صَدَقَكُمْ وَتَدَعُونَهُ إِذَا كَذَبَكُمْ»",
+    "terjemah": "Demi Dzat yang jiwaku berada di tangan-Nya, sungguh kalian memukulnya ketika ia jujur kepada kalian, dan kalian membiarkannya ketika ia berbohong kepada kalian.",
+    "sumber": "HR. Abu Dawud no. 2681 (asal riwayat dalam Shahih Muslim no. 1779)",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani (dan diriwayatkan dalam Shahih Muslim)",
+    "rujukan": "https://sunnah.com/abudawud:2681"
+   },
+   "faedah": "Hargailah kejujuran meski pahit, dan jangan menuntut kabar bohong yang menyenangkan hati.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "kejujuran",
+    "keadilan",
+    "akhlak"
+   ],
+   "id": "ep036-01",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini secara asal berderajat shahih (terdapat dalam Shahih Muslim no. 1779 dan Sunan Abi Dawud no. 2681 dari riwayat Anas bin Malik), namun narasi pengantar mencampurkan dua riwayat: (1) Budak tersebut tidak menyebut 'seribu pasukan Abu Jahl', melainkan menyebut bahwa kafilah Abu Sufyan tidak diketahuinya dan yang datang adalah pembesar Quraisy (Abu Jahl, 'Utbah, Syaibah, Umayyah bin Khalaf). (2) Keterangan 'seribu pasukan' berasal dari riwayat Ali bin Abi Thalib (HR. Ahmad no. 948), di mana Nabi ﷺ menyimpulkan jumlah pasukan Quraisy sekitar seribu orang dari hitungan jumlah unta yang disembelih setiap hari (10 ekor). Penisbatan lafaz matan hadits ke 'HR. Ahmad no. 948' juga kurang tepat karena hadits no. 948 memuat lafaz yang berbeda, sedangkan lafaz matan yang dikutip persis ada di Sunan Abi Dawud no. 2681.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu tanpa sadar memarahi seseorang justru ketika ia berkata jujur?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "whisper"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sebelum Perang Badar, para sahabat menangkap seorang budak pencari air, berharap mendengar kabar kafilah dagang.",
+      "label": "Kabar Kafilah Dagang",
+      "ikon": [
+       "sumur",
+       "koin"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "water well",
+       "gold coins"
+      ]
+     },
+     {
+      "narasi": "Namun saat ia jujur seribu pasukan musuh mendekat, ia dipukul hingga terpaksa berdusta demi selamat.",
+      "label": "Jujur Malah Dipukul",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "dark cloud",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Selesai shalat, Rasulullah ﷺ menegur para sahabat karena memukulnya saat jujur dan membiarkannya saat berbohong.",
+      "label": "Teguran Rasulullah ﷺ",
+      "ikon": [
+       "sajadah",
+       "timbangan"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "prayer rug",
+       "balance scale"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Hargailah kejujuran meski terasa pahit, jangan menuntut kebohongan hanya demi menyenangkan hati.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "scroll",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jangan benci kejujuran yang pahit. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhBfvQHTp5f/",
+   "fb": "https://www.facebook.com/reel/1730126581961047",
+   "yt": "https://youtube.com/shorts/HCPpm5Ysgwo",
+   "waktu_posting": "2026-12-16T20:48:21"
+  },
+  {
+   "menit": "08:26",
+   "judul_hook": "Hujan Penenang di Lembah Badar",
+   "narasi_hook": "Bagaimana air hujan bisa membedakan kawan dan lawan?",
+   "latar_hook": "langit",
+   "adegan": [
+    {
+     "narasi": "Malam sebelum pertempuran, kaum muslimin kehausan dan dihantui bisikan setan karena sebagian mereka berhadats tanpa air di padang pasir.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Allah Subhanahu wa Ta'ala lalu menurunkan hujan gerimis yang menyegarkan perkemahan muslimin, membersihkan jiwa mereka, dan memadatkan pasir agar kokoh dipijak.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Ajaibnya, di tempat pasukan musuh yang jaraknya sangat dekat, hujan turun begitu deras dan berlumpur hingga menyusahkan mereka.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَيُنَزِّلُ عَلَيْكُم مِّنَ السَّمَاءِ مَاءً لِّيُطَهِّرَكُم بِهِ وَيُذْهِبَ عَنكُمْ رِجْزَ الشَّيْطَانِ",
+    "terjemah": "Dan Allah menurunkan hujan dari langit kepadamu untuk menyucikan kamu dengannya dan menghilangkan gangguan setan darimu.",
+    "sumber": "QS. Al-Anfal: 11",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Pertolongan Allah sering datang melalui peristiwa alam untuk menenangkan hati orang beriman.",
+   "latar_faedah": "langit",
+   "tema": [
+    "mukjizat",
+    "pertolongan Allah",
+    "tawakal"
+   ],
+   "id": "ep036-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "18:05",
+   "judul_hook": "Siapakah Sahabat Paling Pemberani?",
+   "narasi_hook": "Siapakah manusia paling pemberani menurut Ali bin Abi Thalib?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Ketika Ali bin Abi Thalib radhiyallahu 'anhu menjabat sebagai khalifah, para sahabat memuji keberaniannya dalam duel satu lawan satu di berbagai medan laga.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Namun Ali menepisnya dan bersumpah bahwa orang paling pemberani di antara mereka adalah Abu Bakar Ash-Shiddiq radhiyallahu 'anhu.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Di Perang Badar, ketika tak seorang pun berani mendekat untuk mengawal pos Rasulullah ﷺ, Abu Bakar berdiri tegak menghunus pedang melindungi Nabi ﷺ dari ancaman musuh.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "مَا بَرَزَ لِي أَحَدٌ إِلَّا انْتَصَفْتُ مِنْهُ وَلَكِنَّهُ أَبُو بَكْرٍ",
+    "terjemah": "Tidaklah seorang pun berduel denganku melainkan aku membalasnya, akan tetapi manusia paling pemberani adalah Abu Bakar.",
+    "sumber": "Musnad Al-Bazzar no. 760",
+    "derajat_kata_ustadz": "Shahih",
+    "dari_video": true
+   },
+   "faedah": "Keberanian sejati adalah keteguhan hati melindungi kebenaran di saat genting.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "keutamaan sahabat",
+    "keberanian",
+    "kesetiaan"
+   ],
+   "id": "ep036-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "20:00",
+   "judul_hook": "Tanda Kematian Sebelum Pertempuran",
+   "narasi_hook": "Bisakah seseorang mengetahui tempat tewasnya musuh sebelum bertarung?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Malam hari menjelang Perang Badar, Rasulullah ﷺ berjalan mengelilingi tanah lapang yang hening di hadapan posisi perkemahan musuh.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Sambil menepuk tanah dengan tangannya yang mulia, beliau bersabda, 'Besok si fulan tewas di sini insya Allah, dan si fulan tewas di sini.'",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Anas bin Malik radhiyallahu 'anhu bersaksi, keesokan harinya tidak ada satu pun tokoh Quraisy yang tewas meleset dari bekas tanda tangan Nabi ﷺ.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "هَذَا مَصْرَعُ فُلَانٍ غَدًا إِنْ شَاءَ اللَّهُ",
+    "terjemah": "Ini adalah tempat tewasnya si fulan besok, insya Allah.",
+    "sumber": "HR. Muslim no. 1779",
+    "derajat_kata_ustadz": "Shahih",
+    "dari_video": true
+   },
+   "faedah": "Kebenaran nubuat kenabian Rasulullah ﷺ terbukti nyata hingga ke detail terkecil.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "mukjizat nabi",
+    "kenabian",
+    "keimanan"
+   ],
+   "id": "ep036-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "21:13",
+   "judul_hook": "Mukjizat Mengantuk di Medan Perang",
+   "narasi_hook": "Mengapa pasukan perang justru tertidur lelap sebelum bertarung?",
+   "latar_hook": "tenda",
+   "adegan": [
+    {
+     "narasi": "Tiga ratus muslimin dihadapkan pada seribu prajurit Quraisy bersenjata lengkap. Di tengah ketakutan manusiawi, Allah menurunkan mukjizat rasa kantuk.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Malam itu mereka tidur sangat pulas. Bahkan saat fajar tiba, Abu Thalhah radhiyallahu 'anhu berkali-kali menjatuhkan pedang di barisan karena kantuk yang menentramkan.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Sebaliknya, pasukan musuh yang berjumlah besar diliputi gelisah dan tak bisa tidur, sehingga mereka kelelahan saat pertempuran dimulai.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "إِذْ يُغَشِّيكُمُ النُّعَاسَ أَمَنَةً مِّنْهُ",
+    "terjemah": "Ingatlah ketika Allah membuat kamu mengantuk memberi ketenteraman dari-Nya.",
+    "sumber": "QS. Al-Anfal: 11",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Rasa tenang dari Allah mampu mengalahkan kegelisahan menghadapi musuh yang tampak perkasa.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "ketenangan jiwa",
+    "pertolongan Allah",
+    "mukjizat"
+   ],
+   "id": "ep036-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "24:00",
+   "judul_hook": "Tangisan Nabi di Bawah Pohon",
+   "narasi_hook": "Apa yang dilakukan Rasulullah ﷺ saat seluruh pasukannya terlelap?",
+   "latar_hook": "lentera",
+   "adegan": [
+    {
+     "narasi": "Di malam penentuan Perang Badar, seluruh prajurit muslimin tertidur nyenyak berkat ketenangan yang Allah karuniakan.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Hanya satu orang yang terjaga semalam suntuk, yaitu Rasulullah ﷺ. Beliau berdiri shalat sendirian di bawah rindangnya sebatang pohon.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Air mata beliau membasahi bumi sambil berulang kali merintih dalam sujud: 'Ya Hayyu Ya Qayyum', memohon kemenangan hingga terbit fajar subuh.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "تَحْتَ شَجَرَةٍ يُصَلِّي وَيَبْكِي حَتَّى أَصْبَحَ",
+    "terjemah": "Di bawah pohon beliau shalat dan menangis hingga waktu subuh.",
+    "sumber": "HR. Ahmad no. 1025",
+    "derajat_kata_ustadz": "Hasan",
+    "dari_video": true
+   },
+   "faedah": "Kemenangan besar diraih lewat sujud malam yang panjang dan doa penuh harap.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "tahajud",
+    "doa",
+    "keteladanan nabi"
+   ],
+   "id": "ep036-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "27:06",
+   "judul_hook": "Siasat Terakhir Sahabat Sawad",
+   "narasi_hook": "Mengapa sahabat ini berani meminta qisas kepada Rasulullah ﷺ?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Ketika merapikan saf perang, Rasulullah ﷺ menyentuh perut Sawad bin Ghaziyyah radhiyallahu 'anhu dengan anak panah karena ia berdiri sedikit menonjol ke depan.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Sawad berkata, 'Wahai Rasulullah, engkau menyakitiku, balaskanlah untukku!' Tanpa ragu, Nabi ﷺ membuka bajunya dan mempersilakan Sawad membalas.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Tiba-tiba Sawad memeluk dan menciumi perut beliau, seraya menangis berbisik bahwa ia ingin sentuhan terakhirnya di dunia adalah kulit Rasulullah ﷺ.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "أَرَدْتُ أَنْ يَكُونَ آخِرُ الْعَهْدِ بِكَ أَنْ يَمَسَّ جِلْدِي جِلْدَكَ",
+    "terjemah": "Aku ingin agar saat-saat terakhirku bersamamu adalah kulitku bersentuhan dengan kulitmu.",
+    "sumber": "HR. Abu Dawud no. 4536",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Cinta sejati kepada Nabi ﷺ melahirkan kerinduan mendalam untuk selalu dekat dengannya.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "cinta rasul",
+    "keadilan",
+    "sirah nabawiyah"
+   ],
+   "id": "ep036-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "51:15",
+   "judul_hook": "Keluarga Sendiri Maju Terlebih Dahulu",
+   "narasi_hook": "Siapakah yang pertama kali dikorbankan seorang pemimpin sejati?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Saat tiga ksatria terhebat Quraisy menantang duel maut di pembuka Perang Badar, tiga pemuda Anshar bangkit siap bertarung membela Islam.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Namun Quraisy menolak dan menuntut lawan yang sepadan dari kalangan kerabat sendiri. Rasulullah ﷺ tidak memilih prajurit biasa untuk maju.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Beliau memanggil keluarganya sendiri: pamannya Hamzah, sepupunya Ali, dan sepupunya Ubaidah radhiyallahu 'anhum untuk bertarung di garis depan bahaya maut.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "هَٰذَانِ خَصْمَانِ اخْتَصَمُوا فِي رَبِّهِمْ",
+    "terjemah": "Inilah dua golongan yang bertengkar, mereka berbantah-bantahan tentang Rabb mereka.",
+    "sumber": "QS. Al-Hajj: 19",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Pemimpin sejati mendahulukan keluarga tercinta dalam risiko dan pengorbanan terberat.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "kepemimpinan",
+    "pengorbanan",
+    "keberanian"
+   ],
+   "id": "ep036-08",
+   "status": "Belum"
+  }
+ ]
+}
