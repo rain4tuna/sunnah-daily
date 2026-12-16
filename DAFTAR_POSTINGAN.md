@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 308 video. Waktu dalam WIB, terbaru di atas.
+Total: 309 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 16 Dec 2026 12.11 | h075 | Puasa Sehari, Dosa Setahun | HR. Muslim no. 1162 (shahih) | [IG](https://www.instagram.com/reel/Dg_0iSnq64H/) · [YouTube](https://youtube.com/shorts/YehD4vjkbqs) · [FB](https://www.facebook.com/reel/1646057393329487) |
 | 16 Dec 2026 11.01 | ep035-04 | Jejak Kurma Pembongkar Rahasia | Ibnu Hisyam, As-Sirah An-Nabawiyyah (1/618) dari riwayat Ibnu Ishaq (hasan) | [IG](https://www.instagram.com/reel/Dg_slN6hSFP/) · [YouTube](https://youtube.com/shorts/ZkC4jCNm2Dw) · [FB](https://www.facebook.com/reel/3618382528330426) |
 | 16 Dec 2026 08.21 | ep035-03 | Harta Melimpah yang Jadi Penyesalan | QS. Al-Anfal: 36 | [IG](https://www.instagram.com/reel/Dg_aQRIPSzM/) · [YouTube](https://youtube.com/shorts/RE0Y_3UM3-I) · [FB](https://www.facebook.com/reel/1015255744509886) |
 | 16 Dec 2026 05.40 | ep035-02 | Tipu Daya Iblis yang Berkhianat | QS. Al-Anfal: 48 | [IG](https://www.instagram.com/reel/Dg_Hw8ztXY3/) · [YouTube](https://youtube.com/shorts/H-Zyo2TuLa8) · [FB](https://www.facebook.com/reel/1853469315859618) |

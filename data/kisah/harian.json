@@ -8974,7 +8974,7 @@
    ],
    "id": "h075",
    "topik": "Puasa Asyura",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -8982,7 +8982,94 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Satu hari puasa di bulan Muharram ini punya keutamaan yang sangat luar biasa.",
+     "ikon": [
+      "kalender"
+     ],
+     "ilustrasi": "waktu_subuh",
+     "stiker": [
+      "calendar",
+      "crescent moon"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Puasa ini adalah puasa Asyura, yang jatuh pada tanggal sepuluh Muharram.",
+      "label": "Puasa 10 Muharram",
+      "ikon": [
+       "kalender",
+       "bulan_bintang"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "calendar",
+       "night sky"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda bahwa puasa hari Asyura diharapkan dapat menghapus dosa setahun sebelumnya.",
+      "label": "Hapus Dosa Setahun",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Beliau sendiri berpuasa pada hari itu dan memerintahkan para sahabat untuk ikut berpuasa.",
+      "label": "Amalan Nabi dan Sahabat",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "mosque",
+       "rug"
+      ]
+     },
+     {
+      "narasi": "Saat sepuluh Muharram tiba, niatkan puasa dan ajak orang-orang terdekat untuk meraih keutamaannya.",
+      "label": "Ajak Orang Terdekat",
+      "ikon": [
+       "hati",
+       "rumah"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "tokoh": "berbagi",
+      "stiker": [
+       "home",
+       "door"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan lewatkan kesempatan puasa Asyura pada tanggal sepuluh Muharram nanti.",
+     "ikon": [
+      "kurma"
+     ],
+     "ilustrasi": "hidangan",
+     "stiker": [
+      "date fruit",
+      "water glass"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan.",
+     "narasi": "Simpan agar mudah diamalkan. Raih ampunan setahun hanya dengan sehari puasa. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/Dg_0iSnq64H/",
+   "fb": "https://www.facebook.com/reel/1646057393329487",
+   "yt": "https://youtube.com/shorts/YehD4vjkbqs",
+   "waktu_posting": "2026-12-16T05:11:37"
   },
   {
    "judul_hook": "Pahala Puasa Setahun Penuh",
