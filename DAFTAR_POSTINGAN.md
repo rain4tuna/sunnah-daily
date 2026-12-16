@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 313 video. Waktu dalam WIB, terbaru di atas.
+Total: 314 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 17 Dec 2026 02.11 | ep035-08 | Titik Kematian yang Tepat Sasaran | HR. Muslim no. 2873 (lihat pula no. 1779) (shahih) | [IG](https://www.instagram.com/reel/DhBUqshgCnK/) · [YouTube](https://youtube.com/shorts/XEuFxN8nXnE) · [FB](https://www.facebook.com/reel/2726006981186254) |
 | 16 Dec 2026 21.49 | ep035-07 | Sumpah Pembelaan Pemimpin Kaum Anshar | HR. Ath-Thabrani (Al-Mu'jam Al-Kabir no. 5418) & Ibnu Hisyam (As-Sirah An-Nabawiyyah 1/615); asalnya dalam HR. Muslim no. 1779 (hasan) | [IG](https://www.instagram.com/reel/DhA2sf9vNl3/) · [YouTube](https://youtube.com/shorts/aMbd_eGUD4I) · [FB](https://www.facebook.com/reel/4654427474779848) |
 | 16 Dec 2026 19.10 | h076 | Pahala Puasa Setahun Penuh | HR. Muslim no. 1164 (shahih) | [IG](https://www.instagram.com/reel/DhAkd_8sNbW/) · [YouTube](https://youtube.com/shorts/91Z4TPe0iTE) · [FB](https://www.facebook.com/reel/987154114248869) |
 | 16 Dec 2026 15.47 | ep035-06 | Ikrar Menggetarkan Jiwa dari Al-Miqdad | HR. Bukhari no. 3952 (lihat juga no. 4609) (shahih) | [IG](https://www.instagram.com/reel/DhANSXdhGD2/) · [YouTube](https://youtube.com/shorts/jXrTNwCBnEk) · [FB](https://www.facebook.com/reel/29574886605472235) |

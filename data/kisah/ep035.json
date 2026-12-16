@@ -851,11 +851,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "هَذَا مَصْرَعُ فُلَانٍ، وَهَذَا مَصْرَعُ فُلَانٍ غَدًا إِنْ شَاءَ اللَّهُ",
-    "terjemah": "Ini tempat tewasnya si fulan, dan ini tempat tewasnya si fulan besok insya Allah.",
-    "sumber": "HR. Muslim no. 1779",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "arab": "«هَذَا مَصْرَعُ فُلَانٍ غَدًا إِنْ شَاءَ اللَّهُ»، قَالَ: فَقَالَ عُمَرُ: «فَوَالَّذِي بَعَثَهُ بِالْحَقِّ مَا أَخْطَئُوا الْحُدُودَ الَّتِي حَدَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ»",
+    "terjemah": "\"(Beliau bersabda:) 'Ini tempat tewasnya si fulan besok insya Allah.' Umar berkata: 'Maka demi Dzat yang mengutus beliau dengan kebenaran, tidak seorang pun dari mereka yang meleset dari batasan yang telah digariskan Rasulullah ﷺ.'\"",
+    "sumber": "HR. Muslim no. 2873 (lihat pula no. 1779)",
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:2873"
    },
    "faedah": "Ketetapan takdir Allah adalah pasti dan mukjizat Rasulullah ﷺ tak terbantahkan.",
    "latar_faedah": "kitab",
@@ -865,7 +866,91 @@
     "perang badar"
    ],
    "id": "ep035-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana mungkin letak kematian musuh bisa diketahui secara pasti sebelum perang?",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "kafilah",
+     "stiker": [
+      "desert",
+      "sand",
+      "footprint"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Menjelang pertempuran Badar, Rasulullah ﷺ berjalan di padang pasir seraya menunjuk ke tanah.",
+      "label": "Tanda di Padang Badar",
+      "ikon": [
+       "jejak",
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "desert",
+       "sand",
+       "ground"
+      ]
+     },
+     {
+      "narasi": "Beliau menyebutkan nama para gembong Quraisy yang akan tewas tepat di titik tersebut.",
+      "label": "Titik Kematian Tertulis Jelas",
+      "ikon": [
+       "pena",
+       "gulungan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "storm",
+       "ground",
+       "stone"
+      ]
+     },
+     {
+      "narasi": "'Umar bin Al-Khattab meriwayatkan, setelah perang usai tak seorang pun meleset dari garis itu.",
+      "label": "Tepat Tanpa Meleset Sedikitpun",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "horizon",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Ketetapan takdir Allah adalah pasti dan mukjizat Rasulullah ﷺ sungguh tak terbantahkan.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang untuk merenungi kepastian takdir. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhBUqshgCnK/",
+   "fb": "https://www.facebook.com/reel/2726006981186254",
+   "yt": "https://youtube.com/shorts/XEuFxN8nXnE",
+   "waktu_posting": "2026-12-16T19:11:25"
   }
  ]
 }
