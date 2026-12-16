@@ -499,11 +499,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "",
-    "terjemah": "Al-Akhnas berkata: Wahai Bani Zuhrah, sungguh Allah telah menyelamatkan harta dan kawan kalian, maka pulanglah kalian dan jangan pedulikan perkataan Abu Jahl.",
-    "sumber": "Sirah Nabawiyah Ibnu Hisyam",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "يَا بَنِي زُهْرَةَ، قَدْ نَجَّى اللَّهُ لَكُمْ أَمْوَالَكُمْ، وَخَلَّصَ لَكُمْ صَاحِبَكُمْ مَخْرَمَةَ بْنَ نَوْفَلٍ،... فَاجْعَلُوا بِي جُبْنَهَا وَارْجِعُوا،... لَا مَا يَقُولُ هَذَا",
+    "terjemah": "Wahai Bani Zuhrah, sungguh Allah telah menyelamatkan harta kalian dan membebaskan kawan kalian, Makhramah bin Naufal,... maka timpakanlah tuduhan pengecut ini kepadaku dan pulanglah kalian,... jangan pedulikan apa yang dikatakan orang ini (Abu Jahl).",
+    "sumber": "Sirah Ibnu Hisyam (1/618); riwayat Ibnu Ishaq",
+    "derajat": "lemah",
+    "penilai": "Peneliti hadits dan sirah (sanadnya mursal/munqathi' tanpa sanad bersambung yang maushul)",
+    "rujukan": "https://www.islamweb.net/ar/library/content/58/533/"
    },
    "faedah": "Pemimpin bijak berani menarik mundur pengikutnya dari kebinasaan yang sia-sia.",
    "latar_faedah": "lentera",
@@ -513,7 +514,88 @@
     "perang badar"
    ],
    "id": "ep035-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Peristiwa pulangnya Bani Zuhrah bersama Al-Akhnas bin Syuraiq di Al-Juhfah adalah kisah masyhur yang mu'tamad dan disepakati dalam literatur Sirah Nabawiyah (seperti Sirah Ibnu Hisyam, Tarikh Ath-Thabari, dan Al-Bidayah wan Nihayah). Namun secara kaidah sanad hadits, jalur periwayatannya melalui Ibnu Ishaq tergolong mursal/munqathi' (tidak memiliki sanad muttashil yang shahih). Terkait jumlah Bani Zuhrah yang kembali, sebagian riwayat menyebutkan sekitar seratus orang dan riwayat lain menyebutkan sekitar tiga ratus orang.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Siapa sangka, satu keputusan berani berhasil menyelamatkan tiga ratus nyawa dari kehancuran?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "tokoh": "berdiri",
+     "stiker": [
+      "desert",
+      "path"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat kafilah dagang selamat, Abu Jahl justru sombong dan memaksa pasukannya tetap maju ke Badar untuk berpesta.",
+      "label": "Kesombongan Abu Jahl di Badar",
+      "ikon": [
+       "tenda"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "tent",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Namun, Al-Akhnas bin Syuraiq bersikap tegas menasihati sukunya, Bani Zuhrah, agar segera pulang demi keselamatan mereka.",
+      "label": "Nasihat Tegas Al-Akhnas",
+      "ikon": [
+       "kunci"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "berdiri",
+      "stiker": [
+       "key",
+       "shield"
+      ]
+     },
+     {
+      "narasi": "Berkat ketegasan itu, sekitar tiga ratus orang Bani Zuhrah putar balik dan selamat dari kebinasaan.",
+      "label": "Tiga Ratus Orang Selamat",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "kafilah",
+      "tokoh": "berjalan",
+      "stiker": [
+       "footprint",
+       "sand"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Pemimpin yang bijak berani menarik mundur pengikutnya dari langkah yang sia-sia dan membinasakan.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "scale",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Keberanian menolak kesombongan selalu membawa keselamatan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhADjmFi4rL/",
+   "fb": "https://www.facebook.com/reel/2088898085149555",
+   "yt": "https://youtube.com/shorts/-2Z_-HoRAfo",
+   "waktu_posting": "2026-12-16T07:22:52"
   },
   {
    "menit": "35:10",
