@@ -614,11 +614,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "لَا نَقُولُ لَكَ كَمَا قَالَتْ بَنُو إِسْرَائِيلَ لِمُوسَى: اذْهَبْ أَنْتَ وَرَبُّكَ فَقَاتِلَا إِنَّا هَاهُنَا قَاعِدُونَ، وَلَكِنْ نُقَاتِلُ عَنْ يَمِينِكَ وَعَنْ شِمَالِكَ وَبَيْنَ يَدَيْكَ وَخَلْفَكَ",
-    "terjemah": "Kami tidak akan mengatakan kepadamu seperti perkataan Bani Israil kepada Musa: Pergilah engkau bersama Rabbmu lalu berperanglah, sedang kami duduk di sini. Akan tetapi kami akan berperang dari kananmu, kirimu, depanmu, dan belakangmu.",
-    "sumber": "HR. Bukhari no. 4609",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "arab": "«...لَا نَقُولُ كَمَا قَالَ قَوْمُ مُوسَى: {اذْهَبْ أَنْتَ وَرَبُّكَ فَقَاتِلَا}، وَلَكِنَّا نُقَاتِلُ عَنْ يَمِينِكَ وَعَنْ شِمَالِكَ وَبَيْنَ يَدَيْكَ وَخَلْفَكَ، فَرَأَيْتُ النَّبِيَّ ﷺ أَشْرَقَ وَجْهُهُ وَسَرَّهُ»",
+    "terjemah": "\"...Kami tidak akan mengatakan seperti perkataan kaum Musa: 'Pergilah engkau bersama Rabbmu lalu berperanglah kamu berdua', tetapi kami akan berperang di sebelah kananmu, sebelah kirimu, di hadapanmu, dan di belakangmu.\" Maka aku melihat wajah Nabi ﷺ berseri-seri dan gembira karenanya.",
+    "sumber": "HR. Bukhari no. 3952 (lihat juga no. 4609)",
+    "derajat": "shahih",
+    "penilai": "Imam Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3952"
    },
    "faedah": "Kesetiaan sejati dibuktikan dengan keteguhan membela kebenaran di saat tersulit.",
    "latar_faedah": "kitab",
@@ -628,7 +629,96 @@
     "perang badar"
    ],
    "id": "ep035-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Jawaban tulus apakah yang sanggup membuat wajah Rasulullah ﷺ berseri-seri penuh kebahagiaan?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "light",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat pasukan Quraisy datang menyongsong, Rasulullah ﷺ bermusyawarah bersama para sahabat.",
+      "label": "Musyawarah Menghadapi Pasukan",
+      "ikon": [
+       "tenda"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "tent",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Berdirilah Al-Miqdad bin 'Amr radhiyallahu 'anhu mewakili Muhajirin menyatakan ikrar kesetiaan penuh.",
+      "label": "Ikrar Kesetiaan Al-Miqdad",
+      "ikon": [
+       "bintang"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "star",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Ia menegaskan kaum mukminin tidak akan menolak seperti Bani Israil kepada Nabi Musa, melainkan siap membela Nabi ﷺ dari segala arah.",
+      "label": "Siap Membela Segala Arah",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "scroll",
+       "shield"
+      ]
+     },
+     {
+      "narasi": "Mendengar keteguhan itu, wajah Nabi ﷺ pun berseri-seri bahagia melihat ketulusan mereka.",
+      "label": "Kebahagiaan Wajah Nabi ﷺ",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunlight",
+       "dawn"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kesetiaan sejati dibuktikan lewat keteguhan membela kebenaran pada saat yang paling sulit.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini",
+     "narasi": "Simpan video penuh teladan ini agar kita meneladani ketulusan pembelaan para sahabat. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhANSXdhGD2/",
+   "fb": "https://www.facebook.com/reel/29574886605472235",
+   "yt": "https://youtube.com/shorts/jXrTNwCBnEk",
+   "waktu_posting": "2026-12-16T08:47:55"
   },
   {
    "menit": "37:45",

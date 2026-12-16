@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 310 video. Waktu dalam WIB, terbaru di atas.
+Total: 311 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 16 Dec 2026 15.47 | ep035-06 | Ikrar Menggetarkan Jiwa dari Al-Miqdad | HR. Bukhari no. 3952 (lihat juga no. 4609) (shahih) | [IG](https://www.instagram.com/reel/DhANSXdhGD2/) · [YouTube](https://youtube.com/shorts/jXrTNwCBnEk) · [FB](https://www.facebook.com/reel/29574886605472235) |
 | 16 Dec 2026 14.22 | ep035-05 | Keputusan Bijak Selamatkan Tiga Ratus | Sirah Ibnu Hisyam (1/618); riwayat Ibnu Ishaq (lemah) | [IG](https://www.instagram.com/reel/DhADjmFi4rL/) · [YouTube](https://youtube.com/shorts/-2Z_-HoRAfo) · [FB](https://www.facebook.com/reel/2088898085149555) |
 | 16 Dec 2026 12.11 | h075 | Puasa Sehari, Dosa Setahun | HR. Muslim no. 1162 (shahih) | [IG](https://www.instagram.com/reel/Dg_0iSnq64H/) · [YouTube](https://youtube.com/shorts/YehD4vjkbqs) · [FB](https://www.facebook.com/reel/1646057393329487) |
 | 16 Dec 2026 11.01 | ep035-04 | Jejak Kurma Pembongkar Rahasia | Ibnu Hisyam, As-Sirah An-Nabawiyyah (1/618) dari riwayat Ibnu Ishaq (hasan) | [IG](https://www.instagram.com/reel/Dg_slN6hSFP/) · [YouTube](https://youtube.com/shorts/ZkC4jCNm2Dw) · [FB](https://www.facebook.com/reel/3618382528330426) |
