@@ -385,11 +385,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "",
-    "terjemah": "Abu Sufyan mengambil kotoran unta lalu membelahnya, ternyata di dalamnya terdapat biji kurma. Maka ia berkata: Demi Allah, ini adalah pakan ternak dari kota Yatsrib (Madinah).",
-    "sumber": "Sirah Ibnu Hisyam",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "فَأَتَى أَبُو سُفْيَانَ مَنَاخَهُمَا، فَأَخَذَ مِنْ أَبْعَارِ بَعِيرَيْهِمَا، فَفَتَّهُ، فَإِذَا فِيهِ النَّوَى؛ فَقَالَ: «هَذِهِ وَاللَّهِ عَلَائِفُ يَثْرِبَ»",
+    "terjemah": "Maka Abu Sufyan mendatangi tempat menderumnya unta kedua orang tersebut, lalu ia mengambil kotoran unta keduanya dan meremukkannya. Ternyata di dalamnya terdapat biji kurma, maka ia berkata: 'Demi Allah, ini adalah pakan ternak dari Yatsrib (Madinah)'.",
+    "sumber": "Ibnu Hisyam, As-Sirah An-Nabawiyyah (1/618) dari riwayat Ibnu Ishaq",
+    "derajat": "hasan",
+    "penilai": "Syaikh Ibrahim Al-'Ali dalam Shahih As-Sirah An-Nabawiyyah",
+    "rujukan": "https://shamela.ws/book/23833/612"
    },
    "faedah": "Kewaspadaan dan kecermatan membaca situasi menyelamatkan seseorang dari marabahaya.",
    "latar_faedah": "lentera",
@@ -399,7 +400,87 @@
     "perang badar"
    ],
    "id": "ep035-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana sebutir biji kurma membongkar jejak rahasia di padang pasir?",
+     "ikon": [
+      "kurma"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "stiker": [
+      "date fruit",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat mendekati mata air Badar, Abu Sufyan sangat waspada dan menanyai penduduk setempat tentang mata-mata Madinah.",
+      "label": "Waspada di Mata Air",
+      "ikon": [
+       "sumur",
+       "tetes_air"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "well",
+       "water"
+      ]
+     },
+     {
+      "narasi": "Penduduk menyebut dua penunggang unta yang baru mengambil air, lalu Abu Sufyan segera memeriksa jejak mereka.",
+      "label": "Dua Penunggang Misterius",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "footprint",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Ia meremukkan kotoran unta dan menemukan biji kurma khas Madinah, lalu membelokkan rute kafilah ke pesisir hingga lolos.",
+      "label": "Belok ke Jalur Pantai",
+      "ikon": [
+       "kurma",
+       "pohon_kurma"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "date seed",
+       "caravan",
+       "coast"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kewaspadaan dan kecermatan membaca situasi menyelamatkan seseorang dari marabahaya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Ketelitian membaca tanda bisa menghindarkan kita dari marabahaya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/Dg_slN6hSFP/",
+   "fb": "https://www.facebook.com/reel/3618382528330426",
+   "yt": "https://youtube.com/shorts/ZkC4jCNm2Dw",
+   "waktu_posting": "2026-12-16T04:01:55"
   },
   {
    "menit": "27:01",
