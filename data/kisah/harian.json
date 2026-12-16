@@ -9109,7 +9109,7 @@
    ],
    "id": "h076",
    "topik": "Puasa enam hari di bulan Syawal",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Kalimat tentang urutan qadha dan puasa Syawal menyentuh perbedaan pendapat fikih; disederhanakan.",
@@ -9117,7 +9117,95 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Ramadhan telah berlalu, namun bonus pahala setahun penuh masih bisa kita raih.",
+     "ikon": [
+      "kalender"
+     ],
+     "ilustrasi": "waktu_subuh",
+     "tokoh": "berdiri",
+     "stiker": [
+      "calendar",
+      "mosque"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Bonus istimewa ini adalah puasa enam hari di bulan Syawal setelah Ramadhan.",
+      "label": "Puasa Enam Hari Syawal",
+      "ikon": [
+       "bulan_bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "crescent moon",
+       "dates"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda, siapa mengiringi puasa Ramadhan dengan enam hari Syawal, pahalanya seperti puasa setahun penuh.",
+      "label": "Pahala Puasa Setahun Penuh",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "scales",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Puasanya boleh dikerjakan berurutan ataupun terpisah, asalkan masih ditunaikan di bulan Syawal.",
+      "label": "Boleh Berurutan Atau Terpisah",
+      "ikon": [
+       "jam",
+       "kalender"
+      ],
+      "ilustrasi": "hidangan",
+      "tokoh": "berjalan",
+      "stiker": [
+       "clock",
+       "water cup"
+      ]
+     },
+     {
+      "narasi": "Cicil sedikit demi sedikit agar terasa ringan, semoga Allah memudahkan kita menyempurnakannya.",
+      "label": "Cicil Agar Terasa Ringan",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "prayer rug",
+       "heart"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Selepas Ramadhan, raihlah pahala setahun penuh dengan menunaikan puasa enam hari Syawal.",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "sun",
+      "star"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang agar tidak lupa meraih pahala puasa setahun penuh. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhAkd_8sNbW/",
+   "fb": "https://www.facebook.com/reel/987154114248869",
+   "yt": "https://youtube.com/shorts/91Z4TPe0iTE",
+   "waktu_posting": "2026-12-16T12:10:31"
   },
   {
    "judul_hook": "Tanda Umat Ini Masih Baik",

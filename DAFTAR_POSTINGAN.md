@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 311 video. Waktu dalam WIB, terbaru di atas.
+Total: 312 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 16 Dec 2026 19.10 | h076 | Pahala Puasa Setahun Penuh | HR. Muslim no. 1164 (shahih) | [IG](https://www.instagram.com/reel/DhAkd_8sNbW/) · [YouTube](https://youtube.com/shorts/91Z4TPe0iTE) · [FB](https://www.facebook.com/reel/987154114248869) |
 | 16 Dec 2026 15.47 | ep035-06 | Ikrar Menggetarkan Jiwa dari Al-Miqdad | HR. Bukhari no. 3952 (lihat juga no. 4609) (shahih) | [IG](https://www.instagram.com/reel/DhANSXdhGD2/) · [YouTube](https://youtube.com/shorts/jXrTNwCBnEk) · [FB](https://www.facebook.com/reel/29574886605472235) |
 | 16 Dec 2026 14.22 | ep035-05 | Keputusan Bijak Selamatkan Tiga Ratus | Sirah Ibnu Hisyam (1/618); riwayat Ibnu Ishaq (lemah) | [IG](https://www.instagram.com/reel/DhADjmFi4rL/) · [YouTube](https://youtube.com/shorts/-2Z_-HoRAfo) · [FB](https://www.facebook.com/reel/2088898085149555) |
 | 16 Dec 2026 12.11 | h075 | Puasa Sehari, Dosa Setahun | HR. Muslim no. 1162 (shahih) | [IG](https://www.instagram.com/reel/Dg_0iSnq64H/) · [YouTube](https://youtube.com/shorts/YehD4vjkbqs) · [FB](https://www.facebook.com/reel/1646057393329487) |
