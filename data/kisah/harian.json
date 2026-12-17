@@ -9245,7 +9245,7 @@
    ],
    "id": "h077",
    "topik": "Menyegerakan berbuka puasa",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -9253,7 +9253,96 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Ternyata kebaikan umat ini bisa terlihat hanya dari kebiasaan waktu berbuka puasa.",
+     "ikon": [
+      "jam"
+     ],
+     "ilustrasi": "kota_malam",
+     "tokoh": "berdiri",
+     "stiker": [
+      "clock",
+      "night sky"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ bersabda bahwa manusia senantiasa dalam kebaikan selama mereka menyegerakan berbuka.",
+      "label": "Manusia Senantiasa Dalam Kebaikan",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Artinya, begitu matahari sudah benar-benar terbenam, segeralah berbuka tanpa ditunda-tunda.",
+      "label": "Berbuka Tanpa Ditunda",
+      "ikon": [
+       "matahari"
+      ],
+      "ilustrasi": "masjid",
+      "tokoh": "berdiri",
+      "stiker": [
+       "sun",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Cukup awali dengan kurma atau seteguk air, lalu tunaikan shalat Maghrib tanpa harus menunggu hidangan lengkap.",
+      "label": "Awali Kurma Atau Air",
+      "ikon": [
+       "kurma",
+       "gelas"
+      ],
+      "ilustrasi": "hidangan",
+      "tokoh": "berdoa",
+      "stiker": [
+       "dates",
+       "water glass"
+      ]
+     },
+     {
+      "narasi": "Sunnah ringan ini tanda kita mengikuti petunjuk Nabi ﷺ, ajaklah keluarga di rumah mengamalkannya bersama.",
+      "label": "Amalkan Bersama Keluarga",
+      "ikon": [
+       "rumah",
+       "hati"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "house",
+       "carpet"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Saat waktu berbuka tiba, segera batalkan puasa dan jangan pernah sengaja menundanya.",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "air",
+     "tokoh": "berdiri",
+     "stiker": [
+      "water drop",
+      "cup"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang agar kita selalu menjaga kebaikan saat berbuka. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhCaOvpvMdX/",
+   "fb": "https://www.facebook.com/reel/2244406462778999",
+   "yt": "https://youtube.com/shorts/eHlzUzuZqoU",
+   "waktu_posting": "2026-12-17T05:19:12"
   }
  ]
 }
