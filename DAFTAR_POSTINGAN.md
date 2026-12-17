@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 324 video. Waktu dalam WIB, terbaru di atas.
+Total: 325 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 18 Dec 2026 06.01 | ep037-03 | Doa Menangis Rasulullah di Badar | HR. Muslim no. 1763 (shahih) | [IG](https://www.instagram.com/reel/DhETyP3R0ij/) · [YouTube](https://youtube.com/shorts/25l99QozfbM) · [FB](https://www.facebook.com/reel/2994892940866229) |
 | 18 Dec 2026 00.50 | ep037-02 | Doa Abu Jahal Membinasakan Dirinya | QS. Al-Anfal: 19 | [IG](https://www.instagram.com/reel/DhDwLSXhGro/) · [YouTube](https://youtube.com/shorts/0GW9e7XZ6J8) · [FB](https://www.facebook.com/reel/1530579605682942) |
 | 17 Dec 2026 21.24 | ep037-01 | Gugur Tanpa Masuk Medan Tempur | HR. Bukhari no. 2809 (shahih) | [IG](https://www.instagram.com/reel/DhDYkiTB2-S/) · [YouTube](https://youtube.com/shorts/D0tCgGMFFAM) · [FB](https://www.facebook.com/reel/2115681372420109) |
 | 17 Dec 2026 19.18 | h079 | Duduk Diam Tapi Dihitung Shalat? | HR. Bukhari no. 659 dan Muslim no. 649 (shahih) | [IG](https://www.instagram.com/reel/DhDKORoyudN/) · [YouTube](https://youtube.com/shorts/Uzuoger4oqI) · [FB](https://www.facebook.com/reel/4818008185141783) |

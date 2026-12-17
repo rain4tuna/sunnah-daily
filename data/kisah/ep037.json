@@ -312,7 +312,7 @@
     "perang badar"
    ],
    "id": "ep037-03",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Sesuai riwayat Umar bin al-Khattab di Shahih Muslim no. 1763: kaum muslimin 319 orang melawan 1000 musyrik, Nabi ﷺ menengadahkan tangan menghadap kiblat hingga selendangnya jatuh, lalu Abu Bakar mengembalikannya ke pundak beliau dan berkata Allah akan menepati janji-Nya. Nama 'al-Arisy' (tenda/bangsal) berasal dari kitab sirah; Bukhari no. 3953 menyebut beliau berada di sebuah kubah/tenda.",
@@ -320,7 +320,91 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Seberapa gigih doa Rasulullah ﷺ ketika tiga ratus pasukan menghadapi seribu musuh?",
+     "ikon": [
+      "tenda"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "tent",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di tenda al-'Arisy, Rasulullah ﷺ bersama Abu Bakar radhiyallahu 'anhu menatap gentingnya medan Badar.",
+      "label": "Gentingnya Pasukan Badar",
+      "ikon": [
+       "tenda"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "tent",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Beliau mengangkat kedua tangan begitu tinggi hingga selendang terjatuh dari pundaknya.",
+      "label": "Munajat Penuh Kerendahan",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "cloak",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ merintih, memohon pertolongan agar penyembah Allah tidak musnah dari muka bumi.",
+      "label": "Rintihan Memohon Pertolongan",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer rug",
+       "night sky"
+      ]
+     },
+     {
+      "narasi": "Abu Bakar merapikan selendang beliau sambil meyakinkan bahwa Allah pasti menepati janji-Nya.",
+      "label": "Janji Pertolongan Allah",
+      "ikon": [
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunrise",
+       "morning light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Rendahkanlah diri sepenuhnya dan berdoalah sungguh-sungguh saat menghadapi ujian hidup terberat.",
+     "ikon": [
+      "tasbih"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "prayer beads",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jangan lelah mengetuk pintu langit saat ujian terasa berat. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhETyP3R0ij/",
+   "fb": "https://www.facebook.com/reel/2994892940866229",
+   "yt": "https://youtube.com/shorts/25l99QozfbM",
+   "waktu_posting": "2026-12-17T23:01:33"
   },
   {
    "menit": "13:13",
