@@ -667,11 +667,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "هَٰذَانِ خَصْمَانِ اخْتَصَمُوا فِي رَبِّهِمْ",
-    "terjemah": "Inilah dua golongan yang bertengkar, mereka berbantah-bantahan tentang Rabb mereka.",
+    "arab": "هَٰذَانِ خَصْمَانِ اخْتَصَمُوا فِي رَبِّهِمْ...",
+    "terjemah": "Inilah dua golongan (mukmin dan kafir) yang saling bertengkar, mereka berbantah-bantahan mengenai Rabb mereka...",
     "sumber": "QS. Al-Hajj: 19",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/sura/22/19"
    },
    "faedah": "Pemimpin sejati mendahulukan keluarga tercinta dalam risiko dan pengorbanan terberat.",
    "latar_faedah": "kitab",
@@ -681,7 +682,86 @@
     "keberanian"
    ],
    "id": "ep036-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah duel pembuka Perang Badar ini shahih. Peristiwa majunya tiga pemuda Anshar yang ditolak kafir Quraisy karena menginginkan lawan dari kerabat sendiri (Bani Quraisy/Bani Hasyim & Muththalib), lalu Rasulullah ﷺ memanggil paman dan kerabatnya: Hamzah, Ali, dan Ubaidah bin al-Harits radhiyallahu 'anhum, diriwayatkan dalam Sunan Abi Dawud (no. 2665, dishahihkan Ibnu Hajar dalam Fathul Bari dan Al-Albani dalam Shahih Abi Dawud). Abu Dzar dan Ali radhiyallahu 'anhuma juga bersumpah bahwa QS. Al-Hajj: 19 turun berkaitan dengan enam orang yang saling duel dalam peristiwa ini (HR. Al-Bukhari no. 3966, 4743 dan Muslim no. 3033).",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Siapakah yang pertama kali dikorbankan seorang pemimpin sejati saat bahaya maut datang?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "storm",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Tiga ksatria Quraisy menantang duel maut di Perang Badar, dan pemuda Anshar langsung siap membela Islam.",
+      "label": "Tantangan Duel Perang Badar",
+      "ikon": [
+       "gunung",
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "desert",
+       "footprint"
+      ]
+     },
+     {
+      "narasi": "Namun Quraisy menuntut lawan dari kerabat sendiri. Rasulullah ﷺ pun tidak mengorbankan prajurit biasa.",
+      "label": "Tuntutan Kerabat Sendiri",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "tent",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Beliau memanggil keluarganya sendiri: paman beliau Hamzah, serta sepupunya Ali dan Ubaidah radhiyallahu 'anhum.",
+      "label": "Keluarga di Garis Depan",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunrise",
+       "hill"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Pemimpin sejati selalu mendahulukan orang tercinta dalam memikul risiko dan pengorbanan terberat.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini",
+     "narasi": "Simpan video penuh teladan ini. Pemimpin sejati memikul risiko terbesar lebih dahulu. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhCxrINglJe/",
+   "fb": "https://www.facebook.com/reel/1185704294013806",
+   "yt": "https://youtube.com/shorts/8jJCUHEiCxA",
+   "waktu_posting": "2026-12-17T08:44:03"
   }
  ]
 }
