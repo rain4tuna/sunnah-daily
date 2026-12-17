@@ -174,11 +174,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "إِن تَسْتَفْتِحُوا۟ فَقَدْ جَآءَكُمُ ٱلْفَتْحُ ۖ وَإِن تَنتَهُوا۟ فَهُوَ خَيْرٌ لَّكُمْ",
-    "terjemah": "Jika kamu meminta keputusan, maka sesungguhnya keputusan itu telah datang kepadamu; dan jika kamu berhenti, maka itulah yang lebih baik bagimu.",
+    "arab": "إِن تَسْتَفْتِحُوا۟ فَقَدْ جَآءَكُمُ ٱلْفَتْحُ ۖ وَإِن تَنتَهُوا۟ فَهُوَ خَيْرٌۭ لَّكُمْ...",
+    "terjemah": "Jika kamu meminta keputusan, maka sesungguhnya keputusan itu telah datang kepadamu; dan jika kamu berhenti, maka itulah yang lebih baik bagimu...",
     "sumber": "QS. Al-Anfal: 19",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/8?from=19&to=19"
    },
    "faedah": "Berhati-hatilah dalam berdoa, karena kedurhakaan dan kezaliman akan berbalik menghancurkan pelakunya sendiri.",
    "latar_faedah": "kitab",
@@ -188,7 +189,88 @@
     "keadilan allah"
    ],
    "id": "ep037-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah Anda membayangkan doa keburukan justru berbalik menghancurkan orang yang memintanya?",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdoa",
+     "stiker": [
+      "lantern",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sebelum perang Badar, Abu Jahal dengan penuh percaya diri memanjatkan doa di hadapan pasukannya. Ia memohon agar Allah membinasakan pihak yang paling memutus silaturahmi.",
+      "label": "Doa Abu Jahal",
+      "ikon": [
+       "tenda"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "berdoa",
+      "stiker": [
+       "tent",
+       "camp"
+      ]
+     },
+     {
+      "narasi": "Abu Jahal menuduh Rasulullah ﷺ, padahal kaum musyrikinlah yang menzalimi kerabat dan menyimpang.",
+      "label": "Kezaliman Kaum Musyrikin",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "scales",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Allah mengabulkan doa tersebut secara terbalik, hingga Abu Jahal dan para pembesar Quraisy binasa.",
+      "label": "Doa Berbalik Membinasakan",
+      "ikon": [
+       "gunung",
+       "awan_hujan"
+      ],
+      "ilustrasi": "kota_malam",
+      "tokoh": "panik",
+      "stiker": [
+       "mountain",
+       "clouds"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Berhati-hatilah dalam berdoa, karena kezaliman dan kedurhakaan akan berbalik membinasakan diri sendiri.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini.",
+     "narasi": "Simpan video penuh hikmah ini. Doa yang buruk dapat berbalik kepada pemiliknya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhDwLSXhGro/",
+   "fb": "https://www.facebook.com/reel/1530579605682942",
+   "yt": "https://youtube.com/shorts/0GW9e7XZ6J8",
+   "waktu_posting": "2026-12-17T17:50:30"
   },
   {
    "menit": "09:24",
