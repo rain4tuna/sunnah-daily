@@ -437,11 +437,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "إِذْ يُغَشِّيكُمُ النُّعَاسَ أَمَنَةً مِّنْهُ",
-    "terjemah": "Ingatlah ketika Allah membuat kamu mengantuk memberi ketenteraman dari-Nya.",
+    "arab": "إِذْ يُغَشِّيكُمُ النُّعَاسَ أَمَنَةً مِّنْهُ",
+    "terjemah": "(Ingatlah) ketika Dia membuat kamu mengantuk untuk memberi ketenteraman dari-Nya.",
     "sumber": "QS. Al-Anfal: 11",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/8?from=11&to=11"
    },
    "faedah": "Rasa tenang dari Allah mampu mengalahkan kegelisahan menghadapi musuh yang tampak perkasa.",
    "latar_faedah": "lentera",
@@ -451,7 +452,13 @@
     "mukjizat"
    ],
    "id": "ep036-05",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Peristiwa Abu Thalhah radhiyallahu 'anhu berkali-kali menjatuhkan pedang di barisan karena kantuk terjadi pada Perang Uhud (Shahih al-Bukhari no. 4068, 4562 terkait QS. Ali 'Imran: 154), bukan pada Perang Badar. Di Badar (terkait QS. Al-Anfal: 11), rasa kantuk/tidur dianugerahkan Allah kepada pasukan muslimin pada malam sebelum pertempuran, sebagaimana riwayat shahih Ali bin Abi Thalib radhiyallahu 'anhu bahwa seluruh pasukan tidur kecuali Rasulullah shallallahu 'alaihi wa sallam yang shalat di bawah pohon (HR. Ahmad no. 1023).\n2. Kalimat bahwa pasukan Quraisy 'diliputi gelisah dan tak bisa tidur sehingga kelelahan' tidak memiliki dasar riwayat yang shahih dari sumber sirah mu'tabar, melainkan dramatisasi narasi.",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "24:00",
@@ -474,11 +481,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "تَحْتَ شَجَرَةٍ يُصَلِّي وَيَبْكِي حَتَّى أَصْبَحَ",
-    "terjemah": "Di bawah pohon beliau shalat dan menangis hingga waktu subuh.",
-    "sumber": "HR. Ahmad no. 1025",
-    "derajat_kata_ustadz": "Hasan",
-    "dari_video": true
+    "arab": "«... وَمَا فِينَا إِلَّا نَائِمٌ، إِلَّا رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ تَحْتَ شَجَرَةٍ يُصَلِّي وَيَبْكِي حَتَّى أَصْبَحَ»",
+    "terjemah": "\"... dan tidak ada seorang pun di antara kami melainkan tertidur, kecuali Rasulullah ﷺ (yang berada) di bawah pohon; beliau shalat dan menangis hingga datang waktu subuh.\"",
+    "sumber": "HR. Ahmad no. 1023 (sebagian penomoran no. 1025), Ibnu Khuzaimah no. 899, Ibnu Hibban no. 2257",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani (Shahih At-Targhib no. 545) & Syaikh Syu'aib Al-Arnauth",
+    "rujukan": "https://dorar.net/hadith/sharh/116980"
    },
    "faedah": "Kemenangan besar diraih lewat sujud malam yang panjang dan doa penuh harap.",
    "latar_faedah": "lentera",
@@ -488,7 +496,20 @@
     "keteladanan nabi"
    ],
    "id": "ep036-06",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Narasi mencampurkan dua peristiwa yang berbeda waktunya: (1) Nabi ﷺ shalat dan menangis semalam suntuk di bawah pohon hingga subuh saat pasukan tertidur memang shahih terjadi pada malam sebelum Perang Badar (HR. Ahmad no. 1023). (2) Adapun rintihan zikir 'Ya Hayyu Ya Qayyum' dalam sujud terjadi pada SIANG HARI saat pertempuran Badar berkecamuk, di mana Ali bolak-balik dari medan tempur melihat Nabi ﷺ bersujud hingga kemenangan tiba (HR. An-Nasa'i dalam As-Sunan Al-Kubra no. 8387, Al-Bazzar no. 680). (3) Tambahan 'air mata beliau membasahi bumi' disadur dari hadits lain riwayat Aisyah saat shalat malam turunnya Ali 'Imran: 190 (HR. Ibnu Hibban no. 620), bukan dari riwayat malam Badar.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7jABd5eRK1oG7AXyfddMsrQE_SmcxqYdEPan9p5wOt-WBrVobHkot-gbOxZtoV_yEPfuTclaKxP3Iw7ZPyvWhT-cWrAvii6URtb4tWvtdVRvIQu0VjywRcOTaLSmrnaZpb9nthpUAhIN3J-B2gOZcKHyyCzy3RkUTYASwmyFfLMRyPPoV9EzvMYBBrnhBHvX2CiGufeZLiJFHWT4=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM4wVH0W7vl0cVhLiyjyOJoVA27K8qXSYVjcn0gValg47kHh1JUhUjpij9kP2ODdazl9Z4hysHqQWy9K7r4qr7KNTA7Ho1XQ_HRblB6mwyMq78dMaR7yCD-o2AXM4aA-G-7nyXHeyg_qV1oOCTA93PeQ2veNhuav5xo4mcujwrZ5zPcg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2H7c87WB0bqhQ9K-WQji6SG4fIXoncmNnxb2g5vBmlAO_Q3PX5dJmv6zgghspba_JzGsuPtExJ2DtA34zxznVAz87wBYbmKLbDn_7CPQDqpFrMac=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIRDcqoyBpdW3RklFk15pP2Cx9fGj-qnf4q8-atiCZwq8tF31vdTjI3O-M8ls_ISv_FF2OXmm-wq0TtJf5Ni3m9hedaPRtUOLAed6CsDWrB99bsjTZXTpMpmepoA==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrsivaqynLw2HiER5wLhxVckyCRoz9ws6Q2nHifS5R8K1VMAn7pf4gBXA1KRIXI_PwYe9CBzytx6_F0eumnJdSn_EBuVGN0kw7sZKckPWR_0mJKlbN-WzYofM=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDZFQ-z2UxFLC96xjiKnmerBVYrK9WPjSX7qYfOsRRZjZQwZvREuPhwUsLeF5rXbLw0oI_jIeSwPlJBHw102QFuCnsvc24no4hyyGt1KCo7Xa0aqFrIc-kCWZFvJE1r26U"
+    ]
+   },
+   "layak": false
   },
   {
    "menit": "27:06",
@@ -511,11 +532,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "أَرَدْتُ أَنْ يَكُونَ آخِرُ الْعَهْدِ بِكَ أَنْ يَمَسَّ جِلْدِي جِلْدَكَ",
-    "terjemah": "Aku ingin agar saat-saat terakhirku bersamamu adalah kulitku bersentuhan dengan kulitmu.",
-    "sumber": "HR. Abu Dawud no. 4536",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "«...مَا حَمَلَكَ عَلَى هَذَا يَا سَوَادُ؟ قَالَ: يَا رَسُولَ اللَّهِ، حَضَرَ مَا تَرَى، فَأَرَدْتُ أَنْ يَكُونَ آخِرُ الْعَهْدِ بِكَ أَنْ يَمَسَّ جِلْدِي جِلْدَكَ...»",
+    "terjemah": "Nabi bersabda: 'Apa yang mendorongmu berbuat begini, wahai Sawad?' Ia menjawab: 'Wahai Rasulullah, telah tiba apa yang engkau saksikan (perang), maka aku ingin saat-saat terakhirku bersamamu adalah kulitku bersentuhan dengan kulitmu.'",
+    "sumber": "Sirah Ibnu Hisyam (2/278) & HR. Ath-Thabarani dalam Al-Mu'jam Al-Kabir (no. 7192)",
+    "derajat": "hasan",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://www.islamweb.net/ar/article/195977/"
    },
    "faedah": "Cinta sejati kepada Nabi ﷺ melahirkan kerinduan mendalam untuk selalu dekat dengannya.",
    "latar_faedah": "kitab",
@@ -525,7 +547,104 @@
     "sirah nabawiyah"
    ],
    "id": "ep036-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini berstatus hasan (dihasankan oleh Syaikh Al-Albani dalam As-Silsilah Ash-Shahihah no. 2835). Namun, pencantuman sumber 'HR. Abu Dawud no. 4536' adalah kekeliruan (takhrij tertukar); hadits Abu Dawud no. 4536 memang bertema pemimpin yang siap diqisas (bab al-imam yuqidu min nafsihi), tetapi merupakan peristiwa lain dengan Abu Sa'id al-Khudri radhiyallahu 'anhu mengenai dahan kurma, bukan peristiwa Sawad bin Ghaziyyah saat merapikan saf Perang Badr. Selain itu, rincian 'seraya menangis berbisik' hanyalah dramatisasi pencerita, tidak ada dalam lafaz riwayat.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa ada sahabat yang berani menuntut qisas kepada Rasulullah ﷺ menjelang pertempuran?",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "battlefield",
+      "arrow",
+      "sun"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat merapikan saf perang, Rasulullah ﷺ menyentuh perut Sawad bin Ghaziyyah radhiyallahu 'anhu dengan anak panah karena ia berdiri menonjol.",
+      "label": "Merapikan Saf Perang",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "arrow",
+       "field",
+       "armor"
+      ]
+     },
+     {
+      "narasi": "Sawad berkata dirinya tersakiti dan meminta balasan, lalu tanpa ragu Rasulullah ﷺ membuka bajunya untuk diqisas.",
+      "label": "Keadilan Rasulullah ﷺ",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "cloth",
+       "ground",
+       "sunlight"
+      ]
+     },
+     {
+      "narasi": "Bukannya memukul, Sawad seketika memeluk dan menciumi perut beliau seraya menangis haru.",
+      "label": "Pelukan Penuh Kerinduan",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "tear",
+       "cloth",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Rupanya ia sengaja bersiasat agar sentuhan terakhirnya di dunia sebelum perang adalah kulit mulia Rasulullah ﷺ.",
+      "label": "Siasat Terakhir Sahabat",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "desert",
+       "light",
+       "sky"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Cinta sejati kepada Nabi ﷺ melahirkan kerinduan mendalam untuk selalu dekat dengannya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "light",
+      "spring"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Tulis Aamiin di komentar",
+     "narasi": "Tulis Aamiin di komentar. Sungguh indah siasat cinta sahabat kepada manusia termulia. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa (cadangan glossy)",
+   "ig": "https://www.instagram.com/reel/DhCHub_Bx92/",
+   "fb": "https://www.facebook.com/reel/1696384055347393",
+   "yt": "https://youtube.com/shorts/Dq5HYyTbVg4",
+   "waktu_posting": "2026-12-17T02:37:48"
   },
   {
    "menit": "51:15",
