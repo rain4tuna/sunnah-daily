@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 321 video. Waktu dalam WIB, terbaru di atas.
+Total: 322 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 17 Dec 2026 19.18 | h079 | Duduk Diam Tapi Dihitung Shalat? | HR. Bukhari no. 659 dan Muslim no. 649 (shahih) | [IG](https://www.instagram.com/reel/DhDKORoyudN/) · [YouTube](https://youtube.com/shorts/Uzuoger4oqI) · [FB](https://www.facebook.com/reel/4818008185141783) |
 | 17 Dec 2026 18.40 | h078 | Rugi Banget Puasa Tanpa Sahur! | HR. Bukhari no. 1923 dan Muslim no. 1095 (shahih) | [IG](https://www.instagram.com/reel/DhDF3JQOeIF/) · [YouTube](https://youtube.com/shorts/NScde9d6hwY) · [FB](https://www.facebook.com/reel/1204610195350017) |
 | 17 Dec 2026 15.44 | ep036-08 | Keluarga Sendiri Maju Terlebih Dahulu | QS. Al-Hajj: 19 | [IG](https://www.instagram.com/reel/DhCxrINglJe/) · [YouTube](https://youtube.com/shorts/8jJCUHEiCxA) · [FB](https://www.facebook.com/reel/1185704294013806) |
 | 17 Dec 2026 12.19 | h077 | Tanda Umat Ini Masih Baik | HR. Bukhari no. 1957 dan Muslim no. 1098 (shahih) | [IG](https://www.instagram.com/reel/DhCaOvpvMdX/) · [YouTube](https://youtube.com/shorts/eHlzUzuZqoU) · [FB](https://www.facebook.com/reel/2244406462778999) |

@@ -9480,6 +9480,130 @@
    "fb": "https://www.facebook.com/reel/1204610195350017",
    "yt": "https://youtube.com/shorts/NScde9d6hwY",
    "waktu_posting": "2026-12-17T11:40:52"
+  },
+  {
+   "judul_hook": "Duduk Diam Tapi Dihitung Shalat?",
+   "narasi_hook": "Pernahkah kamu datang lebih awal ke masjid, lalu hanya duduk tenang menunggu waktu shalat tiba?",
+   "adegan": [
+    {
+     "narasi": "Amalan yang sangat mulia ini adalah berdiam diri di dalam masjid untuk menanti shalat fardhu berjamaah ditegakkan."
+    },
+    {
+     "narasi": "Kamu bisa mengamalkannya saat jeda adzan dan iqamah. Tetaplah menjaga wudhu sambil membasahi lisan dengan istighfar atau berdoa."
+    },
+    {
+     "narasi": "Keutamaannya luar biasa. Rasulullah ﷺ mengabarkan bahwa selama shalat menahan langkahmu untuk pulang, detik demi detikmu terus dicatat layaknya orang yang sedang shalat."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "لَا يَزَالُ أَحَدُكُمْ فِي صَلَاةٍ مَا دَامَتِ الصَّلَاةُ تَحْبِسُهُ، لَا يَمْنَعُهُ أَنْ يَنْقَلِبَ إِلَى أَهْلِهِ إِلَّا الصَّلَاةُ",
+    "terjemah": "Salah seorang di antara kalian senantiasa dianggap berada dalam shalat selama shalat menahannya (untuk pulang), tidak ada yang menghalanginya kembali ke keluarganya selain shalat.",
+    "sumber": "HR. Bukhari no. 659 dan Muslim no. 649",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:659"
+   },
+   "faedah": "Yuk biasakan datang lebih awal ke masjid dan raih pahala shalat tanpa henti!",
+   "tema": [
+    "menunggu shalat",
+    "adab masjid",
+    "keutamaan shalat"
+   ],
+   "alasan": "Hadits shahih diriwayatkan oleh Al-Bukhari dan Muslim dari sahabat Abu Hurairah radhiyallahu 'anhu tentang keutamaan orang yang menunggu shalat di masjid.",
+   "sumber_riset": [],
+   "id": "h079",
+   "topik": "Menunggu shalat di masjid",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Hanya duduk diam di masjid, ternyata pahalamu terus dicatat layaknya sedang shalat.",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "masjid",
+     "tokoh": "berdoa",
+     "stiker": [
+      "mosque",
+      "prayer mat",
+      "clock"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Amalan mulia ini adalah berdiam diri di dalam masjid untuk menanti shalat fardhu berjamaah ditegakkan.",
+      "label": "Berdiam Menanti Shalat Berjamaah",
+      "ikon": [
+       "masjid",
+       "sajadah"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdoa",
+      "stiker": [
+       "mosque",
+       "carpet",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Amalkan saat jeda adzan dan iqamah, tetaplah menjaga wudhu sambil membasahi lisan dengan istighfar atau berdoa.",
+      "label": "Jaga Wudhu dan Berdoa",
+      "ikon": [
+       "tetes_air",
+       "tasbih"
+      ],
+      "ilustrasi": "air",
+      "tokoh": "berdoa",
+      "stiker": [
+       "water drop",
+       "prayer beads",
+       "time"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ mengabarkan, selama shalat menahan langkahmu untuk pulang, detik demi detikmu terus dicatat layaknya orang shalat.",
+      "label": "Tercatat Sedang Bershalat",
+      "ikon": [
+       "jam",
+       "timbangan"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "clock",
+       "scale",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari biasakan datang lebih awal ke masjid dan raih limpahan pahala shalat tanpa henti.",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "waktu_subuh",
+     "tokoh": "berjalan",
+     "stiker": [
+      "footprints",
+      "mosque",
+      "dawn"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan video berkah ini.",
+     "narasi": "Bagikan video berkah ini. Jangan lewatkan pahala shalat meski hanya duduk menanti. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhDKORoyudN/",
+   "fb": "https://www.facebook.com/reel/4818008185141783",
+   "yt": "https://youtube.com/shorts/Uzuoger4oqI",
+   "waktu_posting": "2026-12-17T12:18:35"
   }
  ]
 }
