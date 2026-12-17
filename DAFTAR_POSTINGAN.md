@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 320 video. Waktu dalam WIB, terbaru di atas.
+Total: 321 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 17 Dec 2026 18.40 | h078 | Rugi Banget Puasa Tanpa Sahur! | HR. Bukhari no. 1923 dan Muslim no. 1095 (shahih) | [IG](https://www.instagram.com/reel/DhDF3JQOeIF/) · [YouTube](https://youtube.com/shorts/NScde9d6hwY) · [FB](https://www.facebook.com/reel/1204610195350017) |
 | 17 Dec 2026 15.44 | ep036-08 | Keluarga Sendiri Maju Terlebih Dahulu | QS. Al-Hajj: 19 | [IG](https://www.instagram.com/reel/DhCxrINglJe/) · [YouTube](https://youtube.com/shorts/8jJCUHEiCxA) · [FB](https://www.facebook.com/reel/1185704294013806) |
 | 17 Dec 2026 12.19 | h077 | Tanda Umat Ini Masih Baik | HR. Bukhari no. 1957 dan Muslim no. 1098 (shahih) | [IG](https://www.instagram.com/reel/DhCaOvpvMdX/) · [YouTube](https://youtube.com/shorts/eHlzUzuZqoU) · [FB](https://www.facebook.com/reel/2244406462778999) |
 | 17 Dec 2026 09.37 | ep036-07 | Siasat Terakhir Sahabat Sawad | Sirah Ibnu Hisyam (2/278) & HR. Ath-Thabarani dalam Al-Mu'jam Al-Kabir (no. 7192) (hasan) | [IG](https://www.instagram.com/reel/DhCHub_Bx92/) · [YouTube](https://youtube.com/shorts/Dq5HYyTbVg4) · [FB](https://www.facebook.com/reel/1696384055347393) |

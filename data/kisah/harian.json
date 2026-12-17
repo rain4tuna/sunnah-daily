@@ -9343,6 +9343,143 @@
    "fb": "https://www.facebook.com/reel/2244406462778999",
    "yt": "https://youtube.com/shorts/eHlzUzuZqoU",
    "waktu_posting": "2026-12-17T05:19:12"
+  },
+  {
+   "judul_hook": "Rugi Banget Puasa Tanpa Sahur!",
+   "narasi_hook": "Pernah nggak kamu sengaja melewatkan sahur saat puasa sunnah karena malas bangun atau merasa masih kenyang?",
+   "adegan": [
+    {
+     "narasi": "Padahal, menyantap makanan sahur bukan sekadar pengganjal perut, melainkan sunnah yang sangat dicintai oleh Nabi ﷺ."
+    },
+    {
+     "narasi": "Waktunya dilakukan pada akhir malam sebelum terbit fajar subuh, dan kamu sudah terhitung sahur walau cuma dengan seteguk air."
+    },
+    {
+     "narasi": "Selain memberi kekuatan tubuh saat berpuasa, Nabi ﷺ secara khusus mengabarkan bahwa pada makan sahur itu ada limpahan berkah."
+    },
+    {
+     "narasi": "Jadi, usahakan tetap bangun dan sahur agar puasamu bernilai pahala sunnah sekaligus mendatangkan keberkahan."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً",
+    "terjemah": "Makan sahurlah kalian, karena sesungguhnya pada sahur itu terdapat keberkahan.",
+    "sumber": "HR. Bukhari no. 1923 dan Muslim no. 1095",
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari dan Imam Muslim",
+    "rujukan": "https://sunnah.com/bukhari:1923"
+   },
+   "faedah": "Yuk, sempatkan makan sahur sebelum berpuasa agar harimu dipenuhi keberkahan!",
+   "tema": [
+    "makan sahur",
+    "puasa sunnah",
+    "keberkahan sahur"
+   ],
+   "alasan": "Terdapat dalil shahih muttafaqun 'alaih (HR. Bukhari dan Muslim) yang memerintahkan sahur serta menyebutkan adanya berkah di dalamnya.",
+   "sumber_riset": [],
+   "id": "h078",
+   "topik": "Makan sahur",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Sering sengaja melewatkan sahur saat puasa sunnah karena malas bangun atau masih kenyang?",
+     "ikon": [
+      "piring"
+     ],
+     "ilustrasi": "kota_malam",
+     "tokoh": "berdiri",
+     "stiker": [
+      "night",
+      "plate",
+      "clock"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Padahal sahur bukan sekadar pengganjal perut, melainkan sunnah yang sangat dicintai oleh Nabi ﷺ.",
+      "label": "Sunnah Dicintai Nabi ﷺ",
+      "ikon": [
+       "hati",
+       "roti"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "bread",
+       "food"
+      ]
+     },
+     {
+      "narasi": "Waktunya di akhir malam sebelum fajar, dan sudah sah walau hanya dengan seteguk air.",
+      "label": "Cukup Seteguk Air",
+      "ikon": [
+       "gelas",
+       "tetes_air"
+      ],
+      "ilustrasi": "air",
+      "tokoh": "berdiri",
+      "stiker": [
+       "glass",
+       "water",
+       "dawn"
+      ]
+     },
+     {
+      "narasi": "Selain memberi kekuatan, Nabi ﷺ menegaskan adanya limpahan berkah di dalam makanan sahur.",
+      "label": "Ada Limpahan Berkah",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "light",
+       "garden"
+      ]
+     },
+     {
+      "narasi": "Tetaplah bangun sahur agar puasamu bernilai pahala sunnah sekaligus mendatangkan keberkahan.",
+      "label": "Raih Pahala Sahur",
+      "ikon": [
+       "jam",
+       "lentera"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "tokoh": "berdoa",
+      "stiker": [
+       "mosque",
+       "lantern"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Yuk, sempatkan makan sahur sebelum berpuasa agar harimu dipenuhi keberkahan!",
+     "ikon": [
+      "kurma"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdiri",
+     "stiker": [
+      "date fruit",
+      "table"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jangan lagi lewatkan sahur demi meraih keberkahan puasa. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhDF3JQOeIF/",
+   "fb": "https://www.facebook.com/reel/1204610195350017",
+   "yt": "https://youtube.com/shorts/NScde9d6hwY",
+   "waktu_posting": "2026-12-17T11:40:52"
   }
  ]
 }
