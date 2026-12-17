@@ -9604,6 +9604,54 @@
    "fb": "https://www.facebook.com/reel/4818008185141783",
    "yt": "https://youtube.com/shorts/Uzuoger4oqI",
    "waktu_posting": "2026-12-17T12:18:35"
+  },
+  {
+   "judul_hook": "Sedekah yang Tangan Kiri Tak Tahu",
+   "narasi_hook": "Pernah dengar sedekah yang bahkan tangan kirimu sendiri tidak tahu?",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ menyebut tujuh golongan yang akan dinaungi Allah pada hari ketika tidak ada naungan selain naungan-Nya."
+    },
+    {
+     "narasi": "Salah satunya adalah orang yang bersedekah lalu menyembunyikannya, sampai tangan kirinya tidak tahu apa yang diinfakkan tangan kanannya."
+    },
+    {
+     "narasi": "Maksudnya, sedekah itu dirahasiakan serapat mungkin, tidak dipamerkan, cukup Allah yang tahu."
+    },
+    {
+     "narasi": "Dengan begitu hati lebih terjaga, karena yang dicari hanya ridha Allah, bukan pujian manusia."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "سَبْعَةٌ يُظِلُّهُمُ اللَّهُ فِي ظِلِّهِ يَوْمَ لاَ ظِلَّ إِلاَّ ظِلُّهُ ... وَرَجُلٌ تَصَدَّقَ أَخْفَى حَتَّى لاَ تَعْلَمَ شِمَالُهُ مَا تُنْفِقُ يَمِينُهُ",
+    "terjemah": "Tujuh golongan yang Allah naungi dalam naungan-Nya pada hari tiada naungan selain naungan-Nya: ... dan seseorang yang bersedekah lalu menyembunyikannya hingga tangan kirinya tidak tahu apa yang diinfakkan tangan kanannya.",
+    "sumber": "HR. Bukhari no. 660 dan Muslim no. 1031",
+    "derajat": "shahih",
+    "penilai": "Muttafaq 'alaih (Al-Bukhari dan Muslim)",
+    "rujukan": "https://dorar.net/h/NIFHZqMZ?osoul=1"
+   },
+   "faedah": "Yuk, sisihkan sedekah rahasia hari ini, cukup Allah saja yang tahu.",
+   "tema": [
+    "sedekah rahasia",
+    "ikhlas",
+    "naungan Allah"
+   ],
+   "alasan": "Hadits muttafaq 'alaih dari Abu Hurairah tentang tujuh golongan yang dinaungi Allah.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h080",
+   "topik": "Sedekah secara sembunyi-sembunyi",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Lafaz mengikuti riwayat Al-Bukhari; dalam Shahih Muslim urutan tangan kanan/kiri terbalik (dibahas An-Nawawi dan Ibnu Hajar), maknanya sama: menyembunyikan sedekah serapat mungkin.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   }
  ]
 }

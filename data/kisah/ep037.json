@@ -297,11 +297,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "اللَّهُمَّ إِنْ تَهْلِكْ هَذِهِ الْعِصَابَةُ مِنْ أَهْلِ الإِسْلاَمِ لاَ تُعْبَدْ فِي الأَرْضِ",
-    "terjemah": "Ya Allah, jika kelompok dari pemeluk Islam ini binasa, Engkau tidak akan disembah lagi di muka bumi.",
+    "arab": "اللَّهُمَّ إِنْ تُهْلِكْ هَذِهِ الْعِصَابَةَ مِنْ أَهْلِ الإِسْلاَمِ لاَ تُعْبَدْ فِي الأَرْضِ",
+    "terjemah": "Ya Allah, jika Engkau binasakan kelompok kaum muslimin ini, Engkau tidak akan disembah lagi di muka bumi.",
     "sumber": "HR. Muslim no. 1763",
-    "derajat_kata_ustadz": "Shahih (riwayat Muslim)",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim (Shahih Muslim)",
+    "rujukan": "https://dorar.net/h/WJx1gO2D?osoul=1"
    },
    "faedah": "Berdoalah dengan sungguh-sungguh dan merendahkan diri sepenuhnya saat menghadapi ujian hidup terberat.",
    "latar_faedah": "lentera",
@@ -311,7 +312,15 @@
     "perang badar"
    ],
    "id": "ep037-03",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Sesuai riwayat Umar bin al-Khattab di Shahih Muslim no. 1763: kaum muslimin 319 orang melawan 1000 musyrik, Nabi ﷺ menengadahkan tangan menghadap kiblat hingga selendangnya jatuh, lalu Abu Bakar mengembalikannya ke pundak beliau dan berkata Allah akan menepati janji-Nya. Nama 'al-Arisy' (tenda/bangsal) berasal dari kitab sirah; Bukhari no. 3953 menyebut beliau berada di sebuah kubah/tenda.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   },
   {
    "menit": "13:13",
@@ -337,12 +346,13 @@
     }
    ],
    "dalil": {
-    "jenis": "atsar",
-    "arab": "فَجِئْتُ فَإِذَا هُوَ سَاجِدٌ يَقُولُ: يَا حَيُّ يَا قَيُّومُ، لَا يَزِيدُ عَلَيْهَا",
-    "terjemah": "Maka aku datang dan mendapati beliau sedang bersujud sambil mengucapkan: 'Wahai Dzat Yang Maha Hidup, wahai Dzat Yang Maha Berdiri Sendiri', beliau tidak menambah doa selain itu.",
-    "sumber": "HR. Ahmad no. 1161",
-    "derajat_kata_ustadz": "Sanadnya hasan",
-    "dari_video": true
+    "jenis": "hadits",
+    "arab": "فَجِئْتُ فَإِذَا هُوَ سَاجِدٌ يَقُولُ: يَا حَيُّ يَا قَيُّومُ، لَا يَزِيدُ عَلَيْهَا",
+    "terjemah": "Aku datang, ternyata beliau sedang sujud sambil mengucapkan: 'Ya Hayyu ya Qayyum', tidak menambah lebih dari itu.",
+    "sumber": "Diriwayatkan dari Ali bin Abi Thalib oleh An-Nasa'i (al-Kubra), Abu Ya'la, Al-Bazzar, Al-Hakim, Al-Baihaqi; nomor 'HR. Ahmad no. 1161' tidak dapat dipastikan",
+    "derajat": "",
+    "penilai": "",
+    "rujukan": "https://www.islamweb.net/ar/library/content/74/807/"
    },
    "faedah": "Jadikan sujud dan zikir sebagai tempat terkuat memohon perlindungan di saat genting.",
    "latar_faedah": "lentera",
@@ -352,7 +362,15 @@
     "zikir"
    ],
    "id": "ep037-04",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "RAGU: riwayat ini ditemukan di Al-Mustadrak Al-Hakim, Ibnu Sa'd, Al-Baihaqi dll., tetapi nomor Musnad Ahmad 1161 dan penilaian derajat sanadnya (klaim 'sanadnya hasan') tidak bisa dipastikan dari sumber yang dapat diakses. Selain itu, ucapan ini perbuatan Nabi ﷺ (marfu'), jadi jenisnya hadits, bukan atsar. Jangan tayang sebelum derajatnya dipastikan.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": false
   },
   {
    "menit": "18:20",
@@ -361,7 +379,7 @@
    "latar_hook": "kebun",
    "adegan": [
     {
-     "narasi": "Rasulullah ﷺ mengobarkan semangat para sahabat bahwa siapa pun yang gugur dengan sabar dan pantang mundur niscaya masuk surga.",
+     "narasi": "Di Badar, Rasulullah ﷺ membakar semangat para sahabat ketika kaum musyrikin mulai mendekat.",
      "latar": "gurun"
     },
     {
@@ -379,11 +397,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "قُومُوا إِلَى جَنَّةٍ عَرْضُهَا السَّمَوَاتُ وَالأَرْضُ",
+    "arab": "قُومُوا إِلَى جَنَّةٍ عَرْضُهَا السَّمَوَاتُ وَالأَرْضُ",
     "terjemah": "Bangkitlah kalian menuju surga yang luasnya seluas langit dan bumi!",
     "sumber": "HR. Muslim no. 1901",
-    "derajat_kata_ustadz": "Shahih (riwayat Muslim)",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim (Shahih Muslim)",
+    "rujukan": "https://www.islamweb.net/ar/library/content/1/3592/"
    },
    "faedah": "Kerinduan sejati pada akhirat melahirkan keberanian besar untuk mengorbankan kenikmatan duniawi.",
    "latar_faedah": "kebun",
@@ -393,7 +412,15 @@
     "kerinduan surga"
    ],
    "id": "ep037-05",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kalimat 'siapa pun yang gugur dengan sabar dan pantang mundur niscaya masuk surga' pada hari Badar tidak ada di riwayat Muslim no. 1901 (berasal dari kitab sirah Ibnu Ishaq tanpa sanad shahih), jadi adegan pertama diganti sesuai lafaz Muslim. Sisa kisah Umair bin al-Humam (kagum 'bakh bakh', membuang kurma karena hidup terasa terlalu lama, lalu bertempur hingga gugur) sesuai Muslim no. 1901.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   },
   {
    "menit": "25:12",
@@ -420,11 +447,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "كَانَ فِي الزُّبَيْرِ ثَلَاثُ ضَرَبَاتٍ بِالسَّيْفِ إِحْدَاهُنَّ فِي عَاتِقِهِ إِنْ كُنْتُ لَأُدْخِلُ أَصَابِعِي فِيهَا",
-    "terjemah": "Pada tubuh Az-Zubair ada tiga bekas tebasan pedang, salah satunya di pundaknya yang mana aku pernah memasukkan jari-jariku ke dalamnya.",
-    "sumber": "HR. Bukhari no. 3975",
-    "derajat_kata_ustadz": "Shahih (riwayat Al-Bukhari)",
-    "dari_video": true
+    "arab": "كَانَ فِي الزُّبَيْرِ ثَلاَثُ ضَرَبَاتٍ بِالسَّيْفِ إِحْدَاهُنَّ فِي عَاتِقِهِ، قَالَ: إِنْ كُنْتُ لأُدْخِلُ أَصَابِعِي فِيهَا، قَالَ: ضُرِبَ ثِنْتَيْنِ يَوْمَ بَدْرٍ وَوَاحِدَةً يَوْمَ الْيَرْمُوكِ",
+    "terjemah": "Pada tubuh Az-Zubair ada tiga bekas tebasan pedang, salah satunya di pundaknya; aku dulu sampai bisa memasukkan jari-jariku ke dalamnya. Dua tebasan ia dapat pada Perang Badar dan satu pada Perang Yarmuk.",
+    "sumber": "HR. Bukhari no. 3975 (perkataan Urwah bin az-Zubair)",
+    "derajat": "shahih",
+    "penilai": "Imam Al-Bukhari (Shahih Al-Bukhari)",
+    "rujukan": "https://hadithprophet.com/hadith-34630.html"
    },
    "faedah": "Kehormatan dan kemuliaan seorang mukmin diraih melalui kesabaran menanggung beratnya perjuangan.",
    "latar_faedah": "kitab",
@@ -434,7 +462,15 @@
     "keberanian"
    ],
    "id": "ep037-06",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   },
   {
    "menit": "26:26",
@@ -461,11 +497,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "اللَّهُمَّ اسْتَجِبْ لِسَعْدٍ",
-    "terjemah": "Ya Allah, kabulkanlah doa untuk Sa'ad.",
-    "sumber": "HR. At-Thabrani dalam Al-Mu'jam Al-Kabir",
-    "derajat_kata_ustadz": "Sanadnya hasan",
-    "dari_video": true
+    "arab": "اللَّهُمَّ اسْتَجِبْ لِسَعْدٍ",
+    "terjemah": "Ya Allah, kabulkanlah doa Sa'ad.",
+    "sumber": "HR. Ath-Thabrani dalam Al-Mu'jam Al-Kabir (kisah Badar, dari jalur Mujalid bin Sa'id dari asy-Sya'bi)",
+    "derajat": "lemah",
+    "penilai": "Al-Haitsami (Majma' az-Zawaid): di sanadnya ada Mujalid bin Sa'id, perawi lemah",
+    "rujukan": "https://ablibrary.net/book_content/b/3914/143?lang=ar"
    },
    "faedah": "Doa yang diaminkan Rasulullah ﷺ dan diniatkan membela kebenaran memiliki kekuatan luar biasa.",
    "latar_faedah": "kitab",
@@ -475,7 +512,15 @@
     "sahabat"
    ],
    "id": "ep037-07",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Kisah bahwa doa Sa'ad mulai mustajab sejak ia memanah di Badar (doa 'zalzil aqdamahum') hanya dari riwayat Ath-Thabrani lewat Mujalid bin Sa'id yang lemah, bukan hasan. Yang shahih hanya doa Nabi ﷺ 'Allahummastajib li Sa'din idza da'aka' (HR. Tirmidzi no. 3751, dishahihkan Al-Albani) tanpa konteks Badar.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": false
   },
   {
    "menit": "34:16",
@@ -484,29 +529,30 @@
    "latar_hook": "langit",
    "adegan": [
     {
-     "narasi": "Seorang sahabat mengejar musyrik di Badar, lalu tiba-tiba mendengar lecutan cambuk di atas kepalanya dan seruan penunggang kuda: 'Majulah, Haizum!'.",
+     "narasi": "Seorang sahabat Anshar mengejar musyrik di Badar, lalu tiba-tiba mendengar lecutan cambuk di atasnya dan seruan penunggang kuda: 'Majulah, Haizum!'.",
      "latar": "langit"
     },
     {
-     "narasi": "Seketika musuh di depannya tersungkur mati dengan luka cambuk kehijauan dan hidung terbelah sebelum pedang sahabat mengenainya.",
+     "narasi": "Seketika musuh di depannya jatuh terlentang, hidungnya remuk dan wajahnya terbelah seperti bekas cambuk yang menghijau.",
      "latar": "gurun"
     },
     {
-     "narasi": "Sahabat itu menceritakan peristiwa ajaib tersebut kepada Rasulullah ﷺ, dan beliau membenarkan bahwa itu adalah bantuan malaikat dari langit ketiga.",
+     "narasi": "Sahabat itu menceritakan peristiwa ajaib tersebut kepada Rasulullah ﷺ, dan beliau membenarkan bahwa itu adalah bantuan dari langit ketiga.",
      "latar": "tenda"
     },
     {
-     "narasi": "Malaikat Jibril 'alaihissalam pun turun memegang kendali kudanya dengan debu pertempuran di giginya demi membela kaum mukminin.",
+     "narasi": "Pada hari Badar pula Nabi ﷺ bersabda bahwa Jibril 'alaihissalam datang memegang kepala kudanya, lengkap dengan perlengkapan perang.",
      "latar": "gurun"
     }
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "صَدَقْتَ ذَلِكَ مِنْ مَدَدِ السَّمَاءِ الثَّالِثَةِ",
-    "terjemah": "Engkau benar, itu adalah bagian dari bantuan malaikat dari langit yang ketiga.",
+    "arab": "صَدَقْتَ، ذَلِكَ مِنْ مَدَدِ السَّمَاءِ الثَّالِثَةِ",
+    "terjemah": "Engkau benar, itu adalah bala bantuan dari langit ketiga.",
     "sumber": "HR. Muslim no. 1763",
-    "derajat_kata_ustadz": "Shahih (riwayat Muslim)",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim (Shahih Muslim)",
+    "rujukan": "https://en.tohed.com/hadith/muslim/1763/"
    },
    "faedah": "Pertolongan Allah yang tak terduga selalu nyata bagi hamba yang beriman dan bertakwa.",
    "latar_faedah": "langit",
@@ -516,7 +562,15 @@
     "pertolongan allah"
    ],
    "id": "ep037-08",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Adegan 1-3 sesuai riwayat Ibnu Abbas di Muslim no. 1763 (sahabat Anshar, seruan 'aqdim Haizum', hidung musyrik remuk dan wajahnya terbelah seperti bekas cambuk lalu menghijau). Adegan 4 ('debu di gigi Jibril') bersumber dari kitab sirah tanpa sanad shahih dan menggambarkan wajah malaikat; diganti dengan lafaz Bukhari no. 3995: 'Ini Jibril memegang kepala kudanya, lengkap dengan perlengkapan perang.'",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   }
  ]
 }
