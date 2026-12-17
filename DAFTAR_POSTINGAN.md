@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 322 video. Waktu dalam WIB, terbaru di atas.
+Total: 323 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 17 Dec 2026 21.24 | ep037-01 | Gugur Tanpa Masuk Medan Tempur | HR. Bukhari no. 2809 (shahih) | [IG](https://www.instagram.com/reel/DhDYkiTB2-S/) · [YouTube](https://youtube.com/shorts/D0tCgGMFFAM) · [FB](https://www.facebook.com/reel/2115681372420109) |
 | 17 Dec 2026 19.18 | h079 | Duduk Diam Tapi Dihitung Shalat? | HR. Bukhari no. 659 dan Muslim no. 649 (shahih) | [IG](https://www.instagram.com/reel/DhDKORoyudN/) · [YouTube](https://youtube.com/shorts/Uzuoger4oqI) · [FB](https://www.facebook.com/reel/4818008185141783) |
 | 17 Dec 2026 18.40 | h078 | Rugi Banget Puasa Tanpa Sahur! | HR. Bukhari no. 1923 dan Muslim no. 1095 (shahih) | [IG](https://www.instagram.com/reel/DhDF3JQOeIF/) · [YouTube](https://youtube.com/shorts/NScde9d6hwY) · [FB](https://www.facebook.com/reel/1204610195350017) |
 | 17 Dec 2026 15.44 | ep036-08 | Keluarga Sendiri Maju Terlebih Dahulu | QS. Al-Hajj: 19 | [IG](https://www.instagram.com/reel/DhCxrINglJe/) · [YouTube](https://youtube.com/shorts/8jJCUHEiCxA) · [FB](https://www.facebook.com/reel/1185704294013806) |

@@ -1,0 +1,440 @@
+{
+ "episode": 37,
+ "judul": "Sirah Nabawiyah #37 - Kisah Perang Badar-4",
+ "url": "https://www.youtube.com/watch?v=VnKF2zqeUhE",
+ "kisah": [
+  {
+   "menit": "02:04",
+   "judul_hook": "Gugur Tanpa Masuk Medan Tempur",
+   "narasi_hook": "Bagaimana seseorang bisa meraih Surga Firdaus tertinggi tanpa sempat menebaskan pedang?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Haritsah bin Suraqah radhiyallahu 'anhu bertugas memantau medan Badar dari kejauhan bersama rombongan pengawas.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Saat sedang minum air, tiba-tiba sebuah anak panah nyasar mengenai lehernya hingga beliau gugur sebagai syahid pertama dari kaum Anshar.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Sang ibu datang cemas menemui Rasulullah ﷺ dan bertanya apakah putranya masuk surga sehingga ia bisa bersabar.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Rasulullah ﷺ menenangkannya bahwa surga memiliki banyak tingkatan, dan Haritsah telah menempati Surga Firdaus yang tertinggi.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "يَا أُمَّ حَارِثَةَ، إِنَّهَا جِنَانٌ فِي الْجَنَّةِ، وَإِنَّ ابْنَكِ أَصَابَ الْفِرْدَوْسَ الأَعْلَى",
+    "terjemah": "Wahai Ummu Haritsah, sesungguhnya surga itu ada banyak tingkatan, dan sungguh putramu telah meraih Surga Firdaus yang tertinggi.",
+    "sumber": "HR. Bukhari no. 2809",
+    "derajat": "shahih",
+    "penilai": "Imam Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:2809"
+   },
+   "faedah": "Ketulusan niat berjuang di jalan Allah mengantarkan seseorang ke derajat surga yang paling mulia.",
+   "latar_faedah": "langit",
+   "tema": [
+    "syahid",
+    "surga firdaus",
+    "perang badar"
+   ],
+   "id": "ep037-01",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini shahih dan mu'tabar. Dalam riwayat Al-Bukhari dan kitab-kitab sirah (seperti At-Tabaqat Ibn Sa'd dan Al-Isti'ab), Haritsah bin Suraqah radhiyallahu 'anhu masih belia dan keluar sebagai 'nazzaran' (melihat/menyaksikan jalannya perang dari ketinggian). Beliau terkena anak panah nyasar (sahm gharb) di tenggorokannya saat sedang minum di kolam/penampungan air Badar dan menjadi syahid pertama dari kaum Anshar.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAK4GNjUyE_wghMGI80WbgaB_rfNFsDIeslAqPgeejCsgH0fBCp7-Fqvo-hYWCsFlpnN4pIHh8sQMhY6eOwZt7wDw-7JaKH8XkpufwbEX0g2mKYI2tRKXPGlqJPoVi1Fnh",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw5GWDhpmrVSiyPgm4Fr85bGRkD4rCNhwHxkoPlLKluTrv0EuuyVmPdzG2wtjbbZu6BQ0_7TZQLcntHMGbqpZi2uEsmOwRXNkfVJSZS5_AMhsaQgotRMDjCDsbifXpRd0UIga3olJyMUps8wVHHQqgi6QPGcrPJ45n9JGYUteQaaOn9ky_kChBeRmorE8uZVsz6ACO51RLmtbcKrFal0RHvUTRE7VA99StTXthfZv6cDnwJPfPPZwWtBFapmEmmJyXi-uyM8SUcRXelKQl38ufbe1MZuIzLAKwaT3ITsb-gcCB80pNL3Htw7l4",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLQZOwmw1Je4oby-EekIPG0W8D_H4qOFY70hvimYVaxoxBETzlOZHqj0YWk3uFjie36t49I490Yv8N_LZmx6LemF1VTbMgccUWhrbKLHUnDXbvAxGCUbOuev4Z8xLKCmaiOQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw5GWDhpmrVSiyPgm4Fr85bGRkD4rCNhwHxkoPlLKluTrv0EuuyVmPdzG2wtjbbZu6BQ0_7TZQLcntHMGbqpZi2uEsmOwRXNkfVJSZS5_AMhsaQgotRMDjCDsbifXpRd0UIga3olJyMUps8wVHHQqgi6QPGcrPJ45n9JGYUteQaaOn9ky_kChBeRmorE8uZVsz6ACO51RLmtbcKrFal0RHvUTRE7VA99StTXthfZv6cDnwJPfPPZwWtBFapmEmmJyXi-uyM8SUcRXelKQl38ufbe1MZuIzLAKwaT3ITsb-gcCB80pNL3Htw7l4",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAK4GNjUyE_wghMGI80WbgaB_rfNFsDIeslAqPgeejCsgH0fBCp7-Fqvo-hYWCsFlpnN4pIHh8sQMhY6eOwZt7wDw-7JaKH8XkpufwbEX0g2mKYI2tRKXPGlqJPoVi1Fnh",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw5GWDhpmrVSiyPgm4Fr85bGRkD4rCNhwHxkoPlLKluTrv0EuuyVmPdzG2wtjbbZu6BQ0_7TZQLcntHMGbqpZi2uEsmOwRXNkfVJSZS5_AMhsaQgotRMDjCDsbifXpRd0UIga3olJyMUps8wVHHQqgi6QPGcrPJ45n9JGYUteQaaOn9ky_kChBeRmorE8uZVsz6ACO51RLmtbcKrFal0RHvUTRE7VA99StTXthfZv6cDnwJPfPPZwWtBFapmEmmJyXi-uyM8SUcRXelKQl38ufbe1MZuIzLAKwaT3ITsb-gcCB80pNL3Htw7l4"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana seseorang bisa meraih Surga Firdaus tertinggi tanpa sempat menebaskan pedang?",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "sword",
+      "paradise",
+      "sky"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Haritsah radhiyallahu 'anhu bertugas memantau medan Badar dari kejauhan bersama rombongan pengawas.",
+      "label": "Memantau dari kejauhan",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "mountain",
+       "sand",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Saat sedang minum air, tiba-tiba anak panah nyasar mengenai lehernya hingga gugur syahid.",
+      "label": "Gugur saat minum air",
+      "ikon": [
+       "gelas",
+       "tetes_air"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "water",
+       "cup",
+       "arrow"
+      ]
+     },
+     {
+      "narasi": "Sang ibu datang cemas menemui Rasulullah ﷺ dan bertanya apakah putranya masuk surga.",
+      "label": "Pertanyaan cemas sang ibu",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "heart",
+       "tent",
+       "tears"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ menenangkannya bahwa surga memiliki banyak tingkatan, dan Haritsah meraih Firdaus tertinggi.",
+      "label": "Meraih Firdaus tertinggi",
+      "ikon": [
+       "bintang",
+       "cahaya"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "garden",
+       "light",
+       "river"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Ketulusan niat berjuang di jalan Allah mengantarkan kita ke derajat surga paling mulia.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "heart",
+      "lamp",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Niat yang tulus selalu bernilai agung di sisi Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhDYkiTB2-S/",
+   "fb": "https://www.facebook.com/reel/2115681372420109",
+   "yt": "https://youtube.com/shorts/D0tCgGMFFAM",
+   "waktu_posting": "2026-12-17T14:24:10"
+  },
+  {
+   "menit": "06:14",
+   "judul_hook": "Doa Abu Jahal Membinasakan Dirinya",
+   "narasi_hook": "Pernahkah Anda melihat doa keburukan justru menghancurkan si pendoa sendiri?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Sebelum pertempuran Badar memuncak, Abu Jahal dengan penuh percaya diri memanjatkan doa kepada Allah di hadapan pasukannya.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Ia memohon agar Allah membinasakan siapa pun di antara kedua pihak yang paling memutuskan tali silaturahmi dan membawa ajaran baru.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Abu Jahal menuduh Rasulullah ﷺ, padahal kaum musyrikinlah yang menganiaya kerabat mereka sendiri dan menyimpang dari ajaran Nabi Ibrahim.",
+     "latar": "kabah"
+    },
+    {
+     "narasi": "Allah mengabulkan doa tersebut secara terbalik, hingga Abu Jahal dan para pembesar Quraisy binasa di Badar.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "إِن تَسْتَفْتِحُوا۟ فَقَدْ جَآءَكُمُ ٱلْفَتْحُ ۖ وَإِن تَنتَهُوا۟ فَهُوَ خَيْرٌ لَّكُمْ",
+    "terjemah": "Jika kamu meminta keputusan, maka sesungguhnya keputusan itu telah datang kepadamu; dan jika kamu berhenti, maka itulah yang lebih baik bagimu.",
+    "sumber": "QS. Al-Anfal: 19",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Berhati-hatilah dalam berdoa, karena kedurhakaan dan kezaliman akan berbalik menghancurkan pelakunya sendiri.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "doa abu jahal",
+    "azab",
+    "keadilan allah"
+   ],
+   "id": "ep037-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "09:24",
+   "judul_hook": "Doa Menangis Rasulullah di Badar",
+   "narasi_hook": "Seberapa gigih Rasulullah ﷺ memohon kemenangan saat pasukan muslim kalah jumlah?",
+   "latar_hook": "tenda",
+   "adegan": [
+    {
+     "narasi": "Di tenda al-'Arisy, Rasulullah ﷺ bersama Abu Bakar radhiyallahu 'anhu menatap gentingnya pasukan muslim yang hanya tiga ratusan orang melawan seribu musuh.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Beliau mengangkat kedua tangannya begitu tinggi memohon pertolongan Allah hingga selendang beliau terjatuh dari kedua pundaknya.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Rasulullah ﷺ merintih bahwa jika pasukan kecil ini binasa, tidak akan ada lagi yang menyembah Allah di muka bumi.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Abu Bakar radhiyallahu 'anhu yang merasa iba merapikan selendang beliau dan meyakinkan bahwa Allah pasti menepati janji-Nya.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "اللَّهُمَّ إِنْ تَهْلِكْ هَذِهِ الْعِصَابَةُ مِنْ أَهْلِ الإِسْلاَمِ لاَ تُعْبَدْ فِي الأَرْضِ",
+    "terjemah": "Ya Allah, jika kelompok dari pemeluk Islam ini binasa, Engkau tidak akan disembah lagi di muka bumi.",
+    "sumber": "HR. Muslim no. 1763",
+    "derajat_kata_ustadz": "Shahih (riwayat Muslim)",
+    "dari_video": true
+   },
+   "faedah": "Berdoalah dengan sungguh-sungguh dan merendahkan diri sepenuhnya saat menghadapi ujian hidup terberat.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "doa nabi",
+    "tawakal",
+    "perang badar"
+   ],
+   "id": "ep037-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "13:13",
+   "judul_hook": "Sujud Panjang di Tengah Peperangan",
+   "narasi_hook": "Apa yang dilakukan Rasulullah ﷺ ketika denting pedang perang Badar berkecamuk?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Ali bin Abi Thalib radhiyallahu 'anhu berkisah bahwa setelah bertempur sejenak di medan Badar, ia bergegas kembali untuk melihat keadaan Nabi ﷺ.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Ali mendapati Rasulullah ﷺ sedang bersujud khusyuk dan tidak henti-hentinya mengulang doa: 'Ya Hayyu Ya Qayyum'.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Ali kembali lagi ke kancah pertempuran, lalu berulang kali menengok Rasulullah ﷺ di sela-sela peperangan.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Nabi ﷺ tetap dalam posisi sujud yang sama, mengetuk pintu langit dengan nama-nama Allah yang agung hingga pertolongan turun.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "فَجِئْتُ فَإِذَا هُوَ سَاجِدٌ يَقُولُ: يَا حَيُّ يَا قَيُّومُ، لَا يَزِيدُ عَلَيْهَا",
+    "terjemah": "Maka aku datang dan mendapati beliau sedang bersujud sambil mengucapkan: 'Wahai Dzat Yang Maha Hidup, wahai Dzat Yang Maha Berdiri Sendiri', beliau tidak menambah doa selain itu.",
+    "sumber": "HR. Ahmad no. 1161",
+    "derajat_kata_ustadz": "Sanadnya hasan",
+    "dari_video": true
+   },
+   "faedah": "Jadikan sujud dan zikir sebagai tempat terkuat memohon perlindungan di saat genting.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "sujud",
+    "asmaul husna",
+    "zikir"
+   ],
+   "id": "ep037-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "18:20",
+   "judul_hook": "Membuang Kurma Demi Meraih Surga",
+   "narasi_hook": "Sanggupkah kita meninggalkan kenikmatan dunia demi surga yang dijanjikan Allah?",
+   "latar_hook": "kebun",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ mengobarkan semangat para sahabat bahwa siapa pun yang gugur dengan sabar dan pantang mundur niscaya masuk surga.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Nabi ﷺ menyeru kaum muslimin bangkit menuju surga yang terbentang seluas langit dan bumi.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Mendengar seruan itu, Umair bin al-Humam radhiyallahu 'anhu merasa kagum dan sangat mendambakan menjadi penghuninya.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Saat memakan kurma bekalnya, Umair merasa hidupnya terlalu lama jika menunggu kurma habis, lalu ia membuangnya dan maju hingga syahid.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "قُومُوا إِلَى جَنَّةٍ عَرْضُهَا السَّمَوَاتُ وَالأَرْضُ",
+    "terjemah": "Bangkitlah kalian menuju surga yang luasnya seluas langit dan bumi!",
+    "sumber": "HR. Muslim no. 1901",
+    "derajat_kata_ustadz": "Shahih (riwayat Muslim)",
+    "dari_video": true
+   },
+   "faedah": "Kerinduan sejati pada akhirat melahirkan keberanian besar untuk mengorbankan kenikmatan duniawi.",
+   "latar_faedah": "kebun",
+   "tema": [
+    "umair bin humam",
+    "syahid",
+    "kerinduan surga"
+   ],
+   "id": "ep037-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "25:12",
+   "judul_hook": "Bekas Luka Pedang Sang Pahlawan",
+   "narasi_hook": "Tahukah Anda sedalam apa pengorbanan sahabat Nabi ﷺ di medan laga?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Zubair bin al-Awwam radhiyallahu 'anhu dikenal sebagai salah satu kesatria paling tangguh yang bertempur gagah berani di Perang Badar.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Putranya, Urwah bin az-Zubair, menuturkan bahwa di tubuh ayahnya terdapat tiga bekas luka sayatan pedang yang sangat dalam.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Dua luka sayatan pedang didapatkannya saat Perang Badar, dan satu sayatan lagi saat Perang Yarmuk.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Lubang luka di pundak Zubair begitu lebar, hingga Urwah kecil pernah memasukkan jari-jemarinya ke dalam bekas luka tersebut.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "كَانَ فِي الزُّبَيْرِ ثَلَاثُ ضَرَبَاتٍ بِالسَّيْفِ إِحْدَاهُنَّ فِي عَاتِقِهِ إِنْ كُنْتُ لَأُدْخِلُ أَصَابِعِي فِيهَا",
+    "terjemah": "Pada tubuh Az-Zubair ada tiga bekas tebasan pedang, salah satunya di pundaknya yang mana aku pernah memasukkan jari-jariku ke dalamnya.",
+    "sumber": "HR. Bukhari no. 3975",
+    "derajat_kata_ustadz": "Shahih (riwayat Al-Bukhari)",
+    "dari_video": true
+   },
+   "faedah": "Kehormatan dan kemuliaan seorang mukmin diraih melalui kesabaran menanggung beratnya perjuangan.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "zubair bin awwam",
+    "pengorbanan",
+    "keberanian"
+   ],
+   "id": "ep037-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "26:26",
+   "judul_hook": "Rahasia Doa Mustajab Sa'ad",
+   "narasi_hook": "Kapan pertama kali doa Sa'ad bin Abi Waqqas menjadi selalu terkabul?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Sa'ad bin Abi Waqqas radhiyallahu 'anhu dikenal luas sebagai sahabat yang doanya selalu diijabah oleh Allah.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Ketika ditanya sejak kapan keistimewaan itu bermula, Sa'ad menceritakan momen berharganya pada hari Perang Badar.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Sa'ad membentangkan busur dan memanah musuh tepat di depan Rasulullah ﷺ sambil berdoa agar musuh digetarkan hatinya.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Mendengar permohonan itu, Rasulullah ﷺ langsung mendoakan agar Allah mengabulkan doa Sa'ad, dan sejak hari itu doanya tak pernah tertolak.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "اللَّهُمَّ اسْتَجِبْ لِسَعْدٍ",
+    "terjemah": "Ya Allah, kabulkanlah doa untuk Sa'ad.",
+    "sumber": "HR. At-Thabrani dalam Al-Mu'jam Al-Kabir",
+    "derajat_kata_ustadz": "Sanadnya hasan",
+    "dari_video": true
+   },
+   "faedah": "Doa yang diaminkan Rasulullah ﷺ dan diniatkan membela kebenaran memiliki kekuatan luar biasa.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "saad bin abi waqqas",
+    "doa mustajab",
+    "sahabat"
+   ],
+   "id": "ep037-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "34:16",
+   "judul_hook": "Malaikat Turun Bertempur di Badar",
+   "narasi_hook": "Bagaimana dahsyatnya saat malaikat ikut bertempur langsung di medan Badar?",
+   "latar_hook": "langit",
+   "adegan": [
+    {
+     "narasi": "Seorang sahabat mengejar musyrik di Badar, lalu tiba-tiba mendengar lecutan cambuk di atas kepalanya dan seruan penunggang kuda: 'Majulah, Haizum!'.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Seketika musuh di depannya tersungkur mati dengan luka cambuk kehijauan dan hidung terbelah sebelum pedang sahabat mengenainya.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Sahabat itu menceritakan peristiwa ajaib tersebut kepada Rasulullah ﷺ, dan beliau membenarkan bahwa itu adalah bantuan malaikat dari langit ketiga.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Malaikat Jibril 'alaihissalam pun turun memegang kendali kudanya dengan debu pertempuran di giginya demi membela kaum mukminin.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "صَدَقْتَ ذَلِكَ مِنْ مَدَدِ السَّمَاءِ الثَّالِثَةِ",
+    "terjemah": "Engkau benar, itu adalah bagian dari bantuan malaikat dari langit yang ketiga.",
+    "sumber": "HR. Muslim no. 1763",
+    "derajat_kata_ustadz": "Shahih (riwayat Muslim)",
+    "dari_video": true
+   },
+   "faedah": "Pertolongan Allah yang tak terduga selalu nyata bagi hamba yang beriman dan bertakwa.",
+   "latar_faedah": "langit",
+   "tema": [
+    "bantuan malaikat",
+    "mukjizat badar",
+    "pertolongan allah"
+   ],
+   "id": "ep037-08",
+   "status": "Belum"
+  }
+ ]
+}
