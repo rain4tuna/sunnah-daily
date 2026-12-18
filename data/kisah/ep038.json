@@ -144,12 +144,13 @@
     }
    ],
    "dalil": {
-    "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Kisah Zubair bin al-Awwam menombak mata Ubaidah bin Sa'id di Perang Badar.",
+    "jenis": "atsar",
+    "arab": "قَالَ الزُّبَيْرُ: لَقِيتُ يَوْمَ بَدْرٍ عُبَيْدَةَ بْنَ سَعِيدٍ... وَهُوَ مُدَجَّجٌ، لَا يُرَى مِنْهُ إِلَّا عَيْنَاهُ... فَطَعَنْتُهُ فِي عَيْنِهِ فَمَاتَ... وَضَعْتُ رِجْلِي عَلَيْهِ ثُمَّ تَمَطَّأْتُ، فَكَانَ الْجَهْدَ أَنْ نَزَعْتُهَا وَقَدِ انْثَنَى طَرَفَاهَا",
+    "terjemah": "Az-Zubair berkata: 'Aku berhadapan dengan Ubaidah bin Sa'id pada Perang Badar dalam kondisi mengenakan zirah besi rapat, tak terlihat darinya kecuali kedua matanya... Lalu aku menusuk tepat di matanya (dengan tombak pendek) hingga ia tewas... Sungguh aku menginjakkan kakiku di atas tubuhnya lalu menarik sekuat tenaga, hingga bersusah payah aku mencabutnya dan kedua ujungnya telah membengkok.'",
     "sumber": "HR. Bukhari no. 3998",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3998"
    },
    "faedah": "Keangkuhan dan persenjataan lengkap tak berdaya di hadapan ketepatan takdir Allah.",
    "latar_faedah": "kitab",
@@ -159,7 +160,85 @@
     "Perang Badar"
    ],
    "id": "ep038-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana menembus musuh berzirah besi rapat tanpa celah di medan laga?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "armor",
+      "shield"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di Perang Badar, Ubaidah berdiri angkuh mengenakan baju besi rapat yang hanya menampakkan kedua matanya.",
+      "label": "Musuh Berzirah Rapat",
+      "ikon": [
+       "tenda"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "tokoh": "berdiri",
+      "stiker": [
+       "armor",
+       "helmet"
+      ]
+     },
+     {
+      "narasi": "Zubair bin al-Awwam radhiyallahu 'anhu dengan cermat mengarahkan tombak pendek tepat ke celah matanya hingga musuh roboh seketika.",
+      "label": "Bidikan Tepat Sasaran",
+      "ikon": [
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "spear",
+       "target"
+      ]
+     },
+     {
+      "narasi": "Saking kuatnya tusukan takdir itu, Zubair harus menginjak tubuhnya untuk mencabut tombak yang sampai membengkok.",
+      "label": "Tombak Membengkok",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "spear",
+       "footstep"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kekuatan dan perlindungan terhebat di dunia tak akan mampu menolak ketetapan takdir Allah.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah penuh ibrah ini",
+     "narasi": "Bagikan kisah penuh ibrah ini. Takdir Allah selalu menembus segala perlindungan manusia. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhGPtC6hc3y/",
+   "fb": "https://www.facebook.com/reel/1500382098693046",
+   "yt": "https://youtube.com/shorts/xg5dlTSqWmo",
+   "waktu_posting": "2026-12-18T17:04:46"
   },
   {
    "menit": "12:31",

@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 330 video. Waktu dalam WIB, terbaru di atas.
+Total: 331 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 19 Dec 2026 00.04 | ep038-02 | Bidikan Maut Menembus Baju Besi | HR. Bukhari no. 3998 (shahih) | [IG](https://www.instagram.com/reel/DhGPtC6hc3y/) · [YouTube](https://youtube.com/shorts/xg5dlTSqWmo) · [FB](https://www.facebook.com/reel/1500382098693046) |
 | 18 Dec 2026 21.46 | ep038-01 | Saat Majikan Kejam Menemui Balasannya | HR. Bukhari no. 2301 (shahih) | [IG](https://www.instagram.com/reel/DhF_6rlwTIe/) · [YouTube](https://youtube.com/shorts/_JGYvSadd2g) · [FB](https://www.facebook.com/reel/2108082089973512) |
 | 18 Dec 2026 19.19 | h080 | Sedekah yang Tangan Kiri Tak Tahu | HR. Bukhari no. 660 dan Muslim no. 1031 (shahih) | [IG](https://www.instagram.com/reel/DhFvHY7B9Sq/) · [YouTube](https://youtube.com/shorts/8vrifjL6w88) · [FB](https://www.facebook.com/reel/1343170507933836) |
 | 18 Dec 2026 17.56 | ep037-08 | Malaikat Turun Bertempur di Badar | HR. Muslim no. 1763 (shahih) | [IG](https://www.instagram.com/reel/DhFlneQikfA/) · [YouTube](https://youtube.com/shorts/XNxw84SzJ4o) · [FB](https://www.facebook.com/reel/1940906553558148) |
