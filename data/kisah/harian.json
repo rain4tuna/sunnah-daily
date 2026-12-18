@@ -9651,7 +9651,98 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu membayangkan sedekah yang bahkan tangan kirimu sendiri tidak tahu?",
+     "ikon": [
+      "koin"
+     ],
+     "ilustrasi": "sedekah",
+     "stiker": [
+      "coins",
+      "gold"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ mengabarkan tujuh golongan yang dinaungi Allah pada hari kiamat tanpa ada naungan lain.",
+      "label": "Tujuh Golongan Dinaungi Allah",
+      "ikon": [
+       "matahari",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "light",
+       "horizon"
+      ]
+     },
+     {
+      "narasi": "Salah satunya adalah orang yang bersedekah secara tersembunyi, hingga tangan kirinya tak tahu apa yang diinfakkan tangan kanannya.",
+      "label": "Sedekah Teramat Rahasia",
+      "ikon": [
+       "koin",
+       "kunci"
+      ],
+      "ilustrasi": "sedekah",
+      "tokoh": "berbagi",
+      "stiker": [
+       "coins",
+       "treasure",
+       "lock"
+      ]
+     },
+     {
+      "narasi": "Sedekah ini dirahasiakan serapat mungkin tanpa dipamerkan, sebab cukup Allah yang Maha Tahu.",
+      "label": "Cukup Allah Mengetahui",
+      "ikon": [
+       "lentera",
+       "pintu"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdiri",
+      "stiker": [
+       "lantern",
+       "night",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Dengan begitu hati lebih terjaga, karena yang dicari hanyalah ridha Allah, bukan pujian manusia.",
+      "label": "Menjaga Ketulusan Hati",
+      "ikon": [
+       "hati",
+       "timbangan"
+      ],
+      "ilustrasi": "hati",
+      "tokoh": "berdoa",
+      "stiker": [
+       "heart",
+       "scale",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari sisihkan sedekah rahasia hari ini, cukup Allah saja yang tahu.",
+     "ikon": [
+      "koin"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berbagi",
+     "stiker": [
+      "coins",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Rahasiakan sedekahmu hanya untuk-Nya. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "glossy"
   }
  ]
 }
