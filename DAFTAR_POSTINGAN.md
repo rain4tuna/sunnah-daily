@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 329 video. Waktu dalam WIB, terbaru di atas.
+Total: 330 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 18 Dec 2026 21.46 | ep038-01 | Saat Majikan Kejam Menemui Balasannya | HR. Bukhari no. 2301 (shahih) | [IG](https://www.instagram.com/reel/DhF_6rlwTIe/) · [YouTube](https://youtube.com/shorts/_JGYvSadd2g) · [FB](https://www.facebook.com/reel/2108082089973512) |
 | 18 Dec 2026 19.19 | h080 | Sedekah yang Tangan Kiri Tak Tahu | HR. Bukhari no. 660 dan Muslim no. 1031 (shahih) | [IG](https://www.instagram.com/reel/DhFvHY7B9Sq/) · [YouTube](https://youtube.com/shorts/8vrifjL6w88) · [FB](https://www.facebook.com/reel/1343170507933836) |
 | 18 Dec 2026 17.56 | ep037-08 | Malaikat Turun Bertempur di Badar | HR. Muslim no. 1763 (shahih) | [IG](https://www.instagram.com/reel/DhFlneQikfA/) · [YouTube](https://youtube.com/shorts/XNxw84SzJ4o) · [FB](https://www.facebook.com/reel/1940906553558148) |
 | 18 Dec 2026 16.05 | ep037-06 | Bekas Luka Pedang Sang Pahlawan | HR. Bukhari no. 3975 (perkataan Urwah bin az-Zubair) (shahih) | [IG](https://www.instagram.com/reel/DhFY81zp8Wv/) · [YouTube](https://youtube.com/shorts/vgk1FTx34oo) · [FB](https://www.facebook.com/reel/29451370604543278) |
