@@ -261,11 +261,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "كِلَاكُمَا قَتَلَهُ",
-    "terjemah": "Kalian berdua telah membunuhnya.",
+    "arab": "...فَنَظَرَ فِي السَّيْفَيْنِ فَقَالَ: «كِلَاكُمَا قَتَلَهُ»...",
+    "terjemah": "...Lalu beliau (Nabi ﷺ) melihat kedua pedang tersebut dan bersabda, 'Kalian berdua telah membunuhnya'...",
     "sumber": "HR. Bukhari no. 3141, HR. Muslim no. 1752",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari & Imam Muslim",
+    "rujukan": "https://sunnah.com/bukhari:3141"
    },
    "faedah": "Cinta sejati kepada Rasulullah ﷺ melahirkan keberanian besar membela kehormatan beliau.",
    "latar_faedah": "kitab",
@@ -275,7 +276,84 @@
     "Perang Badar"
    ],
    "id": "ep038-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa dua remaja nekat memburu Abu Jahal di tengah berkecamuknya Perang Badar?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "storm",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Berdiri di samping Abdurrahman bin Auf radhiyallahu 'anhu, mereka berbisik mencari sosok yang kerap mencaci Rasulullah ﷺ.",
+      "label": "Mencari Musuh Rasulullah",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "footprint",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Bersumpah pantang mundur, mereka langsung melesat begitu gembong Quraisy itu ditunjukkan, lalu menumbangkannya bertubi-tubi.",
+      "label": "Melesat Tumbangkan Musuh",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sword",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ pun memeriksa pedang mereka dan membenarkan bahwa kedua pemuda itulah yang berhasil merobohkannya.",
+      "label": "Pembenaran Rasulullah",
+      "ikon": [
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "sword",
+       "star"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Cinta sejati kepada Rasulullah ﷺ akan melahirkan keberanian besar dalam membela kemuliaan beliau.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini",
+     "narasi": "Simpan video penuh teladan ini agar cinta kita pada Nabi ﷺ kian membara. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhGewkiBf-I/",
+   "fb": "https://www.facebook.com/reel/2784689238591666",
+   "yt": "https://youtube.com/shorts/k6DGotVhslA",
+   "waktu_posting": "2026-12-18T19:16:00"
   },
   {
    "menit": "17:21",
