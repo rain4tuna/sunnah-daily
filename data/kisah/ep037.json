@@ -802,7 +802,7 @@
     "pertolongan allah"
    ],
    "id": "ep037-08",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Adegan 1-3 sesuai riwayat Ibnu Abbas di Muslim no. 1763 (sahabat Anshar, seruan 'aqdim Haizum', hidung musyrik remuk dan wajahnya terbelah seperti bekas cambuk lalu menghijau). Adegan 4 ('debu di gigi Jibril') bersumber dari kitab sirah tanpa sanad shahih dan menggambarkan wajah malaikat; diganti dengan lafaz Bukhari no. 3995: 'Ini Jibril memegang kepala kudanya, lengkap dengan perlengkapan perang.'",
@@ -810,7 +810,91 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu membayangkan dahsyatnya saat para malaikat turun langsung bertempur di Perang Badar?",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "sky",
+      "cloud"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat seorang sahabat mengejar musuh, tiba-tiba terdengar lecutan cambuk dan seruan penunggang kuda gaib.",
+      "label": "Suara Cambuk di Langit",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "whip",
+       "wind"
+      ]
+     },
+     {
+      "narasi": "Seketika musuh di depannya tersungkur dengan luka cambukan menghijau di wajahnya.",
+      "label": "Musuh Tersungkur Tiba-Tiba",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "panik",
+      "stiker": [
+       "ground",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ membenarkan peristiwa itu, bahwa bantuan tersebut datang dari malaikat langit ketiga.",
+      "label": "Bantuan dari Langit Ketiga",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "light",
+       "sky"
+      ]
+     },
+     {
+      "narasi": "Nabi ﷺ juga menyaksikan Malaikat Jibril hadir memegang kudanya dengan perlengkapan perang lengkap.",
+      "label": "Kesiapan Jibril di Badar",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "shield",
+       "helmet"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Pertolongan Allah yang tak terduga selalu nyata bagi hamba yang beriman dan bertakwa.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang.",
+     "narasi": "Simpan video ini sekarang. Bantuan langit selalu nyata bagi orang beriman. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhFlneQikfA/",
+   "fb": "https://www.facebook.com/reel/1940906553558148",
+   "yt": "https://youtube.com/shorts/XNxw84SzJ4o",
+   "waktu_posting": "2026-12-18T10:56:39"
   }
  ]
 }
