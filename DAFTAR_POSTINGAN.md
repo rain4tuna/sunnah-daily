@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 332 video. Waktu dalam WIB, terbaru di atas.
+Total: 333 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 19 Dec 2026 05.38 | ep038-04 | Inilah Hakikat Keberanian Sejati Sahabat | Adz-Dzahabi, Siyar A'lam An-Nubala' (1/251) | [IG](https://www.instagram.com/reel/DhG16RfihzA/) · [YouTube](https://youtube.com/shorts/5Yb5ZAhPATw) · [FB](https://www.facebook.com/reel/3514656418696028) |
 | 19 Dec 2026 02.16 | ep038-03 | Dua Remaja Pemburu Abu Jahal | HR. Bukhari no. 3141, HR. Muslim no. 1752 (shahih) | [IG](https://www.instagram.com/reel/DhGewkiBf-I/) · [YouTube](https://youtube.com/shorts/k6DGotVhslA) · [FB](https://www.facebook.com/reel/2784689238591666) |
 | 19 Dec 2026 00.04 | ep038-02 | Bidikan Maut Menembus Baju Besi | HR. Bukhari no. 3998 (shahih) | [IG](https://www.instagram.com/reel/DhGPtC6hc3y/) · [YouTube](https://youtube.com/shorts/xg5dlTSqWmo) · [FB](https://www.facebook.com/reel/1500382098693046) |
 | 18 Dec 2026 21.46 | ep038-01 | Saat Majikan Kejam Menemui Balasannya | HR. Bukhari no. 2301 (shahih) | [IG](https://www.instagram.com/reel/DhF_6rlwTIe/) · [YouTube](https://youtube.com/shorts/_JGYvSadd2g) · [FB](https://www.facebook.com/reel/2108082089973512) |

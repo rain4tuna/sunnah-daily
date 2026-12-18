@@ -376,11 +376,12 @@
    ],
    "dalil": {
     "jenis": "ulama",
-    "arab": "هَذِهِ وَاللَّهِ الشَّجَاعَةُ",
-    "terjemah": "Inilah, demi Allah, keberanian yang sesungguhnya.",
-    "sumber": "Siyar A'lam An-Nubala (Imam Adz-Dzahabi)",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "arab": "هَذِهِ -وَاللَّهِ- الشَّجَاعَةُ، لَا كَآخَرَ مِنْ خَدْشٍ بِسَهْمٍ يَنْقَطِعُ قَلْبُهُ، وَتَخُورُ قِوَاهُ",
+    "terjemah": "Inilah, demi Allah, keberanian sejati; bukan seperti orang lain yang baru tergores sebutir anak panah hatinya sudah ciut dan kekuatannya sirna.",
+    "sumber": "Adz-Dzahabi, Siyar A'lam An-Nubala' (1/251)",
+    "derajat": "",
+    "penilai": "",
+    "rujukan": "https://www.islamweb.net/ar/library/content/60/2019/معاذ-بن-عمرو-بن-الجموح"
    },
    "faedah": "Totalitas sahabat dalam memperjuangkan agama melampaui batas rasa sakit fisik.",
    "latar_faedah": "kitab",
@@ -390,7 +391,103 @@
     "Perang Badar"
    ],
    "id": "ep038-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Sanggupkah seseorang terus bertempur di medan perang saat tangannya tergantung putus?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "battlefield",
+      "sword",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di Perang Badar, pundak Mu'adz bin 'Amr tertebas pedang hingga tangannya putus dan hanya bergelantungan kulit.",
+      "label": "Tangan Putus di Badar",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "sword",
+       "sand",
+       "armor"
+      ]
+     },
+     {
+      "narasi": "Bukannya mundur, beliau tetap bertempur seharian sambil menyeret tangannya yang terus mengganggu pergerakannya.",
+      "label": "Tetap Bertempur Seharian",
+      "ikon": [
+       "matahari"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "ground",
+       "shield"
+      ]
+     },
+     {
+      "narasi": "Mu'adz lalu menginjak tangan itu dan menariknya sekuat tenaga hingga terlepas demi terus berjuang.",
+      "label": "Melepas Tangan Tergantung",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "footprint",
+       "stone",
+       "dust"
+      ]
+     },
+     {
+      "narasi": "Imam Adz-Dzahabi memujinya sebagai hakikat keberanian sejati yang tak gentar oleh rasa sakit.",
+      "label": "Pujian Keberanian Sejati",
+      "ikon": [
+       "kitab",
+       "pena"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "quill",
+       "parchment"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari teladani totalitas para sahabat yang mendahulukan perjuangan agama di atas rasa sakit fisik.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light",
+      "path"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah penuh keteguhan ini",
+     "narasi": "Bagikan kisah penuh keteguhan ini. Bukti nyata keberanian sejati pembela kebenaran. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhG16RfihzA/",
+   "fb": "https://www.facebook.com/reel/3514656418696028",
+   "yt": "https://youtube.com/shorts/5Yb5ZAhPATw",
+   "waktu_posting": "2026-12-18T22:38:22"
   },
   {
    "menit": "22:40",
