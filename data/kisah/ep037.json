@@ -496,7 +496,7 @@
     "kerinduan surga"
    ],
    "id": "ep037-05",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Kalimat 'siapa pun yang gugur dengan sabar dan pantang mundur niscaya masuk surga' pada hari Badar tidak ada di riwayat Muslim no. 1901 (berasal dari kitab sirah Ibnu Ishaq tanpa sanad shahih), jadi adegan pertama diganti sesuai lafaz Muslim. Sisa kisah Umair bin al-Humam (kagum 'bakh bakh', membuang kurma karena hidup terasa terlalu lama, lalu bertempur hingga gugur) sesuai Muslim no. 1901.",
@@ -504,7 +504,80 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Sanggupkah kita membuang kenikmatan dunia demi surga yang seluas langit dan bumi?",
+     "ikon": [
+      "kurma"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "date fruit",
+      "sky"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di Badar, saat musuh mendekat, Rasulullah ﷺ menyeru para sahabat bangkit menuju surga seluas langit dan bumi.",
+      "label": "Seruan Meraih Surga",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "desert",
+       "sunrise"
+      ]
+     },
+     {
+      "narasi": "Mendengar kabar gembira itu, Umair bin al-Humam radhiyallahu 'anhu sangat takjub dan rindu menjadi penghuninya.",
+      "label": "Kerinduan Akan Surga",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Sambil memegang kurma, ia merasa hidup terlalu lama jika menunggu kurma habis, lalu membuangnya dan maju berjuang hingga syahid.",
+      "label": "Tinggalkan Kesenangan Dunia",
+      "ikon": [
+       "kurma",
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "date fruit",
+       "footsteps"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kerinduan sejati pada akhirat melahirkan keberanian besar untuk mengorbankan kenikmatan duniawi.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "scale",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini.",
+     "narasi": "Simpan video penuh teladan ini. Utamakanlah negeri akhirat yang abadi di atas kesenangan fana. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhEl5O4zi4b/",
+   "fb": "https://www.facebook.com/reel/1169473219311207",
+   "yt": "https://youtube.com/shorts/BWgltExXtxY",
+   "waktu_posting": "2026-12-18T01:39:48"
   },
   {
    "menit": "25:12",
