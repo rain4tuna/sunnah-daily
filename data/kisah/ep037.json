@@ -619,7 +619,7 @@
     "keberanian"
    ],
    "id": "ep037-06",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -627,7 +627,90 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Sedalam apa pengorbanan sahabat Nabi ﷺ saat membela kebenaran di medan laga?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "stiker": [
+      "mountain",
+      "footprints"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Zubair bin al-Awwam radhiyallahu 'anhu adalah kesatria tangguh yang bertempur gagah berani di Perang Badar.",
+      "label": "Kesatria Tangguh Perang Badar",
+      "ikon": [
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunrise",
+       "shield"
+      ]
+     },
+     {
+      "narasi": "Putranya, Urwah, menuturkan ada tiga bekas luka sayatan pedang yang sangat dalam di tubuh ayahnya.",
+      "label": "Tiga Bekas Sayatan Pedang",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "scroll",
+       "quill"
+      ]
+     },
+     {
+      "narasi": "Dua sayatan didapat saat Perang Badar, dan satu lagi di Perang Yarmuk.",
+      "label": "Perang Badar dan Yarmuk",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "sandstorm",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Bahkan luka di pundaknya begitu lebar, hingga jari Urwah kecil pernah masuk ke dalamnya.",
+      "label": "Luka Perjuangan yang Nyata",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "home",
+       "rug"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kemuliaan sejati seorang mukmin lahir dari kesabaran memikul beratnya perjuangan di jalan Allah.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "light",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini",
+     "narasi": "Simpan video penuh teladan ini agar kita selalu ingat besarnya pengorbanan para sahabat. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhFY81zp8Wv/",
+   "fb": "https://www.facebook.com/reel/29451370604543278",
+   "yt": "https://youtube.com/shorts/vgk1FTx34oo",
+   "waktu_posting": "2026-12-18T09:05:45"
   },
   {
    "menit": "26:26",
