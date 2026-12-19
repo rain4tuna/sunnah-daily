@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 334 video. Waktu dalam WIB, terbaru di atas.
+Total: 335 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 19 Dec 2026 15.59 | ep038-07 | Rasulullah Menyeru Penghuni Sumur Badar | HR. Bukhari no. 3976, HR. Muslim no. 2874 (shahih) | [IG](https://www.instagram.com/reel/DhH8-nkBf5Y/) · [YouTube](https://youtube.com/shorts/4wlAuHOFqR0) · [FB](https://www.facebook.com/reel/1068401989624977) |
 | 19 Dec 2026 08.24 | ep038-06 | Duka Tulus Seorang Anak Beriman | HR. Al-Hakim (no. 4995) dan Ibnu Hibban (no. 7088) (hasan) | [IG](https://www.instagram.com/reel/DhHI6bFBzLU/) · [YouTube](https://youtube.com/shorts/0SBX_Gki8yI) · [FB](https://www.facebook.com/reel/30035033979459415) |
 | 19 Dec 2026 05.38 | ep038-04 | Inilah Hakikat Keberanian Sejati Sahabat | Adz-Dzahabi, Siyar A'lam An-Nubala' (1/251) | [IG](https://www.instagram.com/reel/DhG16RfihzA/) · [YouTube](https://youtube.com/shorts/5Yb5ZAhPATw) · [FB](https://www.facebook.com/reel/3514656418696028) |
 | 19 Dec 2026 02.16 | ep038-03 | Dua Remaja Pemburu Abu Jahal | HR. Bukhari no. 3141, HR. Muslim no. 1752 (shahih) | [IG](https://www.instagram.com/reel/DhGewkiBf-I/) · [YouTube](https://youtube.com/shorts/k6DGotVhslA) · [FB](https://www.facebook.com/reel/2784689238591666) |

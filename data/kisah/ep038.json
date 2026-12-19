@@ -695,11 +695,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "مَا أَنْتُمْ بِأَسْمَعَ لِمَا أَقُولُ مِنْهُمْ، وَلَكِنَّهُمْ لَا يَسْتَطِيعُونَ أَنْ يُجِيبُوا",
-    "terjemah": "Kalian tidak lebih mendengar apa yang aku katakan daripada mereka, hanya saja mereka tidak mampu menjawab.",
+    "arab": "وَالَّذِي نَفْسِي بِيَدِهِ، مَا أَنْتُمْ بِأَسْمَعَ لِمَا أَقُولُ مِنْهُمْ، وَلَكِنَّهُمْ لَا يَقْدِرُونَ أَنْ يُجِيبُوا",
+    "terjemah": "Demi Dzat yang jiwaku berada di tangan-Nya, kalian tidak lebih mendengar apa yang aku katakan daripada mereka, hanya saja mereka tidak mampu menjawab.",
     "sumber": "HR. Bukhari no. 3976, HR. Muslim no. 2874",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/muslim:2874"
    },
    "faedah": "Janji balasan Allah di akhirat adalah kepastian yang tak dapat dihindari siapapun.",
    "latar_faedah": "kitab",
@@ -709,7 +710,87 @@
     "Perang Badar"
    ],
    "id": "ep038-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Rasulullah ﷺ berbicara kepada jasad musuh di dalam sumur Badar?",
+     "ikon": [
+      "sumur"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "well",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Usai kemenangan di Badar, Nabi ﷺ mendatangi sumur tempat jasad pembesar Quraisy dibuang, lalu memanggil nama mereka satu per satu.",
+      "label": "Menyeru di Mulut Sumur",
+      "ikon": [
+       "sumur",
+       "jejak"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "well",
+       "ground",
+       "sunrise"
+      ]
+     },
+     {
+      "narasi": "Umar radhiyallahu 'anhu terheran lalu bertanya, mengapa beliau berbicara kepada jasad yang sudah tiada bernyawa.",
+      "label": "Keheranan Sahabat",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lamp",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ menegaskan bahwa pendengaran mereka sama tajamnya dengan para sahabat, namun mereka sudah tidak sanggup lagi menjawab.",
+      "label": "Pendengaran Tak Kalah Tajam",
+      "ikon": [
+       "cahaya",
+       "timbangan"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "light",
+       "scale"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Setiap janji dan balasan dari Allah di akhirat kelak adalah kepastian nyata yang tak bisa kita hindari.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "quran",
+     "stiker": [
+      "scale",
+      "quran"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini untuk pengingat",
+     "narasi": "Simpan video ini untuk pengingat. Kematian membuka tabir kebenaran janji Rabb kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhH8-nkBf5Y/",
+   "fb": "https://www.facebook.com/reel/1068401989624977",
+   "yt": "https://youtube.com/shorts/4wlAuHOFqR0",
+   "waktu_posting": "2026-12-19T08:59:22"
   },
   {
    "menit": "41:12",
