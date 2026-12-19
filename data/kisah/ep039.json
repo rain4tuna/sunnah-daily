@@ -639,11 +639,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "أَمْ خُلِقُوا۟ مِنْ غَيْرِ شَىْءٍ أَمْ هُمُ ٱلْخَـٰلِقُونَ",
-    "terjemah": "Apakah mereka diciptakan tanpa sesuatu pun ataukah mereka yang menciptakan (diri mereka sendiri)?",
-    "sumber": "QS. At-Thur: 35",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ",
+    "terjemah": "Ataukah mereka diciptakan tanpa suatu pun (pencipta) ataukah mereka yang menciptakan (diri mereka sendiri)?",
+    "sumber": "QS. At-Tur: 35",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/sura/52/35"
    },
    "faedah": "Al-Qur'an memiliki mukjizat keindahan dan hujah yang mampu menembus hati siapapun.",
    "latar_faedah": "lentera",
@@ -653,7 +654,87 @@
     "kisah sahabat"
    ],
    "id": "ep039-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana sebuah ayat Al-Qur'an mampu meluluhkan hati seorang musyrik yang keras?",
+     "ikon": [
+      "quran"
+     ],
+     "ilustrasi": "quran",
+     "stiker": [
+      "holy book",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Jubair bin Muth'im tiba di Madinah untuk menebus kerabatnya yang tertawan seusai Perang Badar.",
+      "label": "Tiba di Madinah",
+      "ikon": [
+       "jejak",
+       "masjid"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "desert",
+       "city"
+      ]
+     },
+     {
+      "narasi": "Saat waktu Maghrib di masjid, ia mendengar Rasulullah ﷺ membacakan Surat At-Thur tentang penciptaan manusia.",
+      "label": "Mendengar Surat At-Thur",
+      "ikon": [
+       "masjid",
+       "lentera"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Jubair menuturkan jantungnya serasa hendak terbang, hingga cahaya iman mulai merasuk ke relung hatinya.",
+      "label": "Cahaya Iman Merasuk",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "rays"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Al-Qur'an menyimpan keindahan dan hujah kuat yang mampu menembus serta melembutkan hati siapa pun.",
+     "ikon": [
+      "kitab"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "book",
+      "glow"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini",
+     "narasi": "Simpan video penuh hikmah ini untuk merenungi dahsyatnya kalamullah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhJZLAGB9BS/",
+   "fb": "https://www.facebook.com/reel/2828115074356619",
+   "yt": "https://youtube.com/shorts/FlXXkPaRTco",
+   "waktu_posting": "2026-12-19T22:24:40"
   }
  ]
 }
