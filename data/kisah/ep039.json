@@ -431,11 +431,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
-    "terjemah": "Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan.",
+    "arab": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+    "terjemah": "Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan,",
     "sumber": "QS. Al-'Alaq: 1",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/surah/96/1"
    },
    "faedah": "Pendidikan dan literasi adalah bekal utama kejayaan dan peradaban umat Islam.",
    "latar_faedah": "kitab",
@@ -445,7 +446,18 @@
     "kebijaksanaan nabi"
    ],
    "id": "ep039-05",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Inti riwayat bahwa tawanan Badar yang tidak memiliki tebusan dibebaskan dengan mengajarkan baca tulis kepada anak-anak kaum Anshar bersumber dari hadits hasan riwayat Ibnu Abbas (HR. Ahmad no. 2216, Al-Baihaqi no. 12847; dihasankan Syu'aib Al-Arnauth). Namun, rincian batasan jumlah 'sepuluh anak' dan klausul 'hingga mahir' hanya datang dari riwayat mursal (terputus/lemah) 'Amir Asy-Sya'bi yang dicatat dalam Thabaqat Ibnu Sa'd (2/22).",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEblJI6NSCBKB2pUuN_bCP1nsiIU3aqTv5mnW9CCSmbGP29BA1m8sy1O55IO5JSyzZRswkcWfUt5KZzN6EBX5fL2aCsYYat1qGvc4XOb2jB786mh7z0sinVyGybSu9DBtAskLKw_jTOLpkWRkO8-D9nLPNeeixao1L1Qn-fEhRiNpRZpwtF7U3Aqb27sPvnLHdon51r8IAWhu2AKkmp1fWwNCWNx1-oVyauob29yLfAZnWSuE06QwF36OJcxTOgtf0oMI6CqN7m7_ajZ3mcXTlmGP57oLrLmnSnlj6WRrMv4eYvHSStELIHVEJbS9b14b-zrPe0PAonsJpRPtAGg3zx0MVCFAlp5YHuFX1Oa11TXjdm-T1qQF6MHOdz-2wKYqb8rzQDHpS8BF3Ngbq_Rvr_NQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvQrWBFK0XkEFtHfy1WhmrBgHutS0ttHkB6oV-F_S_V6u24C8SaaSobHfzxUhqhBxjYdAzgBxRrkRXbtb9CebmZAUj2YJC0Th4bi6XJgrDIPE1OKuyBvAcG9_MbLOatMUWMF3HEHbCinS4Jxwh-5g1",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGobCKz5n905kicVmnfH04apxP8Pa5ghko8oG1365tiANuCFLggiE_j23eFXe8uEtdOWo3BKaLxqMtl7_PawBD4ZAKU_W7sBJC4isLJ1M5D8lR_VQNyx5e8XkSn2lLC_art68Zue7K3TPml_9ZUjDS1DRkReXBdqEkrXpZpI1dCMhxaECWXgvMtKZr8eszGzJzXjO0ivOgqIph8JG_e17MsMSf1ybcdWYEW8W1iqL_7szjPhI2rE0gPwzl8_alCdi6e",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpUc03i73lHFOUCrkek2VJvUmLDxGZkGct660_w4zsDyIhxN0203TnAe5qRKjjEh9qh92jGk5I7hBi2q_fI5dqDAi7lXoJvH2QIBkNiQ-XltYWCEbzWeFMHRBQzbdy__6pvGggbQ=="
+    ]
+   },
+   "layak": false
   },
   {
    "menit": "34:33",
@@ -454,15 +466,15 @@
    "latar_hook": "gurun",
    "adegan": [
     {
-     "narasi": "Abu 'Azzah al-Jumahi tertawan di Badar dan memelas dibebaskan tanpa tebusan karena miskin serta memiliki banyak anak perempuan. Rasulullah ﷺ membebaskannya dengan syarat tidak lagi memusuhi Islam.",
+     "narasi": "Rasulullah ﷺ mengingatkan umatnya agar senantiasa berhati-hati, cermat, dan memiliki kecerdasan dalam menjalani kehidupan.",
      "latar": "tenda"
     },
     {
-     "narasi": "Namun pada Perang Uhud, ia melanggar janji dan kembali memprovokasi Quraisy melawan kaum muslimin, hingga tertawan untuk kedua kalinya.",
+     "narasi": "Beliau ﷺ bersabda dalam hadits shahih: 'Seorang mukmin tidak boleh disengat dari lubang yang sama dua kali.' (HR. Bukhari dan Muslim).",
      "latar": "gurun"
     },
     {
-     "narasi": "Ketika ia memelas lagi, Rasulullah ﷺ menolak tipu dayanya dan menegaskan bahwa seorang mukmin tidak boleh terperosok ke lubang yang sama dua kali.",
+     "narasi": "Para ulama menjelaskan bahwa sabda ini merupakan peringatan agung agar seorang mukmin selalu waspada dan mengambil pelajaran dari pengalaman, sehingga tidak terperosok ke dalam tipu daya atau kesalahan yang sama berulang kali, baik dalam urusan dunia maupun agama.",
      "latar": "kota"
     }
    ],
@@ -471,8 +483,9 @@
     "arab": "لَا يُلْدَغُ الْمُؤْمِنُ مِنْ جُحْرٍ وَاحِدٍ مَرَّتَيْنِ",
     "terjemah": "Seorang mukmin tidak boleh disengat dari lubang yang sama dua kali.",
     "sumber": "HR. Bukhari no. 6133, Muslim no. 2998",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:6133"
    },
    "faedah": "Jadilah pribadi yang berhati-hati, cermat, dan tidak mudah tertipu berulang kali.",
    "latar_faedah": "lentera",
@@ -482,7 +495,13 @@
     "kebijaksanaan"
    ],
    "id": "ep039-06",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Kisah Abu 'Azzah al-Jumahi sebagai asbabur wurud hadits ini berstatus lemah (dha'if). Riwayat kisah ini dalam literatur sirah dibawakan tanpa sanad oleh Ibnu Ishaq, secara mursal/balagh oleh Ibnu Hisyam dari Sa'id bin al-Musayyib, dan sanad maushul yang ada dalam As-Sunan al-Kubra karya Al-Bayhaqi memuat Muhammad bin 'Umar Al-Waqidi yang berstatus matruk (sangat lemah/ditinggalkan). Al-Hafizh Ibnu Hajar (At-Talkhis al-Habir 4/120) dan Syaikh Al-Albani (Irwa' al-Ghalil no. 1216) menyatakan riwayat kisah ini lemah. Sabda Nabi ﷺ sendiri berstatus shahih tanpa keterikatan sanad yang valid pada kisah tersebut.",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "40:40",
@@ -506,10 +525,11 @@
    "dalil": {
     "jenis": "hadits",
     "arab": "إِنْ رَأَيْتُمْ أَنْ تُطْلِقُوا لَهَا أَسِيرَهَا وَتَرُدُّوا عَلَيْهَا الَّذِي لَهَا",
-    "terjemah": "Jika kalian berkenan melepaskan tawanannya dan mengembalikan harta miliknya, lakukanlah.",
+    "terjemah": "Jika kalian berkenan melepaskan tawanannya dan mengembalikan kepunyaannya kepadanya, lakukanlah.",
     "sumber": "HR. Abu Dawud no. 2692, Ahmad no. 26338",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "hasan",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/abudawud:2692"
    },
    "faedah": "Cinta sejati dan ketulusan akan selalu hidup serta dikenang sepanjang hayat.",
    "latar_faedah": "lentera",
@@ -519,7 +539,84 @@
     "kesetiaan"
    ],
    "id": "ep039-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini bersumber dari riwayat yang hasan. Catatan redaksi: klaim pada kalimat pembuka bahwa Nabi ﷺ 'menangis begitu dalam' tidak disebutkan secara eksplisit dalam teks hadits riwayat Abu Dawud maupun Ahmad. Teks hadits menyebutkan bahwa saat melihat kalung tersebut beliau 'رَقَّ لَهَا رِقَّةً شَدِيدَةً' (hatinya sangat luluh/terenyuh/tersentuh). Disarankan mengganti kata menangis dengan hati yang sangat terenyuh/tersentuh agar persis sesuai riwayat.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Benda apakah yang seketika membuat air mata Rasulullah ﷺ menetes begitu dalam?",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "necklace",
+      "tear"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Zainab binti Rasulillah ﷺ mengirimkan kalung peninggalan ibunya, Khadijah, untuk menebus suaminya yang tertawan di Badar.",
+      "label": "Tebusan Kalung Khadijah",
+      "ikon": [
+       "koin"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "necklace",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Melihat kalung itu, hati Rasulullah ﷺ tersentuh mengenang ketulusan dan pengorbanan Khadijah yang amat beliau cintai.",
+      "label": "Mengenang Kesetiaan Khadijah",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "necklace",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Beliau meminta izin dengan santun kepada para sahabat untuk membebaskan tawanan dan mengembalikan kalung tersebut, lalu mereka pun menyetujuinya.",
+      "label": "Kerelaan Para Sahabat",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "scroll",
+       "assembly"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Ketulusan cinta dan kebaikan seseorang akan selalu abadi serta dikenang indah sepanjang masa.",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "star",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh makna ini",
+     "narasi": "Simpan video penuh makna ini. Rawatlah cinta dengan ketulusan seperti teladan Rasulullah ﷺ. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhJAVR1hWNh/",
+   "fb": "https://www.facebook.com/reel/1479575457080513",
+   "yt": "https://youtube.com/shorts/kG9y34-Y0-c",
+   "waktu_posting": "2026-12-19T18:47:56"
   },
   {
    "menit": "56:06",
