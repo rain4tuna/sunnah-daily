@@ -799,25 +799,26 @@
    "latar_hook": "kota",
    "adegan": [
     {
-     "narasi": "Abu Lahab tidak ikut Perang Badar dan hanya menunggu kabar di Makkah. Ketika mendengar pasukan Quraisy hancur lebur dan malaikat turut membantu kaum muslimin, Abu Lahab mengamuk lalu memukuli Abu Rafi' radhiyallahu 'anhu.",
+     "narasi": "Abu Lahab tidak ikut serta terjun ke Perang Badar dan hanya mengutus Al-'Ash bin Hisyam sebagai penggantinya.",
      "latar": "kota"
     },
     {
-     "narasi": "Melihat kezaliman itu, Ummul Fadhl radhiyallahu 'anha membela dan menghantam kepala Abu Lahab dengan kayu hingga terluka parah. Tak lama kemudian, Allah menimpakan penyakit ganas menular yang membuat tubuhnya bernanah dan membusuk.",
+     "narasi": "Ketika mendengar kekalahan telak kaum musyrikin Quraisy di Badar, Abu Lahab sangat terhina dan terguncang jiwanya.",
      "latar": "kota"
     },
     {
-     "narasi": "Bahkan keluarganya membiarkannya mati sendirian dan hanya melemparinya batu dari jauh untuk menguburnya.",
+     "narasi": "Tidak berselang lama setelah Perang Badar, Abu Lahab meninggal dunia di Makkah dalam keadaan kafir dan terhina (adapun rincian ia dipukul kayu oleh Ummul Fadhl, terserang penyakit bernanah al-'adasah, dan dikubur dengan dilempari batu dari jauh berasal dari riwayat yang sanadnya lemah).",
      "latar": "kota"
     }
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "",
-    "terjemah": "Kisah wafatnya Abu Lahab akibat penyakit al-'adasah pasca kekalahan perang Badar.",
-    "sumber": "Sirah Ibnu Hisyam",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "arab": "...فَقَامَتْ أُمُّ الْفَضْلِ فَأَخَذَتْ عَمُودًا فَضَرَبَتْهُ بِهِ، فَفَلَقَتْ فِي رَأْسِهِ شَجَّةً مُنْكَرَةً... فَوَاللهِ مَا عَاشَ إِلَّا سَبْعَ لَيَالٍ حَتَّى ضَرَبَهُ اللهُ بِالْعَدَسَةِ فَقَتَلَتْهُ...",
+    "terjemah": "Maka Ummul Fadhl bangkit mengambil tiang kayu lalu memukulkannya kepada Abu Lahab hingga melukai kepalanya dengan luka yang parah ... Demi Allah, tidaklah ia hidup melainkan hanya tujuh malam sampai Allah menimpakan penyakit al-'adasah kepadanya hingga menewaskannya.",
+    "sumber": "HR. Ahmad (no. 23864) & Ath-Thabarani (Al-Mu'jam Al-Kabir no. 912)",
+    "derajat": "lemah",
+    "penilai": "Syaikh Syu'aib Al-Arna'uth",
+    "rujukan": "https://www.islamweb.net/ar/fatwa/242203/"
    },
    "faedah": "Allah menghinakan penentang agama-Nya baik di medan perang maupun di rumahnya.",
    "latar_faedah": "kitab",
@@ -827,7 +828,20 @@
     "Ummul Fadhl"
    ],
    "id": "ep038-08",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Klaim bahwa kisah ini berderajat 'hasan' tidak tepat. Rincian kisah Abu Lahab memukuli Abu Rafi', dihantam tiang kayu oleh Ummul Fadhl, terkena penyakit bernanah al-'adasah, hingga jasadnya membusuk dan dilempari batu saat dikubur, seluruhnya bertumpu pada satu jalur sanad yang lemah (di dalamnya terdapat perawi Husain bin Abdillah bin 'Ubaidillah yang dilemahkan/ditinggalkan oleh Imam Ahmad, Al-Bukhari, dan dinilai 'wahin' oleh Adz-Dzahabi). Yang shahih dan disepakati para ulama hanyalah bahwa Abu Lahab tidak hadir di Badar, terpukul atas kekalahan Quraisy, lalu mati dalam kehinaan di Makkah tak lama setelah Badar.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE87DBPBxAx_Cj4UOkNCYmJj6UHZLBxctYKHbOSR0xXkOGtjVVXucXU-aHcOwipTvQc0IFjX1ORNX61LVaTUyJeODTSMAoCJmb32AcHQ9JPiqMSp4gbsOqHcQLZotFUlPMy70zmTxaM8SikAOBqTdmrGecaobuRLQ3U6RFuSV3Clu0Dso4MjxWifwJyPKjqBUKa6Eje6EwJZFYoSzjE_Mf-ULkGIAN44_g8z4WuiV8gWaD8PcBcPy1xcEidPpYgMfCe4sh4HYuSnnLDvFCmOnnEK2r008SkuIIKo7G2lHnj71Os2-kGelqtxQkvoiSUErK5SF9USRU1KC5-MnFAZAzA3T6pkCkSHWx5kAlEw_WPM6haPWHsZVKhshtNeXlOUIwh0av9dno27uCWKdj1yvLyn-_Q",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEcVWXcQdi7z1oqFAXc5-rjzHUddVUTvLJ3XqfVzX2OesRf0alU4xpQACxfeE7Srb22FWdp2Vc7H__-kaNlmkYhbzPCJNux_W7BDNT2gBa4LqsRs2SFoK5EKnnXKH1jI-Daq1rNxs0oYs5ww==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGleRkk94wmjF3r7Yd6WtpsHSm7mw7x80Y61DOCjDHyg7YYGm6Ef9h4pFTXN_1W-mFMxOmhqI4qbYyhOOj_2yIo1opKi58EcwkFe0FdIeKsyGt-5JUsTyKFPtJRPHOPJ-xWrsTWp4XuCnu1Pp7sbYrkLW0FmOjol5EqFQchIdtDaaVarPZCafk2cXnjCC7GBYYhBQ-AUR7l_BltXsVzZA5Df1rXxkXD_XFBH0cZ6Jsr4eccpWJ6uME5f7wNodxowl97jXY0OtgLtQovKE8tHS4thNVnlfVjy0xjkEFjQBH98egoegLtE2GmVo93EtP4oNVsE0kfSjswmNqk4aiYHi4qtfhPb1i-LO-G6fFJCBkAqNEpEiVocrHb9TfHJZhyPFgNLt5ImJk2C4YWDoQetmJa0F2mGtRfiYrCr4CdIwEwAb78jg-l9rlkBZY6GlQc_xhKlsYRXsSZ9Y7Pdpc935Psn1AuMW36HXyGvjhkxYI_ZRqjOfX-",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEssTtYmVkYTln6BOQbNZmakfV13Q6Bmm0GTF6atZrYTZmm-7B3is8OzXbwy-GJdgf4sxWMLjsC5G_Qq_xgi_ZLEuZDOxXt0bZbOdO7rYO45H2oUC7WZY=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE87DBPBxAx_Cj4UOkNCYmJj6UHZLBxctYKHbOSR0xXkOGtjVVXucXU-aHcOwipTvQc0IFjX1ORNX61LVaTUyJeODTSMAoCJmb32AcHQ9JPiqMSp4gbsOqHcQLZotFUlPMy70zmTxaM8SikAOBqTdmrGecaobuRLQ3U6RFuSV3Clu0Dso4MjxWifwJyPKjqBUKa6Eje6EwJZFYoSzjE_Mf-ULkGIAN44_g8z4WuiV8gWaD8PcBcPy1xcEidPpYgMfCe4sh4HYuSnnLDvFCmOnnEK2r008SkuIIKo7G2lHnj71Os2-kGelqtxQkvoiSUErK5SF9USRU1KC5-MnFAZAzA3T6pkCkSHWx5kAlEw_WPM6haPWHsZVKhshtNeXlOUIwh0av9dno27uCWKdj1yvLyn-_Q",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEcVWXcQdi7z1oqFAXc5-rjzHUddVUTvLJ3XqfVzX2OesRf0alU4xpQACxfeE7Srb22FWdp2Vc7H__-kaNlmkYhbzPCJNux_W7BDNT2gBa4LqsRs2SFoK5EKnnXKH1jI-Daq1rNxs0oYs5ww=="
+    ]
+   },
+   "layak": false
   }
  ]
 }
