@@ -1,0 +1,46 @@
+Seri: sirah
+Kisah ep039-05: Tebusan Unik Tawanan Perang Badar
+   Google Search: 4 kueri, 4 sitasi
+   dilewati: Inti riwayat bahwa tawanan Badar yang tidak memiliki tebusan dibebaskan dengan mengajarkan baca tulis kepada anak-anak kaum Anshar bersumber dari hadits hasan riwayat Ibnu Abbas (HR. Ahmad no. 2216, Al-Baihaqi no. 12847; dihasankan Syu'aib Al-Arnauth). Namun, rincian batasan jumlah 'sepuluh anak' dan klausul 'hingga mahir' hanya datang dari riwayat mursal (terputus/lemah) 'Amir Asy-Sya'bi yang dicatat dalam Thabaqat Ibnu Sa'd (2/22).
+Kisah ep039-06: Mukmin Tidak Masuk Lubang Sama
+   Google Search: 8 kueri, 0 sitasi
+   dilewati: Kisah Abu 'Azzah al-Jumahi sebagai asbabur wurud hadits ini berstatus lemah (dha'if). Riwayat kisah ini dalam literatur sirah dibawakan tanpa sanad oleh Ibnu Ishaq, secara mursal/balagh oleh Ibnu Hisyam dari Sa'id bin al-Musayyib, dan sanad maushul yang ada dalam As-Sunan al-Kubra karya Al-Bayhaqi memuat Muhammad bin 'Umar Al-Waqidi yang berstatus matruk (sangat lemah/ditinggalkan). Al-Hafizh Ibnu Hajar (At-Talkhis al-Habir 4/120) dan Syaikh Al-Albani (Irwa' al-Ghalil no. 1216) menyatakan riwayat kisah ini lemah. Sabda Nabi ﷺ sendiri berstatus shahih tanpa keterikatan sanad yang valid pada kisah tersebut.
+Kisah ep039-07: Air Mata Rasulullah Mengenang Khadijah
+   Google Search: 13 kueri, 0 sitasi
+   template: rotasi Lemo -> pixel — lentera, kafilah, keluarga_hangat, majelis, taman_berkah
+   babak: hook, poin, poin, poin, dalil, faedah, penutup
+   TTS 1/7
+   TTS 2/7
+   TTS 3/7
+   TTS 4/7
+   TTS 5/7
+   TTS 6/7
+   TTS 7/7
+   SFX: 7 efek dipasang
+   Remotion 300/2160 frame
+   Remotion 600/2160 frame
+   Remotion 900/2160 frame
+   Remotion 1200/2160 frame
+   Remotion 1500/2160 frame
+   Remotion 1800/2160 frame
+   Remotion 2100/2160 frame
+   Remotion 2160/2160 frame
+Video 72.0 detik -> hasil/ep039-07.mp4
+   percobaan 1: curl HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+   percobaan 2: HTTP 400 b'{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+   upload langsung gagal, coba lewat URL: upload gagal: percobaan 1: curl HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} | percobaan 2: HTTP 400 b'{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+Diposting ke IG: https://www.instagram.com/reel/DhJAVR1hWNh/
+Diposting ke Facebook: https://www.facebook.com/reel/1479575457080513
+Diposting ke YouTube: https://youtube.com/shorts/kG9y34-Y0-c
+::warning::TikTok dilewati: kredensial TikTok (TT_ACCESS_TOKEN atau TT_CLIENT_KEY/SECRET/REFRESH_TOKEN) belum diset.
+::warning::Telegram dilewati: TG_BOT_TOKEN / TG_CHAT_ID belum diset.
+
+Simpan video penuh makna ini. Air Mata Rasulullah Mengenang Khadijah
+
+Inti faedah: Cinta sejati dan ketulusan akan selalu hidup serta dikenang sepanjang hayat.
+
+Dalil: "Jika kalian berkenan melepaskan tawanannya dan mengembalikan kepunyaannya kepadanya, lakukanlah." (HR. Abu Dawud no. 2692, Ahmad no. 26338 · Hasan)
+
+Disarikan dari kajian Sirah Nabawiyah Bagian 39 - Ada Apa Setelah Perang Badar? bersama Ust. Dr. Firanda Andirja, M.A.. Topik: sirah nabawiyah, kisah Rasulullah ﷺ, cinta rasulullah, khadijah, kesetiaan.
+
+#sunnahdaily #sirahnabawiyah #kisahnabi #cintarasulullah #khadijah

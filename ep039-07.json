@@ -1,0 +1,111 @@
+{
+ "menit": "40:40",
+ "judul_hook": "Air Mata Rasulullah Mengenang Khadijah",
+ "narasi_hook": "Benda apa yang membuat Rasulullah ﷺ menangis begitu dalam?",
+ "latar_hook": "tenda",
+ "adegan": [
+  {
+   "narasi": "Zainab binti Rasulillah ﷺ mengirimkan kalung peninggalan ibundanya, Khadijah radhiyallahu 'anha, untuk menebus suaminya, Abul 'Ash bin ar-Rabi', yang tertawan di Badar.",
+   "latar": "tenda"
+  },
+  {
+   "narasi": "Saat melihat kalung tersebut, hati Rasulullah ﷺ tersentuh begitu dalam karena teringat kembali pada kesetiaan dan pengorbanan Khadijah yang amat beliau cintai.",
+   "latar": "lentera"
+  },
+  {
+   "narasi": "Dengan santun beliau meminta izin para sahabat untuk membebaskan Abul 'Ash dan mengembalikan kalung itu kepada Zainab. Para sahabat pun menyetujuinya dengan sukarela.",
+   "latar": "tenda"
+  }
+ ],
+ "dalil": {
+  "jenis": "hadits",
+  "arab": "إِنْ رَأَيْتُمْ أَنْ تُطْلِقُوا لَهَا أَسِيرَهَا وَتَرُدُّوا عَلَيْهَا الَّذِي لَهَا",
+  "terjemah": "Jika kalian berkenan melepaskan tawanannya dan mengembalikan kepunyaannya kepadanya, lakukanlah.",
+  "sumber": "HR. Abu Dawud no. 2692, Ahmad no. 26338",
+  "derajat": "hasan",
+  "penilai": "Syaikh Al-Albani",
+  "rujukan": "https://sunnah.com/abudawud:2692"
+ },
+ "faedah": "Cinta sejati dan ketulusan akan selalu hidup serta dikenang sepanjang hayat.",
+ "latar_faedah": "lentera",
+ "tema": [
+  "cinta rasulullah",
+  "khadijah",
+  "kesetiaan"
+ ],
+ "id": "ep039-07",
+ "status": "Belum",
+ "cek": {
+  "kisah_lemah": false,
+  "catatan": "Kisah ini bersumber dari riwayat yang hasan. Catatan redaksi: klaim pada kalimat pembuka bahwa Nabi ﷺ 'menangis begitu dalam' tidak disebutkan secara eksplisit dalam teks hadits riwayat Abu Dawud maupun Ahmad. Teks hadits menyebutkan bahwa saat melihat kalung tersebut beliau 'رَقَّ لَهَا رِقَّةً شَدِيدَةً' (hatinya sangat luluh/terenyuh/tersentuh). Disarankan mengganti kata menangis dengan hati yang sangat terenyuh/tersentuh agar persis sesuai riwayat.",
+  "sumber_cek": []
+ },
+ "layak": true,
+ "storyboard_ikon": {
+  "hook": {
+   "narasi": "Benda apakah yang seketika membuat air mata Rasulullah ﷺ menetes begitu dalam?",
+   "ikon": [
+    "tetes_air"
+   ],
+   "ilustrasi": "lentera",
+   "stiker": [
+    "necklace",
+    "tear"
+   ]
+  },
+  "poin": [
+   {
+    "narasi": "Zainab binti Rasulillah ﷺ mengirimkan kalung peninggalan ibunya, Khadijah, untuk menebus suaminya yang tertawan di Badar.",
+    "label": "Tebusan Kalung Khadijah",
+    "ikon": [
+     "koin"
+    ],
+    "ilustrasi": "kafilah",
+    "stiker": [
+     "necklace",
+     "desert"
+    ]
+   },
+   {
+    "narasi": "Melihat kalung itu, hati Rasulullah ﷺ tersentuh mengenang ketulusan dan pengorbanan Khadijah yang amat beliau cintai.",
+    "label": "Mengenang Kesetiaan Khadijah",
+    "ikon": [
+     "hati"
+    ],
+    "ilustrasi": "keluarga_hangat",
+    "stiker": [
+     "necklace",
+     "light"
+    ]
+   },
+   {
+    "narasi": "Beliau meminta izin dengan santun kepada para sahabat untuk membebaskan tawanan dan mengembalikan kalung tersebut, lalu mereka pun menyetujuinya.",
+    "label": "Kerelaan Para Sahabat",
+    "ikon": [
+     "cahaya"
+    ],
+    "ilustrasi": "majelis",
+    "stiker": [
+     "scroll",
+     "assembly"
+    ]
+   }
+  ],
+  "faedah": {
+   "narasi": "Ketulusan cinta dan kebaikan seseorang akan selalu abadi serta dikenang indah sepanjang masa.",
+   "ikon": [
+    "bintang"
+   ],
+   "ilustrasi": "taman_berkah",
+   "stiker": [
+    "star",
+    "garden"
+   ]
+  },
+  "penutup": {
+   "ajakan": "Simpan video penuh makna ini",
+   "narasi": "Simpan video penuh makna ini. Rawatlah cinta dengan ketulusan seperti teladan Rasulullah ﷺ. Ikuti Sunnah Daily untuk kisah berikutnya."
+  }
+ },
+ "gaya_video": "pixel"
+}
