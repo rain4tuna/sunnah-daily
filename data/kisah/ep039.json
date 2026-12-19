@@ -147,11 +147,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "وَأُحِلَّتْ لِيَ الْغَنَائِمُ وَلَمْ تَحِلَّ لِأَحَدٍ قَبْلِي",
-    "terjemah": "Dan dihalalkan bagiku harta rampasan perang, yang tidak dihalalkan bagi seorang pun sebelumku.",
+    "arab": "...وَأُحِلَّتْ لِيَ الْمَغَانِمُ وَلَمْ تَحِلَّ لِأَحَدٍ قَبْلِي...",
+    "terjemah": "...Dan dihalalkan bagiku harta rampasan perang, padahal tidak pernah dihalalkan bagi seorang pun sebelumku...",
     "sumber": "HR. Bukhari no. 335, Muslim no. 521",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:335"
    },
    "faedah": "Syariat Islam penuh kemudahan dan rahmat yang patut kita syukuri setiap saat.",
    "latar_faedah": "lentera",
@@ -161,7 +162,91 @@
     "rahmat allah"
    ],
    "id": "ep039-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah dan sebab penghalalan ghanimah ini sepenuhnya shahih. Hal ini diriwayatkan secara rinci dalam Shahih al-Bukhari (no. 3124) dan Shahih Muslim (no. 1747) dari sahabat Abu Hurairah radhiyallahu 'anhu mengenai kisah Nabi terdahulu (Nabi Yusya' 'alaihissalam), di mana ghanimah mereka dikumpulkan lalu dimakan api dari langit, kemudian Nabi ﷺ bersabda di akhirnya: 'Lalu Allah menghalalkan ghanimah bagi kita; Dia melihat kelemahan dan ketidakberdayaan kita, maka Dia menghalalkannya untuk kita.' Catatan teks: Lafaz riwayat Bukhari no. 335 menggunakan 'الْمَغَانِمُ' (al-maghānim), sedangkan riwayat Muslim no. 521 menggunakan 'الْغَنَائِمُ' (al-ghanā'im), maknanya serupa.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa harta rampasan perang dihalalkan khusus bagi umat Nabi Muhammad ﷺ?",
+     "ikon": [
+      "koin"
+     ],
+     "ilustrasi": "sedekah",
+     "stiker": [
+      "coins",
+      "treasure"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Dahulu, umat-umat terdahulu sama sekali tidak boleh mengambil harta rampasan perang.",
+      "label": "Harta Tidak Boleh Diambil",
+      "ikon": [
+       "koin",
+       "timbangan"
+      ],
+      "ilustrasi": "kafilah",
+      "tokoh": "berdiri",
+      "stiker": [
+       "coins",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Semua harta dikumpulkan di tempat terbuka, lalu api langit membakarnya sebagai tanda perjuangan diterima.",
+      "label": "Api Membakar dari Langit",
+      "ikon": [
+       "cahaya",
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "berdiri",
+      "stiker": [
+       "fire",
+       "sky",
+       "lightning"
+      ]
+     },
+     {
+      "narasi": "Khusus bagi umat Nabi Muhammad ﷺ, Allah menghalalkannya sebagai bentuk kasih sayang dan keringanan.",
+      "label": "Keringanan untuk Umat Nabi",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunlight",
+       "heart"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari syukuri syariat Islam yang penuh kemudahan dan rahmat ini setiap saat.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berdoa",
+     "stiker": [
+      "garden",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Begitu luasnya kemudahan syariat yang Allah berikan untuk kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhIiS4CgkX6/",
+   "fb": "https://www.facebook.com/reel/1466075012352810",
+   "yt": "https://youtube.com/shorts/F5WtGp_n1xg",
+   "waktu_posting": "2026-12-19T14:25:10"
   },
   {
    "menit": "16:42",

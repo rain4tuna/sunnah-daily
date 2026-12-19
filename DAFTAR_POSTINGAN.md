@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 336 video. Waktu dalam WIB, terbaru di atas.
+Total: 337 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 19 Dec 2026 21.25 | ep039-02 | Hadiah Istimewa untuk Umat Muhammad | HR. Bukhari no. 335, Muslim no. 521 (shahih) | [IG](https://www.instagram.com/reel/DhIiS4CgkX6/) · [YouTube](https://youtube.com/shorts/F5WtGp_n1xg) · [FB](https://www.facebook.com/reel/1466075012352810) |
 | 19 Dec 2026 17.53 | ep039-01 | Pedang Rampasan Sa'ad bin Abi Waqqas | HR. Ahmad no. 1556 (cet. Risalah) / no. 1474 (hasan) | [IG](https://www.instagram.com/reel/DhIKESUSR1E/) · [YouTube](https://youtube.com/shorts/AbNyALDaJ8I) · [FB](https://www.facebook.com/reel/1692877565902146) |
 | 19 Dec 2026 15.59 | ep038-07 | Rasulullah Menyeru Penghuni Sumur Badar | HR. Bukhari no. 3976, HR. Muslim no. 2874 (shahih) | [IG](https://www.instagram.com/reel/DhH8-nkBf5Y/) · [YouTube](https://youtube.com/shorts/4wlAuHOFqR0) · [FB](https://www.facebook.com/reel/1068401989624977) |
 | 19 Dec 2026 08.24 | ep038-06 | Duka Tulus Seorang Anak Beriman | HR. Al-Hakim (no. 4995) dan Ibnu Hibban (no. 7088) (hasan) | [IG](https://www.instagram.com/reel/DhHI6bFBzLU/) · [YouTube](https://youtube.com/shorts/0SBX_Gki8yI) · [FB](https://www.facebook.com/reel/30035033979459415) |
