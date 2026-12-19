@@ -510,11 +510,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Ibnu Mas'ud menemukan Abu Jahal di hembusan nafas terakhirnya lalu memenggal kepalanya.",
+    "arab": "«مَنْ يَنْظُرُ مَا صَنَعَ أَبُو جَهْلٍ؟» فَانْطَلَقَ ابْنُ مَسْعُودٍ، فَوَجَدَهُ قَدْ ضَرَبَهُ ابْنَا عَفْرَاءَ حَتَّى بَرَدَ، قَالَ: «آأَنْتَ أَبُو جَهْلٍ؟»... قَالَ: «وَهَلْ فَوْقَ رَجُلٍ قَتَلْتُمُوهُ؟»",
+    "terjemah": "Nabi ﷺ bersabda, 'Siapa yang mau melihat apa yang dialami Abu Jahal?' Ibnu Mas'ud pun pergi dan mendapatinya telah ditebas dua putra 'Afra' hingga sekarat. Ibnu Mas'ud memegang jenggotnya lalu bertanya, 'Engkaukah Abu Jahal?' Abu Jahal menjawab, 'Apakah ada yang lebih tinggi dari orang yang telah kalian bunuh?'",
     "sumber": "HR. Bukhari no. 3962, HR. Muslim no. 1800",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari & Imam Muslim",
+    "rujukan": "https://sunnah.com/bukhari:3962"
    },
    "faedah": "Kesombongan setinggi apa pun akan berakhir hina di hadapan ketetapan Allah.",
    "latar_faedah": "kitab",
@@ -524,7 +525,20 @@
     "Abdullah bin Mas'ud"
    ],
    "id": "ep038-05",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Potongan 'memenggal kepalanya lalu membawanya ke hadapan Rasulullah' TIDAK ADA dalam riwayat Shahih Bukhari maupun Muslim. Kisah memenggal kepala dan membawanya hanya terdapat dalam Sirah Ibnu Ishaq dengan sanad lemah/terputus ('za'ama rijalun min bani makhzum') serta riwayat munqathi' dari Abu Ubaidah. Riwayat yang sahih (Sunan Abi Dawud no. 2709, dishahihkan Al-Albani) hanya menyebut Ibnu Mas'ud mengeksekusi/menghabisinya di tempat hingga tewas, lalu beliau melapor kepada Nabi ﷺ dan Nabi ﷺ sendiri yang berjalan mendatangi jasadnya. Az-Zuhri menegaskan tidak pernah ada potongan kepala musuh yang dibawa ke hadapan Rasulullah ﷺ. 2. Ucapan Abu Jahal 'wahai penggembala kambing yang berani menduduki tempat tinggi' (يا رويعي الغنم لقد ارتقيت مرتقى صعبا) juga berasal dari riwayat Sirah Ibnu Ishaq yang munqathi'/lemah. Dalam Bukhari-Muslim, Abu Jahal hanya berkata dengan sombong: 'Apakah ada cela atas orang yang kalian/kaumnya bunuh?' dan menyayangkan mengapa yang menebasnya adalah petani ('akkar). 3. Keterangan bahwa Ibnu Mas'ud dahulu sering disiksa secara khusus oleh Abu Jahal adalah cerita populer tanpa sanad sahih; riwayat sahih hanya mencatat beliau pernah dipukuli bersama-sama oleh pemuka Quraisy saat menjahrkan surah Ar-Rahman di Makkah.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYYpm857ZuBUYU8zQ2Krbj2QWkgS08uWXhVp5GymQDMl1mZSpBW-RDDzgSOP41bEyPbpse2b8yUwAuxBL9iTPpV909vi5epy1VGYhRP1HJl5yy45OOKs7juo59hPFDC_SmTq27B0F5cg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8AXF1IYVFyBkKcn57l4v-uyJjtoG8bGR1tYWQ60oCx6aP4Cxg9Z1TWikQ9xHNhFRmO6NVvZWD8X7j4IbI7wm-2egat6LGxUiwbXLx9whDJlMj7mQJ23H5XFgKl7KzR7kq",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSIFdHd36IwSwzZBVk7HoN2GOLMJo2lY4ZtTrTTqmTnS5Y8V-v4KdnPcLQDNxVcwtkgpSvlinhP2jdedzV4l8JxfIaStymWoQJ_DadgVfgqDH3bMUS97NZ6BUlYxzE9C_bBb4Ry34om7Zx-_x_6JMEXajtlRcZqfcJNXFBdG9hIWD_n6n6e3Arb9MmbkHYe03dCxngpQ-58hTkRat-FgW0hYWq37Ugg48tDRhk5PgdNNPuiOEv7QU-QFcz7vFY_Ry08HIkgu2x86Yh8GiiUt1--RIZrdDrZenPcMToHvoxHdV17zBSwJusfbI3wkT7APoPpEFa2Kixw4zu7jGlRFXA6ngKGh_W3bwXHjFO7ZVt7VA28J306p1XB36NDEBnCA_sD5ANRQbtQ12t_J1RmZ_BsHoppSS9VlskHTahbudnAzmYh4KF8zIhYTU5dReRbETRVfQ=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENFFM9Q6LbHaHvlswQV84hH0iRtwMLah41ax639c24wPN9JM6PFi660A5gX5Q6v88BXVP_xuTOKT_yce-8WuEdMdS53aMLQ2v_rwZ6dcNrgeNTLmpOXsg=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnsHEjMlFTDI3G8vMvoi8Yl4v7xWoMMd6CVZ1YEA-XfnX6QkvxGi4sTKR2ViOu4D4PA8MVXjnott_ficFuWatmM3NJOXfvI63N07VxEOdhlmfrbX7YSA==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAkXHeZGA7mdbNI7hWCKOv0wAEIHUJTP4ZmPoltbOwnGDzr0nz6pUL1m7MIf4ILXrTbR_k6mHgrDI1koRY3QWlX1_nGH4jxyCJsZVwYTYepISIDkU2oyZDhsd0OjZFRwjoQfV8Sm4my1OeEA=="
+    ]
+   },
+   "layak": false
   },
   {
    "menit": "30:46",
@@ -546,12 +560,13 @@
     }
    ],
    "dalil": {
-    "jenis": "atsar",
-    "arab": "",
-    "terjemah": "Kisah Abu Hudzaifah memandang jasad ayahnya Utbah bin Rabi'ah yang dilempar ke sumur Badar.",
-    "sumber": "Sirah Ibnu Hisyam",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "jenis": "hadits",
+    "arab": "«... فَقَالَ: يَا أَبَا حُذَيْفَةَ، لَعَلَّكَ قَدْ دَخَلَكَ مِنْ شَأْنِ أَبِيكَ شَيْءٌ؟ فَقَالَ: لَا وَاللَّهِ... مَا شَكَّكْتُ فِي أَبِي وَلَا فِي مَصْرَعِهِ، وَلَكِنِّي كُنْتُ أَعْرِفُ مِنْ أَبِي رَأْيًا وَحِلْمًا...»",
+    "terjemah": "Nabi ﷺ bertanya: 'Wahai Abu Hudzaifah, mungkinkah ada sesuatu (ganjalan) yang masuk ke dalam hatimu terkait urusan ayahmu?' Ia menjawab: 'Tidak, demi Allah... aku sama sekali tidak ragu mengenai ayahku dan tempat tewasnya, tetapi dahulu aku mengenal ayahku memiliki pandangan cerdas dan santun...'",
+    "sumber": "HR. Al-Hakim (no. 4995) dan Ibnu Hibban (no. 7088)",
+    "derajat": "hasan",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://dorar.net/hadith/sharh/131154"
    },
    "faedah": "Kasih sayang keluarga hendaknya senantiasa disertai harapan tulus atas hidayah iman.",
    "latar_faedah": "kitab",
@@ -561,7 +576,103 @@
     "kasih sayang Nabi"
    ],
    "id": "ep038-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini dalam Sirah Ibnu Hisyam disebutkan secara balagh (tanpa sanad bersambung), namun peristiwanya memiliki sanad bersambung yang hasan dari 'Aisyah radhiyallahu 'anha dalam riwayat Al-Hakim (Al-Mustadrak no. 4995) dan Ibnu Hibban (Shahih Ibn Hibban no. 7088). Al-Hakim dan Adz-Dzahabi menilai sanadnya shahih, sedangkan Syaikh Al-Albani menilainya hasan dalam At-Ta'liqat Al-Hisan (no. 7046) karena Ibnu Ishaq telah menegaskan sima' (tahdits). Narasi kisah secara isi sudah tepat dan sesuai.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj6P2tv3Xp1mD0WkYLw-h20VkpW57O3bzdFdBO4QvUHCnIw4ofxmL4X1z7DKby1HMkwo4r4bQRMZfLFfhls0uroPa9rS_xus_s1MmCjZI5uW7cr5R_hPM02Q==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKjccMQtF1taiVHH1E8EYmF7yMqC9M1llTpSJ859sI26W4AyAXs2a6JQQfMV-kaUCehSN2LDcI13KHQ8lRmcNVe9m_IZRUxzMoPAcsKv4BX9k1xAnhm2kqGlYIjB5mJKLhXsk=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr8jhq6_-kPUrcDeE-4joG0IaXR7rukBd2IdBfvITgTp-mdrzEdGMxm1GCzwvGb8VanxdKbVBf_vj0j9GQHwHndp_aiwTqiaFhMqkdIiAO2nUdEDC8s2MrEEeIFFpG61ct0Ek5Ck7axy_WQ4vVYrAVgs82hU88uLZiKSmsrzniGNiF9QnE-Gu9GZfPXQd1WjuXo3Jd-ii1poPHTb5sNkKqWIWTlmvB6Yon9F7ImTQVkFlv0N7So_hcEu9Vuh3wzoxIrJuYmYMWBaJoPxxxs3XJCdQ_p5_BOIhmJT75mRC2SHR6b2Q56Th2EYYgozWJRiFkmY0eoMsrrDQMUdS_jizXRrpD6ioh7Cr4ESx_zxP4_Wyv9g2ULzixd5qpRx_8wQlQC1_J0h2iZaba021pjXdP2AxvH0sKbQIWdSolNRWDY7JQYJJ58-vOMXefUjAXIrk5gw==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0Wh56huE0RQjLl4cxjNPfIXNzUqeq9WZiF7eVPgww40jlH_RJjgvwkaTp-t7FvYw1OSDE-oCuVnRBV1eTuPclQMk7qS1_BnJo5hFEqJdsKhPAQUqen5CTfwCbnFAWcFdN8-aGiUk_74bprvxfO_edNClOlytWCxzUxmZjAa_edUpEEnKkFq7zbkv5P0EV3phAjzt-P8CLo2S4vKc_Vwq9cdv4hji9GNkZDauz8uhycwhembp_hBa7P3UAAJKqwnCQ1Vub_faQ9Xo31t-tPxp7F9a1gT09HcRrYkm3Imv5x4W-IZRitFY3HHHvBI4Z5HBIDmEy7YBGhgpHikRRzzo4an_-Bt4Fo6IL8ieKBQH797q472oFX8qxWRD5IuyORgsY6bB8aBI92KreN6i89NheZ_Qbny3cDQeK3UdrjYn4_alM3ETQfFE9A_C6y_RPgr0H",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxSorW0lQU9sl_3PQCFv2C0-NTIQK_oSCEPj4nGcixEwJmWJM0cV_g7dscbfPpGWfK8Q-aIO-UvcvURv5s6IMyymJ7p9PrWK7rYtxfJ6MqeBMwRqoZBhPJf4hAgfIMN5baCZULfO-CLxqpyychU5R2Cj9c98BZG7reXIQggrWzkTw7PQPVS-Fm_l-YftOV4I2gWjUcVMIHxkxhr4loIbJi__qzLKPlTaYHx-rzrKfWr_9EyptfmspweQSj6CyrnKevD2q35zPQISronWKnTfkBA3K1CzEdqqiJ3AyG7tJbj3lT-NE-PcfJMg23R-EGxwUA9mLe-dJRnQa0KIm-8Fpi6tPelyWAsO9c202avbTtsl6NWyCohLQ9htq2UNeG1CRZdfJTSju4lDqhgaDXaEPNnWoY2tA0wWdJqy4YbHJNf9gH2zsrpQ4r2m-B1AnBltJFQtGrOJ0j_S8tZ1mdDidVCHzeeBJ_3W4TWzkSCAx-sxyZ-hBsmisnsPfwFQ-t2ypV7sH6tA0R61K32KpDzMtMK8txW75EsjCz2OWK6knMlQkRukWk3QHpW_CgBwDeeP8cdhZbyrV5N-Uwe-g3LLnyGTTg4v-2U0pXEHMAmtggYJK3-sOg8WljA6mm",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCO4up48kDxlLSGl4ueHsqdpPwxvjsgHlgVT-1YvNJvFtY-YPZkQehgv9dDtCv3ugTIja7YBTWXMmXdDY3QzYjtI4-z-gxs8zvkB334csQlnWS6xoEU5fzZWHJPb-McdXAbAA9W6vosNmTRjHyDufZ0qG7h84nzmbirL0RpTZFeL5VDcbtO99z2tsCQ1GNFuvANgWdcpSkUk_JcdE6-T_1JXrxm-wnHFEuJz-TjnBe5iekiZvZJliwfyukQ3opIUwQFDx29qYRqN5hyXNmKT31YLHlCvOsOXfZjW7EwGs6ek09wHGu_sWAeN9SSOwFjXSO6m_t_E4bdGfzm214X6Ej_DwykDTa-N84UnteYGDm--8hcFmJIrVb2zr3iyFJJtEsxWb-Tk9H82wZnGmjxhZAWr_xwjiLyVV6LGKVdSksyT3Z9BXgDNW1YL1a3-8jjWTWMgwTP2juHbnXfw3e0JvmgaB9xiJUQ-Om2LZPFcTIS5ZhYzrQNjFDTURnqDm5oe4UHS2uPzUtVL2R_js50_d2Axn3FnYxylR6Voaj19A-99eIdbvDI5kgjlOcRlMEeVgZXpcHGwPOOIOlymt_RGE1VXho1S2dhAX8Gkk26PZXxrR4vUVyX8GhjctQ7G6vRky9xQCSdcFLAJGZ_PlMglJAznX8SUm2sQUrOcaVCsZ_cWuJYSgLw-Y_LqKf2U-FqjTAB6Qfagty-3Gp6-rOAtHwm2T6xx7P7B0SIAFqO69BizlKLl1mkng6vJKUoQ7Fz7TCsuEq0-_PAj7lgxe-8bpjmyErxzGgqiJKY68tcXDz3AeAEEHk1nMJvPmzzmkHZAp2U_I49rspHjkR7c2bk5f_-M2yFg-z6bSXMzadmt7mjA0e_ClgZXToo0KU0ncBgIi0PJjt"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bolehkah seorang anak beriman berduka saat ayahnya wafat dalam kekufuran?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "heart",
+      "tear"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat jasad Utbah bin Rabi'ah dimasukkan ke sumur Badar, putranya, Abu Hudzaifah, tampak begitu murung dan bersedih.",
+      "label": "Duka di Sumur Badar",
+      "ikon": [
+       "sumur"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "well",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ yang penuh kasih pun bertanya, apakah ada keraguan dalam hatinya terhadap syariat.",
+      "label": "Pertanyaan Rasulullah ﷺ",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "lantern",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Abu Hudzaifah menegaskan bahwa ia sama sekali tidak ragu kepada Allah dan Rasul-Nya.",
+      "label": "Keteguhan Hati Beriman",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "light",
+       "heart"
+      ]
+     },
+     {
+      "narasi": "Ia hanya berduka karena kecerdasan ayahnya dahulu tidak sempat mengantarkannya menjemput hidayah Islam sebelum ajal tiba.",
+      "label": "Berharap Hidayah Datang",
+      "ikon": [
+       "bintang"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "star",
+       "city"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kasih sayang keluarga hendaknya senantiasa disertai harapan tulus atas hidayah iman.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "home",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Rawatlah harapan hidayah bagi orang-orang tercinta kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhHI6bFBzLU/",
+   "fb": "https://www.facebook.com/reel/30035033979459415",
+   "yt": "https://youtube.com/shorts/0SBX_Gki8yI",
+   "waktu_posting": "2026-12-19T01:24:25"
   },
   {
    "menit": "33:40",
