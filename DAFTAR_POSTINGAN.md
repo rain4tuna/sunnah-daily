@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 337 video. Waktu dalam WIB, terbaru di atas.
+Total: 338 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 19 Dec 2026 23.39 | ep039-04 | Air Mata Rasulullah dan Abu Bakar | QS. Al-Anfal: 67 | [IG](https://www.instagram.com/reel/DhIxmTSB5au/) · [YouTube](https://youtube.com/shorts/m0vfgh0BvSw) · [FB](https://www.facebook.com/reel/1721286289504892) |
 | 19 Dec 2026 21.25 | ep039-02 | Hadiah Istimewa untuk Umat Muhammad | HR. Bukhari no. 335, Muslim no. 521 (shahih) | [IG](https://www.instagram.com/reel/DhIiS4CgkX6/) · [YouTube](https://youtube.com/shorts/F5WtGp_n1xg) · [FB](https://www.facebook.com/reel/1466075012352810) |
 | 19 Dec 2026 17.53 | ep039-01 | Pedang Rampasan Sa'ad bin Abi Waqqas | HR. Ahmad no. 1556 (cet. Risalah) / no. 1474 (hasan) | [IG](https://www.instagram.com/reel/DhIKESUSR1E/) · [YouTube](https://youtube.com/shorts/AbNyALDaJ8I) · [FB](https://www.facebook.com/reel/1692877565902146) |
 | 19 Dec 2026 15.59 | ep038-07 | Rasulullah Menyeru Penghuni Sumur Badar | HR. Bukhari no. 3976, HR. Muslim no. 2874 (shahih) | [IG](https://www.instagram.com/reel/DhH8-nkBf5Y/) · [YouTube](https://youtube.com/shorts/4wlAuHOFqR0) · [FB](https://www.facebook.com/reel/1068401989624977) |
