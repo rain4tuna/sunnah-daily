@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 343 video. Waktu dalam WIB, terbaru di atas.
+Total: 344 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 20 Dec 2026 21.32 | ep040-05 | Walimah Paling Berkah Penuh Cinta | HR. Ahmad no. 22976 (tahqiq Ar-Risalah: no. 23035) (hasan) | [IG](https://www.instagram.com/reel/DhLH18eMr5C/) · [YouTube](https://youtube.com/shorts/4BjnDFLr5MI) · [FB](https://www.facebook.com/reel/4522053508108167) |
 | 20 Dec 2026 17.35 | ep040-04 | Jawaban Hangat Sang Nabi Tercinta | HR. An-Nasa'i dalam As-Sunan al-Kubra no. 10087 ('Amal al-Yawm wal-Laylah no. 258) dan Ath-Thabarani dalam Al-Mu'jam al-Kabir no. 1153 (hasan) | [IG](https://www.instagram.com/reel/DhKs0xgsG0w/) · [YouTube](https://youtube.com/shorts/pH3lpjefFHQ) · [FB](https://www.facebook.com/reel/2155170758704790) |
 | 20 Dec 2026 15.59 | ep040-02 | Hadiah Pengganti Dua Hari Raya | HR. Abu Dawud no. 1134 (shahih) | [IG](https://www.instagram.com/reel/DhKhyJ-vjz9/) · [YouTube](https://youtube.com/shorts/4yFTUlECXZU) · [FB](https://www.facebook.com/reel/1508867264532274) |
 | 20 Dec 2026 08.14 | ep040-01 | Pahala Perang Tanpa Ikut Berperang | HR. Bukhari no. 3130 (shahih) | [IG](https://www.instagram.com/reel/DhJslTSJI0G/) · [YouTube](https://youtube.com/shorts/RfiAI_Pohus) · [FB](https://www.facebook.com/reel/1484786689764885) |

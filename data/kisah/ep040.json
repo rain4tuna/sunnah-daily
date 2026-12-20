@@ -418,25 +418,26 @@
    "latar_hook": "kota",
    "adegan": [
     {
-     "narasi": "Saat Ali radhiyallahu 'anhu hendak serumah dengan Fatimah radhiyallahu 'anha, Rasulullah ﷺ mengingatkan pentingnya mengadakan walimah walau sederhana.",
+     "narasi": "Bagaimanakah pesta pernikahan manusia-manusia termulia di muka bumi ini digelar? Saat Ali radhiyallahu 'anhu hendak serumah dengan Fatimah radhiyallahu 'anha, Rasulullah ﷺ mengingatkan pentingnya mengadakan walimah walau sederhana.",
      "latar": "masjid"
     },
     {
-     "narasi": "Melihat saudaranya membutuhkan bantuan, Sa'ad bin Abi Waqqas radhiyallahu 'anhu menyumbang seekor domba jantan untuk jamuan makan.",
+     "narasi": "Mendengar hal itu, Sa'ad radhiyallahu 'anhu (dipahami para ulama sebagai Sa'ad bin Mu'adz, pemuka Anshar) menyumbang seekor domba jantan untuk jamuan makan.",
      "latar": "tenda"
     },
     {
-     "narasi": "Kaum Anshar pun bergotong-royong mengumpulkan gantang demi gantang gandum hingga hidangan walimah siap disajikan penuh rasa syukur.",
+     "narasi": "Kaum Anshar pun bergotong-royong mengumpulkan gantang demi gantang biji-bijian (sorgum) hingga hidangan walimah siap disajikan penuh rasa syukur.",
      "latar": "kebun"
     }
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "إِنَّهُ لاَ بُدَّ لِلْعُرْسِ مِنْ وَلِيمَةٍ",
-    "terjemah": "Sesungguhnya sebuah pernikahan harus memiliki walimah.",
-    "sumber": "HR. Ahmad no. 22976",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "arab": "إِنَّهُ لَا بُدَّ لِلْعُرْسِ مِنْ وَلِيمَةٍ",
+    "terjemah": "Sesungguhnya dalam pernikahan harus ada walimah.",
+    "sumber": "HR. Ahmad no. 22976 (tahqiq Ar-Risalah: no. 23035)",
+    "derajat": "hasan",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://dorar.net"
    },
    "faedah": "Saling tolong-menolong antar sesama muslim membuahkan keberkahan dan mempererat ikatan ukhuwah.",
    "latar_faedah": "kebun",
@@ -446,7 +447,92 @@
     "ukhuwah"
    ],
    "id": "ep040-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Inti kisah sahih/hasan, namun terdapat dua detail yang keliru: 1) Di dalam matan hadits aslinya hanya disebutkan nama 'Sa'ad' (سعد) secara mutlak tanpa nasab. Para ulama dan pensyarah hadits umumnya mengidentifikasinya sebagai Sa'ad bin Mu'adz radhiyallahu 'anhu (sayyid kaum Anshar) sejalan dengan konteks bantuan kaum Anshar, bukan Sa'ad bin Abi Waqqas radhiyallahu 'anhu. 2) Komoditas yang disumbangkan kaum Anshar dalam lafaz hadits adalah 'dzurah' (ذُرَة) yaitu sorgum/jagung, bukan gandum (qamh/sya'ir).",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVl41GQR0Ts78LyAYJKaonpLP2q4SMOkXOKymh9OKOEIeXpwXHcMgQ24MNiGyqOFjt-DatdLn1vbpZOvVonITAYrhAMKizR52rTBUOX5W3xpNPKtNxFTKHdGvGnnmg-iyB8jaBQNHADggHKe--0RhAyIbqVuwOiIQ=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO5d19ZX4d6TFt5CMEoGx88m_eKRq31HJd_y8nAnt50Lng-kRASn5VqYkkNUvsJsV3eHFTXU62jy4rpnumr59H9Zf-LCuLOi2XZA74BzpzVcljlFmamU-JL8HV7IGnMVkZuGKraw6Ap3CvmqlhKWnj15uA-Ri7gUi7l-pMsZLBttKywg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxN254TASzMOzKpBFSkyURLDAhNXhRmHbASoRFUdqjO11jEkSog7cYnpqGZ0Vz7SmuqZpw0Q3KwWskDjxRsfGzIrspfvTZh2ne1FfupJEnnBLZWAfGu0Ezapzu0LDfOJUwz6E=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeowOe2ZQykzm-iUiY6ys1ks0LR2_bNRbcrXgpg1YGqcB0n3BFIrojuEc4tqgE7Dotl2XOevy9EE53MgRk43sJGuWV1OUI1O32LcibSfBA5Zuoy6jaIgSgy-OZ8NUGsVuQsg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxN254TASzMOzKpBFSkyURLDAhNXhRmHbASoRFUdqjO11jEkSog7cYnpqGZ0Vz7SmuqZpw0Q3KwWskDjxRsfGzIrspfvTZh2ne1FfupJEnnBLZWAfGu0Ezapzu0LDfOJUwz6E="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimanakah pesta pernikahan manusia termulia di muka bumi ini pernah digelar?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "house",
+      "window"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat Ali hendak serumah dengan Fatimah, Rasulullah ﷺ mengingatkan pentingnya mengadakan walimah walau secara sederhana.",
+      "label": "Anjuran Walimah Sederhana",
+      "ikon": [
+       "rumah"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Mendengar anjuran itu, Sa'ad dengan tulus menyumbang seekor domba jantan untuk jamuan makan pernikahan berkah tersebut.",
+      "label": "Sumbangan Pemuka Anshar",
+      "ikon": [
+       "piring"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "plate",
+       "food"
+      ]
+     },
+     {
+      "narasi": "Kaum Anshar pun bahu-membahu mengumpulkan gantang demi gantang biji-bijian, hingga hidangan walimah siap disajikan penuh rasa syukur.",
+      "label": "Gotong Royong Kaum Anshar",
+      "ikon": [
+       "roti",
+       "piring"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "grain",
+       "bread",
+       "plate"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tolong-menolong antar sesama muslim membuahkan keberkahan melimpah dan mempererat tali ukhuwah kita.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah penuh berkah ini.",
+     "narasi": "Bagikan kisah penuh berkah ini. Betapa indahnya kesederhanaan yang dibalut kebersamaan tulus. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhLH18eMr5C/",
+   "fb": "https://www.facebook.com/reel/4522053508108167",
+   "yt": "https://youtube.com/shorts/4BjnDFLr5MI",
+   "waktu_posting": "2026-12-20T14:32:01"
   },
   {
    "menit": "18:50",
