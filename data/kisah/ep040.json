@@ -145,11 +145,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "إِنَّ اللَّهَ قَدْ أَبْدَلَكُمْ بِهِمَا خَيْرًا مِنْهُمَا يَوْمَ الْفِطْرِ وَيَوْمَ النَّحْرِ",
-    "terjemah": "Sesungguhnya Allah telah menggantikan untuk kalian dua hari yang lebih baik dari keduanya: Idulfitri dan Iduladha.",
+    "arab": "... إِنَّ اللَّهَ قَدْ أَبْدَلَكُمْ بِهِمَا خَيْرًا مِنْهُمَا: يَوْمَ الْأَضْحَى، وَيَوْمَ الْفِطْرِ",
+    "terjemah": "... Sesungguhnya Allah telah menggantikan untuk kalian dua hari yang lebih baik dari keduanya: Iduladha dan Idulfitri.",
     "sumber": "HR. Abu Dawud no. 1134",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/abudawud:1134"
    },
    "faedah": "Agama Islam telah mencukupkan kita dengan syiar hari raya yang penuh makna ibadah.",
    "latar_faedah": "masjid",
@@ -159,7 +160,92 @@
     "sunnah nabi"
    ],
    "id": "ep040-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa umat Islam kini memiliki dua hari raya istimewa pengganti perayaan masa lalu?",
+     "ikon": [
+      "kalender"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "calendar",
+      "crescent moon",
+      "city"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat tiba di Madinah setelah hijrah, Rasulullah ﷺ mendapati warganya bergembira merayakan dua hari warisan masa jahiliyah.",
+      "label": "Dua Hari Masa Jahiliyah",
+      "ikon": [
+       "kalender",
+       "rumah"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "city",
+       "desert",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ lalu mengabarkan bahwa Allah telah menggantikan hari tersebut dengan dua perayaan yang jauh lebih mulia.",
+      "label": "Pengganti yang Jauh Mulia",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "light",
+       "star",
+       "garden"
+      ]
+     },
+     {
+      "narasi": "Dua hari terbaik itu adalah Idulfitri setelah Ramadhan, serta Iduladha sebagai hari pengorbanan dan ibadah haji.",
+      "label": "Idulfitri dan Iduladha",
+      "ikon": [
+       "kabah",
+       "bulan_bintang"
+      ],
+      "ilustrasi": "kabah",
+      "stiker": [
+       "kaaba",
+       "crescent moon",
+       "mosque"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Islam telah mencukupkan kita dengan syiar hari raya mulia yang sarat ibadah dan keberkahan.",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "mosque",
+      "sunrise",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh berkah ini",
+     "narasi": "Simpan video penuh berkah ini. Rayakan hari kemenangan Islam dengan penuh rasa syukur. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhKhyJ-vjz9/",
+   "fb": "https://www.facebook.com/reel/1508867264532274",
+   "yt": "https://youtube.com/shorts/4yFTUlECXZU",
+   "waktu_posting": "2026-12-20T08:59:03"
   },
   {
    "menit": "07:45",

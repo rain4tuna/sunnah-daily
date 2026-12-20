@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 341 video. Waktu dalam WIB, terbaru di atas.
+Total: 342 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 20 Dec 2026 15.59 | ep040-02 | Hadiah Pengganti Dua Hari Raya | HR. Abu Dawud no. 1134 (shahih) | [IG](https://www.instagram.com/reel/DhKhyJ-vjz9/) · [YouTube](https://youtube.com/shorts/4yFTUlECXZU) · [FB](https://www.facebook.com/reel/1508867264532274) |
 | 20 Dec 2026 08.14 | ep040-01 | Pahala Perang Tanpa Ikut Berperang | HR. Bukhari no. 3130 (shahih) | [IG](https://www.instagram.com/reel/DhJslTSJI0G/) · [YouTube](https://youtube.com/shorts/RfiAI_Pohus) · [FB](https://www.facebook.com/reel/1484786689764885) |
 | 20 Dec 2026 05.24 | ep039-08 | Ayat yang Menggetarkan Hati Jubair | QS. At-Tur: 35 | [IG](https://www.instagram.com/reel/DhJZLAGB9BS/) · [YouTube](https://youtube.com/shorts/FlXXkPaRTco) · [FB](https://www.facebook.com/reel/2828115074356619) |
 | 20 Dec 2026 01.47 | ep039-07 | Air Mata Rasulullah Mengenang Khadijah | HR. Abu Dawud no. 2692, Ahmad no. 26338 (hasan) | [IG](https://www.instagram.com/reel/DhJAVR1hWNh/) · [YouTube](https://youtube.com/shorts/kG9y34-Y0-c) · [FB](https://www.facebook.com/reel/1479575457080513) |
