@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 344 video. Waktu dalam WIB, terbaru di atas.
+Total: 345 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 20 Dec 2026 23.48 | ep040-07 | Nama Terbaik Pilihan Sang Kakek | HR. Ahmad no. 769 (lemah) | [IG](https://www.instagram.com/reel/DhLXd5XNZ4V/) · [YouTube](https://youtube.com/shorts/ZSpt0A2v4jM) · [FB](https://www.facebook.com/reel/1702130551353779) |
 | 20 Dec 2026 21.32 | ep040-05 | Walimah Paling Berkah Penuh Cinta | HR. Ahmad no. 22976 (tahqiq Ar-Risalah: no. 23035) (hasan) | [IG](https://www.instagram.com/reel/DhLH18eMr5C/) · [YouTube](https://youtube.com/shorts/4BjnDFLr5MI) · [FB](https://www.facebook.com/reel/4522053508108167) |
 | 20 Dec 2026 17.35 | ep040-04 | Jawaban Hangat Sang Nabi Tercinta | HR. An-Nasa'i dalam As-Sunan al-Kubra no. 10087 ('Amal al-Yawm wal-Laylah no. 258) dan Ath-Thabarani dalam Al-Mu'jam al-Kabir no. 1153 (hasan) | [IG](https://www.instagram.com/reel/DhKs0xgsG0w/) · [YouTube](https://youtube.com/shorts/pH3lpjefFHQ) · [FB](https://www.facebook.com/reel/2155170758704790) |
 | 20 Dec 2026 15.59 | ep040-02 | Hadiah Pengganti Dua Hari Raya | HR. Abu Dawud no. 1134 (shahih) | [IG](https://www.instagram.com/reel/DhKhyJ-vjz9/) · [YouTube](https://youtube.com/shorts/4yFTUlECXZU) · [FB](https://www.facebook.com/reel/1508867264532274) |

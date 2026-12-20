@@ -541,25 +541,26 @@
    "latar_hook": "lentera",
    "adegan": [
     {
-     "narasi": "Pada malam pertemuan kedua mempelai, Rasulullah ﷺ berpesan kepada Ali radhiyallahu 'anhu agar tidak melakukan apa pun sebelum beliau datang.",
+     "narasi": "Pada malam pernikahan Ali dan Fatimah radhiyallahu 'anhuma, Rasulullah ﷺ berpesan kepada Ali: 'Jangan melakukan apa pun sampai aku menemuimu.'",
      "latar": "lentera"
     },
     {
-     "narasi": "Rasulullah ﷺ kemudian berwudhu, lalu memercikkan air wudhu tersebut dengan penuh berkah kepada menantu dan putri tercintanya.",
+     "narasi": "Rasulullah ﷺ kemudian meminta air lalu berwudhu dengannya, kemudian beliau menuangkan air wudhu tersebut kepada Ali radhiyallahu 'anhu.",
      "latar": "kota"
     },
     {
-     "narasi": "Beliau memanjatkan doa: 'Ya Allah, berkahilah keduanya, curahkan berkah atas mereka, dan berkahilah keturunan dari keduanya.'",
+     "narasi": "Setelah itu, Rasulullah ﷺ mendoakan mereka berdua: 'Ya Allah, berkahilah mereka berdua, limpahkanlah keberkahan atas mereka, dan berkahilah keturunan keduanya.'",
      "latar": "langit"
     }
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "اللَّهُمَّ بَارِكْ فِيهِمَا وَبَارِكْ عَلَيْهِمَا وَبَارِكْ فِي نَسْلِهِمَا",
+    "arab": "اللَّهُمَّ بَارِكْ فِيهِمَا، وَبَارِكْ عَلَيْهِمَا، وَبَارِكْ فِي نَسْلِهِمَا",
     "terjemah": "Ya Allah, berkahilah mereka berdua, limpahkanlah keberkahan atas mereka, dan berkahilah keturunan keduanya.",
-    "sumber": "HR. Ath-Thabrani dalam Al-Mu'jam Al-Kabir no. 1021",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "sumber": "HR. Ath-Thahawi dalam Syarh Musykil Al-Atsar no. 5947",
+    "derajat": "hasan",
+    "penilai": "Syaikh Syu'aib Al-Arnauth",
+    "rujukan": "https://dorar.net/hadith/search?q=%D8%A7%D9%84%D9%84%D9%87%D9%85+%D8%A8%D8%A7%D8%B1%D9%83+%D9%81%D9%8A%D9%87%D9%85%D8%A7+%D9%88%D8%A8%D8%A7%D8%B1%D9%83+%D8%B9%D9%84%D9%8A%D9%87%D9%85%D8%A7+%D9%88%D8%A8%D8%A7%D8%B1%D9%83+%D9%81%D9%8A+%D9%86%D8%B3%D9%84%D9%87%D9%85%D8%A7"
    },
    "faedah": "Doakanlah pasangan pengantin agar rumah tangganya senantiasa dipenuhi limpahan berkah ilahi.",
    "latar_faedah": "langit",
@@ -569,7 +570,13 @@
     "akhlak nabi"
    ],
    "id": "ep040-06",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Rujukan 'Al-Mu'jam Al-Kabir no. 1021' adalah hadits dari Anas bin Malik dengan lafazh perlindungan setan ('Allahumma inni u'idzuha/u'idzuhu bika wa dzurriyyatahu minasy-syaithanir rajim') dan sanadnya dha'if menurut para muhaqqiq (seperti Syaikh Al-Albani dan Syaikh Syu'aib Al-Arnauth karena rawi Yahya bin Ya'la Al-Aslami). 2. Lafazh doa 'wa barik fi naslihima' secara tepat berasal dari hadits Buraidah dalam Syarh Musykil Al-Atsar no. 5947 (hasan). Adapun dalam Al-Mu'jam Al-Kabir dari Buraidah tercatat pada no. 1153 dengan lafazh: 'wa barik lahuma fi bina'ihima' (hasan menurut Syaikh Al-Albani dalam Adab Az-Zifaf). 3. Detail memercikkan air kepada Fatimah dan Ali berasal dari riwayat yang lemah tersebut. Dalam riwayat Buraidah yang berderajat hasan, Nabi ﷺ berwudhu lalu menuangkan/memercikkan air tersebut kepada Ali radhiyallahu 'anhu, lalu memanjatkan doa keberkahan untuk keduanya.",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "20:00",
@@ -592,11 +599,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "بَلْ هُوَ حَسَنٌ",
-    "terjemah": "Bahkan namanya adalah Hasan.",
+    "arab": "لَمَّا وُلِدَ الْحَسَنُ سَمَّيْتُهُ حَرْبًا، فَجَاءَ رَسُولُ اللَّهِ ﷺ فَقَالَ: «أَرُونِي ابْنِي، مَا سَمَّيْتُمُوهُ؟» قُلْتُ: حَرْبًا، قَالَ: «بَلْ هُوَ حَسَنٌ»...",
+    "terjemah": "Ketika Al-Hasan lahir, aku menamainya Harb. Lalu Rasulullah ﷺ datang dan bersabda: 'Perlihatkan kepadaku anakku (cucuku), nama apa yang kalian berikan kepadanya?' Aku menjawab: 'Harb.' Beliau bersabda: 'Bukan, tetapi dia adalah Hasan.'...",
     "sumber": "HR. Ahmad no. 769",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "lemah",
+    "penilai": "Syaikh Al-Albani (dihasankan Syaikh Syu'aib Al-Arnauth)",
+    "rujukan": "https://sunnah.com/ahmad:769"
    },
    "faedah": "Berikanlah nama terbaik yang bermakna doa dan kebaikan bagi anak-anak kita.",
    "latar_faedah": "kitab",
@@ -606,7 +614,91 @@
     "kasih sayang keluarga"
    ],
    "id": "ep040-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Riwayat penamaan ini diperselisihkan status sanadnya oleh para ulama hadits. Syaikh Al-Albani melemahkannya dalam Silsilah Al-Ahadits Adh-Dha'ifah (no. 3706) dan Dha'if Al-Adab Al-Mufrad (no. 823) karena perawi Hani' bin Hani' dinilai majhul/mastur serta 'an'anah Abu Ishaq As-Sabi'i. Di sisi lain, sebagian ulama menghasankannya seperti Syaikh Syu'aib Al-Arnauth (Tahqiq Musnad Ahmad no. 769 dan Shahih Ibnu Hibban no. 6958), serta dishahihkan oleh Ahmad Syakir dan Al-Hakim. Oleh karena itu, menyebutnya berderajat shahih secara mutlak kurang tepat, dan bagi akun dakwah yang ketat wajib menjelaskan adanya perselisihan/pelemahan derajat sanad ini.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah kamu, nama Hasan dan Husain ternyata bukan nama awal mereka?",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "star",
+      "night",
+      "house"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Ketika Fatimah melahirkan putra pertama, Ali bin Abi Thalib radhiyallahu 'anhu sempat menamainya Harb yang berarti perang.",
+      "label": "Nama Pertama Sang Cucu",
+      "ikon": [
+       "rumah"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "shield",
+       "tent",
+       "city"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ datang menjenguk lalu bersabda dengan lembut, jangan, tetapi namailah dia Al-Hasan.",
+      "label": "Rasulullah ﷺ Memilihkan Nama",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "light",
+       "heart"
+      ]
+     },
+     {
+      "narasi": "Begitu pula putra kedua dan ketiga, Nabi ﷺ mengganti nama mereka menjadi Al-Husain dan Muhassin yang bermakna kebaikan.",
+      "label": "Nama Penuh Kebaikan",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "tree",
+       "river",
+       "sun"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Berikanlah nama terbaik yang bermakna doa serta kebaikan bagi anak-anak kita.",
+     "ikon": [
+      "tasbih"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "tokoh": "berdoa",
+     "stiker": [
+      "lantern",
+      "scroll",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Nama pilihan sang kakek penuh dengan doa. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhLXd5XNZ4V/",
+   "fb": "https://www.facebook.com/reel/1702130551353779",
+   "yt": "https://youtube.com/shorts/ZSpt0A2v4jM",
+   "waktu_posting": "2026-12-20T16:48:29"
   },
   {
    "menit": "26:10",
