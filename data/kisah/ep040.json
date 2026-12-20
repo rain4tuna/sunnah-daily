@@ -254,25 +254,26 @@
    "latar_hook": "kota",
    "adegan": [
     {
-     "narasi": "Ali bin Abi Thalib radhiyallahu 'anhu sangat ingin membangun rumah tangga bersama Fatimah radhiyallahu 'anha, namun ia tidak memiliki banyak harta.",
+     "narasi": "Inilah perjuangan Ali bin Abi Thalib radhiyallahu 'anhu saat hendak menikahi putri tercinta Rasulullah ﷺ, Fatimah radhiyallahu 'anha. Ketika itu, Ali hidup dalam kesederhanaan dan tidak memiliki banyak harta.",
      "latar": "lentera"
     },
     {
-     "narasi": "Ketika Rasulullah ﷺ menanyakan apa yang dimilikinya untuk mahar, Ali teringat baju besi perang miliknya yang sangat kokoh.",
+     "narasi": "Saat Rasulullah ﷺ meminta Ali memberikan sesuatu kepada Fatimah sebagai mahar, Ali berterus terang bahwa ia tidak memiliki apa-apa.",
      "latar": "gurun"
     },
     {
-     "narasi": "Atas arahan Nabi ﷺ, Ali menjual baju besinya seharga empat ratus delapan puluh dirham untuk membiayai mahar dan perlengkapan pernikahan.",
+     "narasi": "Rasulullah ﷺ kemudian mengingatkannya dan bersabda, 'Di mana baju zirah Huthamiyyah milikmu?' Ali menjawab bahwa baju itu masih ada padanya, lalu Nabi ﷺ memerintahkannya untuk menyerahkan baju zirah tersebut kepada Fatimah sebagai maharnya.",
      "latar": "kitab"
     }
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "فَأَيْنَ دِرْعُكَ الْحُطَمِيَّةُ",
-    "terjemah": "Di mana baju perang Huthamiyah milikmu?",
+    "arab": "«أَعْطِهَا شَيْئًا»، قَالَ: مَا عِنْدِي شَيْءٌ، قَالَ: «أَيْنَ دِرْعُكَ الْحُطَمِيَّةُ؟»",
+    "terjemah": "«Berikanlah sesuatu kepadanya (sebagai mahar).» Ali menjawab, «Aku tidak mempunyai sesuatu pun.» Beliau bersabda, «Di mana baju zirah Huthamiyyah milikmu?»",
     "sumber": "HR. Abu Dawud no. 2125",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/abudawud:2125"
    },
    "faedah": "Kesederhanaan bukanlah penghalang untuk membangun pernikahan mulia yang diridhai Allah.",
    "latar_faedah": "kota",
@@ -282,7 +283,13 @@
     "sahabat nabi"
    ],
    "id": "ep040-03",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Dalam hadits shahih, Ali radhiyallahu 'anhu tidak teringat baju besinya sendiri; ia justru mengaku tidak memiliki apa-apa, lalu Nabi ﷺ-lah yang mengingatkan tentang baju besi tersebut.\n2. Berdasarkan hadits shahih (HR. Abu Dawud no. 2125 dan An-Nasa'i no. 3375), baju zirah tersebut diserahkan langsung kepada Fatimah sebagai mahar ('فَأَعْطِهَا إِيَّاهُ'), bukan dijual seharga 480 dirham. Riwayat yang menyebutkan baju besi itu dijual seharga 480 dirham sanadnya lemah/bermasalah.",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "13:30",
@@ -305,11 +312,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "مَرْحَبًا وَأَهْلاً",
-    "terjemah": "Selamat datang dan engkau adalah bagian dari keluarga.",
-    "sumber": "HR. Ibnu Hibban no. 6945",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "arab": "قَالَ [عَلِيٌّ]: يَا رَسُولَ اللهِ، ذَكَرْتُ فَاطِمَةَ... فَقَالَ [النَّبِيُّ ﷺ]: «مَرْحَبًا وَأَهْلًا»، لَمْ يَزِدْ عَلَيْهَا.",
+    "terjemah": "Ali berkata: 'Wahai Rasulullah, aku bermaksud meminang Fatimah...' Maka beliau ﷺ bersabda: 'Marhaban wa ahla (selamat datang dan engkau adalah bagian dari keluarga)', beliau tidak menambah kata selain itu.",
+    "sumber": "HR. An-Nasa'i dalam As-Sunan al-Kubra no. 10087 ('Amal al-Yawm wal-Laylah no. 258) dan Ath-Thabarani dalam Al-Mu'jam al-Kabir no. 1153",
+    "derajat": "hasan",
+    "penilai": "Syaikh Al-Albani & Al-Hafizh Ibnu Hajar",
+    "rujukan": "https://dorar.net"
    },
    "faedah": "Sambutlah orang yang berniat baik dengan perkataan yang ramah dan membesarkan hati.",
    "latar_faedah": "lentera",
@@ -319,7 +327,89 @@
     "kasih sayang"
    ],
    "id": "ep040-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Alur kisah ini tsabit (hasan) berdasarkan riwayat sahabat Buraidah radhiyallahu 'anhu. Namun, penisbatan sumber sebelumnya ke 'HR. Ibnu Hibban no. 6945' keliru; nomor hadits tersebut di Shahih Ibnu Hibban berisi riwayat mahar baju besi Huthamiyyah, bukan lafaz 'marhaban wa ahla'. Riwayat kalimat tersebut diriwayatkan oleh An-Nasa'i, Ath-Thabarani, Al-Bazzar, dan Ahmad.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBD56w45zo_aWnY3bha143XAMp2TzbLJr1qNCuVJJsrsMFOuHQnzUWfYImbUlKzBrn7SI0DLWMbN_OAbZei62Ak_HNtlPq0KUGF8UaaMXBuJKMk8_DIpd4IbY7Bppyhq-OuzqHYDacmgGIgaclvT7-lyc=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY_t_jjIyux0HkiQFm8wkA1fwM7nBFbMrD1KS9PfECK_RYzOHCeoF_boIdwB3xekarof16Vs74Ul1d6-wDwbTW1me0TyUz7MXAw7kGsRkdrcXS2ctgJpKnjOYCHIfsL6x3BKs=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS7pKnv9-X59VFXdzjQFLK0WN5mQCwbVSumdKYtVIS52IvjYm_0rwLKpSdo738-nMrEmxriIXPP3aeWO-s2fSV63Jjc1knjQfIJtB-Dx8KSfNdKQF30hq-4MFJ4hSRg6SU4R-knwxtV3wBhlh60Jgp"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimanakah sikap Rasulullah ﷺ saat Ali memberanikan diri melamar putrinya?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "door",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Didorong para sahabat Anshar, Ali radhiyallahu 'anhu datang menghadap Rasulullah ﷺ dengan rasa segan bercampur malu.",
+      "label": "Langkah Segan Menghadap",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "footsteps",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Saat Rasulullah ﷺ menanyakan keperluannya, Ali dengan tulus menyampaikan maksud untuk melamar Fatimah radhiyallahu 'anha.",
+      "label": "Menyampaikan Niat Tulus",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ tersenyum hangat dan menjawab, 'Marhaban wa ahlan', tanda penerimaan yang membahagiakan.",
+      "label": "Jawaban Hangat Beliau",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunlight",
+       "dawn"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Sambutlah orang yang berniat baik dengan perkataan ramah dan membesarkan hati.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Teladani sambutan hangat Rasulullah ﷺ ini. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhKs0xgsG0w/",
+   "fb": "https://www.facebook.com/reel/2155170758704790",
+   "yt": "https://youtube.com/shorts/pH3lpjefFHQ",
+   "waktu_posting": "2026-12-20T10:35:53"
   },
   {
    "menit": "18:05",
