@@ -1,0 +1,400 @@
+{
+ "episode": 41,
+ "judul": "Sirah Nabawiyah #41 - Menuju Perang Uhud 2",
+ "url": "https://www.youtube.com/watch?v=LQ5ALSqOcPY",
+ "kisah": [
+  {
+   "menit": "02:00",
+   "judul_hook": "Harga Mahal Pembelaan Kehormatan Muslimah",
+   "narasi_hook": "Satu wanita muslimah dihina, seluruh pasukan Islam langsung dikerahkan.",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Di pasar Bani Qainuqa, seorang muslimah diganggu hingga auratnya tersingkap oleh orang Yahudi. Seorang sahabat muslim membela lalu terbunuh dalam keributan itu.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Pengkhianatan dan pelanggaran perjanjian damai ini membuat Rasulullah ﷺ bertindak tegas. Pasukan kaum muslimin mengepung benteng Bani Qainuqa selama lima belas hari penuh.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Mereka akhirnya menyerah tanpa syarat. Rasulullah ﷺ memutuskan mengusir seluruh kabilah tersebut keluar dari Madinah dalam waktu tiga hari.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "يَا مَعْشَرَ يَهُودَ، أَسْلِمُوا قَبْلَ أَنْ يُصِيبَكُمْ مِثْلُ مَا أَصَابَ قُرَيْشًا",
+    "terjemah": "Wahai sekalian kaum Yahudi, masuk Islamlah kalian sebelum kalian ditimpa (kekalahan) seperti apa yang telah menimpa orang-orang Quraisy.",
+    "sumber": "HR. Abu Dawud no. 3001",
+    "derajat": "lemah",
+    "penilai": "Syaikh Al-Albani (Dha'if Abi Dawud no. 3001; dihasankan oleh Al-Hafizh Ibnu Hajar dalam Fathul Bari 7/332)",
+    "rujukan": "https://sunnah.com/abudawud:3001"
+   },
+   "faedah": "Kehormatan setiap muslim wajib dijaga dan dibela dengan penuh ketegasan.",
+   "latar_faedah": "masjid",
+   "tema": [
+    "kehormatan muslimah",
+    "ketegasan",
+    "sirah nabawiyah"
+   ],
+   "id": "ep041-01",
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Kisah tentang seorang muslimah yang tersingkap auratnya oleh pandai emas Yahudi di pasar hingga memicu perkelahian dan pengepungan benteng adalah riwayat yang lemah (dha'if) dan tidak tsabit. Riwayat ini dibawakan oleh Ibnu Hisyam dengan sanad mu'allaq dan mursal/munqathi' (Abu 'Aun adalah tabi'in kecil yang tidak menjumpai masa Nabi ﷺ). Riwayat ini dinyatakan lemah oleh Syaikh Al-Albani dalam Difa' 'an al-Hadits an-Nabawi wa as-Sirah (hlm. 26) dan Dr. Akram Dhiya' Al-'Umari dalam As-Sirah An-Nabawiyyah Ash-Shahihah (1/300). Sebab pengepungan Bani Qainuqa yang shahih adalah karena mereka menjadi pihak Yahudi pertama yang membatalkan perjanjian damai pasca-Badar serta secara congkak menantang kaum muslimin ketika dinasihati oleh Rasulullah ﷺ.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1iwPjDhsXABjg432IaLpaUMLCgKuSdDD_x2QQU77c4mm7AfCrj5oWzquCRhy1-fAcnYC6_t14Qdjp69YfnqljK0xLWGkX5jgaM4nhG0vizeGLUx83LA==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi7XIMQKSLWcxfKKp9rYKIjvrnJAEgEjt7KDqFtcwsyOwwmDtA7_hYl9Zi-v369h0VZW5LAshCwVCf4_Jfy0KannBvctxQllePj0tQ-kUMGRlckWkphynS768=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi7XIMQKSLWcxfKKp9rYKIjvrnJAEgEjt7KDqFtcwsyOwwmDtA7_hYl9Zi-v369h0VZW5LAshCwVCf4_Jfy0KannBvctxQllePj0tQ-kUMGRlckWkphynS768=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG68tJpMsikBdqi3_rHXcch6wgQsLxhNdgJOGGpv040ns-KuYRdcEta1YWerKyFD4tMIJjTSl8-mTHxNI2TC-GXIPCpC8OLzQC63UeqQd4VweRzH8kblKFcDKOUztfKgT1nUKTIXLWCUG3j8F-FuJZVJNrdjtD5CRtDMM6YoTBLlEA6l5kfcisNhwCl3Eo-v_dvmgzzKiDCHMmbu5AOZGmSKaefLz3QkVt7w7ZBP4RuImI3eZLdlFodLrf6x79A-qST5sRpSKo9JNoZgHO48XDDlYQ17dHGr0MyEhjutyktLMcvT5Ab0nG1xY-6U1QUjHLT1csSTSFQErjX4fSoCghiHkIHdsYBsHqEWwEOaAZNtzPGjn27EmUYhPj__Z8QJqM",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGRTnh5UFVZoP-JFo8LeRQTPlabTI8rOQ144HQ-31UTUBmty8sl8Wsg4iNlmzNZKAGm5SwsHhRG-XugfSTub8ggT4x50eTpWvaOtgDn0gtcAb4siL93i68SgRTcuf8_y1NA--S55v-0e-UbhFImBtsqiCDtx6AIJ0DAKUkxRdSrZx5ndwjfGwI55L91erXweMfpsAN4xvmCj3ZwDvc_CmHisKExqwHqO5gYEK1dguNeKJsHSWlAqafQB-f__7nnqvcaNZsOTzSFpj-kbksF1VFNmQYgZjupqhsT1CIj7QHxFMDZgns9BvZ6KDXiC3aKpsTNHXS7vXHvqXhUpdaFcyZt0R3zUy13_2V7SeHd7Nu49NI_-qN7fFZT7pJAyZV",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzCT8NRW5plsFJ2fvnG3-oJoeDtFX7Sbc8aWiiMCg_DZhM6IWGDjlTtsgnmUl6OO9ivbf91S5rlGH09xNrROvkLtFhP69x6GrDoDzcwnRoTVBTrblyZeuFzO6L9uMTWqTxCGJBuZeYC8jziun_2k42A5aQ_K8UFV02JlxoYBTOxEXnDS2FVbht9LALoVHmIjswyYtJMolmiNS_JMUTwUWB4KrGe0A9HQLJeaXepABMZa-Bb5KwZW7bd_ma"
+    ]
+   },
+   "layak": false
+  },
+  {
+   "menit": "11:15",
+   "judul_hook": "Niat Ekstrem Ditegur Rasulullah ﷺ",
+   "narasi_hook": "Sahabat mulia ini berniat menolak menikah demi ibadah nonstop.",
+   "latar_hook": "lentera",
+   "adegan": [
+    {
+     "narasi": "Utsman bin Mazh'un radhiyallahu 'anhu adalah sahabat senior yang luar biasa giat beribadah, selalu puasa di siang hari dan tahajud sepanjang malam.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Saking ingin fokus beribadah, ia berkeinginan untuk tabattul, yaitu meninggalkan urusan duniawi serta menjauhi istrinya secara total demi ibadah nonstop.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Namun Rasulullah ﷺ menolak permintaannya tersebut dan melarang tabattul. Islam mengajarkan keseimbangan antara hak ibadah kepada Allah dan hak keluarga.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "رَدَّ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى عُثْمَانَ بْنِ مَظْعُونٍ التَّبَتُّلَ، وَلَوْ أَذِنَ لَهُ لَاخْتَصَيْنَا",
+    "terjemah": "Rasulullah ﷺ menolak (keinginan) Utsman bin Mazh'un untuk bertabattul (meninggalkan hubungan dengan wanita demi fokus beribadah). Sekiranya beliau mengizinkannya, tentu kami sudah mengebiri diri kami.",
+    "sumber": "HR. Bukhari no. 5073 dan Muslim no. 1402",
+    "derajat": "shahih",
+    "penilai": "Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:5073"
+   },
+   "faedah": "Ibadah terbaik adalah yang seimbang, tidak berlebihan hingga menzalimi hak keluarga.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "keseimbangan ibadah",
+    "keluarga",
+    "sunnah nabi"
+   ],
+   "id": "ep041-02",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini shahih dan masyhur (HR. Bukhari no. 5073, Muslim no. 1402; latar belakang istrinya juga diriwayatkan dalam HR. Abu Dawud no. 1369 dan Ahmad no. 26351 dengan sanad hasan/shahih). Terdapat ketidaksinkronan kecil pada kalimat pembuka: disebutkan 'berniat menolak menikah', padahal saat itu beliau sudah menikah dengan Khaulah binti Hakim. Makna tabattul pada diri beliau adalah mengasingkan diri, menjauhi istri, dan meninggalkan kesenangan duniawi untuk beribadah.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah kamu ada sahabat mulia yang berniat menjauhi pernikahan demi ibadah nonstop?",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "mosque",
+      "night",
+      "moon"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sahabat itu adalah Utsman bin Mazh'un radhiyallahu 'anhu, yang siang harinya selalu berpuasa dan malamnya sibuk bertahajud.",
+      "label": "Giat Puasa dan Tahajud",
+      "ikon": [
+       "sajadah",
+       "lentera"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer rug",
+       "lantern",
+       "sun"
+      ]
+     },
+     {
+      "narasi": "Saking ingin fokus beribadah, ia berkeinginan bertabattul, yakni meninggalkan urusan dunia dan menjauhi istrinya secara total.",
+      "label": "Keinginan Menjauhi Duniawi",
+      "ikon": [
+       "rumah",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "house",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Namun Rasulullah ﷺ tegas melarangnya, karena Islam mewajibkan keseimbangan antara hak Allah dan hak keluarga.",
+      "label": "Teguran Rasulullah ﷺ",
+      "ikon": [
+       "timbangan",
+       "hati"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "scale",
+       "heart"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Ibadah terbaik bukanlah yang berlebihan, melainkan yang seimbang tanpa menzalimi hak keluarga.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "balance",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Belajarlah beribadah secara seimbang sesuai bimbingan Rasulullah ﷺ. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhMBq3JJVyG/",
+   "fb": "https://www.facebook.com/reel/1516115400444135",
+   "yt": "https://youtube.com/shorts/2omLoHLGMuQ",
+   "waktu_posting": "2026-12-20T22:57:18"
+  },
+  {
+   "menit": "14:15",
+   "judul_hook": "Jangan Mendahului Takdir Gaib Allah",
+   "narasi_hook": "Siapa sangka pujian tulus seorang wanita justru ditegur Nabi ﷺ?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Ketika Utsman bin Mazh'un radhiyallahu 'anhu wafat, Ummu al-Ala radhiyallahu 'anha berkata di depan jenazahnya bahwa Allah pasti telah memuliakannya.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Mendengar ucapan tersebut, Rasulullah ﷺ langsung menegurnya secara bijak. Nabi ﷺ menegaskan bahwa tiada seorang pun mengetahui nasib akhir orang lain di sisi Allah.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Bahkan Nabi ﷺ bersabda bahwa beliau pun tidak tahu rincian yang akan terjadi pada dirinya dan umatnya tanpa wahyu dari Allah.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "وَمَا يُدْرِيكِ أَنَّ اللَّهَ قَدْ أَكْرَمَهُ",
+    "terjemah": "Dari mana engkau tahu bahwa Allah telah memuliakannya?",
+    "sumber": "HR. Bukhari no. 1243",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Hindari memastikan surga atau neraka seseorang karena itu hak mutlak Allah.",
+   "latar_faedah": "langit",
+   "tema": [
+    "adab bertutur",
+    "perkara gaib",
+    "akidah"
+   ],
+   "id": "ep041-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "20:00",
+   "judul_hook": "Amal Terus Mengalir Setelah Kematian",
+   "narasi_hook": "Pahala amal ini tidak pernah putus walau jasad telah terkubur.",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Ummu al-Ala radhiyallahu 'anha bermimpi melihat mata air memancar deras untuk almarhum Utsman bin Mazh'un radhiyallahu 'anhu.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Rasulullah ﷺ menjelaskan bahwa mata air itu adalah perlambang amal salehnya yang terus mengalir deras di alam kubur.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Di antara amalan yang pahalanya tidak pernah berhenti adalah ribath, yaitu berjaga di perbatasan demi melindungi kaum muslimin dari ancaman musuh.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "كُلُّ مَيِّتٍ يُخْتَمُ عَلَى عَمَلِهِ إِلَّا الَّذِي مَاتَ مُرَابِطًا فِي سَبِيلِ اللَّهِ",
+    "terjemah": "Setiap orang yang meninggal akan ditutup catatan amalnya, kecuali orang yang meninggal dalam keadaan ribath di jalan Allah.",
+    "sumber": "HR. Abu Dawud no. 2500 dan Tirmidzi no. 1621",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Rintislah amal jariyah sejak hidup agar pahalanya terus mengalir saat wafat.",
+   "latar_faedah": "kebun",
+   "tema": [
+    "amal jariyah",
+    "ribath",
+    "kematian"
+   ],
+   "id": "ep041-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "28:00",
+   "judul_hook": "Dusta Fatal Demi Menyenangkan Kafir",
+   "narasi_hook": "Hati-hati, fanatisme bisa membuat orang alim nekat berdusta besar.",
+   "latar_hook": "kabah",
+   "adegan": [
+    {
+     "narasi": "Ka'ab bin al-Asyraf, tokoh Yahudi kaya Madinah, mendatangi musyrikin Makkah untuk memprovokasi mereka agar membalas dendam kekalahan Perang Badar.",
+     "latar": "kabah"
+    },
+    {
+     "narasi": "Kaum musyrikin bertanya kepadanya, siapakah yang lebih benar petunjuknya: para penyembah berhala Makkah ataukah Nabi Muhammad ﷺ dan sahabatnya?",
+     "latar": "kabah"
+    },
+    {
+     "narasi": "Demi menjilat orang musyrik, Ka'ab berdusta bahwa penyembah berhala lebih mulia jalannya. Allah pun menurunkan ayat yang mencela kedustaannya.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "أَلَمْ تَرَ إِلَى الَّذِينَ أُوتُوا نَصِيبًا مِّنَ الْكِتَابِ يُؤْمِنُونَ بِالْجِبْتِ وَالطَّاغُوتِ وَيَقُولُونَ لِلَّذِينَ كَفَرُوا هَٰؤُلَاءِ أَهْدَىٰ مِنَ الَّذِينَ آمَنُوا سَبِيلًا",
+    "terjemah": "Tidakkah engkau memperhatikan orang-orang yang diberi bagian dari Kitab? Mereka percaya kepada berhala dan thaghut, dan mengatakan kepada orang kafir bahwa mereka lebih benar jalannya daripada orang beriman.",
+    "sumber": "QS. An-Nisa': 51",
+    "derajat_kata_ustadz": "ayat Al-Qur'an",
+    "dari_video": true
+   },
+   "faedah": "Jangan pernah mengorbankan kebenaran demi mencari simpati dan keridhaan manusia.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "kejujuran",
+    "akidah",
+    "bahaya menjilat"
+   ],
+   "id": "ep041-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "33:00",
+   "judul_hook": "Strategi Cerdas Menumpas Provokator Jahat",
+   "narasi_hook": "Musuh licik harus dihadapi dengan strategi yang sangat matang.",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Ka'ab bin al-Asyraf terus mengganggu kaum muslimin dan melecehkan para wanita sahabat lewat syair-syair provokatifnya yang beracun.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Rasulullah ﷺ mengizinkan Muhammad bin Maslamah radhiyallahu 'anhu menyusun siasat perang untuk melumpuhkan provokator berbahaya tersebut.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Dengan berpura-pura hendak menggadaikan senjata perang, para sahabat berhasil memancing Ka'ab keluar dari bentengnya lalu mengeksekusinya di malam hari.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ لِكَعْبِ بْنِ الأَشْرَفِ فَإِنَّهُ قَدْ آذَى اللَّهَ وَرَسُولَهُ",
+    "terjemah": "Siapakah yang siap menghadapi Ka'ab bin al-Asyraf? Sesungguhnya dia telah menyakiti Allah dan Rasul-Nya.",
+    "sumber": "HR. Bukhari no. 4037 dan Muslim no. 1801",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Menghadapi fitnah berbahaya membutuhkan kecerdasan strategi, ketenangan, dan keberanian.",
+   "latar_faedah": "benteng",
+   "tema": [
+    "siasat perang",
+    "pembelaan dakwah",
+    "sirah nabawiyah"
+   ],
+   "id": "ep041-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "48:00",
+   "judul_hook": "Penyelundupan Terbongkar Akibat Mulut Bocor",
+   "narasi_hook": "Rute rahasia kafilah dagang musyrikin terbongkar hanya gara-gara miras.",
+   "latar_hook": "kafilah",
+   "adegan": [
+    {
+     "narasi": "Kafilah dagang Quraisy mencari rute baru melingkar melewati padang pasir Najd agar tidak dicegat kaum muslimin di jalur Madinah.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Namun seorang musyrik Makkah mabuk di Madinah lalu membocorkan seluruh rencana rahasia itu di depan seorang sahabat muslim.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Nabi ﷺ segera mengirim pasukan Zaid bin Haritsah radhiyallahu 'anhu. Kafilah Quraisy berhasil dicegat di Al-Qaradah dan penunjuk jalannya masuk Islam.",
+     "latar": "kafilah"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "",
+    "terjemah": "Khamr adalah induk dari segala keburukan dan kejahatan.",
+    "sumber": "HR. An-Nasa'i no. 5666",
+    "derajat_kata_ustadz": "",
+    "dari_video": false
+   },
+   "faedah": "Kecerobohan dan dosa menjadi pintu kehancuran serta terbongkarnya rahasia.",
+   "latar_faedah": "gurun",
+   "tema": [
+    "strategi dakwah",
+    "bahaya maksiat",
+    "hidayah"
+   ],
+   "id": "ep041-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "54:30",
+   "judul_hook": "Rahasia Aman di Tangan Sahabat",
+   "narasi_hook": "Sikap diam Abu Bakar radhiyallahu 'anhu ternyata menyimpan adab luar biasa.",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Umar bin al-Khattab radhiyallahu 'anhu berniat mencarikan jodoh terbaik bagi putrinya, Hafshah, yang baru saja menjanda karena suaminya gugur di Badar.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Ketika ditawarkan kepada Abu Bakar ash-Shiddiq radhiyallahu 'anhu, Abu Bakar hanya diam membisu tanpa memberi jawaban sedikit pun, membuat Umar sempat kecewa.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Setelah Nabi ﷺ melamar Hafshah, barulah Abu Bakar berterus terang bahwa ia diam demi menjaga rahasia Nabi ﷺ yang berminat menikahi Hafshah.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "فَإِنَّهُ لَمْ يَمْنَعْنِي أَنْ أَرْجِعَ إِلَيْكَ فِيمَا عَرَضْتَ إِلَّا أَنِّي قَدْ عَلِمْتُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ ذَكَرَهَا فَلَمْ أَكُنْ لِأُفْشِيَ سِرَّ رَسُولِ اللَّهِ",
+    "terjemah": "Tidak ada yang menghalangiku merespons tawaranmu selain karena aku tahu Rasulullah ﷺ telah menyebut namanya, dan aku tak ingin membocorkan rahasia Rasulullah.",
+    "sumber": "HR. Bukhari no. 4005",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Menjaga amanah dan rahasia saudara adalah akhlak mulia seorang mukmin sejati.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "menjaga rahasia",
+    "adab sahabat",
+    "keluarga"
+   ],
+   "id": "ep041-08",
+   "status": "Belum"
+  }
+ ]
+}

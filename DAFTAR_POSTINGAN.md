@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 346 video. Waktu dalam WIB, terbaru di atas.
+Total: 347 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 21 Dec 2026 05.57 | ep041-02 | Niat Ekstrem Ditegur Rasulullah ﷺ | HR. Bukhari no. 5073 dan Muslim no. 1402 (shahih) | [IG](https://www.instagram.com/reel/DhMBq3JJVyG/) · [YouTube](https://youtube.com/shorts/2omLoHLGMuQ) · [FB](https://www.facebook.com/reel/1516115400444135) |
 | 21 Dec 2026 01.36 | ep040-08 | Sujud Panjang Demi Sang Cucu | HR. An-Nasa'i no. 1141 (shahih) | [IG](https://www.instagram.com/reel/DhLjxPsA5sX/) · [YouTube](https://youtube.com/shorts/hLclO2U1gt4) · [FB](https://www.facebook.com/reel/1837168780830942) |
 | 20 Dec 2026 23.48 | ep040-07 | Nama Terbaik Pilihan Sang Kakek | HR. Ahmad no. 769 (lemah) | [IG](https://www.instagram.com/reel/DhLXd5XNZ4V/) · [YouTube](https://youtube.com/shorts/ZSpt0A2v4jM) · [FB](https://www.facebook.com/reel/1702130551353779) |
 | 20 Dec 2026 21.32 | ep040-05 | Walimah Paling Berkah Penuh Cinta | HR. Ahmad no. 22976 (tahqiq Ar-Risalah: no. 23035) (hasan) | [IG](https://www.instagram.com/reel/DhLH18eMr5C/) · [YouTube](https://youtube.com/shorts/4BjnDFLr5MI) · [FB](https://www.facebook.com/reel/4522053508108167) |
