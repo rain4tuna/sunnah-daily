@@ -721,11 +721,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "وَلَكِنَّ ابْنِي هَذَا ارْتَحَلَنِي فَكَرِهْتُ أَنْ أُعَجِّلَهُ",
-    "terjemah": "Akan tetapi cucuku ini menjadikanku tunggangannya, maka aku enggan terburu-buru sampai dia selesai dari keperluannya.",
+    "arab": "«... كُلُّ ذَلِكَ لَمْ يَكُنْ، وَلَكِنَّ ابْنِي ارْتَحَلَنِي، فَكَرِهْتُ أَنْ أُعَجِّلَهُ حَتَّى يَقْضِيَ حَاجَتَهُ»",
+    "terjemah": "\"...Semua itu tidak terjadi, akan tetapi anakku (cucuku) ini menjadikanku tunggangannya, maka aku enggan tergesa-gesa (bangkit) sampai ia menyelesaikan keperluannya (puas bermain).\"",
     "sumber": "HR. An-Nasa'i no. 1141",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/nasai:1141"
    },
    "faedah": "Menyayangi anak kecil dan bersikap lembut kepada mereka adalah bagian dari keagungan sunnah.",
    "latar_faedah": "masjid",
@@ -735,7 +736,91 @@
     "mendidik anak"
    ],
    "id": "ep040-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini sahih. Catatan redaksional: dalam teks hadits riwayat An-Nasa'i dan Ahmad, perawi menyebutkan keraguan apakah cucu yang dimaksud adalah Al-Hasan atau Al-Husain (حَسَنًا أَوْ حُسَيْنًا), bukan dipastikan Al-Hasan saja. Teks Arab pada kutipan asli juga dilengkapi agar selaras dengan terjemahannya (menambahkan bagian: 'حَتَّى يَقْضِيَ حَاجَتَهُ').",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDsnAXz6S3X4K06cVBBqLsBU3FMRTKS77C54Skf7KSQzo6-hjePCoKFgEWtoh1NAvi5IdBV-UN0Gsiy1NjQJAT-SuDbn8wZpjeL3-hItC5ErIx-NAtZtvaFNC7ko_v",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ1jwxjqG9H9aioaqhr4cG3kTtgwuBYU4XFDfuf8T4nZBv4FWPwAOleDYfz82m6NW2EdYm5kiXpUavQuFy-sr4LgB-qXAMt1w_C5wZtf7OoFc_2dmVtuAC2AhqKLU=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDsnAXz6S3X4K06cVBBqLsBU3FMRTKS77C54Skf7KSQzo6-hjePCoKFgEWtoh1NAvi5IdBV-UN0Gsiy1NjQJAT-SuDbn8wZpjeL3-hItC5ErIx-NAtZtvaFNC7ko_v",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsVGDXc1_XvLJ4ilkaUgjiH9ZcJSmqT0vBxnWqbB0ldad0ro1NwS9nWFKJL24TaIYuG-2rrY8amt5jpmADWo4dGndG4Ajf4cuhAOZeKG8OFr80pd88JfQGliI7b8i7p48geyKFdqwhjwEH7_47B1tSrr_LkBV4Ky53fDkl0CHVlpiFf0vbg42SsA==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsVGDXc1_XvLJ4ilkaUgjiH9ZcJSmqT0vBxnWqbB0ldad0ro1NwS9nWFKJL24TaIYuG-2rrY8amt5jpmADWo4dGndG4Ajf4cuhAOZeKG8OFr80pd88JfQGliI7b8i7p48geyKFdqwhjwEH7_47B1tSrr_LkBV4Ky53fDkl0CHVlpiFf0vbg42SsA=="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Rasulullah ﷺ pernah sujud sangat lama saat mengimami para sahabat di masjid?",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "masjid",
+     "stiker": [
+      "mosque",
+      "prayer rug"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat mengimami shalat di masjid, sujud Nabi ﷺ berlangsung begitu lama hingga para makmum mulai merasa cemas.",
+      "label": "Sujud Sangat Panjang",
+      "ikon": [
+       "sajadah",
+       "jam"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer rug",
+       "clock"
+      ]
+     },
+     {
+      "narasi": "Seorang sahabat memberanikan diri melihat, ternyata cucu beliau, Al-Hasan radhiyallahu 'anhu, sedang asyik menaiki punggung Nabi ﷺ.",
+      "label": "Sang Cucu Menaiki Punggung",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "mat",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Usai shalat, Nabi ﷺ menjelaskan bahwa beliau sengaja menunda bangkit agar tidak menyudahi kegembiraan cucunya yang sedang bermain.",
+      "label": "Menjaga Kegembiraan Anak",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "light",
+       "door"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Menyayangi anak kecil dan bersikap lembut kepada mereka adalah bagian dari keagungan sunnah yang mulia.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "sunlight"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Begitulah indahnya kelembutan Rasulullah ﷺ kepada anak-anak. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhLjxPsA5sX/",
+   "fb": "https://www.facebook.com/reel/1837168780830942",
+   "yt": "https://youtube.com/shorts/hLclO2U1gt4",
+   "waktu_posting": "2026-12-20T18:36:17"
   }
  ]
 }
