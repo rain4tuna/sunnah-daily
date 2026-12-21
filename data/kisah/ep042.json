@@ -142,11 +142,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "",
-    "terjemah": "Shafwan bin Umayyah berkata kepada Abu 'Azzah: 'Bantulah kami dengan lisanmu, dan jika engkau selamat aku akan mencukupimu, dan jika engkau gugur anak-anakmu bersamaku.'",
-    "sumber": "Sirah Ibnu Hisyam",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "«يَا أَبَا عَزَّةَ، إِنَّكَ امْرُؤٌ شَاعِرٌ، فَأَعِنَّا بِلِسَانِكَ... فَلَكَ اللَّهِ عَلَيَّ إِنْ رَجَعْتَ أَنْ أُغْنِيَكَ، وَإِنْ أُصِبْتَ أَنْ أَجْعَلَ بَنَاتِكَ مَعَ بَنَاتِي»",
+    "terjemah": "Shafwan bin Umayyah berkata kepada Abu 'Azzah: 'Wahai Abu 'Azzah, sesungguhnya engkau seorang penyair, maka bantulah kami dengan lisanmu... Demi Allah, jika engkau kembali (selamat) aku akan mencukupimu, dan jika engkau gugur aku akan menanggung anak-anak perempuanmu bersama anak-anak perempuanku.'",
+    "sumber": "Ibnu Hisyam, As-Sirah An-Nabawiyyah (jilid 2, hal. 60-61 / bab Ghazwah Uhud)",
+    "derajat": "lemah",
+    "penilai": "Syaikh Al-Albani (Irwa'ul Ghalil no. 1216) & Al-Hafizh Ibnu Hajar (Fathul Bari 10/530)",
+    "rujukan": "https://www.islamweb.net/ar/article/239712/لا-يُلدغ-المؤمنُ-مِنْ-جُحْرٍ-واحد-مرتين"
    },
    "faedah": "Jangan menggadaikan janji dan kehormatan hanya demi bujukan manis harta dunia yang fana.",
    "latar_faedah": "lentera",
@@ -156,7 +157,20 @@
     "godaan dunia"
    ],
    "id": "ep042-02",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Kisah Abu 'Azzah Al-Jumahi yang dibebaskan Rasulullah ﷺ pada Perang Badar lalu terbujuk Shafwan bin Umayyah hingga dieksekusi setelah Perang Uhud (Hamra' Al-Asad) adalah kisah yang sangat populer dalam literatur sirah (Ibnu Ishaq, Al-Waqidi). Namun secara kaidah ilmu hadits, riwayat rincian kisah ini sanadnya lemah (mursal/mu'allaq tanpa sanad shahih yang bersambung, sebagaimana dinilai oleh Al-Hafizh Ibnu Hajar dalam Fathul Bari dan Syaikh Al-Albani dalam Irwa'ul Ghalil). Adapun sabda Nabi ﷺ: 'Seorang mukmin tidak terperosok ke dalam satu lubang dua kali' berstatus shahih (HR. Bukhari no. 6133 & Muslim no. 2998), namun dalam riwayat shahih tersebut tidak disebutkan konteks rincian Abu 'Azzah Al-Jumahi. Konten wajib mencantumkan status sanad sirah ini yang lemah.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5OoKXQbNhNYFpIJ0WIkGZSUMXr7FWSRMvc35mRIiagTgWPh7e_bfLeKqoEBPNVwBDOW6di4Nz0a4706G8WrBeKqnUVnBUDitXOM6ZXxv-mIoAzGA3Hq9SE7WLIDhZduzFEA==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT-J974nN5FS8Gy00ZHnT9FdwrKUeii77Xmgh4GK6lo5fNIbuG2NyMks5mjjzBqVig09EP5zXQATD46Nng8jXJCM54LUB91ro-yMMnPvtiG3e1DEMEzcxB7DJL",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT-J974nN5FS8Gy00ZHnT9FdwrKUeii77Xmgh4GK6lo5fNIbuG2NyMks5mjjzBqVig09EP5zXQATD46Nng8jXJCM54LUB91ro-yMMnPvtiG3e1DEMEzcxB7DJL",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvmLkzMaL_xYfrvxTxt3LzxlI4m-QdMrO1MMLA9jH_x8NbRx4576hfl11D4riYNfKFAtd3xpKnZ8PvGyMvxCoCFFPKWu3rgWEc0qGjnb7i0dOceqqXGD_V-ByIyOYqBxcC26Iw-QJDM0jCBi7ynzUEh_6wfVw=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSoB1x1Avue8B5yMV8vLMJCVWO3v-7QdOAgMPZXEesuGCc8Pwxr2Jfj40uithlv_jtBrradABLeek8mlwm1_ZtqkQ5-E-QlfAddGAt4cBopdxq3QC-YSQBxDlbCfjHvItN7A8vOVKwDeqkCaKZkTXCDs8ySqbdLrFMU4qrBowAizVVOVo5EqDT9xyWNiQGM3D5kT4MeVTV33fBlkyURakQwtyCbNp791eF0XISTPEFKZ6AJADf2eQsYcKy8eoO2nJowfvFiKWa7rnQVhQOkdaY73PUdkf1dtLrwuKc4TqDLMN6g9-2on93540qyFi08vCNNlQEtqq5yVPSZRyHsaFhnTyE94baDiTmWrldlX6GcpHqUVeyN4hvAfmFiD2uJoT4mkPAjGLrElgFJ_5o-S7D_szwarNV07Hil-UI02a4Ip8yU7MkOHV8wiIV38ocILhgv-Ud1MPlZdFhV8z_AaDZLfmwsZWhjh6a2JqyfhIwYStDT2EwSo2pCrH8nIEQmhPRNl7t7uBxLizvMc_C8OEMe6RbjiSDYJTSO7O-MRckTE7mb9KoVWql64V0O5qSBA==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpKSDEqm9KwKezY_BT-mPlcHtjRq2rqxKSf8XGal-Ci4jXLTkyBefQQCl01fHIgZYhdmSu7AfMzpxHqLkAPvJTnh0ho4x4BVvqMm6_piGKZedz5aGa3dTbAY8kISgmW8DUEhvNYK-mI8vdj-gjXbw="
+    ]
+   },
+   "layak": false
   },
   {
    "menit": "10:05",
@@ -178,12 +192,13 @@
     }
    ],
    "dalil": {
-    "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Jubair bin Muth'im berkata kepadaku: 'Keluarlah bersama orang-orang! Jika engkau berhasil membunuh Hamzah paman Muhammad demi membalas pamanku, engkau merdeka.'",
+    "jenis": "atsar",
+    "arab": "«...إِنَّ حَمْزَةَ قَتَلَ طُعَيْمَةَ بْنَ عَدِيِّ بْنِ الْخِيَارِ بِبَدْرٍ، فَقَالَ لِي مَوْلَايَ جُبَيْرُ بْنُ مُطْعِمٍ: إِنْ قَتَلْتَ حَمْزَةَ بِعَمِّي فَأَنْتَ حُرٌّ...»",
+    "terjemah": "\"...Sesungguhnya Hamzah telah membunuh Thu'aimah bin 'Adi bin al-Khiyar pada Perang Badar. Maka tuanku, Jubair bin Muth'im, berkata kepadaku: 'Jika engkau membunuh Hamzah sebagai balasan atas (kematian) pamanku, maka engkau merdeka'...\"",
     "sumber": "HR. Bukhari no. 4072",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:4072"
    },
    "faedah": "Keinginan bebas yang salah arah bisa menjerumuskan seseorang berbuat kezaliman yang besar.",
    "latar_faedah": "lentera",
@@ -193,7 +208,85 @@
     "hamzah"
    ],
    "id": "ep042-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bukan demi membela kaumnya, apa sebenarnya yang dicari Wahsyi di Uhud?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "stiker": [
+      "mountain",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Wahsyi adalah budak milik Jubair bin Muth'im yang bidikan tombaknya hampir tidak pernah meleset.",
+      "label": "Keahlian Melempar Tombak",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "spear",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Paman Jubair tewas di tangan Hamzah radhiyallahu 'anhu saat Badar, menyisakan dendam mendalam.",
+      "label": "Dendam Perang Badar",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "storm",
+       "lightning"
+      ]
+     },
+     {
+      "narasi": "Jubair lalu menjanjikan kemerdekaan mutlak, membuat Wahsyi maju hanya demi mengincar satu nyawa mulia.",
+      "label": "Janji Kemerdekaan Mutlak",
+      "ikon": [
+       "kunci",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "key",
+       "door"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari selalu meluruskan niat, agar keinginan bebas tidak menjerumuskan kita pada kezaliman.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jagalah niat dari ambisi yang keliru. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhOmUOCsa3E/",
+   "fb": "https://www.facebook.com/reel/1593685699337007",
+   "yt": "https://youtube.com/shorts/rlDxNJKTTgw",
+   "waktu_posting": "2026-12-21T22:55:52"
   },
   {
    "menit": "20:30",
