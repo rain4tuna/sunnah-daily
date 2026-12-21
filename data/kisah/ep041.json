@@ -682,12 +682,13 @@
     }
    ],
    "dalil": {
-    "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Khamr adalah induk dari segala keburukan dan kejahatan.",
+    "jenis": "atsar",
+    "arab": "«اجْتَنِبُوا الْخَمْرَ فَإِنَّهَا أُمُّ الْخَبَائِثِ...»",
+    "terjemah": "Jauhilah khamr, karena sesungguhnya khamr itu adalah induk dari segala keburukan...",
     "sumber": "HR. An-Nasa'i no. 5666",
-    "derajat_kata_ustadz": "",
-    "dari_video": false
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/nasai:5666"
    },
    "faedah": "Kecerobohan dan dosa menjadi pintu kehancuran serta terbongkarnya rahasia.",
    "latar_faedah": "gurun",
@@ -697,7 +698,20 @@
     "hidayah"
    ],
    "id": "ep041-07",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Inti ekspedisi Sariyyah Al-Qaradah (pimpinan Zaid bin Haritsah) adalah peristiwa shahih yang tercatat dalam sirah nabawiyah (riwayat Ibnu Ishaq dan Ibnu Sa'd). Namun, detail bahwa rencana rute bocor akibat seseorang mabuk hanya diriwayatkan oleh Al-Waqidi (Al-Maghazi), sementara Al-Waqidi dinilai matruk/dha'if oleh para ulama hadits. Selain itu, terdapat kekeliruan narasi: dalam riwayat Al-Waqidi pun, tokoh yang membocorkannya adalah Nu'aim bin Mas'ud dari Bani Asyja' (Ghathafan), bukan musyrik Quraisy/Makkah, dan terjadi sebelum pengharaman khamr. Status dalil di atas juga merupakan atsar mawquf dari Utsman bin 'Affan radhiyallahu 'anhu, bukan hadits marfu' sabda Nabi ﷺ.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaYQuigujZJt8D3E_OLpEzIpANWKO63gcTL7KJoBuKso-Mgfr2CUgO_ETAksXzZiXpHcUISqZr79-Qo_Lq3glbugidFOdu7d-1ToPyZzE8nR8kxFKxBbQXQt8yq-RhRSZh8l83_6RkNWfBXSO2yXIv-7sakBYxpQ34o-blNr24c76OhGj1tU-9gO_-9QZoHzhhk5ZRhnBhqVLQB_dJyam_B1DJxkKfzVzczAGmrs2eHO-JomqIzXpBN5LyzXdzH5vgk_WJ6YV3BUHpaCJjH7WilBXFXGGdmGJAVZiVn9yn-rLksprnqULgmM4rRalU6trJ4Uyvsl1UGEqYOQ-s5gJlHLbVc_T2JeCJwU43IXH3DImeTeoqNVU6ICdNo_5EBLXW1wzvN6E-NGMqgUu0TXWKU-tyknw5XzgkOV9godbbRrXBbg0ZGaJj4slz3ELaAq_t15XzVZjgk4S1v-rreWZLFVQVuGexmDpXaUYtylJoVub-4Jbc9PMOZwGPKKmWSvTSU97DBCJJcb3Eq9GdYt0htFM=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyuLLG7VBwwgUZiBYTdOdG-v0RSp0i36OoSDA83UgD9O0KEBjt9crYV2bI3iDTEWE4GlqwBcCMzfZaco0tixN3BMJhnl5CHkCzF2VYKofzebDTFKfmP0LRGqOEW2q9STVEuXZ54Q==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaYQuigujZJt8D3E_OLpEzIpANWKO63gcTL7KJoBuKso-Mgfr2CUgO_ETAksXzZiXpHcUISqZr79-Qo_Lq3glbugidFOdu7d-1ToPyZzE8nR8kxFKxBbQXQt8yq-RhRSZh8l83_6RkNWfBXSO2yXIv-7sakBYxpQ34o-blNr24c76OhGj1tU-9gO_-9QZoHzhhk5ZRhnBhqVLQB_dJyam_B1DJxkKfzVzczAGmrs2eHO-JomqIzXpBN5LyzXdzH5vgk_WJ6YV3BUHpaCJjH7WilBXFXGGdmGJAVZiVn9yn-rLksprnqULgmM4rRalU6trJ4Uyvsl1UGEqYOQ-s5gJlHLbVc_T2JeCJwU43IXH3DImeTeoqNVU6ICdNo_5EBLXW1wzvN6E-NGMqgUu0TXWKU-tyknw5XzgkOV9godbbRrXBbg0ZGaJj4slz3ELaAq_t15XzVZjgk4S1v-rreWZLFVQVuGexmDpXaUYtylJoVub-4Jbc9PMOZwGPKKmWSvTSU97DBCJJcb3Eq9GdYt0htFM=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaYQuigujZJt8D3E_OLpEzIpANWKO63gcTL7KJoBuKso-Mgfr2CUgO_ETAksXzZiXpHcUISqZr79-Qo_Lq3glbugidFOdu7d-1ToPyZzE8nR8kxFKxBbQXQt8yq-RhRSZh8l83_6RkNWfBXSO2yXIv-7sakBYxpQ34o-blNr24c76OhGj1tU-9gO_-9QZoHzhhk5ZRhnBhqVLQB_dJyam_B1DJxkKfzVzczAGmrs2eHO-JomqIzXpBN5LyzXdzH5vgk_WJ6YV3BUHpaCJjH7WilBXFXGGdmGJAVZiVn9yn-rLksprnqULgmM4rRalU6trJ4Uyvsl1UGEqYOQ-s5gJlHLbVc_T2JeCJwU43IXH3DImeTeoqNVU6ICdNo_5EBLXW1wzvN6E-NGMqgUu0TXWKU-tyknw5XzgkOV9godbbRrXBbg0ZGaJj4slz3ELaAq_t15XzVZjgk4S1v-rreWZLFVQVuGexmDpXaUYtylJoVub-4Jbc9PMOZwGPKKmWSvTSU97DBCJJcb3Eq9GdYt0htFM=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC9BoxlTKwEYsZgOYxR8nRhGRqzSic4V3rPOQuih3m5lGEpdg4wJ_-rltw3IkXHuT0258mIzW4RpzQ_wO08MMu-NAZ1x3yfXG70IcE9kxhDj3Ux4ePflNLsv-wAEYv3wkwOjJMQ0_Txvck6HqlwnLUjtT2y3OCcWqNZCMSQyOzAfFiW3bjGdlsB6F0Rgi15V4p5kthD5AW04XcFH644bwXk3a5lld-JhK0CfxO6T7J1q_XbZoaUJ0RJLX7PnC1HHZ7BO9laW8qxco20lghJPaOe2PL",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAF8rxnNNkNsAUUdkKRETkZQzxuSWkOq6YJjX97z2KypsNoDu7_QGqg4WU5AhfOHkQD7WiA1TcQPt0PoY5oIzUxWg1pCY6cGnpE5c_urp6do8j"
+    ]
+   },
+   "layak": false
   },
   {
    "menit": "54:30",
@@ -719,12 +733,13 @@
     }
    ],
    "dalil": {
-    "jenis": "hadits",
-    "arab": "فَإِنَّهُ لَمْ يَمْنَعْنِي أَنْ أَرْجِعَ إِلَيْكَ فِيمَا عَرَضْتَ إِلَّا أَنِّي قَدْ عَلِمْتُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ ذَكَرَهَا فَلَمْ أَكُنْ لِأُفْشِيَ سِرَّ رَسُولِ اللَّهِ",
-    "terjemah": "Tidak ada yang menghalangiku merespons tawaranmu selain karena aku tahu Rasulullah ﷺ telah menyebut namanya, dan aku tak ingin membocorkan rahasia Rasulullah.",
+    "jenis": "atsar",
+    "arab": "فَإِنَّهُ لَمْ يَمْنَعْنِي أَنْ أَرْجِعَ إِلَيْكَ فِيمَا عَرَضْتَ إِلَّا أَنِّي قَدْ عَلِمْتُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَدْ ذَكَرَهَا، فَلَمْ أَكُنْ لِأُفْشِيَ سِرَّ رَسُولِ اللَّهِ...",
+    "terjemah": "Tidak ada yang menghalangiku merespons tawaranmu selain karena aku tahu Rasulullah ﷺ telah menyebut namanya, dan aku tidak ingin membocorkan rahasia Rasulullah...",
     "sumber": "HR. Bukhari no. 4005",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:4005"
    },
    "faedah": "Menjaga amanah dan rahasia saudara adalah akhlak mulia seorang mukmin sejati.",
    "latar_faedah": "kitab",
@@ -734,7 +749,95 @@
     "keluarga"
    ],
    "id": "ep041-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini shahih dan diriwayatkan langsung dalam Shahih al-Bukhari no. 4005. Terdapat koreksi fakta sejarah dalam narasi: suami Hafshah (Khunais bin Hudzafah radhiyallahu 'anhu) bukan gugur di medan Badar, melainkan veteran Perang Badar yang wafat di Madinah beberapa waktu setelahnya. Selain itu, secara kronologis Umar terlebih dahulu menawarkan Hafshah kepada Utsman bin 'Affan sebelum menawarkannya kepada Abu Bakar.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVB-lsQ-qd55Wo3jpO-yPQ50Vvj7B-jLBEXZ0KoXfT95y6vcZFyqsiuIMQPoJrZh1nWNCP7pSRkBMtS9YhpuXwboDCM1GrggBFxlmcVGpuXEW16oB-UncAeKIsCZTsEoUoiw==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRTI9NqDjCD7J3NAymrhiqASkBHN1Zi5TjIYEiFI-XRXKHFF_ZLtNuj1JtaE7MCuSTl8EOEjCwL0E7wj89EuBrEt2oyMuIe7Bu6jGBrujRlfHqRv5OkKrW7GHEyXP8UGGcQK74VXTMConTU1TqgbaBI3OgXwu87F-gK6BqdQRLBdA-1_sgTA9FQxY_tzwgomAHHVj79TGdp3JtoQ6CZwUqquHqdML5s6Fxq42ihXVmTk0WO5wfXlUjR78Rv2MhSqDLNQpuiuqlOAR4kpiZE2xdOnvMgJUqkSISa9H4Tw==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfZ2wDa4oHFsnq7zlMcg9ZBGL8HdLnj4zdoAEpDUjo6kQUXUfFYF1sb-ju9PZEyutLfQByuf-1HyZIj5sGZS8GPEK_8PLE9GfDNXOGkJh2MPmVeHfsL8HSgW5bV-e0cQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVB-lsQ-qd55Wo3jpO-yPQ50Vvj7B-jLBEXZ0KoXfT95y6vcZFyqsiuIMQPoJrZh1nWNCP7pSRkBMtS9YhpuXwboDCM1GrggBFxlmcVGpuXEW16oB-UncAeKIsCZTsEoUoiw=="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Abu Bakar hanya terdiam saat ditawari menikahi putri Umar radhiyallahu 'anhu?",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "majelis",
+     "stiker": [
+      "key",
+      "lock",
+      "council"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Umar berniat mencarikan jodoh terbaik bagi Hafshah, putrinya yang baru menjanda setelah suaminya gugur di Badar.",
+      "label": "Mencarikan Jodoh Terbaik",
+      "ikon": [
+       "rumah"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "house",
+       "door",
+       "home"
+      ]
+     },
+     {
+      "narasi": "Saat ditawarkan, Abu Bakar ash-Shiddiq justru diam membisu tanpa jawaban, hingga Umar sempat merasa kecewa.",
+      "label": "Abu Bakar Diam Membisu",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "night",
+       "moon",
+       "silence"
+      ]
+     },
+     {
+      "narasi": "Setelah Nabi ﷺ melamar Hafshah, Abu Bakar menjelaskan bahwa ia diam demi menjaga rahasia beliau.",
+      "label": "Menjaga Rahasia Nabi",
+      "ikon": [
+       "cahaya",
+       "kunci"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "light",
+       "key"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Menjaga amanah serta rahasia saudara adalah akhlak mulia seorang mukmin sejati.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "scales",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar menjadi pengingat.",
+     "narasi": "Simpan agar menjadi pengingat. Jagalah setiap rahasia sahabatmu. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhOWHoCMFjz/",
+   "fb": "https://www.facebook.com/reel/2238160110448278",
+   "yt": "https://youtube.com/shorts/QJKuRBv-_6s",
+   "waktu_posting": "2026-12-21T20:34:10"
   }
  ]
 }
