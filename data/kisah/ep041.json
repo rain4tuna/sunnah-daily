@@ -318,11 +318,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "كُلُّ مَيِّتٍ يُخْتَمُ عَلَى عَمَلِهِ إِلَّا الَّذِي مَاتَ مُرَابِطًا فِي سَبِيلِ اللَّهِ",
-    "terjemah": "Setiap orang yang meninggal akan ditutup catatan amalnya, kecuali orang yang meninggal dalam keadaan ribath di jalan Allah.",
-    "sumber": "HR. Abu Dawud no. 2500 dan Tirmidzi no. 1621",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "arab": "كُلُّ مَيِّتٍ يُخْتَمُ عَلَى عَمَلِهِ إِلَّا الَّذِي مَاتَ مُرَابِطًا فِي سَبِيلِ اللَّهِ، فَإِنَّهُ يُنْمَى لَهُ عَمَلُهُ إِلَى يَوْمِ الْقِيَامَةِ...",
+    "terjemah": "Setiap orang yang meninggal akan ditutup catatan amalnya, kecuali orang yang meninggal dalam keadaan ribath (berjaga) di jalan Allah, karena sesungguhnya amalnya akan terus dikembangkan (pahalanya) hingga hari kiamat...",
+    "sumber": "HR. At-Tirmidzi no. 1621 dan Abu Dawud no. 2500",
+    "derajat": "shahih",
+    "penilai": "Imam At-Tirmidzi dan Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/tirmidhi:1621"
    },
    "faedah": "Rintislah amal jariyah sejak hidup agar pahalanya terus mengalir saat wafat.",
    "latar_faedah": "kebun",
@@ -332,7 +333,92 @@
     "kematian"
    ],
    "id": "ep041-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah mimpi Ummu al-Ala radhiyallahu 'anha melihat mata air mengalir untuk Utsman bin Mazh'un dan takwil Rasulullah ﷺ: 'Itu adalah amalnya yang terus mengalir untuknya' (ذاك عمله يجري له) bersumber dari riwayat yang shahih dalam Shahih al-Bukhari (no. 7004, 7018). Hubungan tematik dengan hadits ribath juga selaras dengan penjelasan para pensyarah hadits.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah kamu ada pahala yang tetap mengalir deras walau jasad telah terkubur?",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "air",
+     "stiker": [
+      "water",
+      "spring",
+      "stone"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Ummu al-Ala radhiyallahu 'anha pernah bermimpi melihat mata air memancar deras untuk Utsman bin Mazh'un radhiyallahu 'anhu.",
+      "label": "Mimpi Mata Air Memancar",
+      "ikon": [
+       "sumur",
+       "tetes_air"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "water spring",
+       "stream",
+       "garden"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ menjelaskan bahwa mata air itu lambang amal salehnya yang terus mengalir di alam kubur.",
+      "label": "Pahala Mengalir di Kubur",
+      "ikon": [
+       "cahaya",
+       "hati"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "light",
+       "river"
+      ]
+     },
+     {
+      "narasi": "Salah satu amalan itu adalah ribath, yaitu berjaga di perbatasan demi melindungi kaum muslimin dari musuh.",
+      "label": "Menjaga Kaum Muslimin",
+      "ikon": [
+       "tenda",
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "tent",
+       "mountain",
+       "desert"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Rintislah amal jariyah sejak sekarang agar pahalanya terus menemanimu setelah tiada.",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "key",
+      "sunrise",
+      "path"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang agar amalan terus mengalir tanpa henti. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhNFOvpgdVp/",
+   "fb": "https://www.facebook.com/reel/1194777039720261",
+   "yt": "https://youtube.com/shorts/bWLNcPd7K-s",
+   "waktu_posting": "2026-12-21T08:47:32"
   },
   {
    "menit": "28:00",

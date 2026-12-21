@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 348 video. Waktu dalam WIB, terbaru di atas.
+Total: 349 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 21 Dec 2026 15.47 | ep041-04 | Amal Terus Mengalir Setelah Kematian | HR. At-Tirmidzi no. 1621 dan Abu Dawud no. 2500 (shahih) | [IG](https://www.instagram.com/reel/DhNFOvpgdVp/) · [YouTube](https://youtube.com/shorts/bWLNcPd7K-s) · [FB](https://www.facebook.com/reel/1194777039720261) |
 | 21 Dec 2026 08.36 | ep041-03 | Jangan Mendahului Takdir Gaib Allah | HR. Bukhari no. 1243 (shahih) | [IG](https://www.instagram.com/reel/DhMT2KzNDKr/) · [YouTube](https://youtube.com/shorts/jgQVhUdQYH8) · [FB](https://www.facebook.com/reel/2046775809295274) |
 | 21 Dec 2026 05.57 | ep041-02 | Niat Ekstrem Ditegur Rasulullah ﷺ | HR. Bukhari no. 5073 dan Muslim no. 1402 (shahih) | [IG](https://www.instagram.com/reel/DhMBq3JJVyG/) · [YouTube](https://youtube.com/shorts/2omLoHLGMuQ) · [FB](https://www.facebook.com/reel/1516115400444135) |
 | 21 Dec 2026 01.36 | ep040-08 | Sujud Panjang Demi Sang Cucu | HR. An-Nasa'i no. 1141 (shahih) | [IG](https://www.instagram.com/reel/DhLjxPsA5sX/) · [YouTube](https://youtube.com/shorts/hLclO2U1gt4) · [FB](https://www.facebook.com/reel/1837168780830942) |
