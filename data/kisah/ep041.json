@@ -198,8 +198,9 @@
     "arab": "وَمَا يُدْرِيكِ أَنَّ اللَّهَ قَدْ أَكْرَمَهُ",
     "terjemah": "Dari mana engkau tahu bahwa Allah telah memuliakannya?",
     "sumber": "HR. Bukhari no. 1243",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:1243"
    },
    "faedah": "Hindari memastikan surga atau neraka seseorang karena itu hak mutlak Allah.",
    "latar_faedah": "langit",
@@ -209,7 +210,92 @@
     "akidah"
    ],
    "id": "ep041-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Siapa sangka pujian tulus seorang wanita justru ditegur langsung oleh Nabi ﷺ?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "night",
+      "lantern",
+      "star"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat Utsman bin Mazh'un radhiyallahu 'anhu wafat, Ummu al-Ala radhiyallahu 'anha berkata bahwa Allah pasti telah memuliakannya.",
+      "label": "Pujian di Depan Jenazah",
+      "ikon": [
+       "rumah",
+       "lentera"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "house",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Mendengar itu, Rasulullah ﷺ menegurnya secara bijak bahwa tiada seorang pun tahu nasib akhir seseorang di sisi Allah.",
+      "label": "Teguran Penuh Hikmah",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "scale",
+       "light",
+       "scroll"
+      ]
+     },
+     {
+      "narasi": "Bahkan Nabi ﷺ bersabda bahwa beliau pun tidak mengetahui apa yang akan terjadi tanpa petunjuk wahyu dari Allah.",
+      "label": "Hanya Allah Yang Tahu",
+      "ikon": [
+       "quran",
+       "bintang"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "light",
+       "sky"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Hindari memastikan surga atau neraka bagi siapa pun, karena takdir akhir adalah hak mutlak Allah.",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "key",
+      "garden",
+      "cloud"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jangan pernah mendahului takdir gaib Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhMT2KzNDKr/",
+   "fb": "https://www.facebook.com/reel/2046775809295274",
+   "yt": "https://youtube.com/shorts/jgQVhUdQYH8",
+   "waktu_posting": "2026-12-21T01:36:03"
   },
   {
    "menit": "20:00",
