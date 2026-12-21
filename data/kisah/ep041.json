@@ -442,10 +442,11 @@
    "dalil": {
     "jenis": "ayat",
     "arab": "أَلَمْ تَرَ إِلَى الَّذِينَ أُوتُوا نَصِيبًا مِّنَ الْكِتَابِ يُؤْمِنُونَ بِالْجِبْتِ وَالطَّاغُوتِ وَيَقُولُونَ لِلَّذِينَ كَفَرُوا هَٰؤُلَاءِ أَهْدَىٰ مِنَ الَّذِينَ آمَنُوا سَبِيلًا",
-    "terjemah": "Tidakkah engkau memperhatikan orang-orang yang diberi bagian dari Kitab? Mereka percaya kepada berhala dan thaghut, dan mengatakan kepada orang kafir bahwa mereka lebih benar jalannya daripada orang beriman.",
+    "terjemah": "Tidakkah engkau memperhatikan orang-orang yang diberi bagian dari Kitab? Mereka percaya kepada jibt (berhala/sihir) dan thaghut, dan mengatakan kepada orang-orang kafir bahwa mereka lebih benar jalannya daripada orang-orang yang beriman.",
     "sumber": "QS. An-Nisa': 51",
-    "derajat_kata_ustadz": "ayat Al-Qur'an",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/4?from=51&to=51"
    },
    "faedah": "Jangan pernah mengorbankan kebenaran demi mencari simpati dan keridhaan manusia.",
    "latar_faedah": "kitab",
@@ -455,7 +456,94 @@
     "bahaya menjilat"
    ],
    "id": "ep041-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Hati-hati, fanatisme bisa membuat seseorang nekat memutarbalikkan kebenaran demi keridhaan manusia.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdiri",
+     "stiker": [
+      "heart",
+      "book"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Ka'ab bin al-Asyraf, tokoh Yahudi kaya Madinah, mendatangi musyrikin Makkah demi memprovokasi mereka membalas kekalahan Perang Badar.",
+      "label": "Provokasi Dendam Badar",
+      "ikon": [
+       "koin",
+       "jejak"
+      ],
+      "ilustrasi": "kafilah",
+      "tokoh": "berjalan",
+      "stiker": [
+       "desert",
+       "gold coins",
+       "footprints"
+      ]
+     },
+     {
+      "narasi": "Kaum musyrikin lalu bertanya, siapakah yang petunjuknya lebih benar: penyembah berhala Makkah, ataukah Nabi Muhammad ﷺ dan para sahabat?",
+      "label": "Pertanyaan Musyrikin Makkah",
+      "ikon": [
+       "kabah",
+       "bintang"
+      ],
+      "ilustrasi": "kabah",
+      "stiker": [
+       "holy shrine",
+       "stone",
+       "star"
+      ]
+     },
+     {
+      "narasi": "Demi menjilat mereka, Ka'ab berdusta bahwa penyembah berhala lebih mulia jalannya, hingga Allah menurunkan ayat yang mencela kedustaannya.",
+      "label": "Dusta dan Teguran Allah",
+      "ikon": [
+       "quran",
+       "cahaya"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "light",
+       "scroll"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan pernah mengorbankan kebenaran hanya demi mencari simpati dan keridhaan manusia.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "scale",
+      "lantern",
+      "ink"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini pengingat diri",
+     "narasi": "Simpan video ini pengingat diri. Jangan biarkan pujian manusia membutakan hati kita dari kebenaran. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhNtnAZAJhj/",
+   "fb": "https://www.facebook.com/reel/1219630867398698",
+   "yt": "https://youtube.com/shorts/Y5Ni9rmDClo",
+   "waktu_posting": "2026-12-21T14:40:30"
   },
   {
    "menit": "33:00",
