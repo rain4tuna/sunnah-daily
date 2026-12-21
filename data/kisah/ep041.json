@@ -566,11 +566,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "مَنْ لِكَعْبِ بْنِ الأَشْرَفِ فَإِنَّهُ قَدْ آذَى اللَّهَ وَرَسُولَهُ",
+    "arab": "مَنْ لِكَعْبِ بْنِ الْأَشْرَفِ، فَإِنَّهُ قَدْ آذَى اللَّهَ وَرَسُولَهُ",
     "terjemah": "Siapakah yang siap menghadapi Ka'ab bin al-Asyraf? Sesungguhnya dia telah menyakiti Allah dan Rasul-Nya.",
     "sumber": "HR. Bukhari no. 4037 dan Muslim no. 1801",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Bukhari & Muslim",
+    "rujukan": "https://sunnah.com/bukhari:4037"
    },
    "faedah": "Menghadapi fitnah berbahaya membutuhkan kecerdasan strategi, ketenangan, dan keberanian.",
    "latar_faedah": "benteng",
@@ -580,7 +581,86 @@
     "sirah nabawiyah"
    ],
    "id": "ep041-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana cara Rasulullah ﷺ menghadapi provokator licik yang terus menebar racun fitnah?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "storm",
+      "darkness"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Ka'ab bin al-Asyraf terus mengusik kaum muslimin dan menghina kehormatan wanita mukminah lewat syair-syairnya.",
+      "label": "Provokasi Berbahaya Musuh",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "scroll",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ pun memberi izin kepada Muhammad bin Maslamah untuk merancang siasat cerdas melumpuhkannya.",
+      "label": "Izin Merancang Siasat",
+      "ikon": [
+       "pena"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "quill",
+       "ink"
+      ]
+     },
+     {
+      "narasi": "Berpura-pura menggadaikan senjata perang, para sahabat memancing Ka'ab keluar dari bentengnya di keheningan malam.",
+      "label": "Siasat Pancingan Cerdas",
+      "ikon": [
+       "pintu",
+       "kunci"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "fortress",
+       "door",
+       "night"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Menghadapi fitnah berbahaya memerlukan ketenangan akal, keberanian bertindak, dan kematangan strategi.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "scale",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah berfaedah ini",
+     "narasi": "Bagikan kisah berfaedah ini. Kemenangan atas musuh licik diraih dengan strategi yang matang. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhOJgjEyW3O/",
+   "fb": "https://www.facebook.com/reel/2257958681805249",
+   "yt": "https://youtube.com/shorts/Qrt-5-I9GnI",
+   "waktu_posting": "2026-12-21T18:44:17"
   },
   {
    "menit": "48:00",
