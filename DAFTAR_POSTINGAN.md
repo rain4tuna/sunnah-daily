@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 355 video. Waktu dalam WIB, terbaru di atas.
+Total: 356 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 22 Dec 2026 16.02 | ep042-05 | Rasulullah ﷺ Tidak Bersikap Diktator | QS. Ali 'Imran: 159 | [IG](https://www.instagram.com/reel/DhPruWmiRED/) · [YouTube](https://youtube.com/shorts/HFhGVK1MYHI) · [FB](https://www.facebook.com/reel/998887673014889) |
 | 22 Dec 2026 10.24 | ep042-04 | Mimpi Nyata Menjelang Perang Uhud | HR. Ahmad no. 2445 (hasan) | [IG](https://www.instagram.com/reel/DhPFDehM_f0/) · [YouTube](https://youtube.com/shorts/0-aXmGREcVw) · [FB](https://www.facebook.com/reel/1207231115062832) |
 | 22 Dec 2026 05.55 | ep042-03 | Harga Mahal Sebuah Kemerdekaan Wahsyi | HR. Bukhari no. 4072 (shahih) | [IG](https://www.instagram.com/reel/DhOmUOCsa3E/) · [YouTube](https://youtube.com/shorts/rlDxNJKTTgw) · [FB](https://www.facebook.com/reel/1593685699337007) |
 | 22 Dec 2026 05.26 | ep042-01 | Mereka Rela Berinfak Demi Kebatilan | QS. Al-Anfal: 36 | [IG](https://www.instagram.com/reel/DhOi7totW5H/) · [YouTube](https://youtube.com/shorts/RpfohU_S03A) · [FB](https://www.facebook.com/reel/1154887110785087) |

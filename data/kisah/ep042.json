@@ -431,11 +431,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَشَاوِرْهُمْ فِي الْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ",
-    "terjemah": "...dan bermusyawarahlah dengan mereka dalam urusan itu. Kemudian apabila engkau telah membulatkan tekad, maka bertawakallah kepada Allah...",
+    "arab": "... وَشَاوِرْهُمْ فِي الْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ ...",
+    "terjemah": "...dan bermusyawarahlah dengan mereka dalam urusan itu. Kemudian, apabila engkau telah membulatkan tekad, maka bertawakallah kepada Allah...",
     "sumber": "QS. Ali 'Imran: 159",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/3?from=159&to=159"
    },
    "faedah": "Musyawarah dan menghargai suara bersama adalah tanda kebijaksanaan pemimpin yang berjiwa besar.",
    "latar_faedah": "lentera",
@@ -445,7 +446,87 @@
     "akhlak nabi"
    ],
    "id": "ep042-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana sikap pemimpin terbaik ketika pendapat pribadinya berbeda dengan rakyatnya?",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "majelis",
+     "stiker": [
+      "scale",
+      "city"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ bersama Abu Bakar dan Umar radhiyallahu 'anhuma memilih bertahan di Madinah, memanfaatkan lorong sempit kota.",
+      "label": "Pilihan Bertahan di Madinah",
+      "ikon": [
+       "rumah",
+       "pintu"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "house",
+       "door",
+       "city"
+      ]
+     },
+     {
+      "narasi": "Namun, mayoritas pemuda yang bersemangat mendesak agar pasukan muslimin keluar kota menyongsong kaum musyrikin secara ksatria.",
+      "label": "Desakan Semangat Pemuda",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "mountain",
+       "dust"
+      ]
+     },
+     {
+      "narasi": "Meski berbeda pandangan, Rasulullah ﷺ tidak otoriter, melainkan berlapang dada menerima hasil musyawarah demi mendidik para sahabat.",
+      "label": "Menerima Hasil Musyawarah",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Menghargai suara bersama lewat musyawarah adalah tanda kebijaksanaan seorang pemimpin yang berjiwa besar.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "scale",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini agar bermanfaat",
+     "narasi": "Simpan video ini agar bermanfaat. Teladani jiwa besar Rasulullah ﷺ yang senantiasa mengutamakan musyawarah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhPruWmiRED/",
+   "fb": "https://www.facebook.com/reel/998887673014889",
+   "yt": "https://youtube.com/shorts/HFhGVK1MYHI",
+   "waktu_posting": "2026-12-22T09:02:21"
   },
   {
    "menit": "29:05",
