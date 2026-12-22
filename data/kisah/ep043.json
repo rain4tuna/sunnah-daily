@@ -140,11 +140,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "مَنْ يَأْخُذُ مِنِّي هَذَا السَّيْفَ؟ ... مَنْ يَأْخُذُهُ بِحَقِّهِ؟",
-    "terjemah": "Siapa yang mau mengambil pedang ini dariku? ... Siapa yang mau mengambilnya dengan menunaikan haknya?",
+    "arab": "«مَنْ يَأْخُذُ مِنِّي هَذَا؟» فَبَسَطُوا أَيْدِيَهُمْ كُلُّ إِنْسَانٍ مِنْهُمْ يَقُولُ: أَنَا أَنَا، قَالَ: «فَمَنْ يَأْخُذُهُ بِحَقِّهِ؟» فَأَحْجَمَ الْقَوْمُ، فَقَالَ أَبُو دُجَانَةَ: «أَنَا آخُذُهُ بِحَقِّهِ»",
+    "terjemah": "\"Siapa yang mau mengambil ini dariku?\" Maka para sahabat membentangkan tangan mereka, masing-masing berseru, \"Aku! Aku!\" Beliau bersabda, \"Lalu siapa yang mau mengambilnya dengan menunaikan haknya?\" Maka orang-orang pun menahan diri. Lalu Abu Dujanah berkata, \"Aku yang akan mengambilnya dengan menunaikan haknya.\"",
     "sumber": "HR. Muslim no. 2470",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:2470"
    },
    "faedah": "Menyanggupi amanah besar memerlukan tekad baja dan kesiapan menunaikan seluruh tanggung jawabnya.",
    "latar_faedah": "lentera",
@@ -154,7 +155,93 @@
     "sahabat nabi"
    ],
    "id": "ep043-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Inti kisah Abu Dujanah mengambil pedang Nabi ﷺ dengan haknya adalah shahih dalam Shahih Muslim. Namun, ada bagian narasi yang keliru: para sahabat awalnya sangat antusias berebut ('Aku! Aku!'), baru kemudian mereka menahan diri (ahjama) karena menyadari beratnya amanah hak pedang, bukan karena 'gentar'. Adapun rincian mengenai hak pedang ('memukulkannya hingga bengkok') dan adegan 'mengikat sorban merah tanda kematian' bersumber dari riwayat Sirah Ibnu Ishaq yang sanadnya munqathi' (terputus/lemah).",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk81vGhExFgpW01-aDaKySdvLSB9KZY81Azf8uEcn2q94Mn5UjREAvG2Ob3iNpkHdUPJ2yTtNeZlhKfaWDamkIo0tJApQWW5EsA1zpk250voEjfP4=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk81vGhExFgpW01-aDaKySdvLSB9KZY81Azf8uEcn2q94Mn5UjREAvG2Ob3iNpkHdUPJ2yTtNeZlhKfaWDamkIo0tJApQWW5EsA1zpk250voEjfP4=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEr1AnO45fpOEArrCmgF_uJFFcMgYtRW1sccFSo3hqSb1iAC3LVPs9fvqyUgwj27K-yLRI3v5JmytKtEMM0Pcr6Vg-6v6-b-gulubJGkeiPsdFK0J5QShRa5cvsYwQHCj2eKJ5gpSE5WtrKXrTJSKWRKmpTr1O_GaFqm_Srz7sqau29T8ovYBg1jf77Gr7BY6bXM3LieLuR7vfL0ipc0dNL7M8osw=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHihVecwS3JIfpdIUXP0YTmZirLgLPq7Cg4WSpbmaO6sUEYYO92uvfzWUQg3yoJHoSaPLtZKttNxpX67XWzrz10qL3RDifbeMdNov94OV7nfFX-k5d3pYIBnPujRPV0HiWUpC6EkKt-KNYMUKFFNjtjDedoUVz90cxOluicnobJ-0SVqGY8hB1xk03UWZUmN-4rBGGusWXtiu1ptWNBK-LP0aqgi3RihO2BNA17iybXWigt3hkU3dfJoDrn_FqgQYjImWOO_rjQKzn1fcNYn8TRjFL5NAA7VluGeQ_02pZEIoXlaYgECAMt9wv6eow6JrZMlloJbvDXZcTPCuW3eJ3vHYgmh9-TlG2gnWeuZYhg22QwBeSyn7SA3KIRmGsXplSSpH8KEHP9DeerbjtgyXomBOFZl2MjR6OwfqvCplgHzCswMNKE9QDdeR95DZowK9vbndb4KlgT_9cY2qCkT8jWR8HxX2n5eNPULfu0jw0jbF1kVILJRcM=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1T72KnWx_F4q0ZzMS3c2EUKl5oeFLZqBQi_MkhIOpHr5wh1bDVBRthM-NJuEpNU-vFgGummxXspijD7efFeGO7bFOfeZy25psVq8bYqcYQQ6_TfqqrA==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8uSC-FVuXtQ-poo_uuK1nLcLnMaNUxxfG36evedLXiUiwXPpKWko7tWcCw1N3Ti7XfAZgSonr-ePVFuDf8giJWRelAqBXNfrBgz7t3GFSQUBG5MIr6BFKbQ=="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Siapakah sahabat yang berani menyanggupi hak dari pedang Rasulullah ﷺ?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "majelis",
+     "stiker": [
+      "sword",
+      "mountain"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Menjelang perang Uhud, Rasulullah ﷺ menawarkan pedangnya kepada para sahabat beserta haknya.",
+      "label": "Tawaran Pedang Rasulullah ﷺ",
+      "ikon": [
+       "cahaya",
+       "gunung"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sword",
+       "mountain"
+      ]
+     },
+     {
+      "narasi": "Para sahabat sempat terdiam saat mendengar beratnya syarat membela kebenaran dengan pedang itu.",
+      "label": "Syarat Berat Membela Kebenaran",
+      "ikon": [
+       "timbangan",
+       "hati"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "sword",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Lalu majulah Abu Dujanah menyanggupinya, mengikat sorban merah, dan bersiap maju dengan penuh keberanian.",
+      "label": "Keberanian Abu Dujanah",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "turban",
+       "desert"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Menyanggupi amanah besar membutuhkan tekad kuat serta kesiapan menunaikan seluruh tanggung jawabnya.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "scale",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Mari kita tunaikan setiap amanah dengan penuh tanggung jawab. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhRHstIS0sF/",
+   "fb": "https://www.facebook.com/reel/1876368860343650",
+   "yt": "https://youtube.com/shorts/1uUotUpGrTU",
+   "waktu_posting": "2026-12-22T22:25:55"
   },
   {
    "menit": "24:20",
