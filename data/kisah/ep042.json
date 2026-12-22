@@ -309,11 +309,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "رَأَيْتُ بَقَرًا تُذْبَحُ وَرَأَيْتُ فِي ذُبَابِ سَيْفِي ثَلْمًا",
-    "terjemah": "Aku melihat sapi disembelih, dan aku melihat ada retakan pada mata pedangku, dan aku melihat diriku memasukkan tanganku ke dalam baju besi yang kokoh...",
-    "sumber": "HR. Ahmad no. 2351",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "رَأَيْتُ فِي سَيْفِي ذِي الْفَقَارِ فَلًّا، فَأَوَّلْتُهُ فَلًّا يَكُونُ فِيكُمْ، وَرَأَيْتُ أَنِّي فِي دِرْعٍ حَصِينَةٍ فَأَوَّلْتُهَا الْمَدِينَةَ، وَرَأَيْتُ بَقَرًا تُذْبَحُ...",
+    "terjemah": "Aku melihat pada pedangku Dzulfiqar ada retakan, lalu aku menakwilkannya sebagai kekalahan/musibah yang menimpa kalian. Aku melihat diriku berada dalam baju besi yang kokoh, lalu aku menakwilkannya sebagai kota Madinah. Dan aku melihat sapi-sapi disembelih...",
+    "sumber": "HR. Ahmad no. 2445",
+    "derajat": "hasan",
+    "penilai": "Syaikh Syu'aib Al-Arnauth",
+    "rujukan": "https://dorar.net/hadith/sharh/86438"
    },
    "faedah": "Mimpi para nabi adalah wahyu dan petunjuk nyata yang sarat dengan hikmah ilahi.",
    "latar_faedah": "kitab",
@@ -323,7 +324,91 @@
     "perang uhud"
    ],
    "id": "ep042-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "1. Penomoran sumber keliru: di Musnad Ahmad hadits ini bernomor 2445 (bukan 2351) dari Ibnu Abbas radhiyallahu 'anhuma dengan lafaz 'fattan/fallan' pada pedang Dzulfiqar. Adapun lafaz 'fi dzubabi sayfi tsalman' berasal dari riwayat Sirah Ibnu Ishaq/Ibnu Hisyam. Inti mimpi ini juga shahih muttafaqun 'alaih (HR. Bukhari no. 4081, Muslim no. 2272) dari Abu Musa Al-Asy'ari. 2. Sapi dalam mimpi berbentuk jamak ('baqaran', bukan seekor sapi). 3. Penakwilan bahwa pedang yang retak spesifik menunjuk 'gugurnya Hamzah radhiyallahu 'anhu / ahlul bait' berasal dari riwayat mu'dhal/mubham dalam Sirah Ibnu Hisyam dan hadits dha'if riwayat Anas di Musnad Ahmad no. 13825 (karena perawi Ali bin Zaid bin Jud'an yang lemah). Sedangkan dalam hadits yang shahih dan hasan (Bukhari, Muslim, Ahmad), Nabi ﷺ menakwilkannya sebagai kekalahan atau terbunuhnya para sahabat/kaum mukminin secara umum.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn2_w_-psC0ym0NYSiai7ZS-1KyJMui5s3Bsy5hfw0FqjLYJjpj6-yHzP7_5KkqS3lKTLd-9q5rN09hK8DzmzLa2khLey5Pdgp1bHbLc93k7K0AGWglrj0l8FX",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFDknfMKeDNMOla_j68rKROPfVoxZejVivJyu3gPAnBOpMmvUVhP8cogi_K7uacUffgQ5NeJK20QkUQqRVlWoWnQ-w-kI6CD_BoKUbJZQxL_MPG5X2sN72Xg3rHc2Lwg8=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn2_w_-psC0ym0NYSiai7ZS-1KyJMui5s3Bsy5hfw0FqjLYJjpj6-yHzP7_5KkqS3lKTLd-9q5rN09hK8DzmzLa2khLey5Pdgp1bHbLc93k7K0AGWglrj0l8FX",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqPY5eQaPI4rBUPb4T6nYVdP43tNmGCtfXCXgBjqxTaOSaaF48NdW4TBG-MyDtByJQO5Bwx1gqohcfisZAqxAVlvslOuELmbbn1lnDqueV0KOi9xZy4HBSIgAaXUNNwMiFAOTyOPNxTKQvGNDS0xBSDDuMC_A5bhxJT1SXnuve0iHZD7L-9XvxcKMn44tKnz1MqiF-9SFwON0HXu4M1UbuzLON79L4mxE_EolyUqOHpQXKIyfEY00i4ZQh6_lmM-uY2TYoF0HcihGQqbe9V7GGP4C9i91jOE4x0bdQ0sErg8ZsiIABleQL8RK_dgArXExFtB4EdL1aaxts0e8EU-CAMw0pmLd8I8XshaAfTHbnF8Bidfg273aJr_8onr_fB5ksUkQ7bLgQiP6UEzU25MyDPeifmvq0TfZvP1yLXhLYwRrsH2IqII6c7nvR4Jzls9iLa4lF6LoH9BHbDtW4vMBbA1JtQD_z6lzuL7vwrZMxFJMG",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPc7pwCBKKKQv_IzQl0N9mOeyUZ_S1VRyfivGApvTSQyiMF5kFTfhT2qM7x3sxJuao5p1d5Dg3YzO0--snfoGSF2_Bh1k-sa-QlnIId_g5kQnzaRAKe4mqTsQCJasNf1aT79wY",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ1t_FWMVcwXlIer0KDb9KFjQbv0Zcp2t2Yv7PNeNpfrw-mH0cSZPH-NH46lZ1dsF-lBw5oZ6c2ihmivnCUTvASAEr5ZDlenWQyCQlUAmXHEF6rst9md_wtzB4-69s-1NW4K_GvZFtktWpBJ6vAaBXZF1abJzYeic8JclMfrz5ZM0sczwWsOZ7wlO3sMPOYYTJI5BIzTn3vtDcMa7mK3GKuUUO5RbjhwIcnUcglwuhr8jYM3nubUfUYOIYDqohdzJCTc9p"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah Anda petunjuk gaib yang dialami Rasulullah ﷺ menjelang Perang Uhud?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "mountain",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ bermimpi melihat sapi disembelih, mata pedang patah, dan tangannya masuk ke baju besi kokoh.",
+      "label": "Mimpi Sebelum Perang Uhud",
+      "ikon": [
+       "bulan_bintang"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "sword",
+       "armor"
+      ]
+     },
+     {
+      "narasi": "Sapi disembelih menandakan sahabat yang gugur, sedangkan pedang patah bermakna wafatnya sang paman, Hamzah radhiyallahu 'anhu.",
+      "label": "Takwil Gugurnya Para Syuhada",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "sword",
+       "heart"
+      ]
+     },
+     {
+      "narasi": "Adapun baju besi yang kokoh ditakwilkan sebagai kota Madinah yang aman melindungi kaum muslimin.",
+      "label": "Madinah Benteng yang Aman",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "city",
+       "wall"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mimpi para nabi adalah wahyu dan petunjuk nyata yang sarat dengan hikmah ilahi.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "quran",
+     "stiker": [
+      "light",
+      "scripture"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan kisah penuh hikmah ini",
+     "narasi": "Simpan kisah penuh hikmah ini untuk merenungkan kebenaran wahyu Nabi ﷺ. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhPFDehM_f0/",
+   "fb": "https://www.facebook.com/reel/1207231115062832",
+   "yt": "https://youtube.com/shorts/0-aXmGREcVw",
+   "waktu_posting": "2026-12-22T03:24:17"
   },
   {
    "menit": "22:15",
