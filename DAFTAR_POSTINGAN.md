@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 359 video. Waktu dalam WIB, terbaru di atas.
+Total: 360 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 23 Dec 2026 03.47 | ep043-01 | Wasiat Tegas di Bukit Pemanah | QS. Ali 'Imran: 121 | [IG](https://www.instagram.com/reel/DhQ8YMaCHif/) · [YouTube](https://youtube.com/shorts/Sx13jzU5xpk) · [FB](https://www.facebook.com/reel/2571754856638000) |
 | 23 Dec 2026 01.37 | ep042-08 | Perintah Mutlak Pasukan Pemanah Uhud | HR. Bukhari no. 3039 (shahih) | [IG](https://www.instagram.com/reel/DhQtlknoI9X/) · [YouTube](https://youtube.com/shorts/DhZNHRAFzYs) · [FB](https://www.facebook.com/reel/2043147226353257) |
 | 22 Dec 2026 23.15 | ep042-07 | Adu Gulat Demi Ikut Berperang | HR. Al-Hakim, no. 2403; Al-Bayhaqi dalam As-Sunan al-Kubra, no. 19545 (shahih) | [IG](https://www.instagram.com/reel/DhQdSwphmMW/) · [YouTube](https://youtube.com/shorts/qkVYJP6dtEI) · [FB](https://www.facebook.com/reel/1011705624936848) |
 | 22 Dec 2026 21.49 | ep042-06 | Ketika Tekad Sudah Dibulatkan | HR. Ahmad no. 14787 (juga Ad-Darimi no. 2159) (shahih) | [IG](https://www.instagram.com/reel/DhQTedWo826/) · [YouTube](https://youtube.com/shorts/lLq_JZbmS_I) · [FB](https://www.facebook.com/reel/1705112711219698) |
