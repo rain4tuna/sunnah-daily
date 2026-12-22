@@ -672,11 +672,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Samurah bin Jundub berkata: 'Wahai Rasulullah, engkau mengizinkan Rafi' dan menolakku, padahal jika aku bergulat dengannya aku bisa membantingnya.' Maka Nabi ﷺ menyuruh keduanya bergulat, lalu Samurah membanting Rafi', maka beliau pun mengizinkannya.",
-    "sumber": "Sirah Ibnu Hisyam",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "... فَقُلْتُ: يَا رَسُولَ اللَّهِ، لَقَدْ أَلْحَقْتَهُ وَرَدَدْتَنِي، وَلَوْ صَارَعْتُهُ لَصَرَعْتُهُ. قَالَ: «فَصَارِعْهُ». فَصَارَعْتُهُ فَصَرَعْتُهُ، فَأَلْحَقَنِي",
+    "terjemah": "Maka aku (Samurah) berkata: 'Wahai Rasulullah, engkau menerima anak itu dan menolakku, padahal sekiranya aku bergulat dengannya niscaya aku dapat membantingnya.' Beliau bersabda: 'Bergulatlah dengannya.' Maka aku bergulat dengannya lalu membantingnya, maka beliau pun meloloskanku.",
+    "sumber": "HR. Al-Hakim, no. 2403; Al-Bayhaqi dalam As-Sunan al-Kubra, no. 19545",
+    "derajat": "shahih",
+    "penilai": "Al-Hakim dan Adz-Dzahabi",
+    "rujukan": "https://www.islamweb.net/ar/library/content/74/2403/"
    },
    "faedah": "Tanamkan kecintaan pada agama sejak dini agar generasi muda berani berkorban membela kebenaran.",
    "latar_faedah": "lentera",
@@ -686,7 +687,93 @@
     "semangat juang"
    ],
    "id": "ep042-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Inti riwayat bahwa Samurah bin Jundub bergulat di hadapan Nabi ﷺ setelah ditolak ikut perang dan berhasil membanting pemuda sebayanya berstatus shahih (HR. Al-Hakim no. 2403, disepakati Adz-Dzahabi). Adapun rincian bahwa pemuda tersebut adalah Rafi' bin Khadij, terjadinya pada Perang Uhud, serta alasan Rafi' diterima karena kepiawaian memanah, bersumber dari jalur sirah nabawiyyah (seperti riwayat Ibnu Ishaq dalam Sirah Ibnu Hisyam dan Al-Waqidi dalam Al-Maghazi) yang diterima para pensyarah hadits (seperti Ibnu Abdil Barr dan Ibnu Hajar) sebagai perincian dan penjelas peristiwa tersebut.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZKZVGBILZicwld25XsoyhV3DNfs479iWAZTz-YvIEdkbniVV0g4xDKZ_G6e54yWWChRlDEydvxRKlNYbUdXlWI_6XcSXCzCgQElGHFhvJyxGG57PKi4CEMbTwEYtKP0BiCy2YPkz3N8V7j7rDn48OD-JOAuzo8KcHW3pWMr2M_NkplXCYyjFhRiAdxrVy6o9Lp5Ek4GAjUtW8hq6Sjrqr0yNJKE_xXUX3j0ZXRrp_pJZAmB5mHs_34tqwZJkw-jiwqW3EOCcf61dvYCJo",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFveNwUvomEFuwjRLbYq6ZTkfFfLOOBUQ1GoDuLbRH4pPxbhNEGix_PdSV49y4-QBhQVi2I_vEAMwQL12VeiESDfN733ChbOzyb7QYUXSz0coMnB5aQ45Oth2KxeCbG38SLd7WWkn7YE-h4BYVodzc=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFww0rbd87fa0kKDppPPppCNTN4DfT2jGORM2SVvU5r0AjAluNCiydnpdbYMioSYrLv_JcMYm_ct-EbdMVrtpR0bBjfh2_8MWYG_ZCTRxfjZpzFRdNzCHJ-xA0C8witv19kKziinhrX",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpcQJgwRGP2n47PbSPZtR97uiLyDujN4CUiL5hc1nFjTGbn4ZqUcHgL9T2kRTW8fAdew2wlDUtzQTvthSwZnS22y4k8kx5JnWmX1RtN9zPA40FB0tE2Q==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZJn47BFlBH02vcFoo56qKtDcWtKRhQbUZpmD2-eyCjXiHR_w9dHIZuhh_ajlT2IZL_xDB6gvUAHkVZw76c1sDVGo9r6j3hK9Mn3HMB1RNqXL0xKH6i4ImsJm7EQgXW7BWz-N0Vb4cmEHNavCwhdgaGTHqOjq4cKHdxBDFQdduDxSzhCuExeMirPo493ZIzOTNmAtepx33WzqNdfja35PewoWISd7KdvXnbMUZpdhyGOg6q0caO4C44lbzbPRib0IaKs5tWIV_t5jFjztz-9MRcsOAqzI94hSZh8us_pcokTOoRRufjr0E6bhMsDGaBjocob_8-iCQweV-pvbfQIummPICrTLgfqKjCKO2fkkib6iS0SmNXGA17XNFGKjWr2nRpEhEshdAWOIk-uAQjn-td7o22cHuMABRl3d0IrFCg7gtMm0WG_JKbSO5Jboc6OPXzdtGMSjv8M05xB-DL_sneKD0J1imr-I1q3ntrZVkyw6fgt0t3vc42u2m_hXuLBX96g0t4StJ_zIX0UN6rKFSUFwcRpJ2S9F2ArkLeCCatOvd_HRILqbnhJDnu9ZUW1Ac7NYq75eW7O6AFuGtZx1ZJVJBKFkrIW4p36dT-uwhHMyoAMGqsOhuoa363foEYGVI38oHec0yUCdH4gWXbvVAwBcBxFumkkxitBCcJlrBRi22ke7Q4KIzmSYdCp7RpAfWIRTv4a-NRIDHEMlnsRTk8Zxt94-jG7Yxse1eH7XYWgEO4c6a01uAFpLTH904zhtl06SJE5ZTEx7R32oOpsbuaGhRM0OOXQtueeifa2zG9qqMA6rUSFUkqtbMGvMmsawkObQmVaoZJbc2VYiga6MZS55_muroWPuOB5Ax2uPE8IgIXhbS6mwEzAFnsXHYzqII1Cb51UpYQLmnXZpClj4qSvihzuZq3TAW7IO7ku1mCYTgQdjuf2UE0_xUPZ_7X3zbg5FQSUvvCA=="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah Anda melihat dua remaja saling bergulat hanya demi diizinkan berangkat perang?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "kafilah",
+     "stiker": [
+      "desert",
+      "mountain"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ memulangkan anak-anak di bawah lima belas tahun, namun meloloskan Rafi' radhiyallahu 'anhu karena keahlian memanahnya.",
+      "label": "Seleksi Pasukan Belia",
+      "ikon": [
+       "gulungan",
+       "jam"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "scroll",
+       "tent"
+      ]
+     },
+     {
+      "narasi": "Mendengar itu, Samurah radhiyallahu 'anhu memprotes karena merasa fisiknya lebih kuat dan sanggup mengalahkan Rafi' dalam bergulat.",
+      "label": "Tekad Kuat Samurah",
+      "ikon": [
+       "timbangan",
+       "hati"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "scale"
+      ]
+     },
+     {
+      "narasi": "Nabi ﷺ meminta keduanya bergulat; setelah Samurah berhasil membanting Rafi', beliau mengizinkan kedua pemuda ini ikut bertempur.",
+      "label": "Keduanya Diizinkan Berperang",
+      "ikon": [
+       "bintang",
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "path",
+       "star"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tanamkanlah kecintaan pada agama sejak dini agar generasi muda berani berkorban membela kebenaran.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini",
+     "narasi": "Simpan video penuh teladan ini. Semangat berkorban para pemuda Islam sungguh menakjubkan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhQdSwphmMW/",
+   "fb": "https://www.facebook.com/reel/1011705624936848",
+   "yt": "https://youtube.com/shorts/qkVYJP6dtEI",
+   "waktu_posting": "2026-12-22T16:15:30"
   },
   {
    "menit": "46:00",
