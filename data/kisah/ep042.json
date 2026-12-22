@@ -549,11 +549,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "مَا يَنْبَغِي لِنَبِيٍّ إِذَا لَبِسَ لَأْمَتَهُ أَنْ يَضَعَهَا حَتَّى يَحْكُمَ اللَّهُ بَيْنَهُ وَبَيْنَ عَدُوِّهِ",
-    "terjemah": "Tidak pantas bagi seorang nabi apabila telah mengenakan baju perangnya untuk menanggalkannya hingga Allah memutuskan antara dia dan musuhnya.",
-    "sumber": "HR. Ahmad no. 14828",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "إِنَّهُ لَيْسَ لِنَبِيٍّ إِذَا لَبِسَ لَأْمَتَهُ أَنْ يَضَعَهَا حَتَّى يُقَاتِلَ",
+    "terjemah": "Sesungguhnya tidak layak bagi seorang nabi, apabila telah mengenakan baju perangnya, untuk menanggalkannya kembali sampai ia berperang.",
+    "sumber": "HR. Ahmad no. 14787 (juga Ad-Darimi no. 2159)",
+    "derajat": "shahih",
+    "penilai": "Syaikh Syu'aib Al-Arnauth",
+    "rujukan": "https://sunnah.com/bukhari:7369"
    },
    "faedah": "Jika suatu keputusan matang telah diambil, jalanilah dengan tekad bulat dan tawakal.",
    "latar_faedah": "lentera",
@@ -563,7 +564,92 @@
     "tekad"
    ],
    "id": "ep042-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah dan substansi hadits ini shahih dan mu'tabar. Catatan koreksi: 1) Penomoran 'HR. Ahmad no. 14828' kurang tepat; riwayat dari sahabat Jabir bin Abdillah tersebut bernomor 14787 (tahqiq Syu'aib Al-Arnauth) atau 14373, dengan lafal di atas. 2) Adapun lafal yang dibawakan penanya ('ما ينبغي لنبي إذا لبس لأمته أن يضعها حتى يحكم الله بينه وبين عدوه') adalah redaksi masyhur dalam kitab-kitab Sirah (seperti Sirah Ibnu Hisyam, Zadul Ma'ad, dan Ar-Rahiqul Makhtum), yang menggabungkan lafal riwayat Jabir (HR. Ahmad) dengan riwayat Ibnu Abbas (HR. Al-Hakim no. 4344: sanad hasan/shahih) serta disebutkan secara mu'allaq majzum oleh Imam Al-Bukhari dalam Shahih-nya (Kitab Al-I'tisham bil Kitab was Sunnah, Bab ke-28).",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqnswIhUgsTBSIIoK2wgMzjiKikjYNbzVrA85ZVCQKzqOTb3fQCidrFFbjMMeTsst8o15acZ9l7A5yA-TH-ycjrnWvkjuFGWRmiwv00RBfQYgwgPkc19lAtiIij6XqNrN1dWNj3Iumy-B2iK0iq787MxiODHeZk5IAsEub_eyVlePBJdf00g==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_6toY6UtRoXc9ZZsTRdFNzgrjG39Y6cgBibYseyUzw5-1uMOY5b1LheTq2nbUgR_aguVu8Q6YqLO613_MkONgTuGDJfUgIajS3ZZ-uYJ8wRMgHsWH2WvjRd_lQ7ikyPPYkg_BuSpOZy3Yu4XETy2kT_Oul9_U6Cfja42zVAcloQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqq9KskTk0aARu8o9i-YUMIM8wlAxLgzVKB9ydFNF60PTCYyAq0h0XXrGzvyz47sUkyRmvxxJUYyBN4AoA-qX9wa3joAkUMXCVhRRrN8B42tTuo5CXrRTALEP7QED3ovJ6tCoWHO7ZtMuZ-KATt1KFmieq8Q589w9DO9ZaSmFk2ob3iCem9KtE5uw=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrqeH53Kf1tjrVU6tMxJHDWaHp0VTAVooQQFK518TpV_AK9yy0eawpDVHZ92XEq82cQXh6Ozme60e7X1c44fqRbCo_goz41fASDot_Dfnb5d3DZ9CkkS-A0-PUfTcQBkk70O1z2Xn2UFSkvDW1ycKfG3upYdL9DShx6BH4UwVfGvYOw7DW8ltCoDJoI8iezPTwvst3BF9lUEOam9zgFruvGKwXtVe-REByM4ydfhVuWf72TCqXQnNCZA_tSsw16A6xI2EiFlZ3uArEVZ4R-tzhVBTwgtDXa0LgI7Z2AztG8m8s7_zfkmbE4Fz8-khwBQVB2pFJVvxlaD5M0JtpNBs3n3E4r-glKP5Kz0jrYR6L1REMONTT0GolqUVnzVURysj2oU_jj1fuPg1lnjKk3gOEFFgw",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqq9KskTk0aARu8o9i-YUMIM8wlAxLgzVKB9ydFNF60PTCYyAq0h0XXrGzvyz47sUkyRmvxxJUYyBN4AoA-qX9wa3joAkUMXCVhRRrN8B42tTuo5CXrRTALEP7QED3ovJ6tCoWHO7ZtMuZ-KATt1KFmieq8Q589w9DO9ZaSmFk2ob3iCem9KtE5uw=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmFn2qR_NsIx76QN8-7wJbMYrp4Q-fzhQvKR5CmBtkCAfZqlRd9o9qqYDKy8mwFXDqdb2m_ejS5mzZxCM_8M7opqjB3W3KqfN27xeBbsCySDcKGk1lBYZbGGg="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Rasulullah ﷺ menolak membatalkan keputusan meski para sahabat telah meminta maaf?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "majelis",
+     "stiker": [
+      "city",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Menyadari mereka telah mendesak beliau, para sahabat muda menyesal dan mempersilakan Rasulullah ﷺ tetap bertahan di Madinah.",
+      "label": "Penyesalan Para Sahabat Muda",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "courtyard"
+      ]
+     },
+     {
+      "narasi": "Namun, Rasulullah ﷺ telah keluar dari rumah beliau dengan mengenakan dua lapis baju besi serta menyandang pedang.",
+      "label": "Baju Perang Telah Dikenakan",
+      "ikon": [
+       "rumah",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "sword"
+      ]
+     },
+     {
+      "narasi": "Beliau menegaskan bahwa pantang bagi seorang nabi menanggalkan baju perang sampai Allah menetapkan keputusan-Nya.",
+      "label": "Pantang Menanggalkan Baju Perang",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "shield"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Saat keputusan matang telah diambil, jalanilah dengan tekad bulat dan tawakal sepenuhnya kepada Allah.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini agar bermanfaat.",
+     "narasi": "Simpan video ini agar bermanfaat. Bulatkan tekad dan bertawakallah dalam setiap langkah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhQTedWo826/",
+   "fb": "https://www.facebook.com/reel/1705112711219698",
+   "yt": "https://youtube.com/shorts/lLq_JZbmS_I",
+   "waktu_posting": "2026-12-22T14:49:41"
   },
   {
    "menit": "34:20",
