@@ -796,11 +796,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "إِنْ رَأَيْتُمُونَا تَخْطَفُنَا الطَّيْرُ فَلَا تَبْرَحُوا مَكَانَكُمْ هَذَا حَتَّى أُرْسِلَ إِلَيْكُمْ",
-    "terjemah": "Jika kalian melihat burung-burung menyambar kami, janganlah kalian tinggalkan tempat kalian ini sampai aku mengirim utusan kepada kalian...",
+    "arab": "إِنْ رَأَيْتُمُونَا تَخْطَفُنَا الطَّيْرُ فَلَا تَبْرَحُوا مَكَانَكُمْ هَذَا حَتَّى أُرْسِلَ إِلَيْكُمْ، وَإِنْ رَأَيْتُمُونَا هَزَمْنَا الْقَوْمَ وَأَوْطَأْنَاهُمْ فَلَا تَبْرَحُوا حَتَّى أُرْسِلَ إِلَيْكُمْ",
+    "terjemah": "Jika kalian melihat burung-burung menyambar kami, janganlah kalian tinggalkan tempat kalian ini sampai aku mengirim utusan kepada kalian. Dan jika kalian melihat kami telah mengalahkan dan memukul mundur kaum itu, janganlah kalian tinggalkan (tempat ini) sampai aku mengirim utusan kepada kalian.",
     "sumber": "HR. Bukhari no. 3039",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3039"
    },
    "faedah": "Kepatuhan penuh kepada perintah pemimpin adalah penentu keselamatan dan kemenangan dalam perjuangan bersama.",
    "latar_faedah": "lentera",
@@ -810,7 +811,84 @@
     "jabal rumat"
    ],
    "id": "ep042-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Inilah strategi kunci Rasulullah ﷺ yang berhasil mengunci pergerakan musuh di Uhud.",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "stiker": [
+      "mountain",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di Jabal Rumat, Rasulullah ﷺ menempatkan lima puluh pemanah di bawah komando Abdullah bin Jubair untuk menjaga bagian belakang.",
+      "label": "50 Pemanah Jabal Rumat",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "mountain",
+       "hill"
+      ]
+     },
+     {
+      "narasi": "Beliau memberi perintah mutlak agar bukit itu tidak ditinggalkan, baik saat muslimin menang maupun gugur disambar burung.",
+      "label": "Instruksi Sangat Ketat",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "scroll",
+       "rock"
+      ]
+     },
+     {
+      "narasi": "Strategi ini menghentikan kavaleri musuh pimpinan Khalid bin Walid agar tidak memutar dari belakang dan pertempuran tetap satu arah.",
+      "label": "Kunci Serangan Musuh",
+      "ikon": [
+       "kunci"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "key",
+       "road"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kepatuhan penuh pada arahan pemimpin menjadi penentu keselamatan serta kemenangan dalam perjuangan bersama.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diingat",
+     "narasi": "Simpan agar mudah diingat. Begitulah ketegasan strategi Rasulullah ﷺ di Uhud. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhQtlknoI9X/",
+   "fb": "https://www.facebook.com/reel/2043147226353257",
+   "yt": "https://youtube.com/shorts/DhZNHRAFzYs",
+   "waktu_posting": "2026-12-22T18:37:58"
   }
  ]
 }
