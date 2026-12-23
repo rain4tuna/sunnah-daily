@@ -531,7 +531,8 @@
     "surga"
    ],
    "id": "ep043-05",
-   "status": "Belum"
+   "status": "Dilewati",
+   "layak": false
   },
   {
    "menit": "38:05",
@@ -568,7 +569,8 @@
     "keikhlasan"
    ],
    "id": "ep043-06",
-   "status": "Belum"
+   "status": "Dilewati",
+   "layak": false
   },
   {
    "menit": "40:57",
@@ -605,7 +607,8 @@
     "mati syahid"
    ],
    "id": "ep043-07",
-   "status": "Belum"
+   "status": "Dilewati",
+   "layak": false
   },
   {
    "menit": "48:05",
@@ -642,7 +645,8 @@
     "perang uhud"
    ],
    "id": "ep043-08",
-   "status": "Belum"
+   "status": "Dilewati",
+   "layak": false
   }
  ]
 }
