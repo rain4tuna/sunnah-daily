@@ -387,11 +387,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "فَمَا زَالَتِ الْمَلَائِكَةُ تُظِلُّهُ بِأَجْنِحَتِهَا حَتَّى رُفِعَ",
-    "terjemah": "Malaikat tiada henti menaunginya dengan sayap-sayap mereka hingga jasadnya diangkat.",
+    "arab": "...مَا زَالَتِ الْمَلَائِكَةُ تُظِلُّهُ بِأَجْنِحَتِهَا حَتَّى رَفَعْتُمُوهُ",
+    "terjemah": "...Malaikat senantiasa menaunginya dengan sayap-sayap mereka sampai kalian mengangkatnya.",
     "sumber": "HR. Bukhari no. 1244",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:1244"
    },
    "faedah": "Tanggung jawab melunasi hutang dan menyayangi keluarga merupakan kewajiban utama seorang mukmin.",
    "latar_faedah": "kota",
@@ -401,7 +402,99 @@
     "mati syahid"
    ],
    "id": "ep043-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini sepenuhnya shahih. Firasat dan wasiat Abdullah bin 'Amr bin Haram kepada putranya (Jabir) pada malam menjelang Perang Uhud diriwayatkan dalam Shahih al-Bukhari no. 1351. Adapun sabda Nabi ﷺ tentang para malaikat yang menaunginya dengan sayap-sayap mereka tercantum dalam Shahih al-Bukhari no. 1244 (serta no. 1293 dengan redaksi 'hattā rufi'a'). Nama lengkap sang ayah adalah Abdullah bin 'Amr bin Haram radhiyallahu 'anhu.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bisakah seorang ayah merasakan datangnya syahid sebelum fajar peperangan tiba?",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "night sky",
+      "stars"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Malam menjelang Perang Uhud, Abdullah bin Haram radhiyallahu 'anhu memanggil putranya, Jabir bin Abdillah radhiyallahu 'anhu.",
+      "label": "Malam Menjelang Perang Uhud",
+      "ikon": [
+       "tenda",
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "tent",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Beliau merasa akan menjadi orang pertama yang gugur di antara para sahabat Rasulullah ﷺ esok hari.",
+      "label": "Firasat Gugur Pertama",
+      "ikon": [
+       "gunung",
+       "matahari"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "mountain",
+       "sun"
+      ]
+     },
+     {
+      "narasi": "Sang ayah berwasiat agar Jabir melunasi hutang-hutangnya dan merawat adik-adik perempuannya.",
+      "label": "Wasiat Hutang dan Keluarga",
+      "ikon": [
+       "koin",
+       "hati"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "coins",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Keesokan harinya, beliau benar-benar gugur dan dinaungi sayap-sayap malaikat.",
+      "label": "Gugur Dinaungi Malaikat",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "light",
+       "clouds"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Melunasi hutang dan menyayangi keluarga adalah kewajiban utama setiap mukmin.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "sedekah",
+     "stiker": [
+      "scales",
+      "coins"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar menjadi pengingat kebaikan.",
+     "narasi": "Simpan agar menjadi pengingat kebaikan. Firasat orang beriman terbukti nyata saat hati terpaut pada-Nya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhSQLpahs-o/",
+   "fb": "https://www.facebook.com/reel/1170475155744742",
+   "yt": "https://youtube.com/shorts/r1EG3kR3MSw",
+   "waktu_posting": "2026-12-23T08:59:17"
   },
   {
    "menit": "32:27",
