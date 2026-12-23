@@ -264,11 +264,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "أَنْ لَا تَقْتُلَ بِهِ مُسْلِمًا وَلَا تَفِرَّ بِهِ عَنْ كَافِرٍ",
-    "terjemah": "Engkau tidak membunuh orang muslim dengannya dan jangan lari dari orang kafir dengannya.",
-    "sumber": "HR. Al-Hakim no. 4331",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "«أَنْ لَا تَقْتُلَ بِهِ مُسْلِمًا، وَلَا تَفِرَّ بِهِ عَنْ كَافِرٍ»",
+    "terjemah": "(Hak pedang ini adalah) engkau tidak membunuh seorang muslim dengannya dan tidak lari membawa pedang ini dari orang kafir.",
+    "sumber": "HR. Al-Hakim no. 5069; HR. Al-Bazzar no. 1787",
+    "derajat": "shahih",
+    "penilai": "Al-Hakim dan Adz-Dzahabi",
+    "rujukan": "https://www.islamweb.net/ar/library/content/74/4996/"
    },
    "faedah": "Kehormatan dan aturan syariat harus selalu dijunjung tinggi meski di tengah kecamuk amarah.",
    "latar_faedah": "kitab",
@@ -278,7 +279,92 @@
     "keberanian"
    ],
    "id": "ep043-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini tsabit melalui riwayat Az-Zubair bin Al-'Awwam radhiyallahu 'anhu dalam Al-Mustadrak karya Al-Hakim (no. 5069) dan Al-Bazzar (no. 1787), sanadnya dinilai shahih oleh Al-Hakim serta disepakati oleh Adz-Dzahabi, dan para perawinya dinilai tsiqah oleh Al-Haitsami. Adapun nomor '4331' pada sumber video adalah kekeliruan penomoran. Sosok wanita pemprovokasi tersebut dalam riwayat Ibnu Ishaq/Sirah Nabawiyyah adalah Hindun binti 'Utbah.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhJNPec0lAgNc3hv1yAJLG_TQwP_YTcsndABLKylMtOSSyhBfXElcLPiO99lnA3o6irCm3P3qUBFfhsS0cSn1J3vdsUhc1FkdQN8GQ_F5Zf2irAeACyZ1s9nST34pgBk7zxGdrW29_t_-E_Ix3MUuoi5UHuh2QTyiSl8eoJEqffQ4nvq8LpWvJEW6uUQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZnTGzsr-J2avdg9kwKEEIVO_6DqaHnIUGAYfPbqserG00vYYoWUXjCGqNdSyZIxhRcZspu4Eoo3264qRNf1OY1HmFgu1lrv3eidAtuADCGnR8uIH2h44=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1RuhrsTn-iw3lTWn30uKNG1y_aHtwSiyeI-CRjZguoav6euFWSsLvQ0E8TImAxS3avJq_ylCxev_9GAVkihXkTPiuDsmw8xaEliXswL-4FyLVH6jo8jLJs7CPJ04do953-Dn3b7ru9b-FVfXR04qx0w52LWkfitApe45DlLvRQFJ-r2QMB7TdXqWf7aH8ub-V_khO4gACJu8k2fqlJgpoJxYfqAO4eAfUz09KtnVa5eC7slbJsqaVn-Uh7XegTkio-aSU8XiNyfCkaynqDJeNsAJD3UDlqpQ0A5Q="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Abu Dujanah mendadak menahan tebasan pedangnya di tengah sengitnya medan perang?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "sword",
+      "battlefield",
+      "mountain"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat pertempuran berkecamuk, Abu Dujanah radhiyallahu 'anhu merangsek maju menembus garis belakang musuh.",
+      "label": "Menembus Garis Belakang Musuh",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "dust",
+       "ground",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Beliau melihat seseorang gencar memprovokasi musuh, lalu bersiap menghantamnya dengan pedang Rasulullah ﷺ.",
+      "label": "Menghadapi Provokator Musuh",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "sword",
+       "light",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Ketika orang itu menjerit dan ternyata wanita, beliau segera menarik pedang demi memuliakan pedang Nabi ﷺ.",
+      "label": "Menahan Pedang Demi Syariat",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sword",
+       "heart",
+       "sunrise"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Aturan syariat dan kehormatan harus selalu dijunjung tinggi, bahkan saat amarah memuncak.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "scale",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini untuk pengingat",
+     "narasi": "Simpan video ini untuk pengingat. Kendalikan amarah dengan ketundukan pada syariat. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhRjrpoNvE8/",
+   "fb": "https://www.facebook.com/reel/1784674019744006",
+   "yt": "https://youtube.com/shorts/_A2cXIXum7s",
+   "waktu_posting": "2026-12-23T02:30:23"
   },
   {
    "menit": "27:30",

@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 361 video. Waktu dalam WIB, terbaru di atas.
+Total: 362 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 23 Dec 2026 09.30 | ep043-03 | Menahan Pedang di Depan Musuh | HR. Al-Hakim no. 5069; HR. Al-Bazzar no. 1787 (shahih) | [IG](https://www.instagram.com/reel/DhRjrpoNvE8/) · [YouTube](https://youtube.com/shorts/_A2cXIXum7s) · [FB](https://www.facebook.com/reel/1784674019744006) |
 | 23 Dec 2026 05.25 | ep043-02 | Hak Pedang Rasulullah | HR. Muslim no. 2470 (shahih) | [IG](https://www.instagram.com/reel/DhRHstIS0sF/) · [YouTube](https://youtube.com/shorts/1uUotUpGrTU) · [FB](https://www.facebook.com/reel/1876368860343650) |
 | 23 Dec 2026 03.47 | ep043-01 | Wasiat Tegas di Bukit Pemanah | QS. Ali 'Imran: 121 | [IG](https://www.instagram.com/reel/DhQ8YMaCHif/) · [YouTube](https://youtube.com/shorts/Sx13jzU5xpk) · [FB](https://www.facebook.com/reel/2571754856638000) |
 | 23 Dec 2026 01.37 | ep042-08 | Perintah Mutlak Pasukan Pemanah Uhud | HR. Bukhari no. 3039 (shahih) | [IG](https://www.instagram.com/reel/DhQtlknoI9X/) · [YouTube](https://youtube.com/shorts/DhZNHRAFzYs) · [FB](https://www.facebook.com/reel/2043147226353257) |
