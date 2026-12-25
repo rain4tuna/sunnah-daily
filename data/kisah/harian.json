@@ -9880,6 +9880,123 @@
    "fb": "https://www.facebook.com/reel/2810824155978935",
    "yt": "https://youtube.com/shorts/5BF_SRDkTjw",
    "waktu_posting": "2026-12-25T05:14:34"
+  },
+  {
+   "judul_hook": "Lari ke Masjid Ternyata Dilarang?",
+   "narasi_hook": "Pernahkah kamu tergesa-gesa berlari menuju masjid karena takut tertinggal rakaat bersama imam?",
+   "adegan": [
+    {
+     "narasi": "Ternyata, adab yang mulia mengajarkan kita untuk tetap melangkah santai dan tidak terburu-buru mengejar rakaat salat."
+    },
+    {
+     "narasi": "Bahkan ketika mendengar ikamah sudah berkumandang, Rasulullah ﷺ mengingatkan agar kita berjalan dengan tenang, wajar, dan penuh rasa hormat."
+    },
+    {
+     "narasi": "Berapa pun rakaat yang kamu dapati, masuklah bersama imam, lalu sempurnakan sisa rakaat yang tertinggal dengan penuh ketenangan."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِذَا سَمِعْتُمُ الإِقَامَةَ فَامْشُوا إِلَى الصَّلاَةِ وَعَلَيْكُمْ بِالسَّكِينَةِ وَالْوَقَارِ وَلاَ تُسْرِعُوا، فَمَا أَدْرَكْتُمْ فَصَلُّوا وَمَا فَاتَكُمْ فَأَتِمُّوا",
+    "terjemah": "Jika kalian mendengar ikamah, maka berjalanlah menuju salat dalam keadaan tenang dan berwibawa, serta jangan tergesa-gesa. Bagian yang kalian dapati maka salatlah (bersama imam), dan yang tertinggal maka sempurnakanlah.",
+    "sumber": "HR. Bukhari no. 636 dan Muslim no. 602",
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari dan Imam Muslim",
+    "rujukan": "https://sunnah.com/bukhari:636"
+   },
+   "faedah": "Yuk, biasakan melangkah ke masjid dengan tenang agar hati siap menyambut salat.",
+   "tema": [
+    "adab masjid",
+    "salat berjamaah",
+    "ketenangan ibadah"
+   ],
+   "alasan": "Hadits riwayat al-Bukhari dan Muslim berderajat shahih, secara tegas memuat adab berjalan ke masjid dengan tenang (as-sakinah wal-waqar) dan larangan terburu-buru.",
+   "sumber_riset": [],
+   "id": "h082",
+   "topik": "Berjalan ke masjid dengan tenang",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu berlari tergesa-gesa ke masjid karena takut tertinggal rakaat bersama imam?",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "masjid",
+     "tokoh": "panik",
+     "stiker": [
+      "mosque",
+      "clock"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Ternyata adab yang mulia mengajarkan kita tetap melangkah santai tanpa terburu-buru mengejar rakaat salat.",
+      "label": "Adab Melangkah Santai",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "taman_berkah",
+      "tokoh": "berjalan",
+      "stiker": [
+       "footprints",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Saat mendengar ikamah, Rasulullah ﷺ mengingatkan kita untuk tetap berjalan tenang dan penuh rasa hormat.",
+      "label": "Tetap Tenang Saat Ikamah",
+      "ikon": [
+       "jam",
+       "lentera"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "stiker": [
+       "clock",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Ikuti rakaat yang didapati bersama imam, lalu sempurnakan sisa rakaat yang tertinggal dengan tenang.",
+      "label": "Sempurnakan Salat dengan Tenang",
+      "ikon": [
+       "sajadah"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdiri",
+      "stiker": [
+       "prayer mat",
+       "mosque"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Biasakan melangkah dengan tenang agar hati siap menyambut panggilan salat.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jangan lagi tergesa-gesa berlari menuju masjid. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhXuAgVp9d6/",
+   "fb": "https://www.facebook.com/reel/1646038890166664",
+   "yt": "https://youtube.com/shorts/hbDLEtHjAY8",
+   "waktu_posting": "2026-12-25T11:56:14"
   }
  ]
 }
