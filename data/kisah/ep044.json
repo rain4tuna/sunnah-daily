@@ -216,9 +216,10 @@
     "jenis": "hadits",
     "arab": "مُخَيْرِيقُ خَيْرُ يَهُودَ",
     "terjemah": "Mukhairiq adalah sebaik-baik orang Yahudi.",
-    "sumber": "Sirah Ibnu Hisyam 2/89",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "sumber": "Sirah Ibnu Hisyam (2/89)",
+    "derajat": "lemah",
+    "penilai": "Dr. Muhammad bin Abdullah Al-'Usyan",
+    "rujukan": "https://shamela.ws/book/36894/80"
    },
    "faedah": "Hidayah bisa datang kapan saja, maka sambutlah kebenaran tanpa menunda sedetik pun.",
    "latar_faedah": "lentera",
@@ -228,7 +229,20 @@
     "sedekah"
    ],
    "id": "ep044-03",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Kisah Mukhairiq bertempur di Perang Uhud serta sabda Nabi ﷺ yang memujinya tidak memiliki sanad yang shahih. Ibnu Ishaq membawakannya tanpa sanad (balaghat / mu'allaq), sementara jalur lain di Thabaqat Ibnu Sa'd dan riwayat lainnya melalui perawi yang berstatus matruk (ditinggalkan haditsnya), seperti Al-Waqidi dan Abdul Aziz bin Imran. Secara riwayat shahih, tokoh Yahudi terbaik yang memeluk Islam adalah Abdullah bin Salam radhiyallahu 'anhu (HR. Bukhari no. 3812).",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuDWegIUa9P5e8x3wSbdpvfwgCr88quapmu6mrCoVzp668hEfDRjFrjfwlGnyzlNhzxl4xncgjnNBklJJ9NT9g3DT2gtwhzee7YpVWXtJqJPVHKJc4vg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcj64DDBtro795uusbD2IHfaYNJ972mJAMCkAA_zcN8q9x4uw-EczmY-kFdP3e0Y29g99DgohjceYaSppDr_CxOwzu9O3ygES4pAyjdcuGfqibYkr3SEPTrKUnP-6jb1zfGoxGRFpnPKr_n7Nzjrw=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuDWegIUa9P5e8x3wSbdpvfwgCr88quapmu6mrCoVzp668hEfDRjFrjfwlGnyzlNhzxl4xncgjnNBklJJ9NT9g3DT2gtwhzee7YpVWXtJqJPVHKJc4vg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcj64DDBtro795uusbD2IHfaYNJ972mJAMCkAA_zcN8q9x4uw-EczmY-kFdP3e0Y29g99DgohjceYaSppDr_CxOwzu9O3ygES4pAyjdcuGfqibYkr3SEPTrKUnP-6jb1zfGoxGRFpnPKr_n7Nzjrw=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuDWegIUa9P5e8x3wSbdpvfwgCr88quapmu6mrCoVzp668hEfDRjFrjfwlGnyzlNhzxl4xncgjnNBklJJ9NT9g3DT2gtwhzee7YpVWXtJqJPVHKJc4vg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcj64DDBtro795uusbD2IHfaYNJ972mJAMCkAA_zcN8q9x4uw-EczmY-kFdP3e0Y29g99DgohjceYaSppDr_CxOwzu9O3ygES4pAyjdcuGfqibYkr3SEPTrKUnP-6jb1zfGoxGRFpnPKr_n7Nzjrw="
+    ]
+   },
+   "layak": false
   },
   {
    "menit": "17:39",
@@ -255,11 +269,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "مِنكُم مَّن يُرِيدُ الدُّنْيَا وَمِنكُم مَّن يُرِيدُ الْآخِرَةَ ۚ ثُمَّ صَرَفَكُمْ عَنْهُمْ لِيَبْتَلِيَكُمْ ۖ وَلَقَدْ عَفَا عَنكُمْ",
-    "terjemah": "Di antara kamu ada orang yang menghendaki dunia dan di antara kamu ada orang yang menghendaki akhirat. Kemudian Allah memalingkan kamu dari mereka untuk menguji kamu, tetapi Dia benar-benar telah memaafkan kamu.",
+    "arab": "...مِنكُم مَّن يُرِيدُ الدُّنْيَا وَمِنكُم مَّن يُرِيدُ الْآخِرَةَ ۚ ثُمَّ صَرَفَكُمْ عَنْهُمْ لِيَبْتَلِيَكُمْ ۖ وَلَقَدْ عَفَا عَنكُمْ...",
+    "terjemah": "...Di antara kamu ada orang yang menghendaki dunia dan di antara kamu ada orang yang menghendaki akhirat. Kemudian Allah memalingkan kamu dari mereka untuk menguji kamu, tetapi Dia benar-benar telah memaafkan kamu...",
     "sumber": "QS. Ali 'Imran: 152",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/3?from=152&to=152"
    },
    "faedah": "Taati selalu syariat Allah dan waspadai godaan duniawi yang mengaburkan niat ikhlas.",
    "latar_faedah": "lentera",
@@ -269,7 +284,99 @@
     "bahaya dunia"
    ],
    "id": "ep044-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa kemenangan telak di depan mata bisa tiba-tiba berbalik menjadi ujian yang sangat pahit?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "mountain",
+      "sun"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Awalnya, kaum muslimin memenangkan Perang Uhud hingga pasukan musuh kocar-kacir melarikan diri.",
+      "label": "Kemenangan Awal Perang Uhud",
+      "ikon": [
+       "gunung",
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "mountain",
+       "footprint"
+      ]
+     },
+     {
+      "narasi": "Namun saat melihat harta rampasan berhamburan, sebagian pasukan pemanah tergoda dan melupakan pesan ketat Nabi ﷺ.",
+      "label": "Tergoda Harta Rampasan",
+      "ikon": [
+       "koin"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "coins",
+       "mountain"
+      ]
+     },
+     {
+      "narasi": "Mereka bergegas turun bukit, sehingga pasukan musuh leluasa memanfaatkan celah kosong untuk menyerang balik.",
+      "label": "Serangan Balik Musuh",
+      "ikon": [
+       "gunung",
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "mountain",
+       "cloud",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Allah pun menurunkan teguran dalam Al-Qur'an, mengingatkan bahaya tergelincir karena menginginkan perhiasan dunia.",
+      "label": "Teguran dari Al-Qur'an",
+      "ikon": [
+       "quran"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "quran",
+       "book"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari selalu menaati syariat Allah dan senantiasa menjaga niat ikhlas dari godaan duniawi.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang.",
+     "narasi": "Simpan video ini sekarang agar kita selalu ingat bahaya kelalaian. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhXaHZ1MUxB/",
+   "fb": "https://www.facebook.com/reel/2458401968025138",
+   "yt": "https://youtube.com/shorts/n-g0CC2OfWk",
+   "waktu_posting": "2026-12-25T09:02:19"
   },
   {
    "menit": "24:03",

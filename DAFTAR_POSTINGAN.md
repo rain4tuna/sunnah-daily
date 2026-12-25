@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 365 video. Waktu dalam WIB, terbaru di atas.
+Total: 366 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 25 Dec 2026 16.02 | ep044-04 | Pelajaran Mahal Pasukan Pemanah Uhud | QS. Ali 'Imran: 152 | [IG](https://www.instagram.com/reel/DhXaHZ1MUxB/) · [YouTube](https://youtube.com/shorts/n-g0CC2OfWk) · [FB](https://www.facebook.com/reel/2458401968025138) |
 | 25 Dec 2026 12.14 | h081 | Rahasia Langkah Kaki ke Masjid | HR. Muslim no. 666 (shahih) | [IG](https://www.instagram.com/reel/DhXACkeMUz0/) · [YouTube](https://youtube.com/shorts/5BF_SRDkTjw) · [FB](https://www.facebook.com/reel/2810824155978935) |
 | 25 Dec 2026 09.42 | ep044-02 | Syahid yang Masih Berjalan Hidup | QS. Al-Ahzab: 23 | [IG](https://www.instagram.com/reel/DhWunDxxy--/) · [YouTube](https://youtube.com/shorts/nQhGW0sapUc) · [FB](https://www.facebook.com/reel/1206289021942890) |
 | 23 Dec 2026 15.59 | ep043-04 | Firasat dan Wasiat Sang Ayah | HR. Bukhari no. 1244 (shahih) | [IG](https://www.instagram.com/reel/DhSQLpahs-o/) · [YouTube](https://youtube.com/shorts/r1EG3kR3MSw) · [FB](https://www.facebook.com/reel/1170475155744742) |
