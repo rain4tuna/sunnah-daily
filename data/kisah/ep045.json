@@ -146,11 +146,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "اشْتَدَّ غَضَبُ اللَّهِ عَلَى رَجُلٍ يَقْتُلُهُ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي سَبِيلِ اللَّهِ",
-    "terjemah": "Sangat murka Allah kepada seseorang yang dibunuh oleh Rasulullah ﷺ di jalan Allah.",
+    "arab": "... اشْتَدَّ غَضَبُ اللَّهِ عَلَى رَجُلٍ يَقْتُلُهُ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي سَبِيلِ اللَّهِ",
+    "terjemah": "... Sangat besar murka Allah terhadap orang yang dibunuh oleh Rasulullah ﷺ di jalan Allah.",
     "sumber": "HR. Bukhari no. 4073",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:4073"
    },
    "faedah": "Kesombongan melawan kebenaran pasti akan berujung pada kehinaan yang amat pedih.",
    "latar_faedah": "kitab",
@@ -160,7 +161,88 @@
     "sirah nabawiyah"
    ],
    "id": "ep045-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Siapakah satu-satunya musuh yang dibunuh langsung oleh Rasulullah ﷺ?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "mountain",
+      "storm",
+      "wind"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di Makkah, Ubay bin Khalaf sesumbar menyiapkan kuda untuk membunuh Nabi ﷺ, namun beliau membalas dengan tenang bahwa beliaulah yang akan membunuhnya.",
+      "label": "Sesumbar Ubay di Makkah",
+      "ikon": [
+       "kabah"
+      ],
+      "ilustrasi": "kabah",
+      "stiker": [
+       "sanctuary",
+       "stone"
+      ]
+     },
+     {
+      "narasi": "Janji itu terbukti saat Perang Uhud, ketika Ubay datang menerjang mencari Nabi ﷺ dengan penuh kesombongan.",
+      "label": "Kesombongan di Uhud",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "mountain",
+       "sand",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ melempar tombak kecil sahabat ke lehernya. Meski lukanya kecil, Ubay tewas di perjalanan pulang karena ketakutan luar biasa.",
+      "label": "Tewas Dalam Ketakutan",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "spear",
+       "dust",
+       "road"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kesombongan melawan kebenaran pasti akan berujung pada kehinaan yang amat pedih.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "takut",
+     "stiker": [
+      "scale",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan kisah penuh hikmah ini",
+     "narasi": "Simpan kisah penuh hikmah ini. Jangan biarkan kesombongan mencelakakan kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhY5lXpzgxz/",
+   "fb": "https://www.facebook.com/reel/1524896222848942",
+   "yt": "https://youtube.com/shorts/_7Fe5Pz00xU",
+   "waktu_posting": "2026-12-25T22:56:37"
   },
   {
    "menit": "14:28",
