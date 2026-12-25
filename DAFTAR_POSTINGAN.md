@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 367 video. Waktu dalam WIB, terbaru di atas.
+Total: 368 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 25 Dec 2026 21.41 | ep044-05 | Gugurnya Singa Allah di Uhud | HR. Al-Bukhari no. 4072 (shahih) | [IG](https://www.instagram.com/reel/DhYA7_Eu10K/) · [YouTube](https://youtube.com/shorts/ML1Hz5ljW_U) · [FB](https://www.facebook.com/reel/1720558472756763) |
 | 25 Dec 2026 18.56 | h082 | Lari ke Masjid Ternyata Dilarang? | HR. Bukhari no. 636 dan Muslim no. 602 (shahih) | [IG](https://www.instagram.com/reel/DhXuAgVp9d6/) · [YouTube](https://youtube.com/shorts/hbDLEtHjAY8) · [FB](https://www.facebook.com/reel/1646038890166664) |
 | 25 Dec 2026 16.02 | ep044-04 | Pelajaran Mahal Pasukan Pemanah Uhud | QS. Ali 'Imran: 152 | [IG](https://www.instagram.com/reel/DhXaHZ1MUxB/) · [YouTube](https://youtube.com/shorts/n-g0CC2OfWk) · [FB](https://www.facebook.com/reel/2458401968025138) |
 | 25 Dec 2026 12.14 | h081 | Rahasia Langkah Kaki ke Masjid | HR. Muslim no. 666 (shahih) | [IG](https://www.instagram.com/reel/DhXACkeMUz0/) · [YouTube](https://youtube.com/shorts/5BF_SRDkTjw) · [FB](https://www.facebook.com/reel/2810824155978935) |

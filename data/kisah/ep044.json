@@ -403,11 +403,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "فَهَزَزْتُ حَرْبَتِي حَتَّى رَضِيتُ مِنْهَا ثُمَّ دَفَعْتُهَا عَلَيْهِ فَوَقَعَتْ فِي ثُنَّتِهِ حَتَّى خَرَجَتْ مِنْ بَيْنِ وَرِكَيْهِ",
-    "terjemah": "Maka aku ayunkan tombak kecilku hingga aku merasa mantap, lalu aku lemparkan ke arahnya dan mengenai bawah perutnya sampai tembus di antara kedua pangkal pahanya.",
+    "arab": "...وَكَمَنْتُ لِحَمْزَةَ تَحْتَ صَخْرَةٍ، فَلَمَّا دَنَا مِنِّي رَمَيْتُهُ بِحَرْبَتِي، فَأَضَعُهَا فِي ثُنَّتِهِ حَتَّى خَرَجَتْ مِنْ بَيْنِ وَرِكَيْهِ...",
+    "terjemah": "...dan aku bersembunyi mengintai Hamzah di balik batu besar. Ketika ia mendekatiku, aku melemparnya dengan tombak kecilku, lalu mengenai bawah perutnya hingga tembus di antara kedua pinggulnya...",
     "sumber": "HR. Al-Bukhari no. 4072",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/bukhari:4072"
    },
    "faedah": "Kematian paling terhormat adalah saat seseorang teguh membela agama Allah sampai akhir.",
    "latar_faedah": "lentera",
@@ -417,7 +418,97 @@
     "kesetiaan"
    ],
    "id": "ep044-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana pahlawan terhebat Islam gugur secara tak terduga di medan perang Uhud?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "mountain",
+      "field"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Hamzah radhiyallahu 'anhu bertempur dengan luar biasa dahsyat di Uhud.",
+      "label": "Keberanian Hamzah di Uhud",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "desert",
+       "mountain"
+      ]
+     },
+     {
+      "narasi": "Namun, Wahsyi terus membuntuti dan bersembunyi di balik batu besar demi kebebasannya.",
+      "label": "Pengintaian di Balik Batu",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "gua",
+      "tokoh": "berjalan",
+      "stiker": [
+       "rock",
+       "footprints"
+      ]
+     },
+     {
+      "narasi": "Jubair bin Muth'im memang menjanjikan kemerdekaan penuh jika ia sanggup menewaskan paman tercinta Rasulullah ﷺ.",
+      "label": "Janji Kemerdekaan Penuh",
+      "ikon": [
+       "kunci"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "key",
+       "coins"
+      ]
+     },
+     {
+      "narasi": "Dari tempat tersembunyi, lemparan tombak Wahsyi menembus perut Hamzah hingga beliau gugur.",
+      "label": "Gugurnya Sang Pahlawan",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "spear",
+       "stone"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kematian paling terhormat adalah saat seseorang teguh membela agama Allah sampai akhir hayatnya.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "light",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini",
+     "narasi": "Simpan video penuh hikmah ini. Pengorbanan pahlawan Islam mengajarkan keteguhan sejati. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhYA7_Eu10K/",
+   "fb": "https://www.facebook.com/reel/1720558472756763",
+   "yt": "https://youtube.com/shorts/ML1Hz5ljW_U",
+   "waktu_posting": "2026-12-25T14:41:58"
   },
   {
    "menit": "28:30",
