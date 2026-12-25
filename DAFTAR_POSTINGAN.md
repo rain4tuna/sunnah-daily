@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 363 video. Waktu dalam WIB, terbaru di atas.
+Total: 364 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 25 Dec 2026 09.42 | ep044-02 | Syahid yang Masih Berjalan Hidup | QS. Al-Ahzab: 23 | [IG](https://www.instagram.com/reel/DhWunDxxy--/) · [YouTube](https://youtube.com/shorts/nQhGW0sapUc) · [FB](https://www.facebook.com/reel/1206289021942890) |
 | 23 Dec 2026 15.59 | ep043-04 | Firasat dan Wasiat Sang Ayah | HR. Bukhari no. 1244 (shahih) | [IG](https://www.instagram.com/reel/DhSQLpahs-o/) · [YouTube](https://youtube.com/shorts/r1EG3kR3MSw) · [FB](https://www.facebook.com/reel/1170475155744742) |
 | 23 Dec 2026 09.30 | ep043-03 | Menahan Pedang di Depan Musuh | HR. Al-Hakim no. 5069; HR. Al-Bazzar no. 1787 (shahih) | [IG](https://www.instagram.com/reel/DhRjrpoNvE8/) · [YouTube](https://youtube.com/shorts/_A2cXIXum7s) · [FB](https://www.facebook.com/reel/1784674019744006) |
 | 23 Dec 2026 05.25 | ep043-02 | Hak Pedang Rasulullah | HR. Muslim no. 2470 (shahih) | [IG](https://www.instagram.com/reel/DhRHstIS0sF/) · [YouTube](https://youtube.com/shorts/1uUotUpGrTU) · [FB](https://www.facebook.com/reel/1876368860343650) |

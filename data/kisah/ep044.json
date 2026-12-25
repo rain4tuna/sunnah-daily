@@ -1,0 +1,439 @@
+{
+ "episode": 44,
+ "judul": "Sirah Nabawiyah #44 - Perang Uhud 3",
+ "url": "https://www.youtube.com/watch?v=hYhtivyi2_o",
+ "kisah": [
+  {
+   "menit": "01:21",
+   "judul_hook": "Mata Panah Menancap Demi Surga",
+   "narasi_hook": "Bagaimana jika sebilah anak panah menancap di dadamu dan sengaja tak pernah dicabut?",
+   "latar_hook": "tenda",
+   "adegan": [
+    {
+     "narasi": "Rafi' bin Khadij radhiyallahu 'anhu terkena panah musuh di dadanya saat berkecamuk Perang Uhud, lalu bergegas menghadap Rasulullah ﷺ.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Beliau memohon agar anak panah itu dicabut, namun Nabi ﷺ menawarkan pilihan yang sangat menggetarkan jiwa.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Nabi ﷺ bersabda, jika batangnya dicabut dan mata panahnya dibiarkan di dada, beliau ﷺ bersaksi atas kesyahidannya di akhirat.",
+     "latar": "kitab"
+    },
+    {
+     "narasi": "Rafi' memilih membiarkan mata panah itu di dadanya sepanjang hayat hingga wafat menjemputnya di zaman Muawiyah radhiyallahu 'anhu.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِنْ شِئْتَ نَزَعْتُ السَّهْمَ وَالْقُطْبَةَ جَمِيعًا، وَإِنْ شِئْتَ نَزَعْتُ السَّهْمَ وَتَرَكْتُ الْقُطْبَةَ، وَشَهِدْتُ لَكَ يَوْمَ الْقِيَامَةِ أَنَّكَ شَهِيدٌ",
+    "terjemah": "Jika engkau mau, aku cabut anak panah beserta mata panahnya sekaligus. Namun jika engkau mau, aku cabut anak panahnya dan kubiarkan mata panahnya, lalu aku bersaksi untukmu pada hari kiamat bahwa engkau seorang syahid.",
+    "sumber": "HR. Ahmad no. 27128, Ath-Thabarani dalam Al-Kabir no. 4242, Al-Hakim no. 6439, dan Al-Baihaqi dalam Dala'il An-Nubuwwah (6/463)",
+    "derajat": "lemah",
+    "penilai": "Syaikh Al-Albani (Dha'if Al-Jami' no. 6378; sebagian ulama seperti Syaikh Syu'aib Al-Arnauth menghasankannya)",
+    "rujukan": "https://dorar.net/hadith/sharh/10221"
+   },
+   "faedah": "Ikhlas menanggung luka di jalan kebaikan akan dibalas kemuliaan abadi di sisi Allah.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "pengorbanan",
+    "mati syahid",
+    "kesabaran"
+   ],
+   "id": "ep044-01",
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Rujukan nomor 'Al-Hakim no. 4337' keliru, hadits no. 4337 di Al-Mustadrak membahas topik lain; riwayat kisah ini berada pada nomor 6439 (atau Ath-Thabarani no. 4242 dan Ahmad no. 27128).\n2. Status hadits diperselisihkan: Syaikh Al-Albani mendha'ifkannya (Dha'if Al-Jami' no. 6378) karena menganggap rawi perempuan (istri Rafi' bin Khadij) tidak dikenal (majhulah). Sebagian muhaqqiq lain seperti Syaikh Syu'aib Al-Arnauth menghasankannya karena mengidentifikasi wanita tersebut sebagai Ummu 'Abdul Hamid yang tergolong shahabiyah (dan jahalah sahabat tidak membahayakan keabsahan sanad).\n3. Terdapat keraguan dalam matan hadits dari perawi apakah kejadian tersebut saat Perang Uhud, Khaibar, atau Hunain ('yauma Uhud aw yauma Khaibar').\n4. Riwayat hadits menyebut beliau wafat pada masa Mu'awiyah, sedangkan catatan mayoritas ahli tarikh (seperti Al-Waqidi dan Ibnu Sa'd) menyebut beliau wafat sekitar tahun 73–74 H pada masa Abdul Malik bin Marwan dan dishalatkan oleh Ibnu Umar radhiyallahu 'anhuma.",
+    "sumber_cek": []
+   },
+   "layak": false
+  },
+  {
+   "menit": "04:40",
+   "judul_hook": "Syahid yang Masih Berjalan Hidup",
+   "narasi_hook": "Siapakah sosok hidup yang sudah dipastikan Allah menunaikan janji syahidnya?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Para sahabat meminta seorang Arab Badui bertanya kepada Rasulullah ﷺ tentang makna sebuah ayat dalam Surah Al-Ahzab.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Badui itu bertanya siapa orang yang dimaksud telah menunaikan janjinya kepada Allah, namun Nabi ﷺ belum menjawabnya.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Ketika Talhah bin Ubaidillah radhiyallahu 'anhu melintas mengenakan pakaian hijau, Rasulullah ﷺ pun tersenyum penuh makna.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Beliau ﷺ menunjuk Talhah dan menegaskan bahwa inilah orang yang telah memenuhi janji baktinya kepada Allah.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ ۖ فَمِنْهُم مَّن قَضَىٰ نَحْبَهُ وَمِنْهُم مَّن يَنتَظِرُ ۖ وَمَا بَدَّلُوا تَبْدِيلًا",
+    "terjemah": "Di antara orang-orang mukmin itu ada orang-orang yang menepati apa yang telah mereka janjikan kepada Allah; maka di antara mereka ada yang gugur, dan di antara mereka ada (pula) yang menunggu-nunggu, dan mereka tidak mengubah (janjinya) sedikit pun.",
+    "sumber": "QS. Al-Ahzab: 23",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/33?from=23&to=23"
+   },
+   "faedah": "Penuhilah setiap janji setia kepada Allah dengan pengorbanan nyata dalam kehidupan.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kejujuran niat",
+    "keutamaan sahabat",
+    "janji Allah"
+   ],
+   "id": "ep044-02",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini shahih/hasan. Riwayat tentang para sahabat meminta orang Badui bertanya mengenai makna 'man qadha nahbahu' hingga Nabi ﷺ menunjuk Thalhah bin 'Ubaidillah yang mengenakan pakaian hijau tercantum dalam Sunan At-Tirmidzi no. 3203 (dinilai hasan gharib oleh Imam At-Tirmidzi dan hasan shahih oleh Syaikh Al-Albani). Sumber dalil dikoreksi menjadi 'QS. Al-Ahzab: 23' saja karena teks yang dikutip murni ayat Al-Qur'an, sedangkan HR. At-Tirmidzi no. 3203 adalah hadits riwayat kisahnya. Frasa 'tersenyum penuh makna' sekadar dramatisasi narator dan tidak ada dalam lafaz hadits, namun inti jalan ceritanya akurat.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw1UVK27C2YoX3ah3F30_fNCRN7oTL9bYrYp4qcCo0NixiVgJAcbkxJPazhvfH7ZxUtMf5XoUNhvNaBsbrYKQplQsHhdoRf6AMFMM-XeeLA0N1lRZlDYO9-cg3gdF9ro4=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4l6MOy3l18JDY0k_61TqeFes1EU6ewxrmQvBW4VxfFAcDhs9DkyJ4hLfzK-Oq9tJrX3drUDcu6pKapZOOLZ2zhUyTLTl4ZkHrYR7dfOE9aSDCFqxW9vTyVso2SSBl",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw1UVK27C2YoX3ah3F30_fNCRN7oTL9bYrYp4qcCo0NixiVgJAcbkxJPazhvfH7ZxUtMf5XoUNhvNaBsbrYKQplQsHhdoRf6AMFMM-XeeLA0N1lRZlDYO9-cg3gdF9ro4=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4l6MOy3l18JDY0k_61TqeFes1EU6ewxrmQvBW4VxfFAcDhs9DkyJ4hLfzK-Oq9tJrX3drUDcu6pKapZOOLZ2zhUyTLTl4ZkHrYR7dfOE9aSDCFqxW9vTyVso2SSBl",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw1UVK27C2YoX3ah3F30_fNCRN7oTL9bYrYp4qcCo0NixiVgJAcbkxJPazhvfH7ZxUtMf5XoUNhvNaBsbrYKQplQsHhdoRf6AMFMM-XeeLA0N1lRZlDYO9-cg3gdF9ro4=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw1UVK27C2YoX3ah3F30_fNCRN7oTL9bYrYp4qcCo0NixiVgJAcbkxJPazhvfH7ZxUtMf5XoUNhvNaBsbrYKQplQsHhdoRf6AMFMM-XeeLA0N1lRZlDYO9-cg3gdF9ro4="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Siapakah sosok hidup yang telah dipastikan Allah menunaikan janji syahidnya?",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "light",
+      "sun"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Seorang Badui diutus menanyakan makna sebuah ayat Surah Al-Ahzab kepada Rasulullah ﷺ.",
+      "label": "Makna Surah Al-Ahzab",
+      "ikon": [
+       "quran"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "quran",
+       "book"
+      ]
+     },
+     {
+      "narasi": "Ia bertanya siapa yang telah menunaikan janjinya kepada Allah, namun Nabi ﷺ belum menjawab.",
+      "label": "Pertanyaan Belum Terjawab",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "scroll",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Tak lama kemudian, Talhah bin Ubaidillah melintas hingga membuat Rasulullah ﷺ tersenyum penuh makna.",
+      "label": "Talhah Melintas",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "footsteps",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Beliau ﷺ menunjuk Talhah dan menegaskan bahwa dialah yang telah memenuhi janji baktinya.",
+      "label": "Memenuhi Janji Bakti",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "light",
+       "heart"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Penuhilah janji setia kepada Allah dengan pengorbanan nyata dalam kehidupan kita.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan demi menjaga janji setia kita kepada Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhWunDxxy--/",
+   "fb": "https://www.facebook.com/reel/1206289021942890",
+   "yt": "https://youtube.com/shorts/nQhGW0sapUc",
+   "waktu_posting": "2026-12-25T02:42:21"
+  },
+  {
+   "menit": "09:42",
+   "judul_hook": "Hidayah Menjemput Ulama Yahudi Ini",
+   "narasi_hook": "Mengapa seorang pendeta Yahudi justru rela mengorbankan seluruh hidupnya demi Nabi ﷺ?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Mukhairiq adalah seorang ulama Yahudi terpandang di Madinah yang hatinya tersentuh kebenaran saat berkecamuk Perang Uhud.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Tepat di hari Sabtu, ia mengajak kaumnya membela Nabi ﷺ, namun mereka berdalih terikat aturan hari Sabat.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Ia pun berangkat seorang diri dan berwasiat, jika ia gugur, seluruh hartanya diserahkan sepenuhnya kepada Rasulullah ﷺ.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Mukhairiq gugur bertempur membela Islam di Uhud, dan Nabi ﷺ memujinya sebagai sebaik-baik kaum Yahudi.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مُخَيْرِيقُ خَيْرُ يَهُودَ",
+    "terjemah": "Mukhairiq adalah sebaik-baik orang Yahudi.",
+    "sumber": "Sirah Ibnu Hisyam 2/89",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Hidayah bisa datang kapan saja, maka sambutlah kebenaran tanpa menunda sedetik pun.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "hidayah",
+    "ketulusan",
+    "sedekah"
+   ],
+   "id": "ep044-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "17:39",
+   "judul_hook": "Pelajaran Mahal Pasukan Pemanah Uhud",
+   "narasi_hook": "Mengapa kemenangan telak yang ada di depan mata bisa berbalik menjadi ujian pahit?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Awalnya kaum muslimin memenangkan Perang Uhud dengan gemilang hingga pasukan musuh kocar-kacir melarikan diri.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Melihat harta rampasan berserakan, sebagian besar pasukan pemanah tergoda dan melupakan pesan ketat Nabi ﷺ.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Mereka bergegas turun meninggalkan bukit, sehingga pasukan berkuda musuh memanfaatkan celah kosong dan menyerang balik.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Allah menurunkan teguran dalam Al-Qur'an bahwa di antara mereka ada yang tergelincir menginginkan perhiasan dunia.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "مِنكُم مَّن يُرِيدُ الدُّنْيَا وَمِنكُم مَّن يُرِيدُ الْآخِرَةَ ۚ ثُمَّ صَرَفَكُمْ عَنْهُمْ لِيَبْتَلِيَكُمْ ۖ وَلَقَدْ عَفَا عَنكُمْ",
+    "terjemah": "Di antara kamu ada orang yang menghendaki dunia dan di antara kamu ada orang yang menghendaki akhirat. Kemudian Allah memalingkan kamu dari mereka untuk menguji kamu, tetapi Dia benar-benar telah memaafkan kamu.",
+    "sumber": "QS. Ali 'Imran: 152",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Taati selalu syariat Allah dan waspadai godaan duniawi yang mengaburkan niat ikhlas.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "keikhlasan",
+    "ketaatan",
+    "bahaya dunia"
+   ],
+   "id": "ep044-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "24:03",
+   "judul_hook": "Gugurnya Singa Allah di Uhud",
+   "narasi_hook": "Bagaimana pahlawan terhebat Islam harus gugur secara tak terduga di medan perang?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Hamzah bin Abdul Muththalib radhiyallahu 'anhu bertempur dengan luar biasa dahsyat di Uhud laksana singa padang pasir.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Di sisi lain, Wahsyi membuntuti dan bersembunyi di balik batu besar demi memburu kebebasan dari majikannya.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Jubair bin Muth'im menjanjikan kemerdekaan penuh bagi Wahsyi jika sanggup menewaskan paman tercinta Rasulullah ﷺ tersebut.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Wahsyi melepaskan lemparan tombak andalannya dari tempat tersembunyi hingga menembus perut Hamzah dan beliau pun gugur.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "فَهَزَزْتُ حَرْبَتِي حَتَّى رَضِيتُ مِنْهَا ثُمَّ دَفَعْتُهَا عَلَيْهِ فَوَقَعَتْ فِي ثُنَّتِهِ حَتَّى خَرَجَتْ مِنْ بَيْنِ وَرِكَيْهِ",
+    "terjemah": "Maka aku ayunkan tombak kecilku hingga aku merasa mantap, lalu aku lemparkan ke arahnya dan mengenai bawah perutnya sampai tembus di antara kedua pangkal pahanya.",
+    "sumber": "HR. Al-Bukhari no. 4072",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Kematian paling terhormat adalah saat seseorang teguh membela agama Allah sampai akhir.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "keberanian",
+    "syahid",
+    "kesetiaan"
+   ],
+   "id": "ep044-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "28:30",
+   "judul_hook": "Dekapan Terakhir Sang Pemegang Bendera",
+   "narasi_hook": "Apa yang membuat bangsawan kaya ini rela kehilangan segalanya demi bendera tauhid?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Mush'ab bin Umair radhiyallahu 'anhu dulunya pemuda termewah di Makkah, namun memilih hidup bersahaja demi dakwah Islam.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Di Uhud, beliau dipercaya memegang panji Muhajirin dengan gagah berani hingga menjadi sasaran tebasan pedang musuh.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Tangan kanannya terputus, ia sambar bendera dengan tangan kiri sambil terus melantunkan ayat suci Al-Qur'an.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Saat tangan kirinya pun ditebas, beliau mendekap erat tiang bendera ke dadanya dengan sisa lengannya hingga gugur.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ الرُّسُلُ",
+    "terjemah": "Dan Muhammad hanyalah seorang Rasul; sebelumnya telah berlalu beberapa rasul.",
+    "sumber": "QS. Ali 'Imran: 144",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Pengorbanan tulus demi kalimat tauhid tidak akan pernah sia-sia di sisi Allah.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "keteguhan",
+    "pengorbanan",
+    "tauhid"
+   ],
+   "id": "ep044-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "37:40",
+   "judul_hook": "Mencium Wangi Surga di Uhud",
+   "narasi_hook": "Pernahkah kamu membayangkan seseorang mampu mencium aroma surga langsung dari medan pertempuran?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Saat tersiar kabar dusta bahwa Nabi ﷺ wafat, banyak sahabat tertunduk lesu dan tak berdaya melepaskan senjata mereka.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Anas bin an-Nadhr radhiyallahu 'anhu datang menyemangati mereka agar bangkit dan berjuang menjemput syahid menyusul Rasulullah ﷺ.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Beliau bersumpah mencium semerbak wangi surga dari balik bukit Uhud, lalu merangsek maju menerjang barisan musuh.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Beliau gugur dengan delapan puluh luka di tubuhnya, hingga wajahnya hanya bisa dikenali sang saudari lewat ujung jarinya.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "وَاهًا لِرِيحِ الْجَنَّةِ، إِنِّي أَجِدُ رِيحَهَا دُونَ أُحُدٍ",
+    "terjemah": "Aduhai indahnya aroma surga! Sungguh, aku benar-benar mencium aromanya dari balik bukit Uhud.",
+    "sumber": "HR. Al-Bukhari no. 2805 dan Muslim no. 1903",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Kerinduan mendalam pada surga melenyapkan segala rasa gentar dalam memperjuangkan kebenaran.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "rindu surga",
+    "pantang menyerah",
+    "keberanian"
+   ],
+   "id": "ep044-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "42:15",
+   "judul_hook": "Tujuh Pemuda Menjadi Perisai Nabi",
+   "narasi_hook": "Maukah kamu mengorbankan nyawamu demi menjadi pendamping Rasulullah ﷺ di surga?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Ketika kaum musyrikin mengepung dan mengincar nyawa Rasulullah ﷺ, hanya tersisa belasan sahabat di sekeliling beliau.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Nabi ﷺ bersabda, barang siapa membendung musuh dariku, baginya surga dan ia akan menjadi temanku di surga kelak.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Mendengar seruan agung itu, tujuh pemuda Anshar berdiri dan maju bergiliran menjadi tameng hidup bagi beliau ﷺ.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Satu per satu mereka bertarung gagah berani hingga ketujuhnya syahid, membuktikan cinta sejati kepada sang Nabi tercinta.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ يَرُدُّهُمْ عَنَّا وَلَهُ الْجَنَّةُ أَوْ هُوَ رَفِيقِي فِي الْجَنَّةِ",
+    "terjemah": "Siapa yang menahan mereka dari menyerang kita, maka baginya surga, atau ia akan menjadi pendampingku di surga.",
+    "sumber": "HR. Muslim no. 1789",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Cinta hakiki kepada Rasulullah ﷺ dibuktikan lewat kesiapan berkorban meneladani sunnahnya.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "cinta nabi",
+    "persahabatan surga",
+    "an-anshar"
+   ],
+   "id": "ep044-08",
+   "status": "Belum"
+  }
+ ]
+}
