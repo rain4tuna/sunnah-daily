@@ -535,11 +535,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ الرُّسُلُ",
-    "terjemah": "Dan Muhammad hanyalah seorang Rasul; sebelumnya telah berlalu beberapa rasul.",
+    "arab": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِنْ قَبْلِهِ الرُّسُلُ...",
+    "terjemah": "Dan Muhammad itu tidak lain hanyalah seorang rasul yang telah berlalu sebelumnya beberapa rasul...",
     "sumber": "QS. Ali 'Imran: 144",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/3?from=144&to=144"
    },
    "faedah": "Pengorbanan tulus demi kalimat tauhid tidak akan pernah sia-sia di sisi Allah.",
    "latar_faedah": "kitab",
@@ -549,7 +550,20 @@
     "tauhid"
    ],
    "id": "ep044-06",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Rincian adegan kedua tangan Mush'ab bin 'Umair terputus bergantian saat membawa bendera lalu mendekap tiang panji dengan kedua pangkal lengannya sambil melantunkan QS. Ali 'Imran: 144 bersumber dari riwayat Ibnu Sa'd dalam Ath-Thabaqat Al-Kubra. Sanadnya lemah karena melalui jalur Muhammad bin 'Umar Al-Waqidi (dinilai matruk/ditinggalkan oleh para pakar hadits) serta mursal dari tabi'in Muhammad bin Syarahbil yang tidak mendapati Perang Uhud. Selain itu, QS. Ali 'Imran: 144 diturunkan Allah setelah peristiwa Uhud berkenaan dengan kabar burung wafatnya Rasulullah ﷺ, bukan dibaca Mush'ab sebelum syahid. Riwayat yang shahih (antara lain HR. Al-Bukhari no. 1276 & 4047) menetapkan bahwa Mush'ab adalah pemegang panji yang gugur syahid di Uhud, dan ketika hendak dimakamkan beliau hanya memiliki sehelai burdah yang jika kepalanya ditutup, kakinya tersingkap. (Adapun sahabat yang kedua tangannya terputus saat mempertahankan panji hingga dijuluki 'Dzul Janahain' adalah Ja'far bin Abi Thalib di Perang Mu'tah).",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrCZHWRxc63G_8DOi9lCWe1mQtFeJOrc2ZAXYKkc6tVP5b8ZBqBzSDvOxbv1_feeHtDz9agYYwOP4di2fkuAXhj6SItTdCAhwGJmuMWcJYYY6uFjEuqq3vomDUTaTFsvn98HKOAEfPnToMWncTK-mdBJ83XbusAAoB0s2opKYR8205eZgCk_GjvvYVE-eUQun6jj9Miscg-Cv67Zq-hGrviVDQXcm-UYSeTEKlRbPY9cly_4dlDYDf9KXNf05qtgrRQzDpRprTk0VdYJiRohm9lVZsb09X",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAFFHsl8g1SkHWVI80Gm34_UQsiAfaSdsUXYgoO-cs_7dYYUmgauB9270vC2j27VFZM1aOlCnnLy9coyJxDHueedaA8TXu2i9qT-vGCxVL-azaCg3ZEc2csDpS",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhaZ817z2TtLtp3XdvO2o2LXOpKv5BdM3W2AiO-BspboiDjv5nO0TPfrDL92cMKP-DJ4I0X0Vj_uZ6FJ2e6WqJx-CVrI7kdbkbgXWpSqUUTy6SbTczC8QshXiVsoHhhNsCGTRLyzM-IBsLNvUbiQcrDpmTDF6aJaFPGUM5nh0wpheaQp1tPLWQXfRmJAaytngo5jVFYgKWFg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBXjgTfx75Uhq8MwQosfdlrLTBwZvt71y4VWj8EhIQX-qpMX5Ydsx9wjHSl8-5fufv_BuTfz3EG8cP4u3mgW8qQ1T_RiIm6mj4YKgWke0vCLUAU6FlDw==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-PvlFVOmKIF34MZUHqHttYdV6VuTEwSFyFb3qMvo0-2nlSS9pLA7YHZjcwjCfolk-jTke0NJ4ZjVRkh1MQsqVfL9Usu8GPXB9R47S0jupIyTMh_JFY63Q02hvz46QK1w=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrCZHWRxc63G_8DOi9lCWe1mQtFeJOrc2ZAXYKkc6tVP5b8ZBqBzSDvOxbv1_feeHtDz9agYYwOP4di2fkuAXhj6SItTdCAhwGJmuMWcJYYY6uFjEuqq3vomDUTaTFsvn98HKOAEfPnToMWncTK-mdBJ83XbusAAoB0s2opKYR8205eZgCk_GjvvYVE-eUQun6jj9Miscg-Cv67Zq-hGrviVDQXcm-UYSeTEKlRbPY9cly_4dlDYDf9KXNf05qtgrRQzDpRprTk0VdYJiRohm9lVZsb09X"
+    ]
+   },
+   "layak": false
   },
   {
    "menit": "37:40",
@@ -575,12 +589,13 @@
     }
    ],
    "dalil": {
-    "jenis": "hadits",
-    "arab": "وَاهًا لِرِيحِ الْجَنَّةِ، إِنِّي أَجِدُ رِيحَهَا دُونَ أُحُدٍ",
-    "terjemah": "Aduhai indahnya aroma surga! Sungguh, aku benar-benar mencium aromanya dari balik bukit Uhud.",
-    "sumber": "HR. Al-Bukhari no. 2805 dan Muslim no. 1903",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "jenis": "atsar",
+    "arab": "«...وَاهًا لِرِيحِ الْجَنَّةِ، أَجِدُهُ دُونَ أُحُدٍ...»",
+    "terjemah": "Aduhai semerbak wangi surga! Sungguh, aku benar-benar mencium aromanya dari arah bukit Uhud.",
+    "sumber": "HR. Muslim no. 1903 (dan semakna dalam HR. Al-Bukhari no. 2805 & 4048)",
+    "derajat": "shahih",
+    "penilai": "Imam Muslim dan Imam Al-Bukhari",
+    "rujukan": "https://sunnah.com/muslim:1903"
    },
    "faedah": "Kerinduan mendalam pada surga melenyapkan segala rasa gentar dalam memperjuangkan kebenaran.",
    "latar_faedah": "lentera",
@@ -590,7 +605,13 @@
     "keberanian"
    ],
    "id": "ep044-07",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Bagian kisah yang menyebutkan para sahabat tertunduk lesu melepaskan senjata karena isu Nabi ﷺ wafat lalu disemangati Anas bin an-Nadhr ('Bangkit dan matilah di atas apa yang Rasulullah wafat di atasnya') bersumber dari riwayat Ibnu Ishaq secara mursal/munqathi' (lemah dan tidak tsabit). Dalam riwayat shahih Bukhari & Muslim, yang terjadi adalah saat barisan kaum muslimin terdesak (kocar-kacir), Anas bin an-Nadhr berdoa memohon ampun/uzur kepada Allah atas mundurnya kaum muslimin dan berlepas diri dari kaum musyrikin, lalu beliau berpapasan dengan Sa'd bin Mu'adz dan mengungkapkan bahwa ia mencium aroma surga dari arah Uhud sebelum maju menerjang musuh.",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "42:15",
@@ -618,10 +639,11 @@
    "dalil": {
     "jenis": "hadits",
     "arab": "مَنْ يَرُدُّهُمْ عَنَّا وَلَهُ الْجَنَّةُ أَوْ هُوَ رَفِيقِي فِي الْجَنَّةِ",
-    "terjemah": "Siapa yang menahan mereka dari menyerang kita, maka baginya surga, atau ia akan menjadi pendampingku di surga.",
+    "terjemah": "Siapa yang memukul mundur mereka dari kita, maka baginya surga, atau ia akan menjadi pendampingku di surga.",
     "sumber": "HR. Muslim no. 1789",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:1789"
    },
    "faedah": "Cinta hakiki kepada Rasulullah ﷺ dibuktikan lewat kesiapan berkorban meneladani sunnahnya.",
    "latar_faedah": "lentera",
@@ -631,7 +653,86 @@
     "an-anshar"
    ],
    "id": "ep044-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini shahih dan masyhur dalam Perang Uhud, namun ada dua rincian yang kurang tepat dalam narasi: (1) Narasi menyebutkan 'hanya tersisa belasan sahabat', padahal hadits shahih secara spesifik menyebutkan Rasulullah ﷺ saat itu terdesak hanya bersama 9 orang sahabat (7 sahabat Anshar dan 2 sahabat Quraisy: Sa'ad bin Abi Waqqas dan Thalhah bin 'Ubaidillah). (2) Seruan Nabi ﷺ diucapkan secara berulang satu demi satu setiap musuh mendesak, bukan diucapkan sekali lalu ketujuh pemuda berdiri bersamaan.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Maukah kamu mengorbankan nyawamu demi menjadi pendamping Rasulullah ﷺ di surga?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat kaum musyrikin mengepung dan mengincar nyawa Rasulullah ﷺ, hanya tersisa belasan sahabat di sekeliling beliau.",
+      "label": "Pengepungan Genting Kaum Musyrikin",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "storm",
+       "mountain"
+      ]
+     },
+     {
+      "narasi": "Nabi ﷺ menjanjikan surga dan kedudukan sebagai teman beliau bagi siapa pun yang membendung musuh.",
+      "label": "Janji Teman di Surga",
+      "ikon": [
+       "bintang",
+       "kunci"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "star",
+       "sun"
+      ]
+     },
+     {
+      "narasi": "Tujuh pemuda Anshar serentak maju bergantian menjadi perisai hidup hingga ketujuhnya syahid membuktikan cinta sejati.",
+      "label": "Tujuh Pemuda Menjadi Perisai",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "shield",
+       "desert"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Buktikan cinta kita kepada Rasulullah ﷺ dengan kesiapan berkorban meneladani sunnah beliau.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Tulis Aamiin di komentar",
+     "narasi": "Tulis Aamiin di komentar. Bersiaplah mengorbankan segalanya demi mendampingi beliau di surga. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhYbLQjx3x_/",
+   "fb": "https://www.facebook.com/reel/1750340859841312",
+   "yt": "https://youtube.com/shorts/gfQUFZGfd3E",
+   "waktu_posting": "2026-12-25T18:31:01"
   }
  ]
 }
