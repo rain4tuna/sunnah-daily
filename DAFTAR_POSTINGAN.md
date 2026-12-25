@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 369 video. Waktu dalam WIB, terbaru di atas.
+Total: 370 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 26 Dec 2026 02.54 | ep045-01 | Punggung Sahabat Jadi Tangga Nabi ﷺ | HR. Tirmidzi no. 1692 (hasan) | [IG](https://www.instagram.com/reel/DhYkzThSXUT/) · [YouTube](https://youtube.com/shorts/_U0w6vgPhH8) · [FB](https://www.facebook.com/reel/1191923516554602) |
 | 26 Dec 2026 01.31 | ep044-08 | Tujuh Pemuda Menjadi Perisai Nabi | HR. Muslim no. 1789 (shahih) | [IG](https://www.instagram.com/reel/DhYbLQjx3x_/) · [YouTube](https://youtube.com/shorts/gfQUFZGfd3E) · [FB](https://www.facebook.com/reel/1750340859841312) |
 | 25 Dec 2026 21.41 | ep044-05 | Gugurnya Singa Allah di Uhud | HR. Al-Bukhari no. 4072 (shahih) | [IG](https://www.instagram.com/reel/DhYA7_Eu10K/) · [YouTube](https://youtube.com/shorts/ML1Hz5ljW_U) · [FB](https://www.facebook.com/reel/1720558472756763) |
 | 25 Dec 2026 18.56 | h082 | Lari ke Masjid Ternyata Dilarang? | HR. Bukhari no. 636 dan Muslim no. 602 (shahih) | [IG](https://www.instagram.com/reel/DhXuAgVp9d6/) · [YouTube](https://youtube.com/shorts/hbDLEtHjAY8) · [FB](https://www.facebook.com/reel/1646038890166664) |
