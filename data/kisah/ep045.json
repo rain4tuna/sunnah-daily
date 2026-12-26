@@ -761,11 +761,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "قُتِلَ مُصْعَبُ بْنُ عُمَيْرٍ وَهُوَ خَيْرٌ مِنِّي، كُفِّنَ فِي بُرْدَةٍ",
-    "terjemah": "Mush'ab bin Umair gugur dan dia lebih baik dariku, ia dikafani dengan sehelai kain burdah.",
+    "arab": "قُتِلَ مُصْعَبُ بْنُ عُمَيْرٍ وَهُوَ خَيْرٌ مِنِّي، كُفِّنَ فِي بُرْدَةٍ، إِنْ غُطِّيَ رَأْسُهُ بَدَتْ رِجْلَاهُ... وَقَدْ خَشِينَا أَنْ تَكُونَ حَسَنَاتُنَا عُجِّلَتْ لَنَا، ثُمَّ جَعَلَ يَبْكِي حَتَّى تَرَكَ الطَّعَامَ",
+    "terjemah": "Mush'ab bin Umair gugur terbunuh padahal ia lebih baik dariku, ia dikafani dengan sehelai kain burdah; jika kepalanya ditutup maka kedua kakinya tersingkap... dan kami khawatir kebaikan-kebaikan kami telah disegerakan (balasannya) untuk kami di dunia ini. Kemudian beliau menangis hingga meninggalkan makanan tersebut.",
     "sumber": "HR. Bukhari no. 1275",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:1275"
    },
    "faedah": "Jangan sampai kemewahan dunia melalaikan kita dari kesederhanaan dan bekal hari akhir.",
    "latar_faedah": "lentera",
@@ -775,7 +776,104 @@
     "sahabat nabi"
    ],
    "id": "ep045-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa hidangan lezat dan melimpah justru membuat sahabat kaya ini menangis tersedu?",
+     "ikon": [
+      "piring"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "plate",
+      "food",
+      "table"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat hendak berbuka puasa, Abdurrahman bin Auf disuguhkan makanan yang sangat mewah.",
+      "label": "Hidangan Buka Puasa",
+      "ikon": [
+       "kurma",
+       "piring"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "dates",
+       "dish",
+       "bowl"
+      ]
+     },
+     {
+      "narasi": "Beliau teringat sahabatnya, Mush'ab bin Umair, pemuda kaya Makkah yang berkorban demi Islam.",
+      "label": "Mengingat Mush'ab",
+      "ikon": [
+       "koin"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "coins",
+       "sand",
+       "city"
+      ]
+     },
+     {
+      "narasi": "Mush'ab gugur di Uhud hanya dengan sehelai kain kafan yang menyingkap kakinya.",
+      "label": "Kain Kafan Sempit",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "mountain",
+       "cloth",
+       "stone"
+      ]
+     },
+     {
+      "narasi": "Abdurrahman pun menangis, khawatir kenikmatan dunia ini telah mengurangi pahala akhiratnya.",
+      "label": "Khawatir Pahala Akhirat",
+      "ikon": [
+       "hati",
+       "timbangan"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "scale",
+       "lantern",
+       "mat"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan biarkan kemewahan dunia melalaikan kita dari kesederhanaan dan bekal akhirat.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "scale",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Kenikmatan dunia hanyalah titipan sementara. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhbDKkHBJnm/",
+   "fb": "https://www.facebook.com/reel/1465398088912604",
+   "yt": "https://youtube.com/shorts/7sBvFy_fMo8",
+   "waktu_posting": "2026-12-26T18:58:49"
   },
   {
    "menit": "45:20",
