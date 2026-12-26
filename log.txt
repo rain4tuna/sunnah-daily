@@ -1,0 +1,40 @@
+Seri: sirah
+Kisah ep045-06: Darah Harum Para Syuhada Uhud
+   Google Search: 13 kueri, 5 sitasi
+   template: rotasi Lemo -> pixel — badai, hijrah_perjalanan, lentera, taman_berkah, hati
+   babak: hook, poin, poin, poin, dalil, faedah, penutup
+   TTS 1/7
+   TTS 2/7
+   TTS 3/7
+   TTS 4/7
+   TTS 5/7
+   TTS 6/7
+   TTS 7/7
+   SFX: 7 efek dipasang
+   Remotion 300/2153 frame
+   Remotion 600/2153 frame
+   Remotion 900/2153 frame
+   Remotion 1200/2153 frame
+   Remotion 1500/2153 frame
+   Remotion 1800/2153 frame
+   Remotion 2100/2153 frame
+   Remotion 2153/2153 frame
+Video 71.8 detik -> hasil/ep045-06.mp4
+   percobaan 1: curl HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+   percobaan 2: HTTP 400 b'{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+   upload langsung gagal, coba lewat URL: upload gagal: percobaan 1: curl HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} | percobaan 2: HTTP 400 b'{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+Diposting ke IG: https://www.instagram.com/reel/Dha4c5whdCy/
+Diposting ke Facebook: https://www.facebook.com/reel/1052144127186933
+Diposting ke YouTube: https://youtube.com/shorts/4HE1YERErM8
+::warning::TikTok dilewati: kredensial TikTok (TT_ACCESS_TOKEN atau TT_CLIENT_KEY/SECRET/REFRESH_TOKEN) belum diset.
+::warning::Telegram dilewati: TG_BOT_TOKEN / TG_CHAT_ID belum diset.
+
+Simpan video penuh hikmah ini. Darah Harum Para Syuhada Uhud
+
+Inti faedah: Setiap pengorbanan yang diniatkan ikhlas karena Allah akan dibalas dengan kemuliaan abadi.
+
+Dalil: "Bungkuslah mereka bersama darah mereka, karena sesungguhnya tidak ada luka yang terluka di jalan Allah melainkan akan datang pada hari kiamat dalam keadaan berdarah; warnanya warna darah dan aromanya aroma kesturi." (HR. An-Nasa'i no. 2002 · Shahih)
+
+Disarikan dari kajian Sirah Nabawiyah Bagian 45 - Perang Uhud 4 bersama Ust. Dr. Firanda Andirja, M.A.. Topik: sirah nabawiyah, kisah Rasulullah ﷺ, syahid, kemuliaan syuhada, keikhlasan.
+
+#sunnahdaily #sirahnabawiyah #kisahnabi #syahid #kemuliaansyuhada
