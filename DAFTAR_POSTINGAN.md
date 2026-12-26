@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 379 video. Waktu dalam WIB, terbaru di atas.
+Total: 380 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 27 Dec 2026 05.40 | ep046-03 | Mengapa meratapi kematian dilarang keras? | HR. Muslim no. 67 (shahih) | [IG](https://www.instagram.com/reel/Dhbcf8BB1MY/) · [YouTube](https://youtube.com/shorts/sR8YVMwmqMM) · [FB](https://www.facebook.com/reel/1731065705047841) |
 | 27 Dec 2026 01.58 | ep045-07 | Tangisan Sahabat Mengingat Mush'ab | HR. Bukhari no. 1275 (shahih) | [IG](https://www.instagram.com/reel/DhbDKkHBJnm/) · [YouTube](https://youtube.com/shorts/7sBvFy_fMo8) · [FB](https://www.facebook.com/reel/1465398088912604) |
 | 27 Dec 2026 00.25 | ep045-06 | Darah Harum Para Syuhada Uhud | HR. An-Nasa'i no. 2002 (shahih) | [IG](https://www.instagram.com/reel/Dha4c5whdCy/) · [YouTube](https://youtube.com/shorts/4HE1YERErM8) · [FB](https://www.facebook.com/reel/1052144127186933) |
 | 26 Dec 2026 21.38 | ep045-05 | Jawaban Telak untuk Kaum Musyrikin | HR. Bukhari no. 4043 (shahih) | [IG](https://www.instagram.com/reel/DhalXm7vtKc/) · [YouTube](https://youtube.com/shorts/Ep4KyrHNKlg) · [FB](https://www.facebook.com/reel/979847778393284) |

@@ -1,0 +1,448 @@
+{
+ "episode": 46,
+ "judul": "Sirah Nabawiyah #46 - Peristiwa Hamrooul Asad",
+ "url": "https://www.youtube.com/watch?v=QnC4Bfk5KH8",
+ "kisah": [
+  {
+   "menit": "01:25",
+   "judul_hook": "Mengapa tangisan wanita ini berbeda?",
+   "narasi_hook": "Mengapa tangisan wanita ini berbeda ketika mendengar kabar duka para pahlawan Uhud?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Hamnah binti Jahsy radhiyallahu 'anha menyambut pasukan muslimin yang baru kembali dari medan Uhud ke Madinah.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Saat dikabarkan saudaranya, Abdullah bin Jahsy, gugur syahid, ia beristirja' dan memohonkan ampunan baginya dengan tabah.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Begitu pula saat pamannya, Hamzah bin Abdul Muththalib, diberitakan telah tiada. Namun ketika diberi tahu bahwa suaminya, Mush'ab bin Umair, gugur, jerit tangisnya langsung pecah.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda bahwa sesungguhnya seorang suami memiliki kedudukan yang sangat istimewa di hati sang istri.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِنَّ لِلزَّوْجِ مِنَ الْمَرْأَةِ لَشُعْبَةً، مَا هِيَ لِشَيْءٍ",
+    "terjemah": "Sesungguhnya suami memiliki tempat (ikatan cinta) tersendiri di hati sang istri, yang tidak disamai oleh apa pun.",
+    "sumber": "HR. Ibnu Majah no. 1590",
+    "derajat": "lemah",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/ibnmajah:1590"
+   },
+   "faedah": "Hormati dan cintailah pasangan hidupmu dengan tulus selagi Allah masih memberi kesempatan bersama.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "cinta suami istri",
+    "ketabahan",
+    "perang uhud"
+   ],
+   "id": "ep046-01",
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Riwayat hadits ini lemah (dha'if) baik sanad maupun kisahnya. Di Sunan Ibnu Majah (no. 1590) terdapat perawi Ishaq bin Muhammad al-Farwi dan Abdullah bin Umar al-'Umari yang dha'if (dilemahkan oleh Al-Bushiri di Misbah az-Zujajah 1/120 dan Syaikh Al-Albani dalam Dha'if Ibnu Majah no. 310 serta Silsilah adh-Dha'ifah no. 3233). 2. Lafaz matan 'إِنَّ زَوْجَ الْمَرْأَةِ مِنْهَا لَبِمَكَانٍ' dan penyebutan Hamzah bukan berasal dari lafaz Ibnu Majah, melainkan dari Sirah Ibnu Ishaq/Ibnu Hisyam (2/98) dengan sanad terputus/mu'dhal (menggunakan shighah 'kama dzukira lii'). 3. Hamzah bin Abdul Muththalib secara nasab adalah paman Hamnah dari pihak ibu (khal), bukan paman dari pihak ayah ('amm), karena ibu Hamnah adalah Umaimah binti Abdul Muththalib.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp3UiSXQyKzmvB1gKmXObcsU6Ajaw1WuecV8cxPkNvE9fd_wqcn0R8aa7r1UktX0yaIZjU7vPNWjGGdeUPnwuFqkA543kCy0rqazxmqerDOdy6t71teJ6E4Gc=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTvXB0Pd6392gEjecjMStvDGI55mJT3CoayULDogVChV0s_pfgRzRZOw0XFmsZjuZazDjdEK4ggG_zD9OqIyxpp1jMuGpLNhdN_L1u0KBe13azY-XMKjf_dQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp3UiSXQyKzmvB1gKmXObcsU6Ajaw1WuecV8cxPkNvE9fd_wqcn0R8aa7r1UktX0yaIZjU7vPNWjGGdeUPnwuFqkA543kCy0rqazxmqerDOdy6t71teJ6E4Gc=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP5RLr_5Iln_tDbnzCsYiFO0ioNbwqgZ8AZqbg6g0K9GYZlKm-hxT03GZXqW1EnQMv22IvP9jMp_HWO_DWqQ_vsNj-EyJWdlcZXXMdNYLl-o85xd4cZyxIRdpW5d_QukpYguE=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH20cU1tuQvuQMrVSjOjzO-5APcWDGWilY7b5cv1n7fBQsWbZNrarZEuD-zYCn2ciQXMNpByN5MlV23OOJsbyvehPp1B0d_rnJJHrya-HzoRBx7yT3gQx06Lzo6S6mjdkNO",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFob-7f0-jhDMmQxuPDSUb9s7pyqpCkhL0zy5aOmB6KgL2_jp4v0_dDCn_iz9kvxUld5GSwIxMjdSv5eqSEaJBMpHlJRGmwVwnGGN_H_wndO1Dzf4ukVctahn9bfQy85tn8iaPJnaIciFpQyGwjoQaTolHZIMBzFPOJAa6xgSXjs9xmEX5Lm78tPt1RwMTHgjRjcFxWzbtmvXYeT-TD26obHl5szpAkeS1kIvLbsVg9qMILlge5x92VN0NrI7yl0xDCum8u5Qm06lrNJPEGFpogQR9arNnh9RmZOrGaQdq2qsVDoJsE7-GHoBu9WnwWNn6N7lJBoMBVCaPW7NXQv_QTBrxbnvrG69wG_g=="
+    ]
+   },
+   "layak": false
+  },
+  {
+   "menit": "03:02",
+   "judul_hook": "Kehilangan keluarga tapi tetap tegar?",
+   "narasi_hook": "Bagaimana seorang wanita tetap tegar meski kehilangan seluruh keluarganya dalam satu hari?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ melintasi seorang wanita dari Bani Dinar yang suami, saudara laki-laki, dan ayahnya gugur syahid dalam pertempuran Uhud.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Ketika berita duka ketiga anggota keluarganya tersebut disampaikan kepadanya, ia tidak meratap, melainkan langsung bertanya: 'Bagaimana keadaan Rasulullah ﷺ?'",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Para sahabat menjawab bahwa beliau selamat dan baik-baik saja, lalu ia meminta: 'Perlihatkanlah kepadaku agar aku dapat melihat beliau langsung.'",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Ketika melihat Rasulullah ﷺ masih hidup dan selamat, wanita itu berkata bahwa segala musibah terasa ringan selama Rasulullah ﷺ selamat.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "كُلُّ مُصِيبَةٍ بَعْدَكَ جَلَلٌ",
+    "terjemah": "Segala musibah setelah (keselamatan)-mu terasa ringan.",
+    "sumber": "Ibnu Hisyam, As-Sirah An-Nabawiyyah (2/99)",
+    "derajat": "lemah",
+    "penilai": "Tahqiq IslamQA (Fatwa no. 266009)",
+    "rujukan": "https://islamqa.info/ar/answers/266009"
+   },
+   "faedah": "Jadikan cinta kepada Allah dan Rasul-Nya penawar terhebat saat menghadapi ujian seberat apa pun.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "cinta rasul",
+    "kesabaran",
+    "keikhlasan"
+   ],
+   "id": "ep046-02",
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Kisah wanita dari Bani Dinar ini sanadnya mursal (lemah/terputus), karena diriwayatkan oleh Ibnu Ishaq dari tabi'in Isma'il bin Muhammad bin Sa'd bin Abi Waqqas yang tidak menjumpai masa peristiwa Uhud. Riwayat jalur lain (seperti dari Anas di Al-Mu'jam Al-Awsath Ath-Thabrani) juga sangat lemah. Penggambaran bahwa kabar duka disampaikan bertahap satu per satu lebih menyerupai riwayat tentang Hamnah binti Jahsy (HR. Ibnu Majah). Karena memegang prinsip hadits lemah wajib disebut lemah, kisah ini wajib dicantumkan statusnya sebagai riwayat mursal/lemah jika disampaikan.",
+    "sumber_cek": []
+   },
+   "layak": false
+  },
+  {
+   "menit": "04:32",
+   "judul_hook": "Mengapa meratapi kematian dilarang keras?",
+   "narasi_hook": "Tahukah kamu mengapa Islam melarang keras tradisi meratapi orang yang telah meninggal?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Sepulang dari Uhud, Rasulullah ﷺ mendengar isak tangis para wanita Anshar yang meratapi kepergian kerabat mereka.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Beliau merasa sedih karena sang paman, Hamzah radhiyallahu 'anhu, gugur tanpa ada sanak famili yang menangisinya.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Mendengar itu, para wanita Anshar pun berkumpul menangisi Hamzah hingga larut malam di Madinah.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Saat mendengar tangisan ratapan itu belum berhenti, Rasulullah ﷺ menyuruh mereka pulang dan melarang niyahah untuk selamanya.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "اثْنَتَانِ فِي النَّاسِ هُمَا بِهِمْ كُفْرٌ: الطَّعْنُ فِي النَّسَبِ، وَالنِّيَاحَةُ عَلَى الْمَيِّتِ",
+    "terjemah": "Dua perkara pada manusia yang merupakan kekufuran pada diri mereka: mencela nasab dan meratapi mayat.",
+    "sumber": "HR. Muslim no. 67",
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:67"
+   },
+   "faedah": "Menangislah karena sedih, tetapi hindari meratap dan berteriak yang menunjukkan ketidakridhaan pada takdir.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "larangan niyahah",
+    "adab musibah",
+    "ridha takdir"
+   ],
+   "id": "ep046-03",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Islam melarang keras tradisi meratapi orang yang telah meninggal dunia?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "tear"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sepulang dari Uhud, Rasulullah ﷺ mendengar isak tangis wanita Anshar yang meratapi kepergian kerabat mereka.",
+      "label": "Tangisan Sepulang Uhud",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "mountain",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Beliau merasa sedih karena sang paman, Hamzah radhiyallahu 'anhu, gugur tanpa ada sanak famili yang menangisinya.",
+      "label": "Duka Sang Paman",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "teardrop",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Para wanita Anshar lalu berkumpul di Madinah, menangisi Hamzah hingga larut malam tiba.",
+      "label": "Tangisan Larut Malam",
+      "ikon": [
+       "rumah",
+       "bulan_bintang"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "city",
+       "moon",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Mendengar ratapan belum berhenti, Rasulullah ﷺ menyuruh mereka pulang dan melarang tradisi meratap untuk selamanya.",
+      "label": "Larangan Meratap Selamanya",
+      "ikon": [
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "night"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Menangislah karena sedih, tetapi hindari meratap dan berteriak yang menunjukkan ketidakridhaan pada takdir.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "scale",
+      "teardrop"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jaga lisan dan hati saat tertimpa duka. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/Dhbcf8BB1MY/",
+   "fb": "https://www.facebook.com/reel/1731065705047841",
+   "yt": "https://youtube.com/shorts/sR8YVMwmqMM",
+   "waktu_posting": "2026-12-26T22:40:13"
+  },
+  {
+   "menit": "11:33",
+   "judul_hook": "Berbakti menjaga saudari demi ayah?",
+   "narasi_hook": "Mampukah kamu merelakan impian besar demi amanah ayah mengurus adik-adik perempuan?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Jabir bin Abdillah radhiyallahu 'anhu tidak dapat mengikuti Perang Uhud karena amanah khusus dari sang ayah.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Ayahnya meminta Jabir tinggal di rumah demi merawat dan menjaga adik-adik perempuannya yang berjumlah banyak.",
+     "latar": "kebun"
+    },
+    {
+     "narasi": "Setelah sang ayah syahid di Uhud, Rasulullah ﷺ mengumumkan pengejaran musuh ke Hamra'ul Asad hanya untuk peserta Uhud.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Jabir pun memohon izin kepada Rasulullah ﷺ, dan beliau mengizinkannya menjadi satu-satunya sahabat luar Uhud yang berangkat.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "",
+    "terjemah": "Wahai Rasulullah, sesungguhnya ayahku meninggalkanku untuk menjaga saudari-saudariku... Izinkanlah aku berangkat bersamamu. Maka Rasulullah ﷺ mengizinkannya.",
+    "sumber": "HR. Bukhari no. 4079",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Pengorbanan tulus demi mengurus keluarga adalah ladang pahala besar yang mengundang keridhaan Allah.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "bakti anak",
+    "tanggung jawab",
+    "keluarga"
+   ],
+   "id": "ep046-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "14:33",
+   "judul_hook": "Luka parah tapi tetap berjuang?",
+   "narasi_hook": "Bagaimana mungkin pasukan yang terluka parah langsung bangkit kembali ke medan laga?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Pasukan muslimin baru saja kembali dari Perang Uhud dengan fisik letih dan tubuh bersimbah luka.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Rasulullah ﷺ sendiri mengalami luka robek di wajah, dahi terluka, gigi patah, serta cedera di bahu dan lutut.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Namun ketika tersiar kabar musuh berniat kembali menyerang Madinah, beliau segera memimpin para sahabat menuju Hamra'ul Asad.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Allah Ta'ala memuji keteguhan hati mereka yang tetap menyambut seruan Allah dan Rasul-Nya meski baru saja ditimpa luka parah.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "الَّذِينَ اسْتَجَابُوا لِلَّهِ وَالرَّسُولِ مِن بَعْدِ مَا أَصَابَهُمُ الْقَرْحُ ۚ لِلَّذِينَ أَحْسَنُوا مِنْهُمْ وَاتَّقَوْا أَجْرٌ عَظِيمٌ",
+    "terjemah": "Orang-orang yang menaati perintah Allah dan Rasul-Nya setelah mereka mendapat luka. Bagi orang-orang yang berbuat kebaikan dan bertakwa ada pahala yang besar.",
+    "sumber": "QS. Ali 'Imran: 172",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Ketaatan sejati teruji saat kita tetap melangkah taat meski raga sedang letih dan terluka.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "pantang menyerah",
+    "jihad fi sabilillah",
+    "ketaatan"
+   ],
+   "id": "ep046-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "17:54",
+   "judul_hook": "Gertakan cerdas pemukul mundur musuh?",
+   "narasi_hook": "Bagaimana sebuah siasat kata-kata mampu membuyarkan rencana ribuan pasukan musuh?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Di Hamra'ul Asad, Rasulullah ﷺ bertemu Ma'bad Al-Khuza'i yang bersimpati kepada keselamatan kaum muslimin.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Ma'bad lalu melanjutkan perjalanan ke Ar-Rauha' dan mendapati Abu Sufyan tengah menyiapkan serangan balik ke Madinah.",
+     "latar": "kafilah"
+    },
+    {
+     "narasi": "Dengan cerdik, Ma'bad menggertak Abu Sufyan bahwa Muhammad ﷺ datang membawa seluruh pasukannya dengan amarah yang berkobar.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Mendengar gertakan dahsyat itu, nyali Abu Sufyan seketika ciut dan ia memilih membatalkan serangan lalu mundur ke Makkah.",
+     "latar": "kabah"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "",
+    "terjemah": "Ma'bad berkata kepada Abu Sufyan: Muhammad telah keluar bersama para sahabatnya untuk mengejar kalian dengan pasukan besar yang belum pernah kulihat sebelumnya.",
+    "sumber": "Sirah Ibnu Hisyam",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Pertolongan Allah kerap datang melalui jalan tak terduga untuk meruntuhkan kesombongan orang-orang zalim.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "strategi",
+    "pertolongan allah",
+    "keberanian"
+   ],
+   "id": "ep046-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "20:25",
+   "judul_hook": "Rahasia tenang saat ditakuti musuh?",
+   "narasi_hook": "Apa rahasia para sahabat tetap tenang meski diancam kehancuran oleh ribuan musuh?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Abu Sufyan berusaha menyebarkan teror dengan menitip pesan melalui kafilah dagang yang menuju arah Madinah.",
+     "latar": "kafilah"
+    },
+    {
+     "narasi": "Ia mengancam bahwa kaum Quraisy telah bersepakat untuk kembali dan menumpas habis kaum muslimin hingga ke akar-akarnya.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Saat ancaman itu sampai kepada para sahabat di Hamra'ul Asad, iman mereka tidak goyah melainkan bertambah teguh.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Mereka serempak berucap cukuplah Allah sebagai penolong kami, hingga Allah memulangkan musuh tanpa pertumpahan darah.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "الَّذِينَ قَالَ لَهُمُ النَّاسُ إِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ فَاخْشَوْهُمْ فَزَادَهُمْ إِيمَانًا وَقَالُوا حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+    "terjemah": "Orang-orang yang ketika ada orang mengatakan: Sesungguhnya musuh telah mengumpulkan pasukan untuk menyerangmu, maka takutlah, ucapan itu justru menambah keimanan mereka dan mereka menjawab: Cukuplah Allah menjadi Penolong kami.",
+    "sumber": "QS. Ali 'Imran: 173",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Jadikan zikir Hasbunallah wa Ni'mal Wakil perisai utama saat ancaman dan ketakutan melanda hidupmu.",
+   "latar_faedah": "langit",
+   "tema": [
+    "tawakal",
+    "zikir perlindungan",
+    "keteguhan iman"
+   ],
+   "id": "ep046-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "26:43",
+   "judul_hook": "Mukmin sejati tak tertipu dua kali?",
+   "narasi_hook": "Mengapa seorang mukmin sejati tidak boleh membiarkan dirinya tertipu untuk kedua kalinya?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Abu 'Azzah Al-Jumahi, seorang penyair Quraisy, pernah dibebaskan tanpa tebusan di Badar karena memohon belas kasihan demi putrinya.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Namun ia mengkhianati perjanjian dan kembali membakar semangat kaum musyrikin saat Perang Uhud.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Ketika tertangkap lagi di Hamra'ul Asad, ia kembali mengiba meminta kebebasan dengan dalih anak-anaknya.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Rasulullah ﷺ dengan tegas menolak tipu dayanya dan menegaskan bahwa seorang mukmin pantang terperosok ke lubang yang sama dua kali.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "لَا يُلْدَغُ الْمُؤْمِنُ مِنْ جُحْرٍ وَاحِدٍ مَرَّتَيْنِ",
+    "terjemah": "Seorang mukmin tidak boleh tersengat dari satu lubang yang sama sebanyak dua kali.",
+    "sumber": "HR. Bukhari no. 6133 & Muslim no. 2998",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Bersikaplah waspada dan bijak; seorang beriman tidak boleh membiarkan dirinya diperdaya berulang kali.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kewaspadaan",
+    "ketegasan",
+    "karakter mukmin"
+   ],
+   "id": "ep046-08",
+   "status": "Belum"
+  }
+ ]
+}

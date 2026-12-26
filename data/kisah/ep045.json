@@ -882,25 +882,26 @@
    "latar_hook": "gurun",
    "adegan": [
     {
-     "narasi": "Pada masa kepemimpinan Khalifah Muawiyah radhiyallahu 'anhu, banjir melanda kawasan Uhud sehingga beberapa makam syuhada harus dipindahkan ke tempat yang lebih aman.",
+     "narasi": "Apa yang terjadi sekitar empat puluh tahun setelah Perang Uhud berlalu? Pada masa pemerintahan Khalifah Mu'awiyah radhiyallahu 'anhu, hendak dibuat saluran mata air yang jalurnya melintasi pemakaman para syuhada Uhud, sehingga para kerabat dipanggil untuk memindahkan makam mereka ke tempat yang aman.",
      "latar": "gurun"
     },
     {
-     "narasi": "Jabir bin Abdillah radhiyallahu 'anhu menyaksikan makam ayahnya, Abdullah bin Haram, dibuka kembali setelah puluhan tahun berlalu.",
+     "narasi": "Jabir bin Abdillah radhiyallahu 'anhu menyaksikan langsung penggalian makam para syuhada tersebut setelah empat puluh tahun berlalu. Masya Allah, jasad-jasad mereka ditemukan dalam keadaan masih utuh, segar, dan lentur persendiannya seakan-akan baru dimakamkan kemarin.",
      "latar": "gurun"
     },
     {
-     "narasi": "Masya Allah, jasad ayahnya tampak seperti orang yang baru tertidur, kain kafan dan tumbuhan penutupnya masih utuh, bahkan darah segar mengalir ketika tersenggol cangkul.",
+     "narasi": "Bahkan, ketika mata cangkul penggali tanpa sengaja menyenggol kaki paman Nabi, Hamzah bin Abdul Muththalib radhiyallahu 'anhu, darah segar seketika memancar keluar, menjadi bukti kemuliaan para syuhada di sisi Allah.",
      "latar": "gurun"
     }
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "فَرَأَيْتُ أَبِي فِي حُفْرَتِهِ كَأَنَّهُ نَائِمٌ",
-    "terjemah": "Maka aku melihat ayahku di liang lahatnya seakan-akan ia sedang tidur.",
-    "sumber": "HR. Malik dalam Al-Muwaththa' no. 1007",
-    "derajat_kata_ustadz": "sanad shahih",
-    "dari_video": true
+    "arab": "...فَحُفِرَ عَنْهُمَا لِيُغَيَّرَا مِنْ مَكَانِهِمَا، فَوُجِدَا لَمْ يَتَغَيَّرَا، كَأَنَّمَا مَاتَا بِالأَمْسِ... وَكَانَ بَيْنَ أُحُدٍ وَبَيْنَ يَوْمَ حُفِرَ عَنْهُمَا سِتٌّ وَأَرْبَعُونَ سَنَةً",
+    "terjemah": "...Maka makam keduanya digali untuk dipindahkan posisinya, lalu keduanya didapati tidak berubah (jasadnya) seakan-akan baru meninggal kemarin... Dan jarak antara Perang Uhud dengan hari penggalian makam keduanya adalah empat puluh enam tahun.",
+    "sumber": "HR. Malik dalam Al-Muwaththa' no. 1007 (Kitab al-Jihad)",
+    "derajat": "lemah",
+    "penilai": "Ibnu Abdil Barr",
+    "rujukan": "https://www.islamweb.net/ar/library/content/7/1005/باب-الدفن-في-قبر-واحد-من-ضرورة"
    },
    "faedah": "Allah memuliakan hamba yang berkorban di jalan-Nya dengan menjaga kehormatan mereka.",
    "latar_faedah": "kitab",
@@ -910,7 +911,13 @@
     "kebesaran allah"
    ],
    "id": "ep045-08",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Redaksi kalimat 'فَرَأَيْتُ أَبِي فِي حُفْرَتِهِ كَأَنَّهُ نَائِمٌ' (aku melihat ayahku di liang lahatnya seakan sedang tidur) bukan lafazh Al-Muwaththa', melainkan berasal dari riwayat Al-Waqidi (perawi matruk/ditinggalkan haditsnya) dalam Ath-Tabaqat al-Kubra karya Ibnu Sa'ad. 2. Riwayat Al-Muwaththa' no. 1007 sanadnya terputus (munqathi'/balaghah Malik), sehingga statusnya lemah dan klaim 'sanad shahih' keliru. Ibnu Abdil Barr menegaskan bahwa perawi tidak berselisih tentang keterputusan sanad riwayat ini. 3. Pada masa Khalifah Mu'awiyah, makam dipindahkan bukan karena bencana banjir bandang, melainkan karena proyek penggalian mata air/saluran air (al-'ain/al-kizhamah) yang jalurnya melewati makam syuhada Uhud. 4. Kisah jasad syuhada Uhud masih utuh dan lentur setelah 40 tahun memiliki jalur shahih dari Jabir bin Abdillah (HR. Ibnu Abi Syaibah no. 36790, dishahihkan Ibnu Hajar dalam Fathul Bari 3/216). Adapun bagian tersenggol cangkul lalu memancarkan darah segar terjadi pada jari/kaki Hamzah bin Abdul Muththalib (HR. Abdurrazzaq no. 6656). 5. Jabir radhiyallahu 'anhu memang pernah membongkar makam ayahnya secara khusus dan mendapati jasadnya utuh, tetapi itu terjadi setelah 6 bulan pasca-Uhud (HR. Bukhari no. 1351).",
+    "sumber_cek": []
+   },
+   "layak": false
   }
  ]
 }
