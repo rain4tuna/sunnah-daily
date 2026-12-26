@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 375 video. Waktu dalam WIB, terbaru di atas.
+Total: 376 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 26 Dec 2026 18.56 | h085 | Rahasia Empat Rakaat Sebelum Zhuhur | HR. Bukhari no. 1182 (shahih) | [IG](https://www.instagram.com/reel/DhaS0UMAMYS/) · [YouTube](https://youtube.com/shorts/uGwoUe_LFRY) · [FB](https://www.facebook.com/reel/1167428145933210) |
 | 26 Dec 2026 18.42 | h084 | Rahasia Shaf Shalat Para Malaikat | HR. Muslim no. 430 (shahih) | [IG](https://www.instagram.com/reel/DhaRQ__osr5/) · [YouTube](https://youtube.com/shorts/3Io26Fgki70) · [FB](https://www.facebook.com/reel/1163826806428661) |
 | 26 Dec 2026 16.05 | ep045-04 | Umar Membantah Kesombongan Abu Sufyan | HR. Bukhari no. 4043 (shahih) | [IG](https://www.instagram.com/reel/DhZ_PcNtSq2/) · [YouTube](https://youtube.com/shorts/JWUfcodB9OI) · [FB](https://www.facebook.com/reel/1871894817455302) |
 | 26 Dec 2026 11.55 | h083 | Jangan Keluar Masjid Sebelum Ucapkan Ini! | HR. Muslim no. 713 (shahih) | [IG](https://www.instagram.com/reel/DhZisf8M57H/) · [YouTube](https://youtube.com/shorts/L4twNVUd5hk) · [FB](https://www.facebook.com/reel/1765667355116001) |
