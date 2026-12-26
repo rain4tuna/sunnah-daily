@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 371 video. Waktu dalam WIB, terbaru di atas.
+Total: 372 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 26 Dec 2026 09.40 | ep045-03 | Hidayah Bukan Urusan Manusia | QS. Ali 'Imran: 128 | [IG](https://www.instagram.com/reel/DhZTOqeTSXI/) · [YouTube](https://youtube.com/shorts/-i6v_1qs7sw) · [FB](https://www.facebook.com/reel/1699645551811652) |
 | 26 Dec 2026 05.56 | ep045-02 | Akhir Hidup Musuh Penantang Nabi ﷺ | HR. Bukhari no. 4073 (shahih) | [IG](https://www.instagram.com/reel/DhY5lXpzgxz/) · [YouTube](https://youtube.com/shorts/_7Fe5Pz00xU) · [FB](https://www.facebook.com/reel/1524896222848942) |
 | 26 Dec 2026 02.54 | ep045-01 | Punggung Sahabat Jadi Tangga Nabi ﷺ | HR. Tirmidzi no. 1692 (hasan) | [IG](https://www.instagram.com/reel/DhYkzThSXUT/) · [YouTube](https://youtube.com/shorts/_U0w6vgPhH8) · [FB](https://www.facebook.com/reel/1191923516554602) |
 | 26 Dec 2026 01.31 | ep044-08 | Tujuh Pemuda Menjadi Perisai Nabi | HR. Muslim no. 1789 (shahih) | [IG](https://www.instagram.com/reel/DhYbLQjx3x_/) · [YouTube](https://youtube.com/shorts/gfQUFZGfd3E) · [FB](https://www.facebook.com/reel/1750340859841312) |

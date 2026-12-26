@@ -266,10 +266,11 @@
    "dalil": {
     "jenis": "ayat",
     "arab": "لَيْسَ لَكَ مِنَ الْأَمْرِ شَيْءٌ أَوْ يَتُوبَ عَلَيْهِمْ أَوْ يُعَذِّبَهُمْ فَإِنَّهُمْ ظَالِمُونَ",
-    "terjemah": "Bukanlah urusanmu (apakah) Allah menerima tobat mereka, atau mengazab mereka, karena sesungguhnya mereka itu orang-orang yang zalim.",
+    "terjemah": "Bukanlah urusanmu (apakah) Allah menerima tobat mereka atau mengazab mereka, karena sesungguhnya mereka itu orang-orang yang zalim.",
     "sumber": "QS. Ali 'Imran: 128",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/sura/3/128"
    },
    "faedah": "Jangan pernah berputus asa mendoakan kebaikan bagi siapa pun yang belum mendapat hidayah.",
    "latar_faedah": "kitab",
@@ -279,7 +280,86 @@
     "tauhid"
    ],
    "id": "ep045-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Allah menegur Rasulullah ﷺ saat beliau terluka di Uhud?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "mountain",
+      "cloud"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat terluka dan giginya pecah, Rasulullah ﷺ merasa sedih atas kezaliman kaum Quraisy.",
+      "label": "Kesedihan di Medan Uhud",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "heart",
+       "stone"
+      ]
+     },
+     {
+      "narasi": "Beliau sempat berucap, bagaimana mungkin suatu kaum beruntung jika tega melukai nabi mereka sendiri.",
+      "label": "Keluh Kesah Nabi ﷺ",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "desert",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Seketika Allah menegur bahwa hidayah sepenuhnya urusan-Nya, dan kelak banyak penyerang itu justru masuk Islam.",
+      "label": "Hidayah Milik Allah",
+      "ikon": [
+       "cahaya",
+       "quran"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "light",
+       "sun"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan pernah berputus asa mendoakan kebaikan bagi siapa pun yang belum mendapat hidayah.",
+     "ikon": [
+      "tasbih"
+     ],
+     "ilustrasi": "doa_malam",
+     "tokoh": "berdoa",
+     "stiker": [
+      "night",
+      "prayer beads"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Ingatlah bahwa hati manusia sepenuhnya milik Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhZTOqeTSXI/",
+   "fb": "https://www.facebook.com/reel/1699645551811652",
+   "yt": "https://youtube.com/shorts/-i6v_1qs7sw",
+   "waktu_posting": "2026-12-26T02:40:33"
   },
   {
    "menit": "21:10",
