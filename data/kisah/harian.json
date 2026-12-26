@@ -9997,6 +9997,124 @@
    "fb": "https://www.facebook.com/reel/1646038890166664",
    "yt": "https://youtube.com/shorts/hbDLEtHjAY8",
    "waktu_posting": "2026-12-25T11:56:14"
+  },
+  {
+   "judul_hook": "Jangan Keluar Masjid Sebelum Ucapkan Ini!",
+   "narasi_hook": "Sering kali kita begitu terburu-buru keluar masjid, sampai melewatkan doa indah yang diajarkan oleh Nabi ﷺ.",
+   "adegan": [
+    {
+     "narasi": "Amalannya sangat ringkas dan mudah dihafal, yaitu memohon karunia Allah dengan membaca: 'Allahumma inni as-aluka min fadhlik'."
+    },
+    {
+     "narasi": "Ucapkanlah kalimat penuh berkah ini tepat ketika Anda hendak melangkahkan kaki keluar melewati pintu masjid."
+    },
+    {
+     "narasi": "Jika di dalam masjid kita memohon dibukakan pintu rahmat, maka saat melangkah keluar, Nabi ﷺ membimbing kita untuk menjemput karunia serta rezeki-Nya di luar sana."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِذَا دَخَلَ أَحَدُكُمُ الْمَسْجِدَ فَلْيَقُلْ: اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ، وَإِذَا خَرَجَ فَلْيَقُلْ: اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+    "terjemah": "Jika salah seorang di antara kalian masuk masjid, ucapkanlah: 'Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu.' Dan jika keluar, ucapkanlah: 'Ya Allah, sesungguhnya aku memohon karunia-Mu.'",
+    "sumber": "HR. Muslim no. 713",
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:713a"
+   },
+   "faedah": "Yuk, selalu amalkan doa ini setiap kali melangkah keluar dari masjid!",
+   "tema": [
+    "doa keluar masjid",
+    "adab masjid",
+    "sunnah harian"
+   ],
+   "alasan": "Hadits riwayat Muslim no. 713 berderajat shahih dan secara tegas memuat tuntunan lafaz doa ketika keluar dari masjid.",
+   "sumber_riset": [],
+   "id": "h083",
+   "topik": "Doa keluar masjid",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Sering kali kita terburu-buru keluar masjid hingga melewatkan doa penuh berkah ini.",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "masjid",
+     "tokoh": "berjalan",
+     "stiker": [
+      "mosque",
+      "footstep"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Amalannya sangat ringkas, cukup ucapkan: Allahumma inni as-aluka min fadhlik, memohon karunia kepada Allah.",
+      "label": "Doa Ringkas Penuh Berkah",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdoa",
+      "stiker": [
+       "light",
+       "prayer rug"
+      ]
+     },
+     {
+      "narasi": "Bacalah kalimat ini tepat saat Anda hendak melangkahkan kaki keluar melewati pintu masjid.",
+      "label": "Ucapkan di Pintu Masjid",
+      "ikon": [
+       "pintu",
+       "jejak"
+      ],
+      "ilustrasi": "pintu",
+      "tokoh": "berjalan",
+      "stiker": [
+       "door",
+       "footstep"
+      ]
+     },
+     {
+      "narasi": "Jika di dalam kita memohon rahmat, maka keluar masjid Nabi ﷺ membimbing kita menjemput karunia rezeki-Nya.",
+      "label": "Menjemput Karunia dan Rezeki",
+      "ikon": [
+       "hati",
+       "koin"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "garden",
+       "coins"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Yuk, biasakan selalu mengamalkan doa ringkas ini setiap kali melangkah keluar dari masjid.",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "fajar",
+     "tokoh": "berjalan",
+     "stiker": [
+      "mosque",
+      "sunrise"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jangan sampai terburu-buru lagi saat meninggalkan masjid. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhZisf8M57H/",
+   "fb": "https://www.facebook.com/reel/1765667355116001",
+   "yt": "https://youtube.com/shorts/L4twNVUd5hk",
+   "waktu_posting": "2026-12-26T04:55:53"
   }
  ]
 }
