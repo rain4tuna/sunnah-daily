@@ -505,11 +505,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "اللَّهُ أَعْلَى وَأَجَلُّ ... اللَّهُ مَوْلاَنَا وَلاَ مَوْلَى لَكُمْ",
-    "terjemah": "Allah lebih tinggi dan lebih mulia... Allah adalah Pelindung kami dan tidak ada pelindung bagi kalian.",
+    "arab": "فَقَالَ النَّبِيُّ ﷺ: «قُولُوا: اللَّهُ أَعْلَى وَأَجَلُّ» ... فَقَالَ: «قُولُوا: اللَّهُ مَوْلَانَا وَلَا مَوْلَى لَكُمْ»",
+    "terjemah": "Maka Nabi ﷺ bersabda: \"Katakanlah: 'Allah Maha Tinggi dan Maha Mulia'\" ... Beliau bersabda: \"Katakanlah: 'Allah adalah Pelindung kami dan tidak ada pelindung bagi kalian.'\"",
     "sumber": "HR. Bukhari no. 4043",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://hadits.id/hadits/bukhari/4043"
    },
    "faedah": "Senantiasa gantungkan pertolongan hanya kepada Allah sebagai sebaik-baik pelindung dalam hidup.",
    "latar_faedah": "kitab",
@@ -519,7 +520,98 @@
     "perang uhud"
    ],
    "id": "ep045-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana sebuah kalimat tauhid mampu membungkam kesombongan berhala kaum musyrikin seketika?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "mountain",
+      "sky"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Usai Perang Uhud, Abu Sufyan membanggakan berhala Hubal dan Uzza di hadapan kaum muslimin.",
+      "label": "Keangkuhan Musyrikin di Uhud",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "mountain",
+       "dust"
+      ]
+     },
+     {
+      "narasi": "Mendengar hal itu, Rasulullah ﷺ tidak tinggal diam dan memerintahkan para sahabat untuk segera membalasnya.",
+      "label": "Perintah Tegas Rasulullah ﷺ",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Para sahabat serempak mengumandangkan, Allah Maha Tinggi dan Maha Mulia, Dialah Pelindung kami tanpa tandingan.",
+      "label": "Seruan Pengagungan Allah",
+      "ikon": [
+       "bulan_bintang",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "dawn",
+       "sky"
+      ]
+     },
+     {
+      "narasi": "Seruan tauhid yang agung itu seketika meruntuhkan seluruh keangkuhan kaum musyrikin.",
+      "label": "Runtuhnya Keangkuhan Musyrikin",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "desert",
+       "path"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Senantiasa gantungkan pertolongan hanya kepada Allah sebagai sebaik-baik pelindung dalam hidup kita.",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "key"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar menguatkan tauhid",
+     "narasi": "Simpan agar menguatkan tauhid. Kalimat inilah pelindung sejati setiap mukmin. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhalXm7vtKc/",
+   "fb": "https://www.facebook.com/reel/979847778393284",
+   "yt": "https://youtube.com/shorts/Ep4KyrHNKlg",
+   "waktu_posting": "2026-12-26T14:38:39"
   },
   {
    "menit": "32:00",
