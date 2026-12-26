@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 377 video. Waktu dalam WIB, terbaru di atas.
+Total: 378 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 27 Dec 2026 00.25 | ep045-06 | Darah Harum Para Syuhada Uhud | HR. An-Nasa'i no. 2002 (shahih) | [IG](https://www.instagram.com/reel/Dha4c5whdCy/) · [YouTube](https://youtube.com/shorts/4HE1YERErM8) · [FB](https://www.facebook.com/reel/1052144127186933) |
 | 26 Dec 2026 21.38 | ep045-05 | Jawaban Telak untuk Kaum Musyrikin | HR. Bukhari no. 4043 (shahih) | [IG](https://www.instagram.com/reel/DhalXm7vtKc/) · [YouTube](https://youtube.com/shorts/Ep4KyrHNKlg) · [FB](https://www.facebook.com/reel/979847778393284) |
 | 26 Dec 2026 18.56 | h085 | Rahasia Empat Rakaat Sebelum Zhuhur | HR. Bukhari no. 1182 (shahih) | [IG](https://www.instagram.com/reel/DhaS0UMAMYS/) · [YouTube](https://youtube.com/shorts/uGwoUe_LFRY) · [FB](https://www.facebook.com/reel/1167428145933210) |
 | 26 Dec 2026 18.42 | h084 | Rahasia Shaf Shalat Para Malaikat | HR. Muslim no. 430 (shahih) | [IG](https://www.instagram.com/reel/DhaRQ__osr5/) · [YouTube](https://youtube.com/shorts/3Io26Fgki70) · [FB](https://www.facebook.com/reel/1163826806428661) |

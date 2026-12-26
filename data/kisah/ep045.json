@@ -634,11 +634,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "زَمِّلُوهُمْ فِي ثِيَابِهِمْ ... وَالرِّيحُ رِيحُ الْمِسْكِ",
-    "terjemah": "Bungkuslah mereka bersama pakaian mereka... dan aromanya adalah aroma minyak kasturi.",
-    "sumber": "HR. Bukhari no. 1353",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "arab": "زَمِّلُوهُمْ بِدِمَائِهِمْ، فَإِنَّهُ لَيْسَ كَلْمٌ يُكْلَمُ فِي اللَّهِ إِلَّا يَأْتِي يَوْمَ الْقِيَامَةِ يَدْمَى، لَوْنُهُ لَوْنُ الدَّمِ وَرِيحُهُ رِيحُ الْمِسْكِ",
+    "terjemah": "Bungkuslah mereka bersama darah mereka, karena sesungguhnya tidak ada luka yang terluka di jalan Allah melainkan akan datang pada hari kiamat dalam keadaan berdarah; warnanya warna darah dan aromanya aroma kesturi.",
+    "sumber": "HR. An-Nasa'i no. 2002",
+    "derajat": "shahih",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/nasai:2002"
    },
    "faedah": "Setiap pengorbanan yang diniatkan ikhlas karena Allah akan dibalas dengan kemuliaan abadi.",
    "latar_faedah": "kitab",
@@ -648,7 +649,96 @@
     "keikhlasan"
    ],
    "id": "ep045-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Substansi kisah shahih dan didukung banyak riwayat shahih. Namun terdapat kekeliruan penisbatan dalil: redaksi 'zammilūhum...' yang menyebutkan aroma darah seperti minyak kasturi bukanlah lafaz Shahih al-Bukhari no. 1353, melainkan riwayat Sunan an-Nasa'i no. 2002 (juga Musnad Ahmad no. 22548). Adapun dalam riwayat Bukhari no. 1353, redaksinya berupa penjelasan Jabir: 'fa-amara bi-dafnihim bi-dimā'ihim wa lam yughassilhum' (beliau memerintahkan mereka dikuburkan bersama darah mereka dan tidak memandikan mereka).",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmIB2yyc0Qs3WDyoAHU7Iqw-JFre7qyOVYCq9IJSY6rE2GlBzj8ConnIOfvsufeiViICVduV1uChLEFClPKvtwJPsW6Hs-RS6QRgpCuSibNKckZQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-NQgAqiCU5YNztBNwDmu3_yasL9utxaDEwsEB8Fld_AbKz0jXMWz30nIek6_cdh246x4WVoVueiT7lvMI4L69oGMufrjcnavHz_ZGDxu_QQuuOS7l1yDJObUgHPD-Gg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrR8r2qmaY8QIYBUR1RdmTUNDKYQuchj-BmnNuePuO-1kXLtPlV6TrL6MiIZ4iCI4mohUysgLWl9frAv3jyPJAj1SOMxx14ehVYTup_ovvXykZ3w==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_rJKQSRIIhyg5HqreKAsBIz79x2-0bp55EFGNd4n3UzlEpRaaRw-jWt2jH2IiV9YsWC44pbMTxzlfGZ8XUAgh7Zwn6cZxIhu2s27Rh-vfO3Uh7Te5efWI4a7OtCeYy5RzqbAQHX65Rqs6CVHhsbsWd01NXp0tEUaz_H94HHSXzuapAEVvX5dlWqRdCo1P-TYxviM0b6HawwNn8FQpm9foM0L6UOGk5SW5L2aE5CWNHTIt3cr-HYx5AefPcYeA02S_28iWJFwU7FSsWGhPRBwcCwKf1cy7e2FmzKsYky825NznslF0v55lGFEwIfvtEHPHNQIy",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSqAc9pZ3nkqTj0Ys07F4GLP3kRUJcPxED5b6T3zQFXGwUCu1AlYJ-WgPlq9-7w4O4TKc0cqa3Y-68dt41d8hFLcf2NqTSwdU-VJtT3PUHkhKbhznlOxo="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa para syuhada Uhud dimakamkan langsung tanpa dimandikan sama sekali?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "mountain",
+      "graves",
+      "cloth"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Usai pertempuran, Rasulullah ﷺ mengumpulkan jasad para sahabat yang gugur di kaki bukit Uhud.",
+      "label": "Gugur Di Kaki Uhud",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "mountain",
+       "ground",
+       "hill"
+      ]
+     },
+     {
+      "narasi": "Beliau ﷺ memerintahkan mereka dikuburkan bersama pakaian dan darah perjuangannya tanpa dimandikan.",
+      "label": "Dimakamkan Bersama Darah Perjuangan",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "cloth",
+       "sand",
+       "drops"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersaksi, luka di jalan Allah akan memancarkan wangi kasturi pada hari kiamat, membawa kemuliaan abadi.",
+      "label": "Aroma Harum Minyak Kasturi",
+      "ikon": [
+       "parfum",
+       "cahaya"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "perfume",
+       "light",
+       "garden"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Setiap pengorbanan yang diniatkan ikhlas karena Allah pasti dibalas dengan kemuliaan abadi.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light",
+      "sparkle"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini",
+     "narasi": "Simpan video penuh hikmah ini. Darah perjuangan mereka kelak harum bersaksi di hadapan Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dha4c5whdCy/",
+   "fb": "https://www.facebook.com/reel/1052144127186933",
+   "yt": "https://youtube.com/shorts/4HE1YERErM8",
+   "waktu_posting": "2026-12-26T17:25:09"
   },
   {
    "menit": "37:30",
