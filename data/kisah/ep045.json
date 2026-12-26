@@ -381,12 +381,13 @@
     }
    ],
    "dalil": {
-    "jenis": "hadits",
+    "jenis": "atsar",
     "arab": "كَذَبْتَ يَا عَدُوَّ اللَّهِ، أَبْقَى اللَّهُ عَلَيْكَ مَا يُخْزِيكَ",
-    "terjemah": "Engkau berdusta wahai musuh Allah! Allah masih menetapkan bagimu apa yang akan menghinakanmu.",
+    "terjemah": "Engkau berdusta, wahai musuh Allah! Allah masih menyisakan untukmu apa yang akan menghinakanmu.",
     "sumber": "HR. Bukhari no. 4043",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:4043"
    },
    "faedah": "Kebenaran harus ditegakkan dengan tegas ketika kehormatan agama dilecehkan oleh kesombongan.",
    "latar_faedah": "kitab",
@@ -396,7 +397,92 @@
     "sahabat nabi"
    ],
    "id": "ep045-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini shahih dan diriwayatkan dalam Shahih al-Bukhari (no. 4043 dan no. 3039). Catatan koreksi istilah: narasi pembuka menyebut 'tiga sahabat terbaik', padahal yang dicari Abu Sufyan adalah Nabi Muhammad ﷺ (seorang Rasul, bukan sahabat) bersama dua sahabat terbaiknya, yaitu Abu Bakar dan Umar radhiyallahu 'anhuma. Dalil diklasifikasikan sebagai atsar karena teks kutipan merupakan perkataan Umar bin al-Khaththab radhiyallahu 'anhu.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG56YW8V_Rg0vfcKv3aGUTCB7wogNyIVv3wvud8p4OhpqRoh35tT7bkBTARJ0__2q2OIqycyn3nIUu_qHEi0eWjtE1xsx39fW87IYId5vxkzosHaGpoTeKWYiJvC-FruyHP",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg1VO7q_LsXcK4Y34V3ipS8zv2x8rILGHOdCrTDHKkkZ-2mOQFIYUtF1BeKtamnmz26Rh2ARnFiso_mMh2K7NQeSjO9HgXQGfj-0Bznp_eJvJfQmQHpKUmco_CuYixQWHDU6Q=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG56YW8V_Rg0vfcKv3aGUTCB7wogNyIVv3wvud8p4OhpqRoh35tT7bkBTARJ0__2q2OIqycyn3nIUu_qHEi0eWjtE1xsx39fW87IYId5vxkzosHaGpoTeKWYiJvC-FruyHP",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELGS5PEgsm2wJxUmNok6oFPGe-l-Ze9cTmK3iEXQkbLgivAgChDPhKQy8neDpjWHdznKlpCc4MwVKtTBgmIuuund124CstvDUizYXWdvMiCVYUKGmBPexTB8dy2YQzaApwNmniVqyMKBoV",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG56YW8V_Rg0vfcKv3aGUTCB7wogNyIVv3wvud8p4OhpqRoh35tT7bkBTARJ0__2q2OIqycyn3nIUu_qHEi0eWjtE1xsx39fW87IYId5vxkzosHaGpoTeKWYiJvC-FruyHP"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Abu Sufyan begitu penasaran mencari keberadaan tiga sahabat terbaik?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "stiker": [
+      "mountain",
+      "desert"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Menjelang akhir pertempuran Uhud, Abu Sufyan berseru dari kejauhan mencari Nabi ﷺ, Abu Bakar, dan Umar.",
+      "label": "Seruan di Medan Uhud",
+      "ikon": [
+       "gunung",
+       "jejak"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "mountain",
+       "dust"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ awalnya memerintahkan para sahabat tetap diam agar posisi mereka tidak diketahui musuh.",
+      "label": "Perintah Tetap Diam",
+      "ikon": [
+       "tenda"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "tent",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Namun saat Abu Sufyan bersorak bangga, Umar dengan lantang membantah bahwa mereka semua masih hidup.",
+      "label": "Bantahan Tegas Umar",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunlight",
+       "dawn"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kebenaran harus kita tegakkan dengan tegas ketika kehormatan agama dilecehkan oleh kesombongan.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "scale",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan video ini ke sahabatmu",
+     "narasi": "Bagikan video ini ke sahabatmu. Keberanian membela agama adalah kemuliaan sejati. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhZ_PcNtSq2/",
+   "fb": "https://www.facebook.com/reel/1871894817455302",
+   "yt": "https://youtube.com/shorts/JWUfcodB9OI",
+   "waktu_posting": "2026-12-26T09:05:11"
   },
   {
    "menit": "23:58",
