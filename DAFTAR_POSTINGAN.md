@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 387 video. Waktu dalam WIB, terbaru di atas.
+Total: 388 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 28 Dec 2026 05.27 | ep047-01 | Saat Nyawa Dicabut, Mata Mengikuti | HR. Muslim no. 920 (shahih) | [IG](https://www.instagram.com/reel/Dhd_zEgSpA5/) · [YouTube](https://youtube.com/shorts/U5vLcMHCCmU) · [FB](https://www.facebook.com/reel/1187843890403355) |
 | 28 Dec 2026 00.49 | ep046-08 | Mukmin sejati tak tertipu dua kali? | HR. Bukhari no. 6133 dan Muslim no. 2998 (shahih) | [IG](https://www.instagram.com/reel/DhdgEJ9zTSx/) · [YouTube](https://youtube.com/shorts/HqoiyBxbMb4) · [FB](https://www.facebook.com/reel/2092034528866690) |
 | 27 Dec 2026 21.33 | ep046-07 | Rahasia tenang saat ditakuti musuh? | QS. Ali 'Imran: 173 | [IG](https://www.instagram.com/reel/DhdJoJlSzNq/) · [YouTube](https://youtube.com/shorts/h_NX8sX8fS4) · [FB](https://www.facebook.com/reel/2650747478700570) |
 | 27 Dec 2026 19.02 | h088 | Rahasia Terkabulnya Doa Saat Sujud | HR. Muslim no. 482 (shahih) | [IG](https://www.instagram.com/reel/Dhc4RgzqAlv/) · [YouTube](https://youtube.com/shorts/cDLCZj0miCM) · [FB](https://www.facebook.com/reel/1505703251704582) |
