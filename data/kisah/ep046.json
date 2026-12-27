@@ -535,11 +535,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "",
-    "terjemah": "Ma'bad berkata kepada Abu Sufyan: Muhammad telah keluar bersama para sahabatnya untuk mengejar kalian dengan pasukan besar yang belum pernah kulihat sebelumnya.",
-    "sumber": "Sirah Ibnu Hisyam",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "مُحَمَّدٌ قَدْ خَرَجَ فِي أَصْحَابِهِ يَطْلُبُكُمْ فِي جَمْعٍ لَمْ أَرَ مِثْلَهُ قَطُّ، يَتَحَرَّقُونَ عَلَيْكُمْ تَحَرُّقًا...",
+    "terjemah": "Muhammad telah keluar bersama para sahabatnya untuk mengejar kalian dalam jumlah yang belum pernah kulihat sebelumnya; mereka sangat membara karena amarah kepada kalian...",
+    "sumber": "Sirah Ibnu Hisyam (2/102-103); Dalail an-Nubuwwah karya Al-Baihaqi (3/315)",
+    "derajat": "lemah",
+    "penilai": "Dr. Akram Diya' al-Umari (as-Sirah an-Nabawiyyah ash-Shahihah) dan para muhaqqiq (sanadnya terputus/mursal tabi'i)",
+    "rujukan": "https://www.islamweb.net/ar/library/content/58/639/شأن-معبد-الخزاعي"
    },
    "faedah": "Pertolongan Allah kerap datang melalui jalan tak terduga untuk meruntuhkan kesombongan orang-orang zalim.",
    "latar_faedah": "lentera",
@@ -549,7 +550,13 @@
     "keberanian"
    ],
    "id": "ep046-06",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Perincian dialog dan siasat psikologis Ma'bad Al-Khuza'i yang menggertak Abu Sufyan hanya diriwayatkan lewat jalur Ibnu Ishaq dari Abdullah bin Abi Bakr bin Hazm (seorang tabi'in), sehingga sanadnya mursal/munqathi' (lemah). Peristiwa Perang Hamra'ul Asad dan keluarnya Rasulullah ﷺ bersama para sahabat yang terluka pasca-Uhud adalah shahih (HR. Bukhari no. 4077), di mana Allah mencampakkan rasa takut ke dalam hati kaum musyrikin hingga mereka mengurungkan niat menyerang Madinah.",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "20:25",
@@ -577,10 +584,11 @@
    "dalil": {
     "jenis": "ayat",
     "arab": "الَّذِينَ قَالَ لَهُمُ النَّاسُ إِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ فَاخْشَوْهُمْ فَزَادَهُمْ إِيمَانًا وَقَالُوا حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
-    "terjemah": "Orang-orang yang ketika ada orang mengatakan: Sesungguhnya musuh telah mengumpulkan pasukan untuk menyerangmu, maka takutlah, ucapan itu justru menambah keimanan mereka dan mereka menjawab: Cukuplah Allah menjadi Penolong kami.",
+    "terjemah": "(Yaitu) orang-orang yang ketika ada orang-orang mengatakan kepada mereka, 'Sesungguhnya manusia (musuh) telah mengumpulkan pasukan untuk menyerang kalian, maka takutlah kepada mereka,' perkataan itu justru menambah keimanan mereka dan mereka menjawab, 'Cukuplah Allah menjadi Penolong kami, dan Dia adalah sebaik-baik Pelindung.'",
     "sumber": "QS. Ali 'Imran: 173",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/sura/3/173"
    },
    "faedah": "Jadikan zikir Hasbunallah wa Ni'mal Wakil perisai utama saat ancaman dan ketakutan melanda hidupmu.",
    "latar_faedah": "langit",
@@ -590,7 +598,108 @@
     "keteguhan iman"
    ],
    "id": "ep046-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana para sahabat tetap tenang saat diancam kehancuran oleh ribuan musuh?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "heart",
+      "cloud",
+      "storm"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Abu Sufyan menyebarkan teror lewat kafilah dagang yang sedang menuju arah Madinah.",
+      "label": "Teror Lewat Kafilah Dagang",
+      "ikon": [
+       "jejak",
+       "tenda"
+      ],
+      "ilustrasi": "kafilah",
+      "tokoh": "berjalan",
+      "stiker": [
+       "footprint",
+       "tent",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Ia mengancam kaum Quraisy akan berbalik untuk menumpas habis kaum muslimin.",
+      "label": "Ancaman Penumpasan Total",
+      "ikon": [
+       "awan_hujan",
+       "gunung"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "cloud",
+       "mountain",
+       "rock"
+      ]
+     },
+     {
+      "narasi": "Namun di Hamra'ul Asad, ancaman itu justru membuat iman para sahabat semakin teguh.",
+      "label": "Iman Sahabat Kian Teguh",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "light",
+       "stone"
+      ]
+     },
+     {
+      "narasi": "Mereka berucap cukuplah Allah sebagai penolong kami, hingga musuh pun pulang tanpa pertumpahan darah.",
+      "label": "Cukuplah Allah Penolong Kami",
+      "ikon": [
+       "tasbih",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "prayer beads",
+       "sun",
+       "sky"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jadikan zikir Hasbunallah wa Ni'mal Wakil perisai utama saat ketakutan melanda hidupmu.",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "key",
+      "lantern",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Tetaplah tenang bersama Allah dalam menghadapi ancaman. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhdJoJlSzNq/",
+   "fb": "https://www.facebook.com/reel/2650747478700570",
+   "yt": "https://youtube.com/shorts/h_NX8sX8fS4",
+   "waktu_posting": "2026-12-27T14:33:47"
   },
   {
    "menit": "26:43",

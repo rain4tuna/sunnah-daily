@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 385 video. Waktu dalam WIB, terbaru di atas.
+Total: 386 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 27 Dec 2026 21.33 | ep046-07 | Rahasia tenang saat ditakuti musuh? | QS. Ali 'Imran: 173 | [IG](https://www.instagram.com/reel/DhdJoJlSzNq/) · [YouTube](https://youtube.com/shorts/h_NX8sX8fS4) · [FB](https://www.facebook.com/reel/2650747478700570) |
 | 27 Dec 2026 19.02 | h088 | Rahasia Terkabulnya Doa Saat Sujud | HR. Muslim no. 482 (shahih) | [IG](https://www.instagram.com/reel/Dhc4RgzqAlv/) · [YouTube](https://youtube.com/shorts/cDLCZj0miCM) · [FB](https://www.facebook.com/reel/1505703251704582) |
 | 27 Dec 2026 18.55 | h087 | Pahala Haji Tanpa ke Makkah? | HR. Tirmidzi no. 586 (hasan) | [IG](https://www.instagram.com/reel/Dhc3chrT-_3/) · [YouTube](https://youtube.com/shorts/drygtUedt1s) · [FB](https://www.facebook.com/reel/3643984622441578) |
 | 27 Dec 2026 16.00 | ep046-05 | Luka parah tapi tetap berjuang? | QS. Ali 'Imran: 172 | [IG](https://www.instagram.com/reel/Dhcjig5oVFC/) · [YouTube](https://youtube.com/shorts/BNViAOEJXro) · [FB](https://www.facebook.com/reel/1482792203493386) |
