@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 383 video. Waktu dalam WIB, terbaru di atas.
+Total: 384 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 27 Dec 2026 18.55 | h087 | Pahala Haji Tanpa ke Makkah? | HR. Tirmidzi no. 586 (hasan) | [IG](https://www.instagram.com/reel/Dhc3chrT-_3/) · [YouTube](https://youtube.com/shorts/drygtUedt1s) · [FB](https://www.facebook.com/reel/3643984622441578) |
 | 27 Dec 2026 16.00 | ep046-05 | Luka parah tapi tetap berjuang? | QS. Ali 'Imran: 172 | [IG](https://www.instagram.com/reel/Dhcjig5oVFC/) · [YouTube](https://youtube.com/shorts/BNViAOEJXro) · [FB](https://www.facebook.com/reel/1482792203493386) |
 | 27 Dec 2026 11.57 | h086 | Shalat Sunnah Lebih Utama di Rumah? | HR. Bukhari no. 731 dan Muslim no. 781 (shahih) | [IG](https://www.instagram.com/reel/DhcHsO8hiV2/) · [YouTube](https://youtube.com/shorts/IoXD08sS0wE) · [FB](https://www.facebook.com/reel/2664750794039566) |
 | 27 Dec 2026 08.55 | ep046-04 | Berbakti menjaga saudari demi ayah? | Sirah Ibnu Hisyam (3/107) dari Ibnu Ishaq; dinukil Ibnu Hajar dalam Fathul Bari (7/372) (lemah) | [IG](https://www.instagram.com/reel/Dhby2O0gt11/) · [YouTube](https://youtube.com/shorts/gkFhm5Z2kEM) · [FB](https://www.facebook.com/reel/1198724793090012) |
