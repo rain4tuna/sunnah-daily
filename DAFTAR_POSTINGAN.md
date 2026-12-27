@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 384 video. Waktu dalam WIB, terbaru di atas.
+Total: 385 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 27 Dec 2026 19.02 | h088 | Rahasia Terkabulnya Doa Saat Sujud | HR. Muslim no. 482 (shahih) | [IG](https://www.instagram.com/reel/Dhc4RgzqAlv/) · [YouTube](https://youtube.com/shorts/cDLCZj0miCM) · [FB](https://www.facebook.com/reel/1505703251704582) |
 | 27 Dec 2026 18.55 | h087 | Pahala Haji Tanpa ke Makkah? | HR. Tirmidzi no. 586 (hasan) | [IG](https://www.instagram.com/reel/Dhc3chrT-_3/) · [YouTube](https://youtube.com/shorts/drygtUedt1s) · [FB](https://www.facebook.com/reel/3643984622441578) |
 | 27 Dec 2026 16.00 | ep046-05 | Luka parah tapi tetap berjuang? | QS. Ali 'Imran: 172 | [IG](https://www.instagram.com/reel/Dhcjig5oVFC/) · [YouTube](https://youtube.com/shorts/BNViAOEJXro) · [FB](https://www.facebook.com/reel/1482792203493386) |
 | 27 Dec 2026 11.57 | h086 | Shalat Sunnah Lebih Utama di Rumah? | HR. Bukhari no. 731 dan Muslim no. 781 (shahih) | [IG](https://www.instagram.com/reel/DhcHsO8hiV2/) · [YouTube](https://youtube.com/shorts/IoXD08sS0wE) · [FB](https://www.facebook.com/reel/2664750794039566) |
