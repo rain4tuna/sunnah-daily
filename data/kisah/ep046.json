@@ -727,10 +727,11 @@
    "dalil": {
     "jenis": "hadits",
     "arab": "لَا يُلْدَغُ الْمُؤْمِنُ مِنْ جُحْرٍ وَاحِدٍ مَرَّتَيْنِ",
-    "terjemah": "Seorang mukmin tidak boleh tersengat dari satu lubang yang sama sebanyak dua kali.",
-    "sumber": "HR. Bukhari no. 6133 & Muslim no. 2998",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "terjemah": "Tidaklah seorang mukmin disengat dari satu lubang yang sama sebanyak dua kali.",
+    "sumber": "HR. Bukhari no. 6133 dan Muslim no. 2998",
+    "derajat": "shahih",
+    "penilai": "Bukhari & Muslim",
+    "rujukan": "https://sunnah.com/bukhari:6133"
    },
    "faedah": "Bersikaplah waspada dan bijak; seorang beriman tidak boleh membiarkan dirinya diperdaya berulang kali.",
    "latar_faedah": "lentera",
@@ -740,7 +741,100 @@
     "karakter mukmin"
    ],
    "id": "ep046-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa seorang mukmin sejati pantang terperosok ke dalam lubang yang sama dua kali?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "hole"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di Badar, Abu 'Azzah dibebaskan tanpa tebusan karena memohon belas kasihan demi putrinya.",
+      "label": "Belas kasihan di Badar",
+      "ikon": [
+       "koin"
+      ],
+      "ilustrasi": "sedekah",
+      "tokoh": "berdoa",
+      "stiker": [
+       "coin",
+       "tent"
+      ]
+     },
+     {
+      "narasi": "Namun, ia mengkhianati perjanjian dan kembali membakar semangat kaum musyrikin saat Perang Uhud.",
+      "label": "Khianat di Perang Uhud",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "berdiri",
+      "stiker": [
+       "mountain",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Tertangkap lagi di Hamra'ul Asad, ia kembali mengiba dengan dalih anak-anaknya.",
+      "label": "Kembali mengiba berdalih anak",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "kafilah",
+      "tokoh": "takut",
+      "stiker": [
+       "desert",
+       "footprints"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ dengan tegas menolak tipu dayanya; seorang mukmin pantang terperosok ke lubang yang sama.",
+      "label": "Pantang jatuh dua kali",
+      "ikon": [
+       "timbangan",
+       "lentera"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "scale",
+       "lantern"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Bersikaplah waspada dan bijak, jangan biarkan diri kita diperdaya secara berulang kali.",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "key",
+      "scroll"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang agar kita selalu waspada dan bijak. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhdgEJ9zTSx/",
+   "fb": "https://www.facebook.com/reel/2092034528866690",
+   "yt": "https://youtube.com/shorts/HqoiyBxbMb4",
+   "waktu_posting": "2026-12-27T17:49:55"
   }
  ]
 }
