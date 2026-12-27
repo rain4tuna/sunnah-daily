@@ -395,11 +395,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "الَّذِينَ اسْتَجَابُوا لِلَّهِ وَالرَّسُولِ مِن بَعْدِ مَا أَصَابَهُمُ الْقَرْحُ ۚ لِلَّذِينَ أَحْسَنُوا مِنْهُمْ وَاتَّقَوْا أَجْرٌ عَظِيمٌ",
-    "terjemah": "Orang-orang yang menaati perintah Allah dan Rasul-Nya setelah mereka mendapat luka. Bagi orang-orang yang berbuat kebaikan dan bertakwa ada pahala yang besar.",
+    "arab": "الَّذِينَ اسْتَجَابُوا لِلَّهِ وَالرَّسُولِ مِنْ بَعْدِ مَا أَصَابَهُمُ الْقَرْحُ ۚ لِلَّذِينَ أَحْسَنُوا مِنْهُمْ وَاتَّقَوْا أَجْرٌ عَظِيمٌ",
+    "terjemah": "(Yaitu) orang-orang yang menaati (perintah) Allah dan Rasul setelah mereka mendapat luka (dalam Perang Uhud). Bagi orang-orang yang berbuat kebaikan dan bertakwa di antara mereka mendapat pahala yang besar.",
     "sumber": "QS. Ali 'Imran: 172",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/3?from=172&to=172"
    },
    "faedah": "Ketaatan sejati teruji saat kita tetap melangkah taat meski raga sedang letih dan terluka.",
    "latar_faedah": "lentera",
@@ -409,7 +410,105 @@
     "ketaatan"
    ],
    "id": "ep046-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana mungkin pasukan yang terluka parah langsung bangkit kembali ke medan laga?",
+     "ikon": [
+      "gunung"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "mountain",
+      "dust",
+      "sand"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Usai Perang Uhud, pasukan muslimin kembali dengan fisik letih dan tubuh bersimbah luka.",
+      "label": "Kembali Dengan Luka",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "mountain",
+       "shield",
+       "armor"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ sendiri terluka di wajah, dahi, gigi patah, serta cedera bahu dan lutut.",
+      "label": "Luka Berat Rasulullah ﷺ",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "bandage",
+       "cloth",
+       "dust"
+      ]
+     },
+     {
+      "narasi": "Saat musuh dikabarkan hendak menyerang Madinah, beliau segera memimpin sahabat menuju Hamra'ul Asad.",
+      "label": "Menuju Hamra'ul Asad",
+      "ikon": [
+       "jejak",
+       "masjid"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "desert",
+       "footprint",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Allah Ta'ala memuji keteguhan hati mereka yang tetap menyambut seruan taat meski terluka.",
+      "label": "Pujian Keteguhan Hati",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "light",
+       "star",
+       "scroll"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Ketaatan sejati teruji saat kita tetap melangkah taat meski raga sedang letih dan terluka.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdiri",
+     "stiker": [
+      "heart",
+      "sunlight",
+      "path"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini.",
+     "narasi": "Simpan video penuh teladan ini. Mereka tetap bangkit taat meski terluka. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/Dhcjig5oVFC/",
+   "fb": "https://www.facebook.com/reel/1482792203493386",
+   "yt": "https://youtube.com/shorts/BNViAOEJXro",
+   "waktu_posting": "2026-12-27T09:00:49"
   },
   {
    "menit": "17:54",
