@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 380 video. Waktu dalam WIB, terbaru di atas.
+Total: 381 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 27 Dec 2026 08.55 | ep046-04 | Berbakti menjaga saudari demi ayah? | Sirah Ibnu Hisyam (3/107) dari Ibnu Ishaq; dinukil Ibnu Hajar dalam Fathul Bari (7/372) (lemah) | [IG](https://www.instagram.com/reel/Dhby2O0gt11/) · [YouTube](https://youtube.com/shorts/gkFhm5Z2kEM) · [FB](https://www.facebook.com/reel/1198724793090012) |
 | 27 Dec 2026 05.40 | ep046-03 | Mengapa meratapi kematian dilarang keras? | HR. Muslim no. 67 (shahih) | [IG](https://www.instagram.com/reel/Dhbcf8BB1MY/) · [YouTube](https://youtube.com/shorts/sR8YVMwmqMM) · [FB](https://www.facebook.com/reel/1731065705047841) |
 | 27 Dec 2026 01.58 | ep045-07 | Tangisan Sahabat Mengingat Mush'ab | HR. Bukhari no. 1275 (shahih) | [IG](https://www.instagram.com/reel/DhbDKkHBJnm/) · [YouTube](https://youtube.com/shorts/7sBvFy_fMo8) · [FB](https://www.facebook.com/reel/1465398088912604) |
 | 27 Dec 2026 00.25 | ep045-06 | Darah Harum Para Syuhada Uhud | HR. An-Nasa'i no. 2002 (shahih) | [IG](https://www.instagram.com/reel/Dha4c5whdCy/) · [YouTube](https://youtube.com/shorts/4HE1YERErM8) · [FB](https://www.facebook.com/reel/1052144127186933) |

@@ -264,11 +264,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Wahai Rasulullah, sesungguhnya ayahku meninggalkanku untuk menjaga saudari-saudariku... Izinkanlah aku berangkat bersamamu. Maka Rasulullah ﷺ mengizinkannya.",
-    "sumber": "HR. Bukhari no. 4079",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "arab": "يَا رَسُولَ اللَّهِ، إِنِّي أُحِبُّ أَلَّا تَشْهَدَ مَشْهَدًا إِلَّا كُنْتُ مَعَكَ، وَإِنَّمَا خَلَّفَنِي أَبِي عَلَى بَنَاتِهِ، فَأْذَنْ لِي أَسِيرَ مَعَكَ، فَأَذِنَ لَهُ",
+    "terjemah": "Wahai Rasulullah, sesungguhnya aku ingin selalu menyertaimu dalam setiap peperangan, namun ayahku meninggalkanku demi menjaga anak-anak perempuannya (adik-adikku). Maka izinkanlah aku berangkat bersamamu. Lalu beliau ﷺ pun mengizinkannya.",
+    "sumber": "Sirah Ibnu Hisyam (3/107) dari Ibnu Ishaq; dinukil Ibnu Hajar dalam Fathul Bari (7/372)",
+    "derajat": "lemah",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://shamela.ws/book/22798/405"
    },
    "faedah": "Pengorbanan tulus demi mengurus keluarga adalah ladang pahala besar yang mengundang keridhaan Allah.",
    "latar_faedah": "lentera",
@@ -278,7 +279,96 @@
     "keluarga"
    ],
    "id": "ep046-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "1. Penisbatan ke HR. Bukhari no. 4079 keliru. Bukhari no. 4079 adalah hadits pemakaman syuhada Uhud yang diselimuti satu kain berdua. Riwayat dialog izin ke Hamra'ul Asad ini berasal dari Sirah Ibnu Ishaq yang hanya dinukil oleh Ibnu Hajar saat mensyarah Bab 'Alladzina Istajabu lillahi war-Rasul' di Fathul Bari.\n2. Sanad riwayat dialog izin Hamra'ul Asad ini mursal/munqathi' (dinyatakan mursal oleh Syaikh Al-Albani dalam Takhrij Fiqh As-Sirah hlm. 272), meski peristiwanya diterima dan masyhur dalam literatur maghazi/sirah.\n3. Pokok kisah bahwa Jabir tidak ikut Perang Uhud karena dilarang ayahnya demi merawat saudari-saudarinya adalah SHAHIH, diriwayatkan dalam HR. Muslim no. 1813 serta HR. Bukhari no. 1351 dan 4052.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mampukah kamu merelakan impian besar demi amanah menjaga adik-adik di rumah?",
+     "ikon": [
+      "rumah"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "house",
+      "door"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Jabir bin Abdillah rela tak ikut Perang Uhud karena memegang amanah sang ayah.",
+      "label": "Amanah Khusus Sang Ayah",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "mountain",
+       "shield"
+      ]
+     },
+     {
+      "narasi": "Ayahnya meminta Jabir tinggal di rumah untuk merawat dan menjaga adik-adik perempuannya.",
+      "label": "Menjaga Saudari di Rumah",
+      "ikon": [
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "house",
+       "key"
+      ]
+     },
+     {
+      "narasi": "Ketika ayahnya syahid, Rasulullah ﷺ menyerukan pengejaran musuh ke Hamra'ul Asad hanya untuk peserta Uhud.",
+      "label": "Pengejaran Hamra'ul Asad",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "footprint",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Namun setelah Jabir memohon izin, Rasulullah ﷺ mengizinkannya menjadi satu-satunya sahabat luar Uhud yang berangkat.",
+      "label": "Izin Khusus Rasulullah ﷺ",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunlight",
+       "path"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Pengorbanan tulus demi mengurus keluarga adalah ladang pahala yang mendatangkan ridha Allah.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "scale"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar menjadi pengingat kebaikan",
+     "narasi": "Simpan agar menjadi pengingat kebaikan. Berkorban demi keluarga tak pernah sia-sia. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dhby2O0gt11/",
+   "fb": "https://www.facebook.com/reel/1198724793090012",
+   "yt": "https://youtube.com/shorts/gkFhm5Z2kEM",
+   "waktu_posting": "2026-12-27T01:55:32"
   },
   {
    "menit": "14:33",
