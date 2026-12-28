@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 390 video. Waktu dalam WIB, terbaru di atas.
+Total: 391 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 28 Dec 2026 15.47 | ep047-03 | Shalat Sambil Berjalan Menuju Musuh | HR. Ahmad no. 16047 (lafaz ini) & Abu Dawud no. 1249 (lemah) | [IG](https://www.instagram.com/reel/DhfGv3UBiFn/) · [YouTube](https://youtube.com/shorts/eORnkYUjXlw) · [FB](https://www.facebook.com/reel/1917194529280684) |
 | 28 Dec 2026 12.26 | h089 | Sebelum Pejamkan Mata, Amalkan Sunnah Ini! | HR. Bukhari no. 5017 (shahih) | [IG](https://www.instagram.com/reel/Dhevu63MkeE/) · [YouTube](https://youtube.com/shorts/56VUrg1hzBk) · [FB](https://www.facebook.com/reel/2922534658146925) |
 | 28 Dec 2026 09.26 | ep047-02 | Ganti Terbaik dari Kehilangan Terdalam | HR. Muslim no. 918 (shahih) | [IG](https://www.instagram.com/reel/DhebJQex5xx/) · [YouTube](https://youtube.com/shorts/t-jR9uTm5Bs) · [FB](https://www.facebook.com/reel/2018150719160498) |
 | 28 Dec 2026 05.27 | ep047-01 | Saat Nyawa Dicabut, Mata Mengikuti | HR. Muslim no. 920 (shahih) | [IG](https://www.instagram.com/reel/Dhd_zEgSpA5/) · [YouTube](https://youtube.com/shorts/U5vLcMHCCmU) · [FB](https://www.facebook.com/reel/1187843890403355) |

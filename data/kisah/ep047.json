@@ -281,11 +281,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "فَصَلَّيْتُ وَأَنَا أَمْشِي نَحْوَهُ أُومِئُ بِرَأْسِي الرُّكُوعَ وَالسُّجُودَ",
+    "arab": "فَصَلَّيْتُ وَأَنَا أَمْشِي نَحْوَهُ، أُومِئُ بِرَأْسِي الرُّكُوعَ وَالسُّجُودَ",
     "terjemah": "Maka aku shalat sambil berjalan ke arahnya dengan mengisyaratkan kepalaku untuk rukuk dan sujud.",
-    "sumber": "HR. Ahmad no. 16048",
-    "derajat_kata_ustadz": "Sanadnya hasan",
-    "dari_video": true
+    "sumber": "HR. Ahmad no. 16047 (lafaz ini) & Abu Dawud no. 1249",
+    "derajat": "lemah",
+    "penilai": "Syaikh Al-Albani & Imam Adz-Dzahabi (dihasankan Al-Hafizh Ibnu Hajar)",
+    "rujukan": "https://sunnah.com/abudawud:1249"
    },
    "faedah": "Jangan pernah mengabaikan shalat lima waktu walau dalam situasi tersulit sekalipun.",
    "latar_faedah": "masjid",
@@ -295,7 +296,84 @@
     "kewajiban"
    ],
    "id": "ep047-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "1. Derajat Sanad: Terdapat ikhtilaf kuat di kalangan ulama. Ustadz yang menyebut sanadnya hasan merujuk pada takhrij Al-Hafizh Ibnu Hajar (Fathul Bari 2/437) dan Ibnu Katsir, serta disahihkan Ibnu Hibban (no. 7160). Namun, ulama peneliti hadits seperti Imam Adz-Dzahabi (Siyar A'lam An-Nubala 2/12), Syaikh Al-Albani (Dha'if Sunan Abi Dawud no. 1249 / Irwa' no. 589), dan Syaikh Syu'aib Al-Arnauth melemahkannya karena perawi bernama Ibnu Abdillah bin Unais berstatus majhul hal (hanya ditautsiq oleh Ibnu Hibban). Sesuai prinsip akun dakwah, pelemahan hadits ini wajib dicantumkan.\n2. Konteks Waktu Shalat: Dalam teks riwayat aslinya, bukan waktu Asar 'hampir habis', melainkan waktu Asar baru tiba/masuk saat ia melihat musuh, lalu ia khawatir jika terjadi pertarungan/pengejaran, hal itu akan menyita waktunya hingga waktu Asar terlewat.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bolehkah seseorang shalat fardhu sambil terus berjalan kaki mengejar musuh?",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "footprint",
+      "path"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ mengutus Abdullah bin Unais sendirian untuk menghadang musuh yang hendak menyerang Madinah.",
+      "label": "Tugas Sendirian Menghadang Musuh",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "mountain",
+       "valley"
+      ]
+     },
+     {
+      "narasi": "Di Lembah 'Uranah, waktu Asar hampir habis sehingga ia langsung shalat fardhu sambil melangkah maju.",
+      "label": "Shalat Sambil Terus Melangkah",
+      "ikon": [
+       "matahari",
+       "jam"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "sun",
+       "clock"
+      ]
+     },
+     {
+      "narasi": "Rukuk dan sujudnya cukup dengan isyarat anggukan kepala demi menjaga shalat tepat waktu saat bertaruh nyawa.",
+      "label": "Isyarat Rukuk dan Sujud",
+      "ikon": [
+       "sajadah"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer rug",
+       "night"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan pernah mengabaikan shalat lima waktu walau dalam situasi paling sulit sekalipun.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar menjadi pengingat shalat",
+     "narasi": "Simpan agar menjadi pengingat shalat. Tetaplah jaga shalat tepat waktu dalam keadaan apa pun. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhfGv3UBiFn/",
+   "fb": "https://www.facebook.com/reel/1917194529280684",
+   "yt": "https://youtube.com/shorts/eORnkYUjXlw",
+   "waktu_posting": "2026-12-28T08:47:14"
   },
   {
    "menit": "18:50",
