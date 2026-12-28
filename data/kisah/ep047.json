@@ -654,25 +654,26 @@
    "latar_hook": "kabah",
    "adegan": [
     {
-     "narasi": "Saat Zaid bin Ad-Datsinnah radhiyallahu 'anhu hendak dihukum mati di Tan'im, Abu Sufyan menawarinya kebebasan jika posisi tiang gantung itu digantikan oleh Muhammad ﷺ.",
+     "narasi": "Seberapa dalam para sahabat mencintai Nabi mereka? Saat Zaid bin Ad-Datsinah radhiyallahu 'anhu ditawan dan hendak dieksekusi oleh kaum musyrikin di Tan'im, Abu Sufyan menawarinya kebebasan jika posisinya untuk dieksekusi digantikan oleh Muhammad ﷺ.",
      "latar": "gurun"
     },
     {
-     "narasi": "Dengan tegas Zaid menjawab bahwa ia bahkan tak rela setusuk duri pun melukai Rasulullah ﷺ di tempat beliau berada sekarang, sementara dirinya duduk santai di rumah.",
+     "narasi": "Dengan tegas Zaid menjawab bahwa ia bahkan tak rela setusuk duri pun melukai Rasulullah ﷺ di tempat beliau berada sekarang, sementara dirinya duduk santai bersama keluarganya.",
      "latar": "kota"
     },
     {
-     "narasi": "Mendengar itu, Abu Sufyan tertegun dan mengakui belum pernah melihat manusia dicintai pengikutnya sebesar para sahabat mencintai Nabi ﷺ.",
+     "narasi": "Mendengar keteguhan itu, Abu Sufyan tertegun dan mengakui belum pernah melihat manusia dicintai pengikutnya sebesar para sahabat mencintai Nabi ﷺ. (Riwayat dialog ini masyhur dalam kitab-kitab sirah seperti Sirah Ibnu Hisyam, meski sanad riwayatnya berstatus munqathi'/lemah).",
      "latar": "lentera"
     }
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "مَا أُحِبُّ أَنَّ مُحَمَّدًا الآنَ فِي مَكَانِهِ الَّذِي هُوَ فِيهِ تُصِيبُهُ شَوْكَةٌ تُؤْذِيهِ وَأَنِّي جَالِسٌ فِي أَهْلِي",
-    "terjemah": "Aku demi Allah tidak suka bila Muhammad ﷺ sekarang di tempatnya terkena sebutir duri yang menyakitinya, sementara aku duduk aman bersama keluargaku.",
-    "sumber": "Sirah Ibnu Hisyam",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "«وَاللهِ مَا أُحِبُّ أَنَّ مُحَمَّدًا الآنَ فِي مَكَانِهِ الَّذِي هُوَ فِيهِ تُصِيبُهُ شَوْكَةٌ تُؤْذِيهِ، وَأَنِّي جَالِسٌ فِي أَهْلِي»",
+    "terjemah": "Demi Allah, aku tidak rela jika Muhammad ﷺ sekarang di tempat beliau berada terkena setusuk duri yang menyakitinya, sementara aku duduk (santai) bersama keluargaku.",
+    "sumber": "Ibnu Hisyam, As-Sirah An-Nabawiyyah (3/181); Al-Bayhaqi, Dala'il An-Nubuwwah (3/326)",
+    "derajat": "lemah",
+    "penilai": "Al-Hafizh Ibnu Hajar (Al-Ishabah 2/604) & Dr. Akram Diya' Al-'Umari (As-Sirah An-Nabawiyyah Ash-Shahihah 2/400)",
+    "rujukan": "https://shamela.ws/book/23833/213"
    },
    "faedah": "Cinta sejati kepada Rasulullah ﷺ dibuktikan dengan mendahulukan keselamatan sunnah beliau di atas segalanya.",
    "latar_faedah": "masjid",
@@ -682,7 +683,13 @@
     "keteguhan"
    ],
    "id": "ep047-06",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Peristiwa pokok penawanan dan syahidnya Zaid bin Ad-Datsinah radhiyallahu 'anhu dalam peristiwa Ar-Raji' berstatus shahih (HR. Bukhari no. 3989, 4086), namun dialog spesifik antara Abu Sufyan dan Zaid mengenai kerelaan tertusuk duri hanya diriwayatkan oleh Ibnu Ishaq secara mu'allaq/munqathi' (tanpa sanad bersambung), sehingga derajat sanadnya lemah menurut kaidah kritik hadits. 2. Penggunaan istilah 'tiang gantung' keliru/anakronistis, karena dalam riwayat disebutkan tawaran agar leher Nabi ﷺ yang dipenggal (نضرب عنقه) menggantikannya, dan eksekusi dilakukan dengan tebasan/tikaman di Tan'im.",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "31:05",
@@ -705,11 +712,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "وَمَا كَانَ إِلَّا رِزْقًا رَزَقَهُ اللَّهُ خُبَيْبًا",
-    "terjemah": "Dan tidaklah buah anggur itu melainkan rezeki yang Allah karuniakan kepada Khubaib.",
+    "arab": "...وَاللَّهِ لَقَدْ وَجَدْتُهُ يَوْمًا يَأْكُلُ قِطْفًا مِنْ عِنَبٍ فِي يَدِهِ، وَإِنَّهُ لَمُوثَقٌ بِالْحَدِيدِ، وَمَا بِمَكَّةَ مِنْ ثَمَرَةٍ، وَكَانَتْ تَقُولُ: إِنَّهُ لَرِزْقٌ رَزَقَهُ اللَّهُ خُبَيْبًا...",
+    "terjemah": "...Demi Allah, sungguh suatu hari aku melihatnya sedang memakan setangkai buah anggur dari tangannya, padahal ia dibelenggu dengan besi dan di Makkah saat itu tidak ada buah-buahan. Dan ia (wanita itu) berkata: 'Sungguh itu adalah rezeki yang Allah karuniakan kepada Khubaib'...",
     "sumber": "HR. Bukhari no. 3989",
-    "derajat_kata_ustadz": "Shahih Al-Bukhari",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3989"
    },
    "faedah": "Pertolongan dan rezeki Allah selalu hadir bagi mereka yang berserah diri sepenuhnya.",
    "latar_faedah": "kitab",
@@ -719,7 +727,91 @@
     "ketenangan jiwa"
    ],
    "id": "ep047-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini shahih diriwayatkan dalam Shahih Al-Bukhari (no. 3045 dan 3989). Sebagai penjelas, shalat dua rakaat yang disunnahkan oleh Khubaib radhiyallahu 'anhu secara khusus ditujukan bagi setiap muslim yang menghadapi eksekusi mati saat ditawan (qutila shabran).",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Dari mana datangnya setangkai anggur segar di tengah kota Makkah yang sedang kekeringan?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "grapes",
+      "city",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sahabat Khubaib bin 'Adi radhiyallahu 'anhu ditawan di Makkah dalam belenggu besi menjelang hari eksekusinya.",
+      "label": "Ditawan Dalam Belenggu Besi",
+      "ikon": [
+       "pintu",
+       "kunci"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "chains",
+       "door",
+       "iron"
+      ]
+     },
+     {
+      "narasi": "Seorang wanita musyrik terkejut menyaksikan beliau memakan anggur segar, padahal tiada buah di seantero Makkah.",
+      "label": "Rezeki Anggur di Penjara",
+      "ikon": [
+       "piring",
+       "cahaya"
+      ],
+      "ilustrasi": "hidangan",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "grapes",
+       "plate",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Sebelum dieksekusi, Khubaib meminta izin menunaikan shalat dua rakaat dengan penuh ketenangan jiwa.",
+      "label": "Sunnah Shalat Dua Rakaat",
+      "ikon": [
+       "sajadah"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer rug",
+       "night",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Pertolongan dan karunia rezeki Allah selalu nyata bagi hamba yang berserah diri sepenuhnya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini",
+     "narasi": "Simpan video penuh hikmah ini. Yakinlah rezeki Allah datang dari arah tak terduga. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhgSFVUB6wb/",
+   "fb": "https://www.facebook.com/reel/2095813314463079",
+   "yt": "https://youtube.com/shorts/UfrLYA4ewxw",
+   "waktu_posting": "2026-12-28T19:45:35"
   },
   {
    "menit": "39:15",

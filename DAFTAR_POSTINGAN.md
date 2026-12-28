@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 394 video. Waktu dalam WIB, terbaru di atas.
+Total: 395 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 29 Dec 2026 02.45 | ep047-07 | Anggur Segar di Balik Belenggu | HR. Bukhari no. 3989 (shahih) | [IG](https://www.instagram.com/reel/DhgSFVUB6wb/) · [YouTube](https://youtube.com/shorts/UfrLYA4ewxw) · [FB](https://www.facebook.com/reel/2095813314463079) |
 | 28 Dec 2026 21.24 | ep047-05 | Lebah Menjaga Jasad Sang Syahid | HR. Bukhari no. 3989 (lihat juga no. 4086) (shahih) | [IG](https://www.instagram.com/reel/DhftXp1oZMe/) · [YouTube](https://youtube.com/shorts/NFYQcPF6PSc) · [FB](https://www.facebook.com/reel/1808285756941593) |
 | 28 Dec 2026 21.15 | ep047-04 | Tongkat Saksi di Padang Mahsyar | HR. Ahmad no. 16047 (hasan) | [IG](https://www.instagram.com/reel/DhfsUs9oxA2/) · [YouTube](https://youtube.com/shorts/ddyhkzvfZwE) · [FB](https://www.facebook.com/reel/1152359354275912) |
 | 28 Dec 2026 19.08 | h090 | Rahasia Nabi ﷺ Mudah Bangun Malam | HR. Bukhari no. 1146 dan Muslim no. 739 (shahih) | [IG](https://www.instagram.com/reel/DhfdwnozGyN/) · [YouTube](https://youtube.com/shorts/FuK5Mps2pZc) · [FB](https://www.facebook.com/reel/1974466803990698) |
