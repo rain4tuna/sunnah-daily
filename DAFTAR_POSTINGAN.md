@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 392 video. Waktu dalam WIB, terbaru di atas.
+Total: 393 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 28 Dec 2026 21.15 | ep047-04 | Tongkat Saksi di Padang Mahsyar | HR. Ahmad no. 16047 (hasan) | [IG](https://www.instagram.com/reel/DhfsUs9oxA2/) · [YouTube](https://youtube.com/shorts/ddyhkzvfZwE) · [FB](https://www.facebook.com/reel/1152359354275912) |
 | 28 Dec 2026 19.08 | h090 | Rahasia Nabi ﷺ Mudah Bangun Malam | HR. Bukhari no. 1146 dan Muslim no. 739 (shahih) | [IG](https://www.instagram.com/reel/DhfdwnozGyN/) · [YouTube](https://youtube.com/shorts/FuK5Mps2pZc) · [FB](https://www.facebook.com/reel/1974466803990698) |
 | 28 Dec 2026 15.47 | ep047-03 | Shalat Sambil Berjalan Menuju Musuh | HR. Ahmad no. 16047 (lafaz ini) & Abu Dawud no. 1249 (lemah) | [IG](https://www.instagram.com/reel/DhfGv3UBiFn/) · [YouTube](https://youtube.com/shorts/eORnkYUjXlw) · [FB](https://www.facebook.com/reel/1917194529280684) |
 | 28 Dec 2026 12.26 | h089 | Sebelum Pejamkan Mata, Amalkan Sunnah Ini! | HR. Bukhari no. 5017 (shahih) | [IG](https://www.instagram.com/reel/Dhevu63MkeE/) · [YouTube](https://youtube.com/shorts/56VUrg1hzBk) · [FB](https://www.facebook.com/reel/2922534658146925) |

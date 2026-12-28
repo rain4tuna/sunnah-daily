@@ -396,11 +396,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "آيَةٌ بَيْنِي وَبَيْنَكَ يَوْمَ الْقِيَامَةِ",
-    "terjemah": "Ini adalah tanda pengenal antara diriku dan dirimu pada hari kiamat.",
-    "sumber": "HR. Ahmad no. 16048",
-    "derajat_kata_ustadz": "Sanadnya hasan",
-    "dari_video": true
+    "arab": "«آيَةٌ بَيْنِي وَبَيْنَكَ يَوْمَ الْقِيَامَةِ، إِنَّ أَقَلَّ النَّاسِ الْمُتَخَصِّرُونَ يَوْمَئِذٍ»",
+    "terjemah": "Ini adalah tanda antara diriku dan dirimu pada hari kiamat; sesungguhnya sangat sedikit orang yang membawa tongkat pada hari itu.",
+    "sumber": "HR. Ahmad no. 16047",
+    "derajat": "hasan",
+    "penilai": "Ibnu Hajar Al-Asqalani & Syaikh Syu'aib Al-Arnauth",
+    "rujukan": "https://www.islamweb.net/ar/library/books/6"
    },
    "faedah": "Pengorbanan tulus demi agama akan menjadi tanda kemuliaan di hadapan Rasulullah ﷺ kelak.",
    "latar_faedah": "kitab",
@@ -410,7 +411,104 @@
     "kemuliaan"
    ],
    "id": "ep047-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa sebatang tongkat biasa dibawa seorang sahabat hingga ke liang lahat?",
+     "ikon": [
+      "jejak"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "stick",
+      "grave",
+      "cloth"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Usai menuntaskan misinya, Abdullah bin Unais kembali ke Madinah untuk menghadap Nabi ﷺ.",
+      "label": "Kembali Menghadap Nabi ﷺ",
+      "ikon": [
+       "masjid"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "city",
+       "desert",
+       "road"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ menyambutnya gembira, masuk ke rumah, lalu menyerahkan sebatang tongkat kepadanya.",
+      "label": "Hadiah Tongkat dari Rumah",
+      "ikon": [
+       "rumah",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "house",
+       "door",
+       "wood"
+      ]
+     },
+     {
+      "narasi": "Nabi ﷺ bersabda bahwa tongkat itu tanda pengenal antara mereka di hari kiamat.",
+      "label": "Tanda Pengenal di Kiamat",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "light",
+       "star",
+       "day"
+      ]
+     },
+     {
+      "narasi": "Abdullah menjaganya seumur hidup, hingga tongkat itu dimakamkan bersama kain kafannya.",
+      "label": "Dimakamkan Bersama Kafan",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "shroud",
+       "cloth",
+       "night"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Pengorbanan tulus membela agama akan menjadi tanda kemuliaan di hadapan Rasulullah ﷺ.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "scale",
+      "garden",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan kisah penuh hikmah ini",
+     "narasi": "Simpan kisah penuh hikmah ini. Persiapkan bekal mulia menghadap Rasulullah ﷺ. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhfsUs9oxA2/",
+   "fb": "https://www.facebook.com/reel/1152359354275912",
+   "yt": "https://youtube.com/shorts/ddyhkzvfZwE",
+   "waktu_posting": "2026-12-28T14:15:35"
   },
   {
    "menit": "24:30",
