@@ -158,11 +158,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
-    "terjemah": "Ya Allah, berilah aku pahala dalam musibahku ini dan gantikanlah untukku yang lebih baik darinya.",
+    "arab": "...اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا...",
+    "terjemah": "...Ya Allah, berilah aku pahala dalam musibahku ini dan gantikanlah untukku yang lebih baik darinya...",
     "sumber": "HR. Muslim no. 918",
-    "derajat_kata_ustadz": "Shahih Muslim",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:918a"
    },
    "faedah": "Yakinlah kepada janji Allah saat kehilangan, karena pengganti dari-Nya selalu jauh lebih indah.",
    "latar_faedah": "kitab",
@@ -172,7 +173,92 @@
     "tawakal"
    ],
    "id": "ep047-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Siapakah yang lebih baik daripada seorang suami yang begitu kita cintai?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "heart",
+      "home",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Ketika Abu Salamah wafat, Ummu Salamah radhiyallahu 'anha teringat sabda Nabi ﷺ tentang doa musibah.",
+      "label": "Teringat Sabda Nabi ﷺ",
+      "ikon": [
+       "lentera",
+       "tetes_air"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "lantern",
+       "teardrop",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Meski sempat ragu karena merasa tiada lelaki sebaik suaminya, ia tetap melafalkan doa itu demi sunnah.",
+      "label": "Tetap Berdoa dengan Ikhlas",
+      "ikon": [
+       "tasbih",
+       "sajadah"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer rug",
+       "prayer beads",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Allah pun mengganti kehilangannya dengan yang paling mulia di muka bumi, Rasulullah ﷺ sendiri yang meminangnya.",
+      "label": "Pengganti Paling Mulia",
+      "ikon": [
+       "masjid",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "mosque",
+       "sunrise",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Yakinlah pada janji Allah saat kehilangan, sebab pengganti dari-Nya selalu jauh lebih indah.",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "star",
+      "river"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Allah selalu menyiapkan ganti terbaik di balik setiap kepedihan kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhebJQex5xx/",
+   "fb": "https://www.facebook.com/reel/2018150719160498",
+   "yt": "https://youtube.com/shorts/t-jR9uTm5Bs",
+   "waktu_posting": "2026-12-28T02:26:05"
   },
   {
    "menit": "16:20",
