@@ -833,12 +833,13 @@
     }
    ],
    "dalil": {
-    "jenis": "hadits",
-    "arab": "اللهُ أَكْبَرُ، فُزْتُ وَرَبِّ الْكَعْبَةِ",
-    "terjemah": "Allahu Akbar, demi Rabb Pemilik Ka'bah, aku telah menang!",
+    "jenis": "atsar",
+    "arab": "اللَّهُ أَكْبَرُ، فُزْتُ وَرَبِّ الْكَعْبَةِ",
+    "terjemah": "Allah Maha Besar, demi Rabb pemilik Ka'bah, aku telah menang!",
     "sumber": "HR. Bukhari no. 4091 & Muslim no. 677",
-    "derajat_kata_ustadz": "Shahih Al-Bukhari dan Muslim",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari dan Imam Muslim",
+    "rujukan": "https://sunnah.com/bukhari:4091"
    },
    "faedah": "Kemenangan sejati seorang mukmin adalah ketika mengakhiri hidup dalam keridhaan Allah Ta'ala.",
    "latar_faedah": "langit",
@@ -848,7 +849,88 @@
     "pengorbanan"
    ],
    "id": "ep047-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa tombak yang menembus dada justru disambut dengan seruan kemenangan?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "spear",
+      "wound"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Tujuh puluh penghafal Al-Qur'an diutus berdakwah ke Najd, namun mereka dikepung dan dikhianati di Bi'r Ma'unah.",
+      "label": "Khianat di Bi'r Ma'unah",
+      "ikon": [
+       "quran",
+       "sumur"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "desert",
+       "well",
+       "scroll"
+      ]
+     },
+     {
+      "narasi": "Saat tombak menembus tubuhnya, Haram bin Milhan radhiyallahu 'anhu mengusapkan darah ke wajahnya sambil berseru, demi Rabb Ka'bah, aku telah menang!",
+      "label": "Demi Rabb Ka'bah",
+      "ikon": [
+       "kabah",
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "spear",
+       "sunrise"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ sangat berduka atas gugurnya para qurra' ini, hingga beliau membaca doa qunut nazilah selama sebulan penuh.",
+      "label": "Duka Rasulullah ﷺ",
+      "ikon": [
+       "sajadah",
+       "kalender"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer mat",
+       "calendar"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kemenangan sejati seorang mukmin adalah ketika mengakhiri hidup dalam keridhaan Allah Ta'ala.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Kemenangan hakiki adalah wafat dalam keridhaan Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhgjOb4xcaa/",
+   "fb": "https://www.facebook.com/reel/2960623660975286",
+   "yt": "https://youtube.com/shorts/R4xuepXP_SA",
+   "waktu_posting": "2026-12-28T22:15:16"
   }
  ]
 }
