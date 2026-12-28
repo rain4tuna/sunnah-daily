@@ -10897,6 +10897,128 @@
    "fb": "https://www.facebook.com/reel/2922534658146925",
    "yt": "https://youtube.com/shorts/56VUrg1hzBk",
    "waktu_posting": "2026-12-28T05:26:05"
+  },
+  {
+   "judul_hook": "Rahasia Nabi ﷺ Mudah Bangun Malam",
+   "narasi_hook": "Pernahkah kamu merasa tubuh begitu lelah dan selalu merasa berat bangun untuk shalat malam?",
+   "adegan": [
+    {
+     "narasi": "Ternyata rahasia mudah bangun malam ada pada sunnah Nabi ﷺ, yaitu membiasakan diri tidur di awal malam selepas menunaikan shalat Isya."
+    },
+    {
+     "narasi": "Rasulullah ﷺ sangat membenci obrolan santai yang sia-sia setelah Isya, sehingga beliau memilih langsung beristirahat dan tidak begadang tanpa keperluan penting."
+    },
+    {
+     "narasi": "Tidur lebih awal akan mengembalikan kesegaran tubuh, sehingga kita bisa lebih bersemangat dan mudah bangun di akhir malam untuk mendirikan shalat."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "كَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَنَامُ أَوَّلَ اللَّيْلِ، وَيَقُومُ آخِرَهُ فَيُصَلِّي",
+    "terjemah": "Nabi ﷺ biasa tidur pada awal malam dan bangun pada akhir malam, lalu shalat.",
+    "sumber": "HR. Bukhari no. 1146 dan Muslim no. 739",
+    "derajat": "shahih",
+    "penilai": "Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:1146"
+   },
+   "faedah": "Yuk, kurangi begadang dan biasakan tidur di awal malam agar mudah shalat tahajud!",
+   "tema": [
+    "adab tidur",
+    "tidur awal malam",
+    "sunnah nabi"
+   ],
+   "alasan": "Terdapat dalil shahih yang jelas dalam Shahih Bukhari dan Shahih Muslim mengenai sunnah tidur di awal malam.",
+   "sumber_riset": [],
+   "id": "h090",
+   "topik": "Tidur di awal malam setelah isya",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu selalu merasa berat dan lelah untuk bangun shalat malam?",
+     "ikon": [
+      "jam"
+     ],
+     "ilustrasi": "doa_malam",
+     "tokoh": "berdoa",
+     "stiker": [
+      "night",
+      "clock",
+      "prayer mat"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rahasianya ada pada sunnah Nabi ﷺ, yaitu membiasakan tidur di awal malam setelah shalat Isya.",
+      "label": "Tidur di Awal Malam",
+      "ikon": [
+       "bulan_bintang",
+       "masjid"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "moon",
+       "mosque",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ membenci obrolan sia-sia setelah Isya dan memilih segera beristirahat tanpa begadang.",
+      "label": "Hindari Begadang Sia-Sia",
+      "ikon": [
+       "pintu",
+       "lentera"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "lantern",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Istirahat lebih awal mengembalikan kesegaran tubuh, sehingga kita lebih bersemangat bangun mendirikan shalat.",
+      "label": "Tubuh Segar Bangun Malam",
+      "ikon": [
+       "jam",
+       "sajadah"
+      ],
+      "ilustrasi": "doa_malam",
+      "tokoh": "berdiri",
+      "stiker": [
+       "clock",
+       "prayer mat",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kurangi begadang dan biasakan tidur di awal malam agar kita mudah menunaikan shalat tahajud.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Mulailah tidur lebih awal malam ini agar mudah bangun shalat. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhfdwnozGyN/",
+   "fb": "https://www.facebook.com/reel/1974466803990698",
+   "yt": "https://youtube.com/shorts/FuK5Mps2pZc",
+   "waktu_posting": "2026-12-28T12:08:10"
   }
  ]
 }
