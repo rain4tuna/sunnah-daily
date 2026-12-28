@@ -531,11 +531,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "فَبَعَثَ اللَّهُ عَلَيْهِ مِثْلَ الظُّلَّةِ مِنَ الدَّبْرِ فَحَمَتْهُ مِنْ رُسُلِهِمْ",
-    "terjemah": "Lalu Allah mengirimkan kawanan lebah laksana naungan awan yang melindunginya dari utusan-utusan mereka.",
-    "sumber": "HR. Bukhari no. 3989",
-    "derajat_kata_ustadz": "Shahih Al-Bukhari",
-    "dari_video": true
+    "arab": "فَبَعَثَ اللَّهُ لِعَاصِمٍ مِثْلَ الظُّلَّةِ مِنَ الدَّبْرِ، فَحَمَتْهُ مِنْ رُسُلِهِمْ، فَلَمْ يَقْدِرُوا أَنْ يَقْطَعُوا مِنْهُ شَيْئًا",
+    "terjemah": "Lalu Allah mengirimkan kawanan lebah laksana naungan awan kepada 'Ashim, yang melindunginya dari utusan-utusan mereka, sehingga mereka tidak sanggup memotong sedikit pun dari jasadnya.",
+    "sumber": "HR. Bukhari no. 3989 (lihat juga no. 4086)",
+    "derajat": "shahih",
+    "penilai": "Imam Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:3989"
    },
    "faedah": "Allah akan menjaga kehormatan hamba-Nya yang setia menjaga kehormatan iman semasa hidup.",
    "latar_faedah": "gurun",
@@ -545,7 +546,106 @@
     "perlindungan Allah"
    ],
    "id": "ep047-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Pokok peristiwa perlindungan lebah ('ad-dabr' bermakna kawanan tawon/lebah liar) terhadap jasad 'Ashim bin Tsabit radhiyallahu 'anhu shahih diriwayatkan dalam Shahih Al-Bukhari (no. 3989 dan 4086). Adapun rincian mengenai wanita Makkah bernama Sulafah binti Sa'd yang bernazar meminum khamar dari tempurung kepala 'Ashim serta banjir bandang (as-sail) yang membawa jasadnya berasal dari riwayat Sirah Nabawiyah Ibnu Ishaq (diriwayatkan pula oleh Ibnu Hisyam dan Al-Baihaqi) yang mu'tabar di kalangan ulama sirah dan pensyarah hadits. Catatan kecil redaksi: frasa 'menolak menyerah kepada tawanan kaum musyrikin' perlu dirapikan menjadi 'menolak menyerah untuk menjadi tawanan kaum musyrikin'.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMUIsTisVNdqfiUeNtkKDNoBZoXDQZ8zKawvNdp0MWmi7iX66bbP4X-Lt5rKdNUNbCT27Lc5qTfMxaNQRdl_xG2dKf46SyMXXfM9QlJHrugmKsMuc2",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5lwVSTQW9CEkIj4JfU-PCzb4rdEVpd2VaZoPDNHw5K8Z-2h9d-sDjkVeURoSHsS1A0e1FeHniOsov8oAJ14fqoriRVq2a-he7iBxv187FSUyyXbC0",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGEKrQG1CFfxpoAUJYhj0UraBchtbOi3-tTbUim5fJ8F6bV1y9qJ2QoeL6-tb07icHf-Az_LB9-WpnB_OE84ZFfiHQnYoqkAF93eDp8dY01pzHdp62USkwRJLrnXDjAcE=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb7byGNZJhHVZQd39TUYOjV2ob-dIq_jo9RiNHb7rQjP-5QGjVJc-HDLzOzSdovrc2nrs3_F1PZpmjmZb9COcf3yAOKZmvDfC9Oep7khE1hwH4LAfblrfU-CtfjMImGCpTwcte8eODj99rmHkyzPvoAaKJzjV_2ybX59zEF6EajuoEMx-sOsnPwW1Kt0PZihptiC98-j8MAe9FAamaSW3V1YeWr2uPw2gIDIl8Ax6Q7PQV7yVx3mEBRbbKnwNMJ2FZ8rqBv-FeaaXi_-pJOKPg42nZ0WjJEPDvuHb-mMsWA9_KIl29jUtriuxvkd5FFhe1pO30_50cvXcNB1LJxQiNpKDLtHdwG961h2bKmlqKjD2py-c1lpjT_5I170YzOhcX2jkqX2-mBW9JoVcVgF3p9n67xafxhdeX6n3_weJwQPRsf4dOGQ4hit5K06Ac9PRWVjwuThVrRmEfqCGA4JjzATalMVIcboAMIBpITD9Ncw=="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana ribuan lebah diutus Allah demi melindungi jasad seorang mukmin yang gugur?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "sunlight",
+      "mountain"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "'Ashim bin Tsabit radhiyallahu 'anhu gugur di Ar-Raji' karena menolak menyerah kepada kepungan kaum musyrikin.",
+      "label": "Gugur Menjaga Iman",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "mountain",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Musuh hendak memenggal kepalanya demi dijual kepada wanita Makkah yang bernazar meminum khamar darinya.",
+      "label": "Niat Jahat Musuh",
+      "ikon": [
+       "gelas",
+       "koin"
+      ],
+      "ilustrasi": "kota_malam",
+      "tokoh": "berdiri",
+      "stiker": [
+       "goblet",
+       "gold coins"
+      ]
+     },
+     {
+      "narasi": "Namun Allah mendatangkan kawanan lebah laksana naungan yang mengerumuni jasadnya, hingga tak satu pun musuh sanggup menyentuhnya.",
+      "label": "Perlindungan Kawanan Lebah",
+      "ikon": [
+       "awan_hujan",
+       "cahaya"
+      ],
+      "ilustrasi": "badai",
+      "tokoh": "takut",
+      "stiker": [
+       "cloud",
+       "sky"
+      ]
+     },
+     {
+      "narasi": "Lalu datanglah banjir yang membawa jasad mulia beliau pergi tanpa meninggalkan jejak.",
+      "label": "Banjir Membawa Jasad",
+      "ikon": [
+       "tetes_air",
+       "jejak"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "flood water",
+       "stream"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jagalah kehormatan iman semasa hidup, niscaya Allah akan menjaga kehormatan kita seutuhnya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang.",
+     "narasi": "Simpan video ini sekarang. Allah takkan pernah menyia-nyiakan hamba yang setia kepada-Nya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhftXp1oZMe/",
+   "fb": "https://www.facebook.com/reel/1808285756941593",
+   "yt": "https://youtube.com/shorts/NFYQcPF6PSc",
+   "waktu_posting": "2026-12-28T14:24:31"
   },
   {
    "menit": "29:45",
