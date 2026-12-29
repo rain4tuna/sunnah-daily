@@ -167,11 +167,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "ادْعُوهُمْ لِآبَائِهِمْ هُوَ أَقْسَطُ عِندَ اللَّهِ",
-    "terjemah": "Panggillah mereka (anak angkat itu) dengan memakai nama bapak-bapak mereka; itulah yang lebih adil di sisi Allah.",
+    "arab": "ادْعُوهُمْ لِآبَائِهِمْ هُوَ أَقْسَطُ عِنْدَ اللَّهِ...",
+    "terjemah": "Panggillah mereka (anak-anak angkat itu) dengan (memakai) nama bapak-bapak mereka; itulah yang lebih adil di sisi Allah...",
     "sumber": "QS. Al-Ahzab: 5",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/33?from=5&to=5"
    },
    "faedah": "Hormati garis nasab kandung karena keadilan syariat menjaga hak setiap keluarga.",
    "latar_faedah": "kitab",
@@ -181,7 +182,86 @@
     "syariat islam"
    ],
    "id": "ep049-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah Anda mengapa panggilan Zaid bin Muhammad akhirnya diubah oleh syariat?",
+     "ikon": [
+      "gulungan"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "scroll",
+      "night sky"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Zaid bin Haritsah dimerdekakan dan diangkat anak oleh Rasulullah ﷺ karena besarnya kasih sayang beliau.",
+      "label": "Kasih Sayang Rasulullah ﷺ",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Masyarakat dulu memanggilnya Zaid bin Muhammad, menyamakan anak angkat persis seperti anak kandung.",
+      "label": "Dianggap Anak Kandung",
+      "ikon": [
+       "rumah"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "house",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Namun, Allah melarang kebiasaan adopsi itu dan memerintahkan mengembalikan nasab kepada ayah kandungnya.",
+      "label": "Perintah Mengembalikan Nasab",
+      "ikon": [
+       "quran",
+       "timbangan"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "quran",
+       "scale"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari hormati garis nasab kandung karena keadilan syariat selalu menjaga hak setiap keluarga.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "tokoh": "duduk_membaca",
+     "stiker": [
+      "scale",
+      "book"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jagalah kemurnian nasab sesuai syariat. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhjML6vBpKk/",
+   "fb": "https://www.facebook.com/reel/1209851044958469",
+   "yt": "https://youtube.com/shorts/JOpA0SzGvUY",
+   "waktu_posting": "2026-12-29T22:51:44"
   },
   {
    "menit": "11:35",

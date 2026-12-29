@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 406 video. Waktu dalam WIB, terbaru di atas.
+Total: 407 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 30 Dec 2026 05.51 | ep049-02 | Akhir Panggilan Zaid bin Muhammad | QS. Al-Ahzab: 5 | [IG](https://www.instagram.com/reel/DhjML6vBpKk/) · [YouTube](https://youtube.com/shorts/JOpA0SzGvUY) · [FB](https://www.facebook.com/reel/1209851044958469) |
 | 30 Dec 2026 04.19 | ep049-01 | Ekspedisi Rahasia Menuju Daumatil Jandal | Ibnu Sa'd, Ath-Thabaqat al-Kubra (2/62) & Ibnu Hisyam, As-Sirah An-Nabawiyyah (2/213) | [IG](https://www.instagram.com/reel/DhjBn8yhv5a/) · [YouTube](https://youtube.com/shorts/hZyDQuXXhTg) · [FB](https://www.facebook.com/reel/1160812906828321) |
 | 30 Dec 2026 02.39 | ep048-08 | Piring Pecah Karena Cemburu! | HR. Bukhari no. 5225 (shahih) | [IG](https://www.instagram.com/reel/Dhi2IsRTUSW/) · [YouTube](https://youtube.com/shorts/llEmDPV7yc0) · [FB](https://www.facebook.com/reel/1893804948479993) |
 | 30 Dec 2026 00.07 | ep048-06 | Ganti Terindah di Balik Musibah! | HR. Muslim no. 918 (shahih) | [IG](https://www.instagram.com/reel/DhikziQoCey/) · [YouTube](https://youtube.com/shorts/ZxlqmKE_gF4) · [FB](https://www.facebook.com/reel/1199476099268210) |
