@@ -11284,6 +11284,124 @@
    "fb": "https://www.facebook.com/reel/4620377918222222",
    "yt": "https://youtube.com/shorts/EmpNtsV22pQ",
    "waktu_posting": "2026-12-29T04:57:25"
+  },
+  {
+   "judul_hook": "Wudhu Nabi Cuma Segini Airnya?",
+   "narasi_hook": "Pernahkah kamu menyadari, berapa banyak air bersih yang mengalir terbuang setiap kali kita berwudhu?",
+   "adegan": [
+    {
+     "narasi": "Padahal, Rasulullah ﷺ mencontohkan bahwa wudhu yang sempurna cukup dengan satu mud air, yaitu sekitar dua cakupan telapak tangan orang dewasa."
+    },
+    {
+     "narasi": "Praktiknya sangat sederhana, cukup kecilkan kran air atau tampung di gayung, lalu basuh setiap anggota wudhu dengan tenang sampai merata."
+    },
+    {
+     "narasi": "Menjaga hemat air saat bersuci adalah bentuk nyata meneladani sunnah Nabi ﷺ, agar ibadah kita tetap sah tanpa terjerumus sikap berlebihan."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "كَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَتَوَضَّأُ بِالْمُدِّ، وَيَغْتَسِلُ بِالصَّاعِ إِلَى خَمْسَةِ أَمْدَادٍ",
+    "terjemah": "Nabi ﷺ biasa berwudhu dengan satu mud air dan mandi dengan satu sha' hingga lima mud.",
+    "sumber": "HR. Muslim no. 325 (dan HR. Bukhari no. 201)",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/muslim:325b"
+   },
+   "faedah": "Yuk, kecilkan kran dan teladani wudhu hemat air ala Rasulullah ﷺ mulai hari ini.",
+   "tema": [
+    "wudhu",
+    "hemat air",
+    "thaharah",
+    "sunnah nabi"
+   ],
+   "alasan": "Dalil bersumber dari hadits shahih Muttafaqun 'Alaih riwayat Bukhari dan Muslim tentang kebiasaan Rasulullah ﷺ berwudhu hemat air dengan takaran satu mud.",
+   "sumber_riset": [],
+   "id": "h093",
+   "topik": "Tidak berlebihan memakai air wudhu",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Berapa banyak air yang terbuang sia-sia setiap kali kita berwudhu?",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "air",
+     "tokoh": "berdiri",
+     "stiker": [
+      "water",
+      "tap"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ mencontohkan wudhu sempurna cukup dengan satu mud air, sekitar dua cakupan telapak tangan.",
+      "label": "Wudhu Cukup Satu Mud",
+      "ikon": [
+       "gelas",
+       "tetes_air"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "water",
+       "bowl"
+      ]
+     },
+     {
+      "narasi": "Caranya mudah, cukup kecilkan kran atau tampung air, lalu basuh setiap anggota wudhu dengan tenang sampai merata.",
+      "label": "Basuh Tenang dan Merata",
+      "ikon": [
+       "sumur",
+       "tetes_air"
+      ],
+      "ilustrasi": "air",
+      "tokoh": "berdiri",
+      "stiker": [
+       "water drop",
+       "bucket"
+      ]
+     },
+     {
+      "narasi": "Hemat air saat bersuci adalah sunnah Nabi ﷺ, agar ibadah kita sah tanpa berlebih-lebihan.",
+      "label": "Sah Tanpa Berlebihan",
+      "ikon": [
+       "timbangan",
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "scale",
+       "water"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kecilkan kran dan teladani wudhu hemat air ala Rasulullah ﷺ mulai hari ini.",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "water",
+      "tap"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jangan biarkan air terbuang sia-sia saat bersuci. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhiDMhUOT70/",
+   "fb": "https://www.facebook.com/reel/1537663408302276",
+   "yt": "https://youtube.com/shorts/l3nFc7h9ccA",
+   "waktu_posting": "2026-12-29T12:13:46"
   }
  ]
 }
