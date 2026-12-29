@@ -664,11 +664,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "أَمَّا مَا ذَكَرْتِ مِنْ غَيْرَتِكِ فَإِنِّي أَدْعُو اللَّهَ أَنْ يُذْهِبَهَا عَنْكِ وَأَمَّا مَا ذَكَرْتِ مِنْ كِبَرِ سِنِّكِ فَأَنَا أَكْبَرُ مِنْكِ وَأَمَّا مَا ذَكَرْتِ مِنْ عِيَالِكِ فَإِنَّ عِيَالَكِ عِيَالِي",
-    "terjemah": "Adapun kecemburuan yang engkau sebutkan, aku akan berdoa kepada Allah agar melenyapkannya. Adapun umur tua, aku lebih tua darimu. Dan adapun keluarga yang engkau tanggung, sesungguhnya mereka adalah keluargaku.",
+    "arab": "قَالَتْ: أَرْسَلَ إِلَيَّ رَسُولُ اللَّهِ ﷺ حَاطِبَ بْنَ أَبِي بَلْتَعَةَ يَخْطُبُنِي لَهُ، فَقُلْتُ: إِنَّ لِي بِنْتًا وَأَنَا غَيُورٌ، فَقَالَ: «أَمَّا ابْنَتُهَا فَنَدْعُو اللَّهَ أَنْ يُغْنِيَهَا عَنْهَا، وَأَدْعُو اللَّهَ أَنْ يَذْهَبَ بِالْغَيْرَةِ»",
+    "terjemah": "Ummu Salamah berkata, 'Rasulullah ﷺ mengutus Hathib bin Abi Balta'ah untuk melamarku. Aku berkata, 'Sesungguhnya aku memiliki seorang putri dan aku wanita pencemburu.' Maka beliau bersabda, 'Adapun putrinya, kami memohon kepada Allah agar mencukupkannya (dari ibunya), dan aku berdoa kepada Allah agar melenyapkan sifat cemburunya.'",
     "sumber": "HR. Muslim no. 918",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:918a"
    },
    "faedah": "Kejujuran sebelum menikah dan sikap saling membesarkan hati adalah kunci sakinah.",
    "latar_faedah": "lentera",
@@ -678,7 +679,13 @@
     "pernikahan"
    ],
    "id": "ep048-07",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Lafaz hadits yang dikutip pada narasi bukanlah lafaz HR. Muslim no. 918, melainkan pencampuran dari riwayat lain yang sanadnya bermasalah. Di dalam Shahih Muslim no. 918, Ummu Salamah hanya menyebutkan dua kekhawatiran: memiliki anak perempuan kecil dan sifat pencemburu. Adapun rincian tentang 'usia sudah lanjut' serta jawaban Nabi ﷺ 'aku lebih tua darimu' dan 'keluargamu adalah keluargaku' bersumber dari riwayat Musnad Ahmad (no. 16344) dan Ath-Thabaqat karya Ibnu Sa'd (8/90) yang sanadnya terputus (munqathi'/mursal dari Al-Muthallib bin Abdullah bin Hanthab). Sementara itu, riwayat shahih lain yang menyebutkan tiga kekhawatiran adalah riwayat Sunan An-Nasa'i (no. 3254, dinilai shahih oleh Ibnu Hajar dan Al-Albani), yaitu: sifat cemburu, beban anak-anak kecil, dan ketiadaan wali yang hadir di Madinah (bukan karena usia tua).",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "44:48",
@@ -697,11 +704,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "غَارَتْ أُمُّكُمْ غَارَتْ أُمُّكُمْ",
-    "terjemah": "Ibu kalian sedang cemburu, ibu kalian sedang cemburu.",
+    "arab": "...فَجَمَعَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِلَقَ الصَّحْفَةِ، ثُمَّ جَعَلَ يَجْمَعُ فِيهَا الطَّعَامَ الَّذِي كَانَ فِي الصَّحْفَةِ وَيَقُولُ: غَارَتْ أُمُّكُمْ...",
+    "terjemah": "...Maka Nabi ﷺ mengumpulkan pecahan piring itu, kemudian mengumpulkan ke dalamnya makanan yang tadinya ada di piring seraya bersabda: 'Ibu kalian sedang cemburu.'...",
     "sumber": "HR. Bukhari no. 5225",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:5225"
    },
    "faedah": "Sikapi emosi pasangan dengan kepala dingin, lapang dada, dan kelembutan tutur kata.",
    "latar_faedah": "lentera",
@@ -711,7 +719,112 @@
     "cemburu"
    ],
    "id": "ep048-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Inti kisah sahih diriwayatkan dalam Shahih Al-Bukhari (no. 5225 dan 2481). Namun terdapat beberapa catatan redaksional: 1) Ungkapan 'membanting piring' kurang tepat; dalam teks hadits disebutkan 'Aisyah menepis/memukul tangan pelayan sehingga piring terjatuh lalu terbelah (pecah). 2) Keterangan 'sambil tersenyum tenang' merupakan improvisasi/dramatisasi penutur, bukan bagian dari matan hadits. 3) Dalam riwayat Shahih Al-Bukhari no. 5225 ucapan beliau hanya satu kali 'غَارَتْ أُمُّكُمْ' (lafaz dua kali terdapat pada riwayat lain, seperti Musnad Ahmad no. 13361).",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVXi8KNkccSlM5ag7SoalcvDjinpluuxgAabmhAmvPsMkzHUqgSZqBahkxwLr8Wa6NqXTheX_iZ78AiRAm0J_FA19OwWynVjFPdiIFUUnzzH0HCfk=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVXi8KNkccSlM5ag7SoalcvDjinpluuxgAabmhAmvPsMkzHUqgSZqBahkxwLr8Wa6NqXTheX_iZ78AiRAm0J_FA19OwWynVjFPdiIFUUnzzH0HCfk=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9lXbIh1Z9iB4JNss43Qy8nvaK2JZkdOWOyWLsGHjaubG-kbqTo8ivaKHE0W5-KlnJvwATuaxigk8x6TyZ4qnuGBqzV_9HZ1VU6R1NbChcizWARBfJKrOF-AcGU4_oT_XKgecr7DVPpCWwE8oACzJLW4yncY2xGq74gjGlG2AKPFIBUQdIbo6hiXvbWkHPoNxraDktUlJsC757jicKcY2e3xDCjqisCfqtTII9C3eDGeOKxK_rEiWeaVcTqCHWtvHkmm5S3NFMnoiRoJjF3iKGJrErxw06bs3GGiERVjAi-5o8pbgASrIE5QRD0r_PK9TwUuHsBJ7aqJ3K0Q==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVXi8KNkccSlM5ag7SoalcvDjinpluuxgAabmhAmvPsMkzHUqgSZqBahkxwLr8Wa6NqXTheX_iZ78AiRAm0J_FA19OwWynVjFPdiIFUUnzzH0HCfk=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVXi8KNkccSlM5ag7SoalcvDjinpluuxgAabmhAmvPsMkzHUqgSZqBahkxwLr8Wa6NqXTheX_iZ78AiRAm0J_FA19OwWynVjFPdiIFUUnzzH0HCfk=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWw1OA26Lep_5cvwYq5CTaep6YlNU2DrWKFUtTLVNzct8fexYIhJ5S7oXCa94RroGzkPyXC5rnXXEXBM2wK4_5JRMXOV1btji-gGeRSrVlMlsR9WN6hOo0cuMvLQlHwj-s6BARy305me46"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apa yang dilakukan Rasulullah ﷺ saat sang istri cemburu hingga memecahkan piring?",
+     "ikon": [
+      "piring"
+     ],
+     "ilustrasi": "hidangan",
+     "stiker": [
+      "broken plate",
+      "food",
+      "house"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat Nabi ﷺ berkumpul bersama para sahabat, seorang pelayan datang membawa hadiah hidangan makanan.",
+      "label": "Hadiah Makanan Datang",
+      "ikon": [
+       "rumah",
+       "roti"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "plate",
+       "food",
+       "gift"
+      ]
+     },
+     {
+      "narasi": "Terbakar cemburu, 'Aisyah memukul tangan pelayan itu sampai piringnya jatuh berantakan ke lantai.",
+      "label": "Piring Pecah Berantakan",
+      "ikon": [
+       "piring"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "plate",
+       "floor",
+       "broken plate"
+      ]
+     },
+     {
+      "narasi": "Tanpa marah, Rasulullah ﷺ justru memunguti pecahan piring dan sisa makanan sambil tersenyum tenang.",
+      "label": "Ketenangan Rasulullah ﷺ",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "broken plate",
+       "food",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Beliau ﷺ berkata lembut, 'Ibu kalian sedang cemburu,' lalu mengganti piring itu dengan yang utuh.",
+      "label": "Tutur Kata Penuh Kasih",
+      "ikon": [
+       "piring",
+       "hati"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "plate",
+       "heart",
+       "peace"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Sikapi emosi pasangan dengan kepala dingin, lapang dada, dan kelembutan tutur kata.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "heart",
+      "peace",
+      "home"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Teladani kelembutan Nabi ﷺ saat menghadapi amarah keluarga. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dhi2IsRTUSW/",
+   "fb": "https://www.facebook.com/reel/1893804948479993",
+   "yt": "https://youtube.com/shorts/llEmDPV7yc0",
+   "waktu_posting": "2026-12-29T19:39:02"
   }
  ]
 }
