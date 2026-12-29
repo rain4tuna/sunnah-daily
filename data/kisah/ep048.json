@@ -378,11 +378,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "مَا شَبِعَ آلُ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مُنْذُ قَدِمَ الْمَدِينَةَ مِنْ خُبْزِ بُرٍّ ثَلَاثَ لَيَالٍ تِبَاعًا حَتَّى قُبِضَ",
-    "terjemah": "Keluarga Muhammad ﷺ tidak pernah kenyang dari roti gandum tiga malam berturut-turut sejak tiba di Madinah hingga beliau diwafatkan.",
+    "arab": "مَا شَبِعَ آلُ مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مُنْذُ قَدِمَ الْمَدِينَةَ مِنْ طَعَامِ بُرٍّ ثَلَاثَ لَيَالٍ تِبَاعًا حَتَّى قُبِضَ",
+    "terjemah": "Keluarga Muhammad ﷺ tidak pernah kenyang memakan gandum tiga malam berturut-turut sejak tiba di Madinah hingga beliau diwafatkan.",
     "sumber": "HR. Bukhari no. 5416 & Muslim no. 2970",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari dan Imam Muslim",
+    "rujukan": "https://sunnah.com/bukhari:5416"
    },
    "faedah": "Mempersiapkan nafkah masa depan itu boleh, asalkan tidak menjerumuskan diri pada kekikiran.",
    "latar_faedah": "lentera",
@@ -392,7 +393,92 @@
     "nafkah keluarga"
    ],
    "id": "ep048-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apakah menabung untuk masa depan keluarga bertentangan dengan tawakal kepada Allah?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "coins",
+      "home"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Dari harta fai' Bani Nadhir, Rasulullah ﷺ menyisihkan nafkah makan untuk istri-istrinya selama setahun ke depan.",
+      "label": "Nafkah untuk Setahun",
+      "ikon": [
+       "kalender",
+       "koin"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "coins",
+       "calendar",
+       "food"
+      ]
+     },
+     {
+      "narasi": "Kisah ini menjadi dalil diperbolehkannya menabung serta merencanakan kebutuhan rumah tangga.",
+      "label": "Boleh Menabung Kebutuhan",
+      "ikon": [
+       "rumah",
+       "kunci"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "house",
+       "coins",
+       "key"
+      ]
+     },
+     {
+      "narasi": "Meski menyisihkan nafkah, beliau ﷺ tetap rajin bersedekah hingga tak pernah kenyang tiga hari berturut-turut.",
+      "label": "Tetap Rajin Bersedekah",
+      "ikon": [
+       "roti",
+       "piring"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "bread",
+       "plate",
+       "coins"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mempersiapkan nafkah masa depan itu boleh, asalkan tidak menjerumuskan kita pada sifat kikir.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "stiker": [
+      "scale",
+      "coins",
+      "book"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Menabunglah dengan bijak tanpa melupakan sedekah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhiR1xMOeUp/",
+   "fb": "https://www.facebook.com/reel/1039315635903919",
+   "yt": "https://youtube.com/shorts/AEyVURRdFzU",
+   "waktu_posting": "2026-12-29T14:21:50"
   },
   {
    "menit": "28:00",

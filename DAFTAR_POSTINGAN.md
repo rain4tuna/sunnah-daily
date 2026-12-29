@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 402 video. Waktu dalam WIB, terbaru di atas.
+Total: 403 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 29 Dec 2026 21.21 | ep048-04 | Bolehkah Menabung untuk Masa Depan? | HR. Bukhari no. 5416 & Muslim no. 2970 (shahih) | [IG](https://www.instagram.com/reel/DhiR1xMOeUp/) · [YouTube](https://youtube.com/shorts/AEyVURRdFzU) · [FB](https://www.facebook.com/reel/1039315635903919) |
 | 29 Dec 2026 19.13 | h093 | Wudhu Nabi Cuma Segini Airnya? | HR. Muslim no. 325 (dan HR. Bukhari no. 201) (shahih) | [IG](https://www.instagram.com/reel/DhiDMhUOT70/) · [YouTube](https://youtube.com/shorts/l3nFc7h9ccA) · [FB](https://www.facebook.com/reel/1537663408302276) |
 | 29 Dec 2026 16.03 | ep048-03 | Tidak Ada Paksaan Memeluk Islam! | QS. Al-Baqarah: 256 | [IG](https://www.instagram.com/reel/DhhtaGyxb39/) · [YouTube](https://youtube.com/shorts/fIcOxjDcFCU) · [FB](https://www.facebook.com/reel/1010426615140608) |
 | 29 Dec 2026 11.57 | h092 | Satu Cidukan untuk Mulut dan Hidung? | HR. Bukhari no. 191 dan Muslim no. 235 (shahih) | [IG](https://www.instagram.com/reel/DhhRQqMM6H9/) · [YouTube](https://youtube.com/shorts/EmpNtsV22pQ) · [FB](https://www.facebook.com/reel/4620377918222222) |
