@@ -498,10 +498,11 @@
    "dalil": {
     "jenis": "hadits",
     "arab": "وَالَّذِي نَفْسِي بِيَدِهِ لَأَخْرُجَنَّ وَإِنْ لَمْ يَخْرُجْ مَعِي أَحَدٌ",
-    "terjemah": "Demi Dzat yang jiwaku berada di tangan-Nya, aku benar-benar akan keluar (berangkat perang) meskipun tidak ada seorang pun yang ikut bersamaku.",
-    "sumber": "Ibnu Hisyam dalam As-Sirah An-Nabawiyyah",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "terjemah": "Demi Dzat yang jiwaku berada di tangan-Nya, aku benar-benar akan berangkat (ke Badar) meskipun tidak ada seorang pun yang ikut bersamaku.",
+    "sumber": "Al-Waqidi dalam Al-Maghazi (1/387); Ibnu Sa'd dalam Ath-Thabaqat Al-Kubra (2/59)",
+    "derajat": "lemah",
+    "penilai": "Para ulama hadits (karena poros sanadnya Al-Waqidi yang matruk dan sanadnya terputus)",
+    "rujukan": "https://dorar.net"
    },
    "faedah": "Keyakinan penuh kepada Allah akan melenyapkan rasa takut dan menggetarkan hati musuh.",
    "latar_faedah": "langit",
@@ -511,7 +512,13 @@
     "tawakal"
    ],
    "id": "ep048-05",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Penisbatan sumber keliru: Lafaz sumpah 'Demi Dzat yang jiwaku berada di tangan-Nya, aku benar-benar akan keluar walau seorang diri' tidak termaktub dalam As-Sirah An-Nabawiyyah karya Ibnu Hisyam, melainkan diriwayatkan oleh Al-Waqidi dan Ibnu Sa'd dengan sanad yang sangat lemah (Al-Waqidi matruk/ditinggalkan para muhaddits). 2. Narasi 'pasukan Quraisy kabur tanpa perlawanan' kurang tepat, karena pasukan Abu Sufyan tidak sempat tiba di Badar lalu melarikan diri, melainkan Abu Sufyan mengurungkan niat dan mengajak pasukannya berbalik arah saat baru sampai di Majannah/Marr azh-Zhahran (dekat Makkah) dengan dalih musim paceklik. 3. Secara pokok peristiwa, Ghazwah Badr al-Maw'id (Badr Shughra) benar terjadi dan diabadikan dalam Al-Qur'an (QS. Ali 'Imran: 173-174) serta HR. Al-Bukhari no. 4563, yang menunjukkan keteguhan kaum muslimin dengan ucapan 'Hasbunallah wa ni'mal wakil'.",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "33:25",
@@ -530,11 +537,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
-    "terjemah": "Ya Allah, berilah aku pahala dalam musibahku ini dan gantikanlah untukku dengan yang lebih baik daripadanya.",
+    "arab": "اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي، وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+    "terjemah": "Ya Allah, berilah aku pahala dalam musibahku ini dan berilah ganti untukku dengan yang lebih baik daripadanya.",
     "sumber": "HR. Muslim no. 918",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:918a"
    },
    "faedah": "Ikhlaskan kepergian sesuatu dan panjatkan doa, niscaya Allah memberi ganti yang lebih indah.",
    "latar_faedah": "masjid",
@@ -544,7 +552,100 @@
     "sabar"
    ],
    "id": "ep048-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah Anda kehilangan sesuatu, lalu Allah menggantinya dengan yang jauh lebih mulia?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat Abu Salamah wafat, duka mendalam menyelimuti sang istri, Ummu Salamah radhiyallahu 'anha.",
+      "label": "Duka Mendalam Ummu Salamah",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "cloud",
+       "rain"
+      ]
+     },
+     {
+      "narasi": "Ia teringat doa ajaran Rasulullah ﷺ agar memohon pahala dan ganti yang lebih baik.",
+      "label": "Doa di Balik Musibah",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "lantern",
+       "mat"
+      ]
+     },
+     {
+      "narasi": "Meski sempat ragu ada yang lebih baik, ia tetap melafalkan doa tersebut dengan tulus.",
+      "label": "Doa Dipanjatkan Tulus",
+      "ikon": [
+       "tasbih"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "prayer beads",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Setelah masa iddahnya usai, manusia paling mulia di muka bumi, Rasulullah ﷺ, datang meminangnya.",
+      "label": "Ganti yang Jauh Lebih Mulia",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "light",
+       "sky"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Ikhlaskan kepergian sesuatu dan panjatkan doa, niscaya Allah memberi ganti yang lebih indah.",
+     "ikon": [
+      "pintu"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berdoa",
+     "stiker": [
+      "garden",
+      "river"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Percayalah, ganti terbaik selalu menanti di balik setiap kehilangan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhikziQoCey/",
+   "fb": "https://www.facebook.com/reel/1199476099268210",
+   "yt": "https://youtube.com/shorts/ZxlqmKE_gF4",
+   "waktu_posting": "2026-12-29T17:07:41"
   },
   {
    "menit": "36:00",
