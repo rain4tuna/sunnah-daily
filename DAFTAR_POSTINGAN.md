@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 397 video. Waktu dalam WIB, terbaru di atas.
+Total: 398 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 29 Dec 2026 07.13 | ep048-02 | Janji Manis Kaum Munafik Terbongkar! | QS. Al-Hasyr: 11 | [IG](https://www.instagram.com/reel/DhgwugJOwUT/) · [YouTube](https://youtube.com/shorts/oRvWr2JwRgQ) · [FB](https://www.facebook.com/reel/1663112548148703) |
 | 29 Dec 2026 05.27 | ep048-01 | Konspirasi Jahat Terbongkar! | HR. Abdurrazzaq (Al-Mushannaf no. 9733) & Abu Dawud no. 3004 (shahih) | [IG](https://www.instagram.com/reel/DhgkoiRB-3S/) · [YouTube](https://youtube.com/shorts/X6waGN63AB0) · [FB](https://www.facebook.com/reel/1744733350700923) |
 | 29 Dec 2026 05.15 | ep047-08 | Demi Rabb Ka'bah, Aku Menang! | HR. Bukhari no. 4091 & Muslim no. 677 (shahih) | [IG](https://www.instagram.com/reel/DhgjOb4xcaa/) · [YouTube](https://youtube.com/shorts/R4xuepXP_SA) · [FB](https://www.facebook.com/reel/2960623660975286) |
 | 29 Dec 2026 02.45 | ep047-07 | Anggur Segar di Balik Belenggu | HR. Bukhari no. 3989 (shahih) | [IG](https://www.instagram.com/reel/DhgSFVUB6wb/) · [YouTube](https://youtube.com/shorts/UfrLYA4ewxw) · [FB](https://www.facebook.com/reel/2095813314463079) |

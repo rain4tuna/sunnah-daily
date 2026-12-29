@@ -132,11 +132,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "أَلَمْ تَرَ إِلَى ٱلَّذِينَ نَافَقُوا۟ يَقُولُونَ لِإِخْوَٰنِهِمُ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَـٰبِ لَئِنْ أُخْرِجْتُمْ لَنَخْرُجَنَّ مَعَكُمْ وَلَا نُطِيعُ فِيكُمْ أَحَدًا أَبَدًا وَإِن قُوتِلْتُمْ لَنَنصُرَنَّكُمْ وَٱللَّهُ يَشْهَدُ إِنَّهُمْ لَكَـٰذِبُونَ",
-    "terjemah": "Tidakkah engkau memperhatikan orang-orang munafik yang berkata kepada saudara-saudaranya yang kafir di antara Ahli Kitab: 'Sungguh, jika kamu diusir, niscaya kami pun akan keluar bersamamu... dan Allah menyaksikan bahwa sesungguhnya mereka benar-benar pendusta.'",
+    "arab": "أَلَمْ تَرَ إِلَى الَّذِينَ نَافَقُوا يَقُولُونَ لِإِخْوَانِهِمُ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ لَئِنْ أُخْرِجْتُمْ لَنَخْرُجَنَّ مَعَكُمْ وَلَا نُطِيعُ فِيكُمْ أَحَدًا أَبَدًا وَإِنْ قُوتِلْتُمْ لَنَنْصُرَنَّكُمْ وَاللَّهُ يَشْهَدُ إِنَّهُمْ لَكَاذِبُونَ",
+    "terjemah": "Tidakkah engkau memperhatikan orang-orang munafik yang berkata kepada saudara-saudaranya yang kafir di antara Ahli Kitab: 'Sungguh, jika kamu diusir, niscaya kami pun akan keluar bersamamu; dan kami tidak akan patuh kepada siapa pun mengenai kamu selama-lamanya; dan jika kamu diperangi, niscaya kami akan membantumu.' Dan Allah menyaksikan bahwa sesungguhnya mereka benar-benar pendusta.",
     "sumber": "QS. Al-Hasyr: 11",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/59?from=11&to=11"
    },
    "faedah": "Waspadailah janji manis orang munafik karena mereka akan lari saat kesulitan datang.",
    "latar_faedah": "kitab",
@@ -146,7 +147,94 @@
     "tadabbur quran"
    ],
    "id": "ep048-02",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "https://ar.wikipedia.org/wiki/%D8%BA%D8%B2%D9%88%D8%A9_%D8%A8%D9%86%D9%8A_%D8%A7%D9%84%D9%86%D8%B6%D9%8A%D8%B1"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa janji manis orang munafik jangan pernah dipercaya sama sekali?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "kota_malam",
+     "tokoh": "berdiri",
+     "stiker": [
+      "night",
+      "city",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat Rasulullah ﷺ memerintahkan Bani Nadhir keluar Madinah, gembong munafik diam-diam mengirim pesan rahasia.",
+      "label": "Pesan Rahasia Kaum Munafik",
+      "ikon": [
+       "gulungan"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "scroll",
+       "letter",
+       "lantern"
+      ]
+     },
+     {
+      "narasi": "Abdullah bin Ubay membujuk mereka bertahan di benteng dan bersumpah akan mengirim bantuan pasukan.",
+      "label": "Bujukan Dan Janji Manis",
+      "ikon": [
+       "rumah"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "menunjuk",
+      "stiker": [
+       "fortress",
+       "gate",
+       "wall"
+      ]
+     },
+     {
+      "narasi": "Namun saat pasukan Rasulullah ﷺ mengepung benteng itu, orang-orang munafik berkhianat dan lari bersembunyi.",
+      "label": "Lari Dan Berkhianat",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "storm",
+       "footprints",
+       "wind"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Waspadailah janji manis orang munafik, karena mereka pasti lari saat kesulitan datang melanda.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdiri",
+     "stiker": [
+      "scale",
+      "heart",
+      "cloud"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Jangan mudah terbuai oleh janji manis yang palsu. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhgwugJOwUT/",
+   "fb": "https://www.facebook.com/reel/1663112548148703",
+   "yt": "https://youtube.com/shorts/oRvWr2JwRgQ",
+   "waktu_posting": "2026-12-29T00:13:09"
   },
   {
    "menit": "17:23",
