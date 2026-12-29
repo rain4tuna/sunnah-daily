@@ -253,11 +253,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ",
-    "terjemah": "Tidak ada paksaan dalam menganut agama (Islam), sesungguhnya telah jelas perbedaan antara jalan yang benar dengan jalan yang sesat.",
+    "arab": "لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ...",
+    "terjemah": "Tidak ada paksaan dalam (menganut) agama (Islam). Sungguh, telah jelas perbedaan antara jalan yang benar dengan jalan yang sesat...",
     "sumber": "QS. Al-Baqarah: 256",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/2?from=256&to=256"
    },
    "faedah": "Hidayah tidak dapat dipaksakan, melainkan diraih melalui kesadaran hati atas kebenaran.",
    "latar_faedah": "kitab",
@@ -267,7 +268,98 @@
     "kasih sayang nabi"
    ],
    "id": "ep048-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini merupakan asbabun nuzul yang shahih dari Ibnu Abbas radhiyallahu 'anhuma dan diriwayatkan oleh Abu Dawud (no. 2682), An-Nasa'i, dan Ibnu Hibban, serta dishahihkan oleh Syaikh Al-Albani.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana sikap Rasulullah ﷺ saat anak-anak sahabat memilih agama lain?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "night",
+      "city"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Dahulu sebelum Islam, wanita Anshar bernazar menyerahkan anaknya memeluk Yahudi jika tetap hidup.",
+      "label": "Nazar Masa Lalu",
+      "ikon": [
+       "rumah"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "house",
+       "tent"
+      ]
+     },
+     {
+      "narasi": "Ketika Bani Nadhir diusir dari Madinah, anak-anak yang telah Yahudi itu bersiap ikut pergi.",
+      "label": "Bersiap Ikut Pergi",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "kafilah",
+      "tokoh": "berjalan",
+      "stiker": [
+       "path",
+       "desert"
+      ]
+     },
+     {
+      "narasi": "Orang tua yang telah berislam risau, lalu bertanya apakah boleh memaksa anak mereka tetap tinggal.",
+      "label": "Kekhawatiran Orang Tua",
+      "ikon": [
+       "pintu"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "door",
+       "room"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ melarang paksaan itu, lalu turunlah wahyu bahwa tiada paksaan dalam memeluk agama.",
+      "label": "Tiada Paksaan Agama",
+      "ikon": [
+       "quran",
+       "cahaya"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "book",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Hidayah tak bisa dipaksakan, melainkan hadir dari kesadaran hati atas kebenaran.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "sunlight"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah berharga ini",
+     "narasi": "Bagikan kisah berharga ini agar kita paham indahnya Islam. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhhtaGyxb39/",
+   "fb": "https://www.facebook.com/reel/1010426615140608",
+   "yt": "https://youtube.com/shorts/fIcOxjDcFCU",
+   "waktu_posting": "2026-12-29T09:03:37"
   },
   {
    "menit": "20:30",

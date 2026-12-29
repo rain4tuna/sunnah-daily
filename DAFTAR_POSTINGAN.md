@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 400 video. Waktu dalam WIB, terbaru di atas.
+Total: 401 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 29 Dec 2026 16.03 | ep048-03 | Tidak Ada Paksaan Memeluk Islam! | QS. Al-Baqarah: 256 | [IG](https://www.instagram.com/reel/DhhtaGyxb39/) · [YouTube](https://youtube.com/shorts/fIcOxjDcFCU) · [FB](https://www.facebook.com/reel/1010426615140608) |
 | 29 Dec 2026 11.57 | h092 | Satu Cidukan untuk Mulut dan Hidung? | HR. Bukhari no. 191 dan Muslim no. 235 (shahih) | [IG](https://www.instagram.com/reel/DhhRQqMM6H9/) · [YouTube](https://youtube.com/shorts/EmpNtsV22pQ) · [FB](https://www.facebook.com/reel/4620377918222222) |
 | 29 Dec 2026 11.44 | h091 | Mimpi Buruk? Segera Lakukan Ini! | HR. Bukhari no. 6995 (shahih) | [IG](https://www.instagram.com/reel/DhhP0PJoP-H/) · [YouTube](https://youtube.com/shorts/IdumCB-Bxb8) · [FB](https://www.facebook.com/reel/1180629704839344) |
 | 29 Dec 2026 07.13 | ep048-02 | Janji Manis Kaum Munafik Terbongkar! | QS. Al-Hasyr: 11 | [IG](https://www.instagram.com/reel/DhgwugJOwUT/) · [YouTube](https://youtube.com/shorts/oRvWr2JwRgQ) · [FB](https://www.facebook.com/reel/1663112548148703) |
