@@ -11150,6 +11150,140 @@
    "fb": "https://www.facebook.com/reel/1180629704839344",
    "yt": "https://youtube.com/shorts/IdumCB-Bxb8",
    "waktu_posting": "2026-12-29T04:44:45"
+  },
+  {
+   "judul_hook": "Satu Cidukan untuk Mulut dan Hidung?",
+   "narasi_hook": "Banyak yang mengira saat wudhu, air untuk berkumur dan hidung harus diambil terpisah.",
+   "adegan": [
+    {
+     "narasi": "Padahal sunnahnya adalah menggabungkan berkumur dan istinsyaq, yaitu menghirup air ke dalam hidung."
+    },
+    {
+     "narasi": "Caranya, ciduk air dengan satu telapak tangan kanan, lalu bagi separuh untuk mulut dan separuhnya dihirup ke hidung secara bersamaan."
+    },
+    {
+     "narasi": "Lakukan cara ini sebanyak tiga kali dengan tiga kali cidukan sebelum membasuh seluruh wajah."
+    },
+    {
+     "narasi": "Sahabat Abdullah bin Zaid menegaskan bahwa cara inilah yang dicontohkan langsung dalam wudhu Rasulullah ﷺ."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "«...فَمَضْمَضَ وَاسْتَنْشَقَ مِنْ كَفٍّ وَاحِدَةٍ، فَفَعَلَ ذَلِكَ ثَلَاثًا... ثُمَّ قَالَ: هَكَذَا كَانَ وُضُوءُ رَسُولِ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ»",
+    "terjemah": "\"...Lalu beliau berkumur-kumur dan beristinsyaq (menghirup air ke hidung) dari satu telapak tangan, beliau melakukannya sebanyak tiga kali... kemudian berkata: 'Beginilah wudhu Rasulullah ﷺ.'\"",
+    "sumber": "HR. Bukhari no. 191 dan Muslim no. 235",
+    "derajat": "shahih",
+    "penilai": "Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/muslim:235a"
+   },
+   "faedah": "Yuk, sempurnakan wudhu kita dengan meneladani tata cara berkumur dan istinsyaq ala Rasulullah ﷺ!",
+   "tema": [
+    "wudhu",
+    "istinsyaq",
+    "thaharah"
+   ],
+   "alasan": "Dalil shahih disepakati oleh Imam Bukhari dan Imam Muslim (Muttafaqun 'alaih) mengenai tata cara berkumur dan istinsyaq dari satu cidukan tangan.",
+   "sumber_riset": [],
+   "id": "h092",
+   "topik": "Berkumur dan istinsyaq saat wudhu",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Substansi kisah shahih dan sesuai sunnah. Adapun hadits yang menyebutkan pemisahan berkumur dan istinsyaq secara terpisah (HR. Abu Dawud no. 139) adalah riwayat yang lemah. Sedikit catatan teknis: pelaksanaannya dari satu cidukan dilakukan berurutan (sebagian air untuk berkumur dahulu, lalu sisanya dihirup ke hidung), bukan dihirup secara bersamaan pada detik yang sama agar tidak tersedak.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7-mrQyjKFi4Ii_KAlg52WFoMdB6PFuhutORJBpUlea3dYMiEXJfI539965MluIjuovrTPZgOKXMHGSlDS-lFqA_fcwKsjQnoAR1HbSHS_rInt17sXz5JTxaizdg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7-mrQyjKFi4Ii_KAlg52WFoMdB6PFuhutORJBpUlea3dYMiEXJfI539965MluIjuovrTPZgOKXMHGSlDS-lFqA_fcwKsjQnoAR1HbSHS_rInt17sXz5JTxaizdg==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwBWxvNz_oEYb6AhgVYvWZiTB61nzXfiNP_dfZFbGJaa064odfLtiX9_QkC5cytYGJLy5cxyxHQoawfNDRB4kMtDSwC6Jwnf6-OuHT25fx3KYae3r0BD3LaFGdJuX3zXmvBjdL5nUrbC19hYMX9LVW7E1cgw=="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apakah selama ini kita masih memisahkan air untuk berkumur dan hidung saat wudhu?",
+     "ikon": [
+      "tetes_air"
+     ],
+     "ilustrasi": "air",
+     "tokoh": "berdiri",
+     "stiker": [
+      "water drops",
+      "well"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Sunnahnya ternyata menggabungkan berkumur dan istinsyaq, yaitu menghirup air ke dalam hidung.",
+      "label": "Kumur dan Istinsyaq Digabung",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "water",
+       "stream"
+      ]
+     },
+     {
+      "narasi": "Ciduk air dengan satu tangan kanan, lalu bagi separuh ke mulut dan separuh dihirup bersamaan.",
+      "label": "Satu Cidukan Tangan Kanan",
+      "ikon": [
+       "tetes_air"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "water drop",
+       "clean water"
+      ]
+     },
+     {
+      "narasi": "Lakukan cara ini sebanyak tiga kali dengan tiga cidukan sebelum membasuh seluruh wajah.",
+      "label": "Ulangi Tiga Kali Cidukan",
+      "ikon": [
+       "jam",
+       "tetes_air"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "tokoh": "berdiri",
+      "stiker": [
+       "water drops",
+       "morning sun"
+      ]
+     },
+     {
+      "narasi": "Sahabat Abdullah bin Zaid menegaskan bahwa inilah wudhu yang dicontohkan langsung oleh Rasulullah ﷺ.",
+      "label": "Dicontohkan Langsung Rasulullah ﷺ",
+      "ikon": [
+       "kitab"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "lamp"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari sempurnakan wudhu kita dengan meneladani tata cara wudhu ala Rasulullah ﷺ.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "pure water",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Wudhu jadi lebih sempurna dengan satu cidukan sunnah. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhhRQqMM6H9/",
+   "fb": "https://www.facebook.com/reel/4620377918222222",
+   "yt": "https://youtube.com/shorts/EmpNtsV22pQ",
+   "waktu_posting": "2026-12-29T04:57:25"
   }
  ]
 }
