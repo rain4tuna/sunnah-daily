@@ -1,0 +1,409 @@
+{
+ "episode": 49,
+ "judul": "Sirah Nabawiyah #49 - Nabi ﷺ Menikahi Zainab Binti Jahsy",
+ "url": "https://www.youtube.com/watch?v=1DsNkMwAx38",
+ "kisah": [
+  {
+   "menit": "01:12",
+   "judul_hook": "Ekspedisi Rahasia Menuju Daumatil Jandal",
+   "narasi_hook": "Mengapa Nabi ﷺ memilih berjalan malam?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Pada Rabiul Awwal tahun kelima Hijriah, tersiar kabar bahwa orang-orang di Daumatil Jandal merampok kafilah yang lewat dan berniat menyerang Madinah.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Rasulullah ﷺ segera memimpin seribu sahabat menempuh perjalanan sejauh delapan ratus kilometer menuju utara mendekati Syam. Agar tidak terdeteksi mata-mata musuh, pasukan berjalan sembunyi-sembunyi di malam hari dan beristirahat di siang hari.",
+     "latar": "kafilah"
+    },
+    {
+     "narasi": "Mendengar kedatangan pasukan kaum muslimin yang begitu cepat, musuh lari ketakutan meninggalkan ternak mereka.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "ulama",
+    "arab": "«...وَاسْتَخْلَفَ عَلَى المَدِينَةِ سِبَاعَ بْنَ عُرْفُطَةَ الغِفَارِيَّ، وَخَرَجَ... فِي أَلْفٍ مِنَ المُسْلِمِينَ»",
+    "terjemah": "Rasulullah ﷺ menunjuk Siba' bin 'Urfuthah al-Ghifari sebagai wakil beliau di Madinah dan berangkat... bersama seribu orang kaum muslimin.",
+    "sumber": "Ibnu Sa'd, Ath-Thabaqat al-Kubra (2/62) & Ibnu Hisyam, As-Sirah An-Nabawiyyah (2/213)",
+    "derajat": "",
+    "penilai": "",
+    "rujukan": "https://islamweb.net/ar/library/content/58/835/غزوة-دومة-الجندل"
+   },
+   "faedah": "Gunakan strategi matang dan kehati-hatian dalam menghadapi setiap tantangan hidup.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "sirah nabawiyah",
+    "perang daumatil jandal",
+    "strategi"
+   ],
+   "id": "ep049-01",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Penyandaran kepada HR. Al-Bukhari keliru karena peristiwa Ghazwah Daumatil Jandal ini bersumber dari literatur Sirah dan Maghazi (seperti Ath-Thabaqat al-Kubra karya Ibnu Sa'd dan Sirah Ibnu Hisyam), bukan dari Shahih Al-Bukhari. Selain itu, ejaan nama sahabat yang tepat adalah Siba' bin 'Urfuthah (سِبَاع بن عُرْفُطَة, menggunakan 'ain), bukan Ghurfuthah. Adapun substansi dan alur kisahnya valid serta masyhur dalam tarikh Islam.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLZ3pfNNXExcRO-WysU1uvGTo3IpqGHdRjcRRK4-BwyyGxxFESr0Hbbe2aJ91eGGpP2s4qz5NZP0alv4AAIm7nWfPxfRUidJCKBNJStQ521zTmP3vj_ytwY1_CLQVA3UGUMdEWK0P09GxhD4EbE80wsGbXnReSN_Jz-GgXNh9tlE0XYhZk54UBJdzmuzGPdU048zrTmey_8eu0R9_K-YIjtbciN4R79GK5K9-nv0OQndpyCvKh5H9HsgjUE5I4ACvW",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaPMSIwat5tTm--xJhZ5xM4mxTHw7dqTu0qKGomvYk4YcceZPqG58li-ODfMUtEJrThshxHb9Wqh4z1ZORN86qVx7opY3Xs3E-Misasr6yqMpHXmcrLQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl8Nuothd0WgN71bUiidyg1QReN8uK8ylBE-kMf2sqC1_q9DMnb0fK56tNziEvB2C-dAHrn1IyLSlWN9xGS3Z9Z5GxiOCMzHkem0iBVvo17vxHwNZpA4xEOQI43VsOGTXJzHmaVrMq9Lp728_GKB2kpBVqtsWUcUI2erPgpCbWu0L92AuHUD6-fST7YwRKgpR0kV8Fuvi0Giw7uoPasFnt",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLZ3pfNNXExcRO-WysU1uvGTo3IpqGHdRjcRRK4-BwyyGxxFESr0Hbbe2aJ91eGGpP2s4qz5NZP0alv4AAIm7nWfPxfRUidJCKBNJStQ521zTmP3vj_ytwY1_CLQVA3UGUMdEWK0P09GxhD4EbE80wsGbXnReSN_Jz-GgXNh9tlE0XYhZk54UBJdzmuzGPdU048zrTmey_8eu0R9_K-YIjtbciN4R79GK5K9-nv0OQndpyCvKh5H9HsgjUE5I4ACvW",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjsE7iaN2qyQSq4UMp48iB0t0_M5PYesNQzZFGLZ7GujK7_x1H7saxfVVILCbpm3t46jxx7ICq9CiyNc59m24I-8KxlA9VIZFJkefusObqVY98J7xiSbo8TuvD5LfBRbfixDTr3WMDW8ULCgN8ZE7dWXB_gFBTC0kSCXG-xNNrB3wOoxPm85FfFh50N14tOtU8rrM0sCte-6sdWsM8BZb61DRf32GvimByonPXZF82MH1E0i9-QFGdcMxbMJAFUQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdS2jTfm_EX1NJTA9yxaj524PGRaKxniam6GLFsDqJMi-WTuKMJf9C6Bv-oeImnIATrVEhVZSfkIqwXlB-ORStZ9QmP6a6vlhx3TDsedLp57wADgdgyA=="
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Nabi ﷺ memilih menempuh ratusan kilometer hanya di kegelapan malam?",
+     "ikon": [
+      "bulan_bintang"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "night",
+      "desert",
+      "moon"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Pada Rabiul Awwal tahun kelima Hijriah, tersiar kabar perampok di Daumatil Jandal berniat menyerang Madinah.",
+      "label": "Ancaman Menuju Madinah",
+      "ikon": [
+       "kalender",
+       "masjid"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "calendar",
+       "city",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ segera memimpin seribu sahabat menempuh delapan ratus kilometer menuju utara mendekati Syam.",
+      "label": "Ekspedisi Seribu Sahabat",
+      "ikon": [
+       "jejak",
+       "gunung"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "sand",
+       "footprint",
+       "mountain"
+      ]
+     },
+     {
+      "narasi": "Agar tak terdeteksi mata-mata musuh, pasukan bergerak sembunyi-sembunyi saat malam dan beristirahat di siang hari.",
+      "label": "Strategi Gerak Senyap",
+      "ikon": [
+       "bulan_bintang",
+       "tenda"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "tent",
+       "stars",
+       "shadow"
+      ]
+     },
+     {
+      "narasi": "Mendengar kedatangan pasukan muslimin yang begitu cepat, musuh pun lari ketakutan meninggalkan ternak mereka.",
+      "label": "Musuh Lari Ketakutan",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "fajar",
+      "tokoh": "panik",
+      "stiker": [
+       "lantern",
+       "sun",
+       "field"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Gunakan strategi matang dan kehati-hatian penuh dalam menghadapi setiap tantangan hidup.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "light",
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Kemenangan sering kali lahir dari kesenyapan strategi yang rapi. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhjBn8yhv5a/",
+   "fb": "https://www.facebook.com/reel/1160812906828321",
+   "yt": "https://youtube.com/shorts/hZyDQuXXhTg",
+   "waktu_posting": "2026-12-29T21:19:21"
+  },
+  {
+   "menit": "09:48",
+   "judul_hook": "Akhir Panggilan Zaid bin Muhammad",
+   "narasi_hook": "Tahukah Anda mengapa nasab Zaid diubah?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Zaid bin Haritsah radhiyallahu 'anhu adalah mantan budak yang dimerdekakan dan diangkat anak oleh Rasulullah ﷺ karena besarnya rasa sayang beliau kepadanya.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Masyarakat kala itu bahkan memanggilnya Zaid bin Muhammad, menganggap anak angkat persis sama dengan anak kandung dalam segala hukum.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Namun Allah Ta'ala melarang tradisi adopsi tersebut dan memerintahkan mengembalikan nasab anak angkat kepada ayah kandung aslinya.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "ادْعُوهُمْ لِآبَائِهِمْ هُوَ أَقْسَطُ عِندَ اللَّهِ",
+    "terjemah": "Panggillah mereka (anak angkat itu) dengan memakai nama bapak-bapak mereka; itulah yang lebih adil di sisi Allah.",
+    "sumber": "QS. Al-Ahzab: 5",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Hormati garis nasab kandung karena keadilan syariat menjaga hak setiap keluarga.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "hukum adopsi",
+    "zaid bin haritsah",
+    "syariat islam"
+   ],
+   "id": "ep049-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "11:35",
+   "judul_hook": "Saat Bangsawan Quraisy Melepas Gengsi",
+   "narasi_hook": "Sanggupkah kita tunduk saat gengsi terusik?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Zainab binti Jahsy radhiyallahu 'anha adalah wanita bangsawan Quraisy sekaligus sepupu kandung Rasulullah ﷺ.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Ketika Rasulullah ﷺ melamarnya untuk dinikahkan dengan Zaid bin Haritsah radhiyallahu 'anhu, seorang bekas budak, Zainab sempat menolak karena merasa derajat nasabnya lebih tinggi.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Namun begitu turun teguran dari Allah bahwa seorang mukmin tidak boleh memilih pilihan lain setelah Allah dan Rasul-Nya memutuskan suatu perkara, Zainab segera tunduk dan menerima pernikahan tersebut tanpa ragu.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَمَا كَانَ لِمُؤْمِنٍ وَلَا مُؤْمِنَةٍ إِذَا قَضَى اللَّهُ وَرَسُولُهُ أَمْرًا أَن يَكُونَ لَهُمُ الْخِيَرَةُ مِنْ أَمْرِهِمْ",
+    "terjemah": "Dan tidaklah pantas bagi laki-laki yang mukmin dan perempuan yang mukmin, apabila Allah dan Rasul-Nya telah menetapkan suatu ketetapan, akan ada pilihan yang lain bagi mereka tentang urusan mereka.",
+    "sumber": "QS. Al-Ahzab: 36",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Tundukkan ego dan gengsi pribadi di hadapan ketetapan Allah dan Rasul-Nya.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "ketaatan",
+    "zainab binti jahsy",
+    "pernikahan"
+   ],
+   "id": "ep049-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "17:17",
+   "judul_hook": "Di Balik Nasihat Menahan Perceraian",
+   "narasi_hook": "Mengapa Nabi ﷺ sempat menahan perceraian Zaid?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Pernikahan Zaid bin Haritsah radhiyallahu 'anhu dan Zainab binti Jahsy radhiyallahu 'anha dipenuhi ketidakcocokan karena perbedaan karakter dan martabat.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Zaid berkali-kali datang mengadu kepada Rasulullah ﷺ dan berniat menceraikan istrinya. Namun Nabi ﷺ selalu menasihati, bertakwalah kepada Allah dan pertahankan istrimu.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Padahal Allah telah mewahyukan kepada Nabi ﷺ bahwa kelak beliau sendiri yang akan menikahi Zainab demi menghapus tradisi jahiliah terkait mantan istri anak angkat.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَإِذْ تَقُولُ لِلَّذِي أَنْعَمَ اللَّهُ عَلَيْهِ وَأَنْعَمْتَ عَلَيْهِ أَمْسِكْ عَلَيْكَ زَوْجَكَ وَاتَّقِ اللَّهَ وَتُخْفِي فِي نَفْسِكَ مَا اللَّهُ مُبْدِيهِ",
+    "terjemah": "Dan (ingatlah), ketika engkau berkata kepada orang yang telah diberi nikmat oleh Allah dan engkau juga telah memberi nikmat kepadanya: 'Pertahankanlah terus istrimu dan bertakwalah kepada Allah', sedang engkau menyembunyikan di dalam hatimu apa yang akan dinyatakan oleh Allah.",
+    "sumber": "QS. Al-Ahzab: 37",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Nasihat kebaikan harus selalu dikedepankan walau takdir memiliki rencana tersendiri.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "rumah tangga",
+    "hikmah syariat",
+    "zaid bin haritsah"
+   ],
+   "id": "ep049-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "23:15",
+   "judul_hook": "Meminang Mantan Istri untuk Nabi",
+   "narasi_hook": "Pernahkah membayangkan meminang mantan istri sendiri?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Setelah masa iddah Zainab radhiyallahu 'anha selesai, Rasulullah ﷺ mengutus Zaid bin Haritsah radhiyallahu 'anhu untuk melamarkan Zainab bagi beliau.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Saat tiba di rumah Zainab, Zaid membalikkan badannya dan berjalan mundur karena rasa hormat yang mendalam kepada calon Ummul Mukminin.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Zaid menyampaikan kabar gembira tersebut, dan Zainab menjawab bahwa ia tidak akan memutuskan apa pun sebelum beristikharah memohon petunjuk Rabb-nya.",
+     "latar": "lentera"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَا أَنَا بِصَانِعَةٍ شَيْئًا حَتَّى أُؤَامِرَ رَبِّي عَزَّ وَجَلَّ",
+    "terjemah": "Aku tidak akan melakukan sesuatu apa pun sampai aku meminta petunjuk kepada Rabb-ku 'Azza wa Jalla.",
+    "sumber": "HR. Muslim no. 1428",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Selalu utamakan istikharah dan adab mulia dalam mengambil keputusan besar hidup.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "istikharah",
+    "adab",
+    "lamaran"
+   ],
+   "id": "ep049-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "26:20",
+   "judul_hook": "Pernikahan Langsung dari Atas Langit",
+   "narasi_hook": "Siapakah wanita yang dinikahkan langsung Allah?",
+   "latar_hook": "langit",
+   "adegan": [
+    {
+     "narasi": "Ketika Zainab binti Jahsy radhiyallahu 'anha sedang shalat istikharah, turunlah wahyu yang menyatakan bahwa Allah Ta'ala sendiri yang telah menikahkannya dengan Rasulullah ﷺ.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Pernikahan agung ini terlaksana tanpa wali manusia, langsung berdasarkan ketetapan wahyu dari atas langit ketujuh demi meruntuhkan hukum tabanni.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Zainab pun sering berbangga di depan istri-istri Nabi ﷺ lainnya bahwa keluarga merekalah yang menikahkan mereka, sedangkan ia dinikahkan langsung oleh Allah.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "فَلَمَّا قَضَىٰ زَيْدٌ مِّنْهَا وَطَرًا زَوَّجْنَاكَهَا لِكَيْ لَا يَكُونَ عَلَى الْمُؤْمِنِينَ حَرَجٌ فِي أَزْوَاجِ أَدْعِيَائِهِمْ",
+    "terjemah": "Maka tatkala Zaid telah mengakhiri keperluan terhadap istrinya (menceraikannya), Kami kawinkan engkau dengan dia supaya tidak ada keberatan bagi orang mukmin untuk (mengawini) istri-istri anak-anak angkat mereka.",
+    "sumber": "QS. Al-Ahzab: 37",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Takdir Allah selalu memberikan ganti terbaik bagi orang-orang yang bersabar.",
+   "latar_faedah": "langit",
+   "tema": [
+    "keutamaan zainab",
+    "pernikahan nabi",
+    "takdir allah"
+   ],
+   "id": "ep049-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "32:20",
+   "judul_hook": "Sepiring Hais Mengenyangkan Ratusan Tamu",
+   "narasi_hook": "Bagaimana sepiring makanan mencukupi tiga ratus orang?",
+   "latar_hook": "kebun",
+   "adegan": [
+    {
+     "narasi": "Saat pernikahan Rasulullah ﷺ dengan Zainab radhiyallahu 'anha, Ummu Sulaim radhiyallahu 'anha mengirim sepiring kecil makanan hais, yaitu olahan kurma dan tepung gandum.",
+     "latar": "kebun"
+    },
+    {
+     "narasi": "Rasulullah ﷺ meminta Anas bin Malik radhiyallahu 'anhu mengundang para sahabat hingga berkumpul sekitar tiga ratus orang di masjid dan bilik beliau.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Dengan mukjizat keberkahan dari Nabi ﷺ, seluruh tamu makan bergantian dalam kelompok sepuluh orang hingga semuanya kenyang, sementara makanan tersebut tidak berkurang.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "",
+    "terjemah": "Seluruh orang makan sampai kenyang dan keluar bergantian. Anas berkata: 'Aku tidak tahu apakah makanan itu lebih banyak saat kuletakkan atau saat kuangkat.'",
+    "sumber": "HR. Al-Bukhari no. 4793 & Muslim no. 1428",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Keberkahan makanan lahir dari niat berbagi dan ketaatan kepada Rasulullah ﷺ.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "mukjizat nabi",
+    "walimah",
+    "berkah makanan"
+   ],
+   "id": "ep049-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "37:15",
+   "judul_hook": "Tamu Mengobrol Hingga Larut Malam",
+   "narasi_hook": "Apa yang terjadi saat tamu enggan pulang?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Seusai santap walimah pernikahan Zainab radhiyallahu 'anha, sebagian besar tamu telah pulang, namun beberapa orang masih asyik mengobrol di dalam rumah Nabi ﷺ.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Rasulullah ﷺ merasa sungkan dan keluar masuk rumah memberi isyarat agar mereka mengerti, sementara Zainab duduk membelakangi dinding karena malu.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Begitu para tamu akhirnya pergi, turunlah ayat hijab yang mengajarkan adab bertamu agar tidak memberatkan tuan rumah dan menjaga kehormatan para wanita mukminah.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "فَإِذَا طَعِمْتُمْ فَانتَشِرُوا وَلَا مُسْتَأْنِسِينَ لِحَدِيثٍ ۚ إِنَّ ذَٰلِكُمْ كَانَ يُؤْذِي النَّبِيَّ فَيَسْتَحْيِي مِنكُمْ",
+    "terjemah": "Tetapi apabila kamu diundang maka masuklah dan apabila kamu selesai makan, keluarlah kamu tanpa asyik memperpanjang percakapan. Sesungguhnya yang demikian itu akan mengganggu Nabi lalu Nabi malu kepadamu.",
+    "sumber": "QS. Al-Ahzab: 53",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Jaga adab bertamu dan pahami privasi tuan rumah dengan penuh tenggang rasa.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "adab bertamu",
+    "ayat hijab",
+    "akhlak islami"
+   ],
+   "id": "ep049-08",
+   "status": "Belum"
+  }
+ ]
+}
