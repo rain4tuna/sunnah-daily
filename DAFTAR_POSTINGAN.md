@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 411 video. Waktu dalam WIB, terbaru di atas.
+Total: 412 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 30 Dec 2026 21.22 | ep049-05 | Meminang Mantan Istri untuk Nabi | HR. Muslim no. 1428 (shahih) | [IG](https://www.instagram.com/reel/Dhk2w25t1Kv/) · [YouTube](https://youtube.com/shorts/0XEjzX-5V5k) · [FB](https://www.facebook.com/reel/1161552309829251) |
 | 30 Dec 2026 19.13 | h095 | Jangan Menguap Sembarangan, Ini Bahayanya! | HR. Muslim no. 2995 (shahih) | [IG](https://www.instagram.com/reel/Dhkn5L6TIoo/) · [YouTube](https://youtube.com/shorts/YuwwN7vsqn0) · [FB](https://www.facebook.com/reel/1531540282170685) |
 | 30 Dec 2026 16.03 | ep049-04 | Di Balik Nasihat Menahan Perceraian | QS. Al-Ahzab: 37 | [IG](https://www.instagram.com/reel/DhkSLjQq13I/) · [YouTube](https://youtube.com/shorts/0DM4r8cVJWI) · [FB](https://www.facebook.com/reel/1872166643982860) |
 | 30 Dec 2026 11.56 | h094 | Rahasia Kecil Saat Memakai Baju | HR. Abu Daud no. 4141 (shahih) | [IG](https://www.instagram.com/reel/Dhj1-basusE/) · [YouTube](https://youtube.com/shorts/rU5wciZiIHo) · [FB](https://www.facebook.com/reel/2143164926330395) |

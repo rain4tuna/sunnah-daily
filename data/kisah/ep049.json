@@ -519,11 +519,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "مَا أَنَا بِصَانِعَةٍ شَيْئًا حَتَّى أُؤَامِرَ رَبِّي عَزَّ وَجَلَّ",
-    "terjemah": "Aku tidak akan melakukan sesuatu apa pun sampai aku meminta petunjuk kepada Rabb-ku 'Azza wa Jalla.",
+    "arab": "...قَالَتْ: مَا أَنَا بِصَانِعَةٍ شَيْئًا حَتَّى أُؤَامِرَ رَبِّي...",
+    "terjemah": "...Ia (Zainab) berkata: \"Aku tidak akan mengambil keputusan apa pun hingga aku memohon petunjuk kepada Rabb-ku.\"",
     "sumber": "HR. Muslim no. 1428",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:1428b"
    },
    "faedah": "Selalu utamakan istikharah dan adab mulia dalam mengambil keputusan besar hidup.",
    "latar_faedah": "lentera",
@@ -533,7 +534,87 @@
     "lamaran"
    ],
    "id": "ep049-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu membayangkan diminta meminang mantan istrimu sendiri untuk orang lain?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "house",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Usai masa iddah Zainab radhiyallahu 'anha, Rasulullah ﷺ mengutus Zaid bin Haritsah radhiyallahu 'anhu untuk melamarkan Zainab bagi beliau.",
+      "label": "Utusan Meminang Zainab",
+      "ikon": [
+       "kalender",
+       "jejak"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "footprint",
+       "calendar"
+      ]
+     },
+     {
+      "narasi": "Tiba di rumahnya, Zaid membalikkan badan dan melangkah mundur karena rasa hormat mendalam kepada calon Ummul Mukminin.",
+      "label": "Adab dan Rasa Hormat",
+      "ikon": [
+       "rumah",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Mendengar kabar gembira itu, Zainab menegaskan tidak akan memutuskan apa pun sebelum beristikharah memohon petunjuk Rabb-nya.",
+      "label": "Istikharah Sebelum Memutuskan",
+      "ikon": [
+       "sajadah",
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer mat",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Selalu utamakan istikharah dan jaga adab mulia saat mengambil keputusan besar dalam hidup.",
+     "ikon": [
+      "tasbih"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "prayer beads"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Dahulukan petunjuk Allah sebelum melangkah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/Dhk2w25t1Kv/",
+   "fb": "https://www.facebook.com/reel/1161552309829251",
+   "yt": "https://youtube.com/shorts/0XEjzX-5V5k",
+   "waktu_posting": "2026-12-30T14:22:52"
   },
   {
    "menit": "26:20",
