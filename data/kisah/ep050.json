@@ -1,0 +1,376 @@
+{
+ "episode": 50,
+ "judul": "Sirah Nabawiyah #50 - Perang Bani Al Mustholiq",
+ "url": "https://www.youtube.com/watch?v=V2os3uWvu_Y",
+ "kisah": [
+  {
+   "menit": "03:30",
+   "judul_hook": "Pentingnya Tabayyun Sebelum Bertindak",
+   "narasi_hook": "Mengapa Rasulullah ﷺ tidak langsung menyerang saat mendengar ancaman dari musuh?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Ketika berhembus kabar bahwa kaum Bani Al-Musthaliq sedang memprovokasi suku-suku Arab untuk menyerbu Madinah, Nabi ﷺ tidak langsung terpancing. Beliau mengutus Buraidah ibnul Hushaib radhiyallahu 'anhu untuk memeriksa langsung kebenarannya.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Buraidah berdialog dengan cerdik bersama pemimpin mereka seolah-olah hendak bergabung membawa pasukan bantuan. Melalui siasat cerdas itu, Buraidah memastikan bahwa rencana makar tersebut benar-benar nyata sebelum kaum muslimin memutuskan mengambil langkah perang.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "فَبَلَغَ ذَلِكَ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَبَعَثَ بُرَيْدَةَ بْنَ الْحُصَيْبِ الْأَسْلَمِيَّ يَعْلَمُ عِلْمَ ذَلِكَ، فَأَتَاهُمْ وَلَقِيَ الْحَارِثَ بْنَ أَبِي ضِرَارٍ وَكَلَّمَهُ، وَرَجَعَ إِلَى رَسُولِ اللهِ...",
+    "terjemah": "Maka kabar itu sampai kepada Rasulullah ﷺ, lalu beliau mengutus Buraidah ibnul Hushaib al-Aslami untuk memastikan kebenaran berita tersebut. Ia pun mendatangi mereka, menemui Al-Harits bin Abi Dhirar dan berbicara dengannya, kemudian kembali kepada Rasulullah ﷺ...",
+    "sumber": "Al-Waqidi, Al-Maghazi (1/404); Ibnu Sa'd, Ath-Thabaqat al-Kubra (2/63)",
+    "derajat": "lemah",
+    "penilai": "Ulama Hadits (sanad mursal/munqathi' dan berporos pada Al-Waqidi yang matruk)",
+    "rujukan": "https://shamela.ws/book/21764/389"
+   },
+   "faedah": "Selalu periksa kebenaran berita sebelum mengambil keputusan agar terhindar dari prasangka dan kesalahan.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "tabayyun",
+    "kebijaksanaan",
+    "sirah nabawiyah"
+   ],
+   "id": "ep050-01",
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Kisah pengutusan Buraidah ibnul Hushaib radhiyallahu 'anhu sebagai intel/penyamar ke Bani Al-Musthaliq tidak memiliki sanad yang shahih; riwayat ini bersumber dari Al-Waqidi (Kitab al-Maghazi 1/404) dan Ibnu Sa'd (Ath-Thabaqat 2/63) yang berstatus matruk (ditinggalkan riwayatnya oleh para ahli hadits seperti Imam Ahmad, Al-Bukhari, dan An-Nasa'i). Selain itu, penisbatan dalil ke 'HR. Ahmad no. 22965' adalah keliru total, karena hadits pada nomor tersebut berisi doa Ismullah Al-A'zham. Adapun dalam riwayat shahih (HR. Bukhari no. 2541 dan HR. Muslim no. 1730), Nabi ﷺ langsung mengerahkan pasukan setelah mendengar kabar persiapan musuh dan menyergap Bani Al-Musthaliq di mata air Al-Muraisi' saat mereka sedang lengah tanpa didahului narasi penyusupan Buraidah.",
+    "sumber_cek": []
+   },
+   "layak": false
+  },
+  {
+   "menit": "09:50",
+   "judul_hook": "Tebusan Mulia untuk Juwairiyah",
+   "narasi_hook": "Bagaimana Juwairiyah radhiyallahu 'anha terbebas dari status tawanan perang?",
+   "latar_hook": "tenda",
+   "adegan": [
+    {
+     "narasi": "Setelah pasukan Bani Al-Musthaliq kalah, Juwairiyah radhiyallahu 'anha yang merupakan putri kepala suku jatuh menjadi tawanan Tsabit bin Qais radhiyallahu 'anhu. Demi membebaskan dirinya, ia menyepakati perjanjian mukatabah untuk menebus kemerdekaannya dengan sejumlah emas.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Ia lalu mendatangi Rasulullah ﷺ memohon bantuan agar dapat melunasi tebusan tersebut. Melihat kemuliaan asal-usulnya, Rasulullah ﷺ menawarkan pilihan yang jauh lebih mulia: beliau melunasi seluruh tebusannya kemudian menikahinya secara terhormat.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "فَهَلْ لَكِ إِلَى مَا هُوَ خَيْرٌ مِنْهُ؟ ... أُؤَدِّي عَنْكِ كِتَابَتَكِ وَأَتَزَوَّجُكِ",
+    "terjemah": "Maukah engkau mendapatkan hal yang lebih baik dari itu? ... Aku yang akan melunasi tebusan perjanjian kemerdekaanmu dan menikahimu.",
+    "sumber": "HR. Abu Dawud no. 3931",
+    "derajat": "hasan",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/abudawud:3931"
+   },
+   "faedah": "Memuliakan orang lain yang sedang tertimpa musibah merupakan akhlak mulia yang dicontohkan Rasulullah ﷺ.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "akhlak nabi",
+    "pernikahan",
+    "memuliakan sesama"
+   ],
+   "id": "ep050-02",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana seorang putri tawanan perang justru dimuliakan dengan tebusan terbaik?",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "sunrise",
+      "gate",
+      "path"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Setelah Bani Al-Musthaliq kalah, Juwairiyah radhiyallahu 'anha menjadi tawanan Tsabit bin Qais radhiyallahu 'anhu.",
+      "label": "Juwairiyah Menjadi Tawanan Perang",
+      "ikon": [
+       "tenda"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "tent",
+       "camp",
+       "storm"
+      ]
+     },
+     {
+      "narasi": "Ia pun menyepakati perjanjian mukatabah untuk menebus kemerdekaannya dengan sejumlah emas.",
+      "label": "Perjanjian Tebusan Emas",
+      "ikon": [
+       "gulungan",
+       "koin"
+      ],
+      "ilustrasi": "sedekah",
+      "stiker": [
+       "scroll",
+       "gold coins",
+       "agreement"
+      ]
+     },
+     {
+      "narasi": "Ia lalu mendatangi Rasulullah ﷺ untuk memohon bantuan melunasi tebusan tersebut.",
+      "label": "Memohon Bantuan Rasulullah ﷺ",
+      "ikon": [
+       "pintu"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "door",
+       "courtyard"
+      ]
+     },
+     {
+      "narasi": "Melihat kemuliaannya, Rasulullah ﷺ melunasi seluruh tebusan dan menikahinya secara terhormat.",
+      "label": "Tebusan dan Pernikahan Mulia",
+      "ikon": [
+       "hati",
+       "cahaya"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "light",
+       "garden",
+       "gift"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari meneladani Rasulullah ﷺ dengan memuliakan orang lain yang sedang tertimpa musibah.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "kindness",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah penuh keteladanan ini",
+     "narasi": "Bagikan kisah penuh keteladanan ini. Kebaikan tulus mampu mengangkat derajat dan menghapus duka sesama. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhlwDv_qzqk/",
+   "fb": "https://www.facebook.com/reel/1502540218730017",
+   "yt": "https://youtube.com/shorts/-UNijxjY1Xk",
+   "waktu_posting": "2026-12-30T22:43:31"
+  },
+  {
+   "menit": "13:05",
+   "judul_hook": "Wanita Paling Berkah bagi Kaumnya",
+   "narasi_hook": "Siapakah wanita yang paling banyak membawa keberkahan bagi kaumnya?",
+   "latar_hook": "tenda",
+   "adegan": [
+    {
+     "narasi": "Pernikahan Rasulullah ﷺ dengan Juwairiyah binti Al-Harits radhiyallahu 'anha mengubah nasib ratusan tawanan perang. Begitu mendengar kabar pernikahan tersebut, para sahabat serempak membebaskan seluruh tawanan Bani Al-Musthaliq karena merasa tidak pantas menawan keluarga besan Nabi ﷺ.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Kebaikan luar biasa itu menyentuh hati kaum Bani Al-Musthaliq hingga akhirnya mereka berbondong-bondong memeluk Islam. Aisyah radhiyallahu 'anha pun memuji Juwairiyah sebagai wanita yang membawa berkah paling agung bagi seluruh kaumnya.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "atsar",
+    "arab": "فَمَا أَعْلَمُ امْرَأَةً كَانَتْ أَعْظَمَ بَرَكَةً عَلَى قَوْمِهَا مِنْهَا",
+    "terjemah": "Maka aku tidak mengetahui ada seorang wanita yang paling besar berkahnya bagi kaumnya selain Juwairiyah.",
+    "sumber": "HR. Abu Dawud no. 3931",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Satu kebaikan yang tulus dapat membuka pintu rahmat dan keberkahan bagi orang banyak.",
+   "latar_faedah": "langit",
+   "tema": [
+    "keberkahan",
+    "juwairiyah",
+    "kebaikan"
+   ],
+   "id": "ep050-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "14:40",
+   "judul_hook": "Dzikir Singkat Bernilai Pahala Berjam-jam",
+   "narasi_hook": "Adakah dzikir singkat yang menyamai pahala berdzikir berjam-jam?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Suatu pagi setelah shalat Subuh, Rasulullah ﷺ keluar rumah dan meninggalkan Juwairiyah radhiyallahu 'anha yang sedang duduk berdzikir di tempat shalatnya. Ketika Nabi ﷺ kembali pada waktu Dhuha, beliau mendapati sang istri masih tetap duduk berdzikir tanpa henti.",
+     "latar": "lentera"
+    },
+    {
+     "narasi": "Rasulullah ﷺ lantas mengajarkan empat kalimat tasbih yang dibaca sebanyak tiga kali. Beliau menjelaskan bahwa timbangan pahala kalimat singkat itu setara dengan seluruh dzikir Juwairiyah sejak Subuh hingga Dhuha.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "سُبْحَانَ اللهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
+    "terjemah": "Maha Suci Allah dan segala puji bagi-Nya, sebanyak bilangan makhluk-Nya, menurut kerelaan diri-Nya, seberat timbangan 'Arsy-Nya, dan sebanyak tinta kalimat-kalimat-Nya.",
+    "sumber": "HR. Muslim no. 2726",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Rutinkan dzikir pagi yang diajarkan Rasulullah ﷺ karena praktis namun berlipat ganda pahalanya.",
+   "latar_faedah": "kitab",
+   "tema": [
+    "dzikir",
+    "keutamaan doa",
+    "sunnah pagi"
+   ],
+   "id": "ep050-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "23:25",
+   "judul_hook": "Seruan Golongan yang Sangat Busuk",
+   "narasi_hook": "Mengapa Rasulullah ﷺ begitu membenci seruan fanatisme kelompok?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Di dekat sumur Al-Muraisi', terjadi perselisihan sepele antara seorang sahabat Muhajirin dan seorang sahabat Anshar saat mengambil air. Perselisihan tersebut membesar ketika salah seorang berteriak memanggil kaum Anshar dan yang lain memanggil kaum Muhajirin.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Mendengar seruan yang berpotensi memecah belah itu, Rasulullah ﷺ langsung menegur dengan tegas. Beliau memerintahkan mereka meninggalkan fanatisme golongan semacam itu karena merupakan seruan jahiliyah yang amat busuk.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "دَعُوهَا فَإِنَّهَا مُنْتِنَةٌ",
+    "terjemah": "Tinggalkanlah seruan itu, sesungguhnya ia adalah seruan yang busuk!",
+    "sumber": "HR. Bukhari no. 4905",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Jauhi fanatisme kelompok dan kesukuan karena dapat merusak persaudaraan dan memicu kehancuran bersama.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "ukhuwah",
+    "persatuan",
+    "anti fanatisme"
+   ],
+   "id": "ep050-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "27:45",
+   "judul_hook": "Pembelaan dari Langit untuk Pemuda",
+   "narasi_hook": "Bagaimana Allah membuktikan kejujuran seorang pemuda yang difitnah?",
+   "latar_hook": "langit",
+   "adegan": [
+    {
+     "narasi": "Zaid bin Arqam radhiyallahu 'anhu mendengar gembong munafik Abdullah bin Ubay menghasut pengikutnya untuk menghentikan sedekah kepada kaum Muhajirin dan mengancam mengusir mereka dari Madinah. Zaid pun melaporkan ucapan berbahaya ini kepada Rasulullah ﷺ.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Namun sang gembong munafik bersumpah palsu membantah tuduhan itu, sehingga Zaid dicela dan dianggap pendusta oleh kaumnya. Kesedihan Zaid terjawab ketika Allah menurunkan Surah Al-Munafiqun untuk membenarkan ucapannya dari atas langit.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "يَقُولُونَ لَئِنْ رَجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ",
+    "terjemah": "Mereka berkata, 'Sungguh jika kita kembali ke Madinah, orang yang kuat benar-benar akan mengusir orang yang lemah dari sana.'",
+    "sumber": "QS. Al-Munafiqun: 8",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Tetaplah berani berkata jujur karena Allah pasti membela orang yang berada di atas kebenaran.",
+   "latar_faedah": "langit",
+   "tema": [
+    "kejujuran",
+    "al-munafiqun",
+    "pertolongan allah"
+   ],
+   "id": "ep050-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "37:15",
+   "judul_hook": "Cara Nabi Menghibur Sahabat Berduka",
+   "narasi_hook": "Bagaimana cara Rasulullah ﷺ menghibur seorang sahabat yang terluka?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Setelah dituduh berdusta oleh gembong munafik, Zaid bin Arqam radhiyallahu 'anhu mengurung diri di rumah dengan kesedihan yang amat dalam. Kaumnya sendiri mencelanya karena dianggap mencari perkara dengan tokoh munafik yang berpengaruh tersebut.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Ketika Zaid sedang berjalan tertunduk lesu, Rasulullah ﷺ menghampirinya, memijit telinganya dengan penuh kasih sayang, lalu tersenyum hangat kepadanya. Zaid merasa senyuman kasih sayang Nabi ﷺ itu jauh lebih berharga daripada kehidupan dunia yang fana.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِنَّ اللَّهَ عَزَّ وَجَلَّ قَدْ صَدَّقَكَ",
+    "terjemah": "Sesungguhnya Allah 'Azza wa Jalla telah membenarkan ucapanmu, wahai Zaid.",
+    "sumber": "HR. At-Tirmidzi no. 3312",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Hibur dan kuatkan saudaramu yang sedang terpuruk dengan senyuman serta perhatian yang tulus.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "empati",
+    "akhlak nabi",
+    "menghibur sesama"
+   ],
+   "id": "ep050-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "40:40",
+   "judul_hook": "Dilema Bakti dan Pembelaan Agama",
+   "narasi_hook": "Bagaimana sikap seorang sahabat ketika ayahnya sendiri berkhianat?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Abdullah bin Abdullah bin Ubay radhiyallahu 'anhu adalah sahabat mulia yang sangat berbakti kepada ayahnya, sang gembong munafik. Begitu mendengar kabar kemunafikan ayahnya, ia mendatangi Rasulullah ﷺ dan menawarkan diri untuk mengeksekusi ayahnya sendiri demi menjaga akidah.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Rasulullah ﷺ menolak niat itu dan memilih memperlakukan ayahnya dengan lembut selama masih hidup di Madinah. Di pintu gerbang Madinah, Abdullah menghadang ayahnya dan menegaskan bahwa Rasulullah ﷺ adalah sosok yang paling mulia.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "بَلْ نَتَرَفَّقُ بِهِ وَنُحْسِنُ صُحْبَتَهُ مَا بَقِيَ مَعَنَا",
+    "terjemah": "Bahkan sebaliknya, kita bersikap lembut kepadanya dan memperlakukannya dengan baik selama ia masih hidup bersama kita.",
+    "sumber": "Sirah Ibnu Hisyam",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Dahulukan loyalitas iman kepada Allah dan Rasul-Nya tanpa mengabaikan bakti kepada orang tua.",
+   "latar_faedah": "masjid",
+   "tema": [
+    "loyalitas iman",
+    "birrul walidain",
+    "kebijaksanaan"
+   ],
+   "id": "ep050-08",
+   "status": "Belum"
+  }
+ ]
+}
