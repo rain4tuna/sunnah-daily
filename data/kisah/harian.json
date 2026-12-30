@@ -11525,6 +11525,138 @@
    "fb": "https://www.facebook.com/reel/2143164926330395",
    "yt": "https://youtube.com/shorts/rU5wciZiIHo",
    "waktu_posting": "2026-12-30T04:56:34"
+  },
+  {
+   "judul_hook": "Jangan Menguap Sembarangan, Ini Bahayanya!",
+   "narasi_hook": "Pernahkah kamu refleks menguap lebar-lebar tanpa menutup mulut sama sekali?",
+   "adegan": [
+    {
+     "narasi": "Dalam Islam, saat rasa kantuk datang dan kamu hendak menguap, sunnahnya adalah menahannya semampu kita terlebih dahulu."
+    },
+    {
+     "narasi": "Kalau tetap tidak tertahan, segeralah tutup mulutmu menggunakan tangan, baik saat sedang santai maupun ketika shalat."
+    },
+    {
+     "narasi": "Rasulullah ﷺ mengingatkan bahwa jika kita membiarkan mulut terbuka saat menguap, setan akan masuk ke dalamnya."
+    },
+    {
+     "narasi": "Menjalankan adab sederhana ini bukan hanya sopan, tapi juga menjaga diri kita dari tipu daya setan."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِذَا تَثَاوَبَ أَحَدُكُمْ فَلْيُمْسِكْ بِيَدِهِ عَلَى فِيهِ، فَإِنَّ الشَّيْطَانَ يَدْخُلُ",
+    "terjemah": "Apabila salah seorang di antara kalian menguap, hendaklah ia meletakkan tangan pada mulutnya, karena sesungguhnya setan akan masuk.",
+    "sumber": "HR. Muslim no. 2995",
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/muslim:2995a"
+   },
+   "faedah": "Mulai sekarang, yuk biasakan menahan dan menutup mulut setiap kali kamu menguap!",
+   "tema": [
+    "adab menguap",
+    "sunnah harian",
+    "waspada setan"
+   ],
+   "alasan": "Dalil bersumber dari hadits shahih riwayat Imam Muslim no. 2995 tentang anjuran menahan dan menutup mulut saat menguap.",
+   "sumber_riset": [],
+   "id": "h095",
+   "topik": "Menguap ditahan dan menutup mulut",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu refleks menguap lebar-lebar tanpa menutup mulut sama sekali?",
+     "ikon": [
+      "jam"
+     ],
+     "ilustrasi": "kota_malam",
+     "tokoh": "panik",
+     "stiker": [
+      "clock",
+      "night sky"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat rasa kantuk datang dan hendak menguap, sunnahnya tahan semampu kita terlebih dahulu.",
+      "label": "Tahan Sebisanya Dahulu",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "lentera",
+      "tokoh": "berdiri",
+      "stiker": [
+       "lantern",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Bila tidak tertahan, segeralah tutup mulut memakai tangan, baik saat santai maupun shalat.",
+      "label": "Tutup Menggunakan Tangan",
+      "ikon": [
+       "sajadah"
+      ],
+      "ilustrasi": "masjid",
+      "tokoh": "berdiri",
+      "stiker": [
+       "prayer rug",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ mengingatkan, jika mulut dibiarkan terbuka saat menguap, setan akan masuk ke dalamnya.",
+      "label": "Peringatan Dari Nabi",
+      "ikon": [
+       "kitab"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "book",
+       "storm clouds"
+      ]
+     },
+     {
+      "narasi": "Adab sederhana ini bukan sekadar sopan, melainkan pelindung diri dari tipu daya setan.",
+      "label": "Penjaga Dari Tipu Daya",
+      "ikon": [
+       "kunci"
+      ],
+      "ilustrasi": "hati",
+      "tokoh": "takut",
+      "stiker": [
+       "key",
+       "door"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mulai sekarang, biasakan selalu menahan dan menutup mulut setiap kali kamu menguap.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berdiri",
+     "stiker": [
+      "sunlight",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jangan biarkan mulut terbuka sembarangan saat menguap. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dhkn5L6TIoo/",
+   "fb": "https://www.facebook.com/reel/1531540282170685",
+   "yt": "https://youtube.com/shorts/YuwwN7vsqn0",
+   "waktu_posting": "2026-12-30T12:13:04"
   }
  ]
 }
