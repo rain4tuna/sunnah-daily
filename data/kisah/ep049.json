@@ -754,11 +754,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "",
-    "terjemah": "Seluruh orang makan sampai kenyang dan keluar bergantian. Anas berkata: 'Aku tidak tahu apakah makanan itu lebih banyak saat kuletakkan atau saat kuangkat.'",
-    "sumber": "HR. Al-Bukhari no. 4793 & Muslim no. 1428",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "arab": "...فَأَكَلُوا حَتَّى شَبِعُوا، قَالَ: فَخَرَجَتْ طَائِفَةٌ وَدَخَلَتْ طَائِفَةٌ حَتَّى أَكَلُوا كُلُّهُمْ، فَقَالَ لِي: «يَا أَنَسُ، ارْفَعْ»، قَالَ: فَرَفَعْتُ، فَمَا أَدْرِي حِينَ وَضَعْتُ كَانَ أَكْثَرَ أَمْ حِينَ رَفَعْتُ...",
+    "terjemah": "...Maka mereka makan sampai kenyang. Satu kelompok keluar dan kelompok lain masuk sampai semuanya makan. Lalu beliau bersabda kepadaku: 'Wahai Anas, angkatlah!' Aku pun mengangkatnya, dan aku tidak tahu apakah makanan itu lebih banyak saat kuletakkan ataukah saat kuangkat.",
+    "sumber": "HR. Muslim no. 1428",
+    "derajat": "shahih",
+    "penilai": "Imam Muslim",
+    "rujukan": "https://sunnah.com/muslim:1428g"
    },
    "faedah": "Keberkahan makanan lahir dari niat berbagi dan ketaatan kepada Rasulullah ﷺ.",
    "latar_faedah": "lentera",
@@ -768,7 +769,91 @@
     "berkah makanan"
    ],
    "id": "ep049-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah ini sahih riwayatnya. Redaksi persis perkataan Anas radhiyallahu 'anhu tersebut ada di HR. Muslim no. 1428. Asal kisah pengiriman hidangan hais ini juga diriwayatkan oleh Al-Bukhari no. 5163 (namun tanpa kalimat penutup 'aku tidak tahu...'). Adapun Al-Bukhari no. 4793 adalah riwayat walimah Zainab berupa roti dan daging yang berkaitan dengan asbabun nuzul ayat hijab. Catatan kecil bahan hais pada riwayat Bukhari no. 5163 disebutkan berupa kurma, samin, dan keju kering (aqith), bukan tepung gandum.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjLhibWXHS4GSAZHFqwXPeqB-KOepUDK-F0Of4lfoiiA7VURQcj_zDCg6L7_68DxDrI6D5AhVidjHNadsFWH48sh_8niZL_ka6M64m3KAgBscO",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiJad5Ztvej0DzVph-WLbGY0ta1nYxqA4-a8d_28dMhJxI0ghlesg_lzrsOYwqfYwDYaCy_rMbv6DD9DA6nnGknWGHOlCOiEN_umn8Mkm39KqPgyRi",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqIDeawDrY3UkNxxiiYVEh7Oj_h96GLMcnm2f0Wagpxv8RUEC1W7gqUjKipW0Gtl1nTD4AUwxDugdgu0KiPgXyYJzHZ9k9kX-HKa8MdoDYewSfD1a6",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiJad5Ztvej0DzVph-WLbGY0ta1nYxqA4-a8d_28dMhJxI0ghlesg_lzrsOYwqfYwDYaCy_rMbv6DD9DA6nnGknWGHOlCOiEN_umn8Mkm39KqPgyRi"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana mungkin sepiring kecil makanan bisa mengenyangkan tiga ratus orang sekaligus?",
+     "ikon": [
+      "piring"
+     ],
+     "ilustrasi": "hidangan",
+     "stiker": [
+      "plate",
+      "food"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat pernikahan Rasulullah ﷺ dengan Zainab, Ummu Sulaim mengirimkan sepiring kecil hais, olahan kurma dan tepung gandum.",
+      "label": "Sepiring Kecil Makanan Hais",
+      "ikon": [
+       "piring",
+       "kurma"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "plate",
+       "dates"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ lalu meminta Anas mengundang para sahabat, hingga tiga ratus orang berkumpul di masjid dan bilik beliau.",
+      "label": "Tiga Ratus Tamu Berkumpul",
+      "ikon": [
+       "masjid",
+       "pintu"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "mosque",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Lewat mukjizat keberkahan Nabi ﷺ, para tamu makan bergantian dalam kelompok sepuluh orang sampai kenyang tanpa makanan itu berkurang.",
+      "label": "Mukjizat Keberkahan Makanan",
+      "ikon": [
+       "cahaya",
+       "piring"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "plate",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Keberkahan makanan hadir saat kita tulus berbagi dan taat kepada sunnah Rasulullah ﷺ.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar menjadi pengingat kebaikan",
+     "narasi": "Simpan agar menjadi pengingat kebaikan. Niat berbagi selalu melipatgandakan kecukupan kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhlXyvSs_j7/",
+   "fb": "https://www.facebook.com/reel/1531402005537063",
+   "yt": "https://youtube.com/shorts/_Ez7fw2lOW8",
+   "waktu_posting": "2026-12-30T19:11:30"
   },
   {
    "menit": "37:15",
