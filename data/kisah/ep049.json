@@ -400,11 +400,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَإِذْ تَقُولُ لِلَّذِي أَنْعَمَ اللَّهُ عَلَيْهِ وَأَنْعَمْتَ عَلَيْهِ أَمْسِكْ عَلَيْكَ زَوْجَكَ وَاتَّقِ اللَّهَ وَتُخْفِي فِي نَفْسِكَ مَا اللَّهُ مُبْدِيهِ",
-    "terjemah": "Dan (ingatlah), ketika engkau berkata kepada orang yang telah diberi nikmat oleh Allah dan engkau juga telah memberi nikmat kepadanya: 'Pertahankanlah terus istrimu dan bertakwalah kepada Allah', sedang engkau menyembunyikan di dalam hatimu apa yang akan dinyatakan oleh Allah.",
+    "arab": "وَإِذْ تَقُولُ لِلَّذِي أَنْعَمَ اللَّهُ عَلَيْهِ وَأَنْعَمْتَ عَلَيْهِ أَمْسِكْ عَلَيْكَ زَوْجَكَ وَاتَّقِ اللَّهَ وَتُخْفِي فِي نَفْسِكَ مَا اللَّهُ مُبْدِيهِ...",
+    "terjemah": "Dan (ingatlah), ketika engkau (Nabi Muhammad) berkata kepada orang yang telah diberi nikmat oleh Allah dan engkau (juga) telah memberi nikmat kepadanya, 'Pertahankanlah terus istrimu dan bertakwalah kepada Allah,' sedang engkau menyembunyikan di dalam hatimu apa yang akan dinyatakan oleh Allah...",
     "sumber": "QS. Al-Ahzab: 37",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/sura/33/37"
    },
    "faedah": "Nasihat kebaikan harus selalu dikedepankan walau takdir memiliki rencana tersendiri.",
    "latar_faedah": "lentera",
@@ -414,7 +415,88 @@
     "zaid bin haritsah"
    ],
    "id": "ep049-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "https://id.wikipedia.org/wiki/Zaid_bin_Haritsah"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa Nabi ﷺ sempat menahan perceraian Zaid, padahal takdir sudah tertulis?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "heart",
+      "lantern"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Pernikahan Zaid bin Haritsah dan Zainab binti Jahsy diliputi ketidakcocokan karena perbedaan karakter serta martabat.",
+      "label": "Ketidakcocokan dalam Rumah Tangga",
+      "ikon": [
+       "rumah"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "house",
+       "home"
+      ]
+     },
+     {
+      "narasi": "Zaid berkali-kali berniat menceraikan istrinya, namun Rasulullah ﷺ selalu menasihati agar bertakwa dan mempertahankannya.",
+      "label": "Nasihat Menahan Perceraian",
+      "ikon": [
+       "pintu",
+       "timbangan"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "scale"
+      ]
+     },
+     {
+      "narasi": "Padahal Allah telah mewahyukan, kelak Nabi ﷺ yang akan menikahi Zainab demi menghapus tradisi jahiliah anak angkat.",
+      "label": "Hikmah Wahyu dari Langit",
+      "ikon": [
+       "quran",
+       "cahaya"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Nasihat kebaikan tetap harus kita kedepankan, meski takdir Allah menyimpan ketetapan tersendiri.",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "star",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini.",
+     "narasi": "Simpan video penuh hikmah ini untuk merenungi indahnya ketetapan Nabi ﷺ. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhkSLjQq13I/",
+   "fb": "https://www.facebook.com/reel/1872166643982860",
+   "yt": "https://youtube.com/shorts/0DM4r8cVJWI",
+   "waktu_posting": "2026-12-30T09:03:10"
   },
   {
    "menit": "23:15",

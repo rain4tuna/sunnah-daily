@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 409 video. Waktu dalam WIB, terbaru di atas.
+Total: 410 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 30 Dec 2026 16.03 | ep049-04 | Di Balik Nasihat Menahan Perceraian | QS. Al-Ahzab: 37 | [IG](https://www.instagram.com/reel/DhkSLjQq13I/) · [YouTube](https://youtube.com/shorts/0DM4r8cVJWI) · [FB](https://www.facebook.com/reel/1872166643982860) |
 | 30 Dec 2026 11.56 | h094 | Rahasia Kecil Saat Memakai Baju | HR. Abu Daud no. 4141 (shahih) | [IG](https://www.instagram.com/reel/Dhj1-basusE/) · [YouTube](https://youtube.com/shorts/rU5wciZiIHo) · [FB](https://www.facebook.com/reel/2143164926330395) |
 | 30 Dec 2026 10.00 | ep049-03 | Saat Bangsawan Quraisy Melepas Gengsi | QS. Al-Ahzab: 36 | [IG](https://www.instagram.com/reel/DhjotzwB7bn/) · [YouTube](https://youtube.com/shorts/zDkIpOi04FM) · [FB](https://www.facebook.com/reel/1901569914470657) |
 | 30 Dec 2026 05.51 | ep049-02 | Akhir Panggilan Zaid bin Muhammad | QS. Al-Ahzab: 5 | [IG](https://www.instagram.com/reel/DhjML6vBpKk/) · [YouTube](https://youtube.com/shorts/JOpA0SzGvUY) · [FB](https://www.facebook.com/reel/1209851044958469) |
