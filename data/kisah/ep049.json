@@ -284,11 +284,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَمَا كَانَ لِمُؤْمِنٍ وَلَا مُؤْمِنَةٍ إِذَا قَضَى اللَّهُ وَرَسُولُهُ أَمْرًا أَن يَكُونَ لَهُمُ الْخِيَرَةُ مِنْ أَمْرِهِمْ",
-    "terjemah": "Dan tidaklah pantas bagi laki-laki yang mukmin dan perempuan yang mukmin, apabila Allah dan Rasul-Nya telah menetapkan suatu ketetapan, akan ada pilihan yang lain bagi mereka tentang urusan mereka.",
+    "arab": "وَمَا كَانَ لِمُؤْمِنٍ وَلَا مُؤْمِنَةٍ إِذَا قَضَى اللَّهُ وَرَسُولُهُ أَمْرًا أَن يَكُونَ لَهُمُ الْخِيَرَةُ مِنْ أَمْرِهِمْ...",
+    "terjemah": "Dan tidak pantas bagi laki-laki yang mukmin dan perempuan yang mukmin, apabila Allah dan Rasul-Nya telah menetapkan suatu ketetapan, akan ada pilihan (yang lain) bagi mereka tentang urusan mereka...",
     "sumber": "QS. Al-Ahzab: 36",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/33?from=36&to=36"
    },
    "faedah": "Tundukkan ego dan gengsi pribadi di hadapan ketetapan Allah dan Rasul-Nya.",
    "latar_faedah": "lentera",
@@ -298,7 +299,85 @@
     "pernikahan"
    ],
    "id": "ep049-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Sanggupkah kita tetap tunduk patuh saat gengsi dan kehormatan diri diuji?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Zainab binti Jahsy radhiyallahu 'anha adalah wanita bangsawan Quraisy sekaligus sepupu kandung Rasulullah ﷺ.",
+      "label": "Bangsawan Mulia Quraisy",
+      "ikon": [
+       "bintang"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "city",
+       "star"
+      ]
+     },
+     {
+      "narasi": "Ketika Rasulullah ﷺ melamarnya untuk Zaid bin Haritsah radhiyallahu 'anhu, seorang bekas budak, Zainab sempat menolak karena derajat nasabnya.",
+      "label": "Lamaran Penuh Ujian",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "scale"
+      ]
+     },
+     {
+      "narasi": "Namun saat turun teguran wahyu agar seorang mukmin tidak memilih pilihan lain di hadapan ketetapan Allah dan Rasul-Nya, Zainab langsung tunduk tanpa ragu.",
+      "label": "Tunduk Pada Ketetapan Allah",
+      "ikon": [
+       "quran",
+       "cahaya"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tundukkan ego dan gengsi pribadi kita seutuhnya di hadapan ketetapan Allah dan Rasul-Nya.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini pengingat diri",
+     "narasi": "Simpan video ini pengingat diri. Mari buang gengsi di hadapan syariat. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhjotzwB7bn/",
+   "fb": "https://www.facebook.com/reel/1901569914470657",
+   "yt": "https://youtube.com/shorts/zDkIpOi04FM",
+   "waktu_posting": "2026-12-30T03:00:54"
   },
   {
    "menit": "17:17",
