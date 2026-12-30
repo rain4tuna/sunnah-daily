@@ -637,11 +637,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "فَلَمَّا قَضَىٰ زَيْدٌ مِّنْهَا وَطَرًا زَوَّجْنَاكَهَا لِكَيْ لَا يَكُونَ عَلَى الْمُؤْمِنِينَ حَرَجٌ فِي أَزْوَاجِ أَدْعِيَائِهِمْ",
-    "terjemah": "Maka tatkala Zaid telah mengakhiri keperluan terhadap istrinya (menceraikannya), Kami kawinkan engkau dengan dia supaya tidak ada keberatan bagi orang mukmin untuk (mengawini) istri-istri anak-anak angkat mereka.",
+    "arab": "...فَلَمَّا قَضَىٰ زَيْدٌ مِّنْهَا وَطَرًا زَوَّجْنَاكَهَا لِكَيْ لَا يَكُونَ عَلَى الْمُؤْمِنِينَ حَرَجٌ فِي أَزْوَاجِ أَدْعِيَائِهِمْ إِذَا قَضَوْا مِنْهُنَّ وَطَرًا ۚ وَكَانَ أَمْرُ اللَّهِ مَفْعُولًا",
+    "terjemah": "...Ketika Zaid telah mengakhiri keperluannya terhadap istrinya (menceraikannya), Kami nikahkan engkau dengan dia agar tidak ada keberatan bagi orang mukmin untuk (menikahi) istri-istri anak-anak angkat mereka, apabila mereka telah mengakhiri keperluannya terhadap istrinya itu. Ketetapan Allah itu pasti terlaksana.",
     "sumber": "QS. Al-Ahzab: 37",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/33?from=37&to=37"
    },
    "faedah": "Takdir Allah selalu memberikan ganti terbaik bagi orang-orang yang bersabar.",
    "latar_faedah": "langit",
@@ -651,7 +652,86 @@
     "takdir allah"
    ],
    "id": "ep049-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Siapakah wanita mulia yang dinikahkan langsung oleh Allah dari atas langit ketujuh?",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "sky",
+      "star",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat Zainab binti Jahsy sedang shalat istikharah, turunlah wahyu agung.",
+      "label": "Turunnya Wahyu Mulia",
+      "ikon": [
+       "sajadah",
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer mat",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Allah Ta'ala sendiri yang menikahkannya dengan Rasulullah ﷺ tanpa wali manusia, demi menghapus hukum tabanni.",
+      "label": "Ketetapan Langit Ketujuh",
+      "ikon": [
+       "quran"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "quran",
+       "sky"
+      ]
+     },
+     {
+      "narasi": "Zainab pun berbangga bahwa istri-istri Nabi ﷺ lainnya dinikahkan keluarga mereka, sedangkan ia dinikahkan langsung oleh Allah.",
+      "label": "Kemuliaan Zainab",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "home",
+       "heart"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Yakinlah, takdir Allah selalu menghadirkan ganti yang jauh lebih indah bagi hamba yang bersabar.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini",
+     "narasi": "Simpan video penuh hikmah ini untuk merenungi keagungan takdir-Nya. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhlJcZOBnnP/",
+   "fb": "https://www.facebook.com/reel/1073812812407564",
+   "yt": "https://youtube.com/shorts/BYltiFA7bT0",
+   "waktu_posting": "2026-12-30T17:06:13"
   },
   {
    "menit": "32:20",
