@@ -876,11 +876,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "فَإِذَا طَعِمْتُمْ فَانتَشِرُوا وَلَا مُسْتَأْنِسِينَ لِحَدِيثٍ ۚ إِنَّ ذَٰلِكُمْ كَانَ يُؤْذِي النَّبِيَّ فَيَسْتَحْيِي مِنكُمْ",
-    "terjemah": "Tetapi apabila kamu diundang maka masuklah dan apabila kamu selesai makan, keluarlah kamu tanpa asyik memperpanjang percakapan. Sesungguhnya yang demikian itu akan mengganggu Nabi lalu Nabi malu kepadamu.",
+    "arab": "...وَلَٰكِنْ إِذَا دُعِيتُمْ فَادْخُلُوا فَإِذَا طَعِمْتُمْ فَانْتَشِرُوا وَلَا مُسْتَأْنِسِينَ لِحَدِيثٍ ۚ إِنَّ ذَٰلِكُمْ كَانَ يُؤْذِي النَّبِيَّ فَيَسْتَحْيِي مِنْكُمْ...",
+    "terjemah": "...Tetapi, apabila kamu diundang, masuklah dan apabila kamu selesai makan, berpencarlah (keluarlah) tanpa asyik memperpanjang percakapan. Sesungguhnya yang demikian itu mengganggu Nabi, lalu dia malu kepadamu...",
     "sumber": "QS. Al-Ahzab: 53",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/33?from=53&to=53"
    },
    "faedah": "Jaga adab bertamu dan pahami privasi tuan rumah dengan penuh tenggang rasa.",
    "latar_faedah": "lentera",
@@ -890,7 +891,97 @@
     "akhlak islami"
    ],
    "id": "ep049-08",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah asbabun nuzul ini sahih dan diriwayatkan dalam Shahih al-Bukhari (no. 4791) dan Shahih Muslim (no. 1428). Hanya ada sedikit salah redaksi pada kalimat 'Zainab duduk membelakangi dinding'. Dalam teks hadits lafaznya adalah 'مولية وجهها إلى الحائط', yang artinya Zainab memalingkan/menghadapkan wajahnya ke arah dinding (sehingga membelakangi para tamu) karena rasa malu.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoYIFRZzt9RlhY5jbQcIcge8G2iOpEOSlaV1ZJ0K5DsNLL54lj3zHR6Oa_D8JgoGPuc0VHnllFajVv6cCK0Xwl-xfSxYPxjUP2eiSNk-nL51q8rLpl5Tcc2fbjYEVQCgsejkSKrpYtAJZUOh4fHjbFlaRYw5r6_tgkOs-zDHvSah1Pt0Dct904neG189CyX71cSO8BQBs30hBeICYZlYtnz6Cudx9BePq__W_G1IKNyoKBJV4guNZRCwYWghKZ3rMa1zub6UqaTctsLyQ7_ENTP_6vPMwLXwxErD_WTVb1BC5HcqmjjduyMdoVARBjd_zkJ_n_RW1Fo9vm6h2QraL_rJd-WQI0CAXKr7GblF1E7bery6bhmJWsj-LoxSJOKttHA3SLWdpxAAVZG-uEekbvPzu4JSQwIIViALDD5qRy3OohgSHjRV0qoqefOXvbKKAg4MenLoTgF2f_wvgGzscHCCz54cKI3GnppaEL44z7VXqVVR52EaUTDMQ1hQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQEtCtIsDM9Gl5xti33vD5An1Ps6xYH8VIy2UoJAc3kdD0X4A4eBmeCQPy2E7V5Pg0o_u-DJJr0Ml2ZtOh1alBz6me7Hq8e_xyUT7b2VczPFs7XtGP5d7AwkbiGNwYa38kP5KBCguSwP2mz8c=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoYIFRZzt9RlhY5jbQcIcge8G2iOpEOSlaV1ZJ0K5DsNLL54lj3zHR6Oa_D8JgoGPuc0VHnllFajVv6cCK0Xwl-xfSxYPxjUP2eiSNk-nL51q8rLpl5Tcc2fbjYEVQCgsejkSKrpYtAJZUOh4fHjbFlaRYw5r6_tgkOs-zDHvSah1Pt0Dct904neG189CyX71cSO8BQBs30hBeICYZlYtnz6Cudx9BePq__W_G1IKNyoKBJV4guNZRCwYWghKZ3rMa1zub6UqaTctsLyQ7_ENTP_6vPMwLXwxErD_WTVb1BC5HcqmjjduyMdoVARBjd_zkJ_n_RW1Fo9vm6h2QraL_rJd-WQI0CAXKr7GblF1E7bery6bhmJWsj-LoxSJOKttHA3SLWdpxAAVZG-uEekbvPzu4JSQwIIViALDD5qRy3OohgSHjRV0qoqefOXvbKKAg4MenLoTgF2f_wvgGzscHCCz54cKI3GnppaEL44z7VXqVVR52EaUTDMQ1hQ==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxkx85j7RHVelZGiEHIsbM9sqdT4EYGjafiOUWuvkbGqpzTwy7sDUgMEh5-ZGJSyr5buy2j2mNExSfKWdx_RWxQD3Utt1FJjY_wYDNPoWuyjIbeBxR1qO79aF0mweX5uLO2772"
+    ]
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Pernahkah kamu bertamu hingga lupa waktu dan membuat tuan rumah merasa sungkan?",
+     "ikon": [
+      "pintu"
+     ],
+     "ilustrasi": "pintu",
+     "stiker": [
+      "door",
+      "house",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Usai santap walimah pernikahan Zainab radhiyallahu 'anha, sebagian besar tamu pulang, namun beberapa orang masih asyik mengobrol di dalam rumah Nabi ﷺ.",
+      "label": "Tamu Asyik Mengobrol",
+      "ikon": [
+       "piring",
+       "rumah"
+      ],
+      "ilustrasi": "hidangan",
+      "stiker": [
+       "plate",
+       "food",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ merasa sungkan lalu keluar masuk rumah memberi isyarat, sementara Zainab duduk membelakangi dinding karena malu.",
+      "label": "Isyarat Penuh Kesantunan",
+      "ikon": [
+       "pintu",
+       "lentera"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "door",
+       "wall",
+       "lamp"
+      ]
+     },
+     {
+      "narasi": "Begitu mereka pamit, turunlah ayat hijab yang mengajarkan adab bertamu agar tidak memberatkan tuan rumah dan menjaga kehormatan mukminah.",
+      "label": "Turunnya Adab Bertamu",
+      "ikon": [
+       "quran",
+       "cahaya"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "quran",
+       "light",
+       "home"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jaga adab saat bertamu dan pahami privasi tuan rumah dengan penuh tenggang rasa.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "tokoh": "berdiri",
+     "stiker": [
+      "heart",
+      "house"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan, supaya kita selalu peka menghargai waktu tuan rumah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhljVjsyGiX/",
+   "fb": "https://www.facebook.com/reel/1575404491312749",
+   "yt": "https://youtube.com/shorts/crL61R9vHuE",
+   "waktu_posting": "2026-12-30T20:52:26"
   }
  ]
 }

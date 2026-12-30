@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 414 video. Waktu dalam WIB, terbaru di atas.
+Total: 415 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 31 Dec 2026 03.52 | ep049-08 | Tamu Mengobrol Hingga Larut Malam | QS. Al-Ahzab: 53 | [IG](https://www.instagram.com/reel/DhljVjsyGiX/) · [YouTube](https://youtube.com/shorts/crL61R9vHuE) · [FB](https://www.facebook.com/reel/1575404491312749) |
 | 31 Dec 2026 02.11 | ep049-07 | Sepiring Hais Mengenyangkan Ratusan Tamu | HR. Muslim no. 1428 (shahih) | [IG](https://www.instagram.com/reel/DhlXyvSs_j7/) · [YouTube](https://youtube.com/shorts/_Ez7fw2lOW8) · [FB](https://www.facebook.com/reel/1531402005537063) |
 | 31 Dec 2026 00.06 | ep049-06 | Pernikahan Langsung dari Atas Langit | QS. Al-Ahzab: 37 | [IG](https://www.instagram.com/reel/DhlJcZOBnnP/) · [YouTube](https://youtube.com/shorts/BYltiFA7bT0) · [FB](https://www.facebook.com/reel/1073812812407564) |
 | 30 Dec 2026 21.22 | ep049-05 | Meminang Mantan Istri untuk Nabi | HR. Muslim no. 1428 (shahih) | [IG](https://www.instagram.com/reel/Dhk2w25t1Kv/) · [YouTube](https://youtube.com/shorts/0XEjzX-5V5k) · [FB](https://www.facebook.com/reel/1161552309829251) |
