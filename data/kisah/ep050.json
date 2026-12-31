@@ -307,11 +307,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "سُبْحَانَ اللهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
-    "terjemah": "Maha Suci Allah dan segala puji bagi-Nya, sebanyak bilangan makhluk-Nya, menurut kerelaan diri-Nya, seberat timbangan 'Arsy-Nya, dan sebanyak tinta kalimat-kalimat-Nya.",
+    "arab": "«لَقَدْ قُلْتُ بَعْدَكِ أَرْبَعَ كَلِمَاتٍ ثَلَاثَ مَرَّاتٍ، لَوْ وُزِنَتْ بِمَا قُلْتِ مُنْذُ الْيَوْمِ لَوَزَنَتْهُنَّ: سُبْحَانَ اللهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ»",
+    "terjemah": "Sungguh, aku telah mengucapkan setelah (meninggalkan)mu empat kalimat sebanyak tiga kali; sekiranya ditimbang dengan apa yang engkau baca sejak tadi pagi, niscaya akan menandinginya: 'Maha Suci Allah dan segala puji bagi-Nya, sebanyak bilangan ciptaan-Nya, menurut keridaan diri-Nya, seberat timbangan 'Arsy-Nya, dan sebanyak tinta kalimat-kalimat-Nya.'",
     "sumber": "HR. Muslim no. 2726",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "",
+    "rujukan": "https://sunnah.com/muslim:2726a"
    },
    "faedah": "Rutinkan dzikir pagi yang diajarkan Rasulullah ﷺ karena praktis namun berlipat ganda pahalanya.",
    "latar_faedah": "kitab",
@@ -321,7 +322,90 @@
     "sunnah pagi"
    ],
    "id": "ep050-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Adakah dzikir singkat yang mampu menandingi pahala ibadah berjam-jam?",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "clock",
+      "scale"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Selepas Subuh, Rasulullah ﷺ keluar rumah dan meninggalkan Juwairiyah yang tekun berdzikir di tempat shalatnya.",
+      "label": "Dzikir Sejak Waktu Subuh",
+      "ikon": [
+       "sajadah",
+       "pintu"
+      ],
+      "ilustrasi": "waktu_subuh",
+      "stiker": [
+       "prayer rug",
+       "door",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Saat Nabi ﷺ kembali pada waktu Dhuha, beliau mendapati sang istri masih duduk berdzikir tanpa henti.",
+      "label": "Berdzikir Hingga Dhuha",
+      "ikon": [
+       "matahari",
+       "tasbih"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sun",
+       "prayer beads",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Beliau lantas mengajarkan empat kalimat tasbih yang dibaca tiga kali, dengan timbangan pahala setara dzikir berjam-jam itu.",
+      "label": "Empat Kalimat Berpahala Setara",
+      "ikon": [
+       "timbangan",
+       "cahaya"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "scale",
+       "light",
+       "scroll"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Rutinkan dzikir pagi yang diajarkan Rasulullah ﷺ karena sangat praktis namun berlipat ganda pahalanya.",
+     "ikon": [
+      "matahari"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "morning sun",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Raih pahala berlimpah lewat amalan ringkas setiap pagi. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/Dhm2pk4B0hY/",
+   "fb": "https://www.facebook.com/reel/2124130574960392",
+   "yt": "https://youtube.com/shorts/Y8vrLj9fgPA",
+   "waktu_posting": "2026-12-31T09:00:18"
   },
   {
    "menit": "23:25",
