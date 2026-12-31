@@ -1,0 +1,391 @@
+{
+ "episode": 51,
+ "judul": "Sirah Nabawiyah #51 - Perang Khandaq-1",
+ "url": "https://www.youtube.com/watch?v=fQayBgkLs7Y",
+ "kisah": [
+  {
+   "menit": "02:20",
+   "judul_hook": "Rela Puji Kesyirikan Demi Memusuhi",
+   "narasi_hook": "Tahukah Anda betapa bahayanya kebencian yang membutakan hati nurani?",
+   "latar_hook": "kitab",
+   "adegan": [
+    {
+     "narasi": "Setelah diusir dari Madinah, tokoh-tokoh Yahudi Bani Nadhir mendatangi kaum musyrikin Quraisy di Makkah untuk memprovokasi mereka menyerang Rasulullah ﷺ.",
+     "latar": "kafilah"
+    },
+    {
+     "narasi": "Ketika kaum Quraisy bertanya agama mana yang lebih benar, orang Yahudi justru memuji penyembahan berhala mereka dibanding tauhid Nabi ﷺ.",
+     "latar": "kabah"
+    },
+    {
+     "narasi": "Allah Subhanahu wa Ta'ala pun menurunkan ayat yang mengecam dusta mereka yang menghalalkan segala cara demi melampiaskan permusuhan.",
+     "latar": "kitab"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "أَلَمْ تَرَ إِلَى الَّذِينَ أُوتُوا نَصِيبًا مِّنَ الْكِتَابِ يُؤْمِنُونَ بِالْجِبْتِ وَالطَّاغُوتِ وَيَقُولُونَ لِلَّذِينَ كَفَرُوا هَٰؤُلَاءِ أَهْدَىٰ مِنَ الَّذِينَ آمَنُوا سَبِيلًا",
+    "terjemah": "Tidakkah engkau memperhatikan orang-orang yang diberi bagian dari Kitab? Mereka percaya kepada jibt (sihir/sesembahan selain Allah) dan thaghut, serta mengatakan kepada orang-orang kafir bahwa mereka lebih benar jalannya daripada orang-orang yang beriman.",
+    "sumber": "QS. An-Nisa': 51",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/sura/4/51"
+   },
+   "faedah": "Jangan biarkan kebencian membuat kita menggadaikan prinsip kebenaran dan keadilan.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kejujuran",
+    "keadilan",
+    "akidah"
+   ],
+   "id": "ep051-01",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Betapa bahayanya rasa benci saat hati nurani rela membenarkan kesyirikan demi permusuhan.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "tokoh": "takut",
+     "stiker": [
+      "heart",
+      "storm",
+      "cloud"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Usai terusir dari Madinah, tokoh Bani Nadhir mendatangi musyrikin Makkah untuk menghasut penyerangan terhadap Rasulullah ﷺ.",
+      "label": "Hasutan Menyerang Madinah",
+      "ikon": [
+       "jejak",
+       "kabah"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "desert",
+       "path",
+       "sand"
+      ]
+     },
+     {
+      "narasi": "Saat ditanya agama mana yang lebih benar, mereka tega memuji penyembahan berhala demi menjatuhkan tauhid Nabi ﷺ.",
+      "label": "Memuji Berhala Demi Memusuhi",
+      "ikon": [
+       "timbangan",
+       "gunung"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "gathering",
+       "scales",
+       "stone"
+      ]
+     },
+     {
+      "narasi": "Allah mengecam keras dusta keji mereka yang menghalalkan segala cara hanya demi melampiaskan dendam kebencian.",
+      "label": "Kecaman Wahyu Ilahi",
+      "ikon": [
+       "quran",
+       "gulungan"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "scroll",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Jangan pernah biarkan kebencian membuat kita menggadaikan prinsip kebenaran dan keadilan.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdiri",
+     "stiker": [
+      "heart",
+      "scales",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar jadi pengingat diri",
+     "narasi": "Simpan agar jadi pengingat diri. Jagalah keadilan hati dari kebutaan rasa benci. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhoUvePPoD2/",
+   "fb": "https://www.facebook.com/reel/1654987942542914",
+   "yt": "https://youtube.com/shorts/6M_h830Wp1k",
+   "waktu_posting": "2026-12-31T22:42:33"
+  },
+  {
+   "menit": "10:25",
+   "judul_hook": "Pemimpin Cerdas yang Suka Bermusyawarah",
+   "narasi_hook": "Mengapa Rasulullah ﷺ selalu mendengarkan pendapat para sahabatnya?",
+   "latar_hook": "masjid",
+   "adegan": [
+    {
+     "narasi": "Mendengar pasukan gabungan sepuluh ribu orang menuju Madinah, Rasulullah ﷺ segera mengumpulkan para sahabat untuk bermusyawarah.",
+     "latar": "masjid"
+    },
+    {
+     "narasi": "Salman Al-Farisi radhiyallahu 'anhu yang baru saja merdeka dari perbudakan mengusulkan strategi parit dari negeri Persia bila terkepung.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Nabi ﷺ yang merupakan sosok paling bijaksana menerima ide cerdas itu tanpa memandang latar belakang asal daerah sahabatnya.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَشَاوِرْهُمْ فِي الْأَمْرِ",
+    "terjemah": "Dan bermusyawarahlah dengan mereka dalam urusan itu.",
+    "sumber": "QS. Ali 'Imran: 159",
+    "derajat_kata_ustadz": "",
+    "dari_video": true
+   },
+   "faedah": "Jangan bersikap angkuh, dengarkanlah saran baik dari siapa pun yang menyampaikannya.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "musyawarah",
+    "keteladanan",
+    "kepemimpinan"
+   ],
+   "id": "ep051-02",
+   "status": "Belum"
+  },
+  {
+   "menit": "16:15",
+   "judul_hook": "Iman Kuat Diiringi Ikhtiar Matang",
+   "narasi_hook": "Apakah tawakal berarti berdiam diri tanpa menyusun rencana?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Secara logika militer, pasukan muslimin yang hanya tiga ribu orang dan minim senjata sulit menghadapi sepuluh ribu pasukan gabungan yang bersenjata lengkap.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Rasulullah ﷺ tidak hanya berserah tanpa ikhtiar, melainkan memperhitungkan bentang alam Madinah yang terlindung bukit batu dan kebun kurma.",
+     "latar": "kebun"
+    },
+    {
+     "narasi": "Beliau memutuskan menggali parit selebar enam meter di sisi utara yang terbuka agar kuda musuh tak mampu melompat.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَأَعِدُّوا لَهُم مَّا اسْتَطَعْتُم مِّن قُوَّةٍ",
+    "terjemah": "Dan persiapkanlah untuk menghadapi mereka kekuatan apa saja yang kamu sanggupi.",
+    "sumber": "QS. Al-Anfal: 60",
+    "derajat_kata_ustadz": "",
+    "dari_video": false
+   },
+   "faedah": "Sempurnakan ikhtiar terbaik dan perhitungan matang sebelum bertawakal kepada Allah Ta'ala.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "ikhtiar",
+    "tawakal",
+    "kebijaksanaan"
+   ],
+   "id": "ep051-03",
+   "status": "Belum"
+  },
+  {
+   "menit": "21:50",
+   "judul_hook": "Doa Penenang di Tengah Kesulitan",
+   "narasi_hook": "Apa yang diucapkan Rasulullah ﷺ saat para sahabat kelelahan?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Di tengah udara dingin subuh dan ancaman kelaparan, kaum Muhajirin dan Anshar bekerja keras menggali parit.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Rasulullah ﷺ turut mengangkat tanah dan menyaksikan langsung keletihan luar biasa yang menimpa para sahabatnya.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Beliau ﷺ menghibur mereka dengan melantunkan doa bahwa hakikat kehidupan sejati hanyalah negeri akhirat yang abadi.",
+     "latar": "langit"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "اللَّهُمَّ إِنَّ العَيْشَ عَيْشُ الآخِرَهْ، فَاغْفِرْ لِلْأَنْصَارِ وَالمُهَاجِرَهْ",
+    "terjemah": "Ya Allah, sesungguhnya kehidupan yang hakiki adalah kehidupan akhirat, maka ampunilah kaum Anshar dan Muhajirin.",
+    "sumber": "HR. Bukhari no. 2834 & Muslim no. 1805",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Ingatlah akhirat di saat lelah agar hati senantiasa tabah menghadapi ujian.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kesabaran",
+    "akhirat",
+    "doa"
+   ],
+   "id": "ep051-04",
+   "status": "Belum"
+  },
+  {
+   "menit": "27:30",
+   "judul_hook": "Ganjal Perut Lapar dengan Batu",
+   "narasi_hook": "Pernahkah Anda membayangkan betapa beratnya perjuangan para sahabat?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Saat menggali parit, pasokan makanan sangat menipis hingga para sahabat harus menahan lapar selama berhari-hari.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Saking laparnya rasa perih yang melilit, para sahabat mengikatkan batu ke perut mereka agar kuat melanjutkan pekerjaan.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Bahkan manusia termulia, Rasulullah ﷺ, juga mengganjal perutnya dengan batu sebagai teladan kesabaran tanpa mengeluh.",
+     "latar": "tenda"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "فَإِذَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ شَدَّ عَلَى بَطْنِهِ حَجَرًا",
+    "terjemah": "Ternyata Rasulullah ﷺ telah mengikatkan batu pada perutnya (karena lapar).",
+    "sumber": "HR. Ahmad no. 18716",
+    "derajat_kata_ustadz": "hasan",
+    "dari_video": true
+   },
+   "faedah": "Syukuri kemudahan rezeki hari ini dengan meneladani kesabaran Rasulullah ﷺ dan para sahabat.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "kesabaran",
+    "zuhud",
+    "keteladanan"
+   ],
+   "id": "ep051-05",
+   "status": "Belum"
+  },
+  {
+   "menit": "28:00",
+   "judul_hook": "Batu Keras Hancur Seketika",
+   "narasi_hook": "Apa yang dilakukan Nabi ﷺ saat sahabat menemui jalan buntu?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Para sahabat menemui bongkahan batu raksasa di dalam parit yang tidak bisa dihancurkan dengan cangkul maupun kapak.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Mereka melaporkan kesulitan tersebut kepada Rasulullah ﷺ yang tubuhnya sedang lemah karena tiga hari belum makan.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Beliau ﷺ turun langsung ke parit, mengayunkan kapak dengan bismillah, dan batu keras itu seketika pecah berhamburan laksana pasir.",
+     "latar": "gurun"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "فَأَخَذَ المِعْوَلَ فَضَرَبَ فِي الكُدْيَةِ فَعَادَ كَثِيبًا أَهْيَلَ",
+    "terjemah": "Lalu beliau mengambil kapak dan memukul batu besar itu, maka batu itu seketika menjadi tumpukan pasir yang berhamburan.",
+    "sumber": "HR. Bukhari no. 4101",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Sertakan nama Allah dalam setiap kesulitan agar terbuka jalan keluar yang mudah.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "mukjizat",
+    "ikhtiar",
+    "pertolongan Allah"
+   ],
+   "id": "ep051-06",
+   "status": "Belum"
+  },
+  {
+   "menit": "31:50",
+   "judul_hook": "Makanan Sedikit Mengenyangkan Seribu Orang",
+   "narasi_hook": "Bagaimana hidangan seekor kambing kecil mencukupi ribuan sahabat?",
+   "latar_hook": "kota",
+   "adegan": [
+    {
+     "narasi": "Melihat Rasulullah ﷺ sangat kelaparan, Jabir bin Abdillah radhiyallahu 'anhu diam-diam meminta istrinya memasak seekor kambing kecil dan satu sha' gandum.",
+     "latar": "kota"
+    },
+    {
+     "narasi": "Jabir radhiyallahu 'anhu berbisik mengundang Nabi ﷺ bersama beberapa orang saja agar makanan yang sedikit itu cukup.",
+     "latar": "tenda"
+    },
+    {
+     "narasi": "Namun Nabi ﷺ justru memanggil seluruh seribu pekerja parit, lalu mendoakan keberkahan hingga semua makan kenyang tanpa mengurangi sisa hidangan.",
+     "latar": "masjid"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "فَأُقْسِمُ بِاللَّهِ لَقَدْ أَكَلُوا حَتَّى تَرَكُوهُ وَانْحَرَفُوا، وَإِنَّ بُرْمَتَنَا لَتَغِطُّ كَمَا هِيَ",
+    "terjemah": "Maka demi Allah, sungguh mereka semua makan sampai kenyang lalu pulang, sementara periuk kami masih mendidih penuh seperti semula.",
+    "sumber": "HR. Bukhari no. 4102",
+    "derajat_kata_ustadz": "shahih",
+    "dari_video": true
+   },
+   "faedah": "Keberkahan dari Allah Ta'ala mampu melipatgandakan hal kecil menjadi manfaat besar.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "mukjizat",
+    "berkah",
+    "sedekah"
+   ],
+   "id": "ep051-07",
+   "status": "Belum"
+  },
+  {
+   "menit": "41:10",
+   "judul_hook": "Kabar Gembira di Tengah Kepungan",
+   "narasi_hook": "Mengapa Rasulullah ﷺ tersenyum saat situasi amat mencekam?",
+   "latar_hook": "gurun",
+   "adegan": [
+    {
+     "narasi": "Saat memecahkan batu cadas dengan pukulan kapaknya, memancar kilatan cahaya yang disusul takbir oleh Rasulullah ﷺ.",
+     "latar": "gurun"
+    },
+    {
+     "narasi": "Beliau ﷺ mengabarkan kunci-kunci istana Syam, istana putih Persia, dan pintu gerbang Yaman telah diperlihatkan kepadanya.",
+     "latar": "langit"
+    },
+    {
+     "narasi": "Orang munafik mencemooh ramalan itu, namun belasan tahun kemudian seluruh janji kemenangan tersebut terbukti nyata.",
+     "latar": "kota"
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "اللهُ أَكْبَرُ! أُعْطِيتُ مَفَاتِيحَ الشَّامِ... أُعْطِيتُ مَفَاتِيحَ فَارِسَ... أُعْطِيتُ مَفَاتِيحَ اليَمَنِ",
+    "terjemah": "Allahu Akbar! Aku telah diberi kunci-kunci negeri Syam... Aku telah diberi kunci-kunci negeri Persia... Aku telah diberi kunci-kunci negeri Yaman.",
+    "sumber": "HR. Ahmad no. 18716 & An-Nasa'i dalam As-Sunan Al-Kubra no. 8820",
+    "derajat_kata_ustadz": "hasan",
+    "dari_video": true
+   },
+   "faedah": "Jangan pernah meragukan janji pertolongan Allah meski keadaan saat ini tampak mustahil.",
+   "latar_faedah": "lentera",
+   "tema": [
+    "optimisme",
+    "nubuat",
+    "pertolongan Allah"
+   ],
+   "id": "ep051-08",
+   "status": "Belum"
+  }
+ ]
+}
