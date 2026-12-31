@@ -781,7 +781,7 @@
     "kebijaksanaan"
    ],
    "id": "ep050-08",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Dalil lama 'بل نترفق به ونحسن صحبته ما بقي معنا' dan kisah Abdullah menawarkan diri membunuh ayahnya berasal dari riwayat Ibnu Ishaq yang mursal (lemah), jadi diganti. Yang shahih: Umar meminta izin membunuh Abdullah bin Ubay dan Nabi ﷺ melarang (Bukhari 3518, Muslim 2584); putranya, Abdullah, menahan ayahnya sampai mengakui bahwa dialah yang hina dan Rasulullah ﷺ yang mulia (HR. At-Tirmidzi no. 3315, hasan shahih).",
@@ -789,7 +789,79 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana sikap seorang sahabat ketika ayahnya sendiri berkhianat?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "storm",
+      "heart"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat ucapan keji gembong munafik terdengar, Umar bin Khattab radhiyallahu 'anhu meminta izin memenggalnya.",
+      "label": "Ketegasan Umar Membela Agama",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "scale",
+       "tent"
+      ]
+     },
+     {
+      "narasi": "Namun Rasulullah ﷺ melarangnya, agar orang tidak berkata beliau membunuh sahabatnya sendiri.",
+      "label": "Kebijaksanaan Mulia Rasulullah ﷺ",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "kota_malam",
+      "stiker": [
+       "lantern",
+       "night"
+      ]
+     },
+     {
+      "narasi": "Putranya, Abdullah radhiyallahu 'anhu, justru menahan ayahnya dan bersumpah tak membiarkannya kembali sebelum mengakui kehinaannya di hadapan kemuliaan Rasulullah ﷺ.",
+      "label": "Bela Rasulullah Di Atas Segalanya",
+      "ikon": [
+       "pintu",
+       "kunci"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "key"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Dahulukan loyalitas iman kepada Allah dan Rasul-Nya tanpa mengabaikan bakti kepada orang tua.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "keluarga_hangat",
+     "stiker": [
+      "light",
+      "home"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh hikmah ini.",
+     "narasi": "Simpan video penuh hikmah ini. Begitulah agungnya loyalitas iman melampaui ikatan darah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhoJLy2yZp9/",
+   "fb": "https://www.facebook.com/reel/1698262642029340",
+   "yt": "https://youtube.com/shorts/I3YMxjHHKF8",
+   "waktu_posting": "2026-12-31T21:01:33"
   }
  ]
 }
