@@ -191,11 +191,12 @@
    ],
    "dalil": {
     "jenis": "atsar",
-    "arab": "فَمَا أَعْلَمُ امْرَأَةً كَانَتْ أَعْظَمَ بَرَكَةً عَلَى قَوْمِهَا مِنْهَا",
-    "terjemah": "Maka aku tidak mengetahui ada seorang wanita yang paling besar berkahnya bagi kaumnya selain Juwairiyah.",
+    "arab": "...فَمَا رَأَيْنَا امْرَأَةً كَانَتْ أَعْظَمَ بَرَكَةً عَلَى قَوْمِهَا مِنْهَا، أُعْتِقَ فِي سَبَبِهَا مِائَةُ أَهْلِ بَيْتٍ مِنْ بَنِي الْمُصْطَلِقِ",
+    "terjemah": "...Maka kami tidak pernah melihat seorang wanita yang lebih besar berkahnya bagi kaumnya daripada dia (Juwairiyah); telah dibebaskan karenanya seratus keluarga dari Bani Al-Musthaliq.",
     "sumber": "HR. Abu Dawud no. 3931",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "hasan",
+    "penilai": "Syaikh Al-Albani",
+    "rujukan": "https://sunnah.com/abudawud:3931"
    },
    "faedah": "Satu kebaikan yang tulus dapat membuka pintu rahmat dan keberkahan bagi orang banyak.",
    "latar_faedah": "langit",
@@ -205,7 +206,89 @@
     "kebaikan"
    ],
    "id": "ep050-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Teks Arab disesuaikan dengan lafaz asli Sunan Abi Dawud no. 3931 (menggunakan lafaz 'فَمَا رَأَيْنَا'), sedangkan redaksi 'فَمَا أَعْلَمُ...' terdapat pada riwayat Musnad Ahmad no. 26265 dan Ibnu Hibban no. 4054 dengan sanad yang juga berderajat hasan. Seluruh alur kisah shahih/hasan sesuai riwayat.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Siapakah wanita yang paling banyak membawa keberkahan bagi seluruh kaumnya dalam sejarah Islam?",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "light",
+      "garden",
+      "sun"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Pernikahan Rasulullah ﷺ dengan Juwairiyah radhiyallahu 'anha seketika mengubah nasib ratusan tawanan perang.",
+      "label": "Pernikahan Penuh Berkah",
+      "ikon": [
+       "rumah",
+       "hati"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "house",
+       "heart"
+      ]
+     },
+     {
+      "narasi": "Mendengar kabar itu, para sahabat serempak membebaskan tawanan karena tak pantas menawan besan Nabi ﷺ.",
+      "label": "Pembebasan Ratusan Tawanan",
+      "ikon": [
+       "kunci",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "key",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Tersentuh oleh kemuliaan ini, kaum Bani Al-Musthaliq pun berbondong-bondong memeluk Islam dengan tulus.",
+      "label": "Hati yang Tersentuh Rahmat",
+      "ikon": [
+       "hati",
+       "lentera"
+      ],
+      "ilustrasi": "hati",
+      "stiker": [
+       "heart",
+       "lantern"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Satu kebaikan yang tulus dapat membuka pintu rahmat dan keberkahan luas bagi sesama.",
+     "ikon": [
+      "bintang"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "star",
+      "sunrise",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah penuh berkah ini",
+     "narasi": "Bagikan kisah penuh berkah ini. Jadilah pembawa kebaikan bagi orang-orang di sekitarmu. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhmOP5iSHCb/",
+   "fb": "https://www.facebook.com/reel/1758539312361948",
+   "yt": "https://youtube.com/shorts/L36L9Wi38Rc",
+   "waktu_posting": "2026-12-31T03:07:20"
   },
   {
    "menit": "14:40",

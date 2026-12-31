@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 416 video. Waktu dalam WIB, terbaru di atas.
+Total: 417 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 31 Dec 2026 10.07 | ep050-03 | Wanita Paling Berkah bagi Kaumnya | HR. Abu Dawud no. 3931 (hasan) | [IG](https://www.instagram.com/reel/DhmOP5iSHCb/) · [YouTube](https://youtube.com/shorts/L36L9Wi38Rc) · [FB](https://www.facebook.com/reel/1758539312361948) |
 | 31 Dec 2026 05.43 | ep050-02 | Tebusan Mulia untuk Juwairiyah | HR. Abu Dawud no. 3931 (hasan) | [IG](https://www.instagram.com/reel/DhlwDv_qzqk/) · [YouTube](https://youtube.com/shorts/-UNijxjY1Xk) · [FB](https://www.facebook.com/reel/1502540218730017) |
 | 31 Dec 2026 03.52 | ep049-08 | Tamu Mengobrol Hingga Larut Malam | QS. Al-Ahzab: 53 | [IG](https://www.instagram.com/reel/DhljVjsyGiX/) · [YouTube](https://youtube.com/shorts/crL61R9vHuE) · [FB](https://www.facebook.com/reel/1575404491312749) |
 | 31 Dec 2026 02.11 | ep049-07 | Sepiring Hais Mengenyangkan Ratusan Tamu | HR. Muslim no. 1428 (shahih) | [IG](https://www.instagram.com/reel/DhlXyvSs_j7/) · [YouTube](https://youtube.com/shorts/_Ez7fw2lOW8) · [FB](https://www.facebook.com/reel/1531402005537063) |
