@@ -11657,6 +11657,124 @@
    "fb": "https://www.facebook.com/reel/1531540282170685",
    "yt": "https://youtube.com/shorts/YuwwN7vsqn0",
    "waktu_posting": "2026-12-30T12:13:04"
+  },
+  {
+   "judul_hook": "Ketuk Pintu Cuma Tiga Kali?",
+   "narasi_hook": "Pernahkah kamu bertamu ke rumah seseorang, lalu mengetuk pintu berkali-kali tanpa henti sampai membuat pemilik rumah merasa tidak nyaman?",
+   "adegan": [
+    {
+     "narasi": "Padahal, Islam mengajarkan adab yang sangat mulia. Rasulullah ﷺ membimbing kita untuk meminta izin bertamu maksimal sebanyak tiga kali saja."
+    },
+    {
+     "narasi": "Caranya, ketuklah pintu secara santun seraya mengucap salam, lalu beri jeda sejenak agar tuan rumah memiliki waktu untuk bersiap menyambutmu."
+    },
+    {
+     "narasi": "Namun, jika setelah tiga kali tetap tidak ada jawaban atau belum diizinkan masuk, segeralah pulang dengan hati yang lapang."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "الِاسْتِئْذَانُ ثَلَاثٌ، فَإِنْ أُذِنَ لَكَ وَإِلَّا فَارْجِعْ",
+    "terjemah": "Meminta izin itu tiga kali. Jika engkau diberi izin (maka masuklah), dan jika tidak, maka pulanglah.",
+    "sumber": "HR. Muslim no. 2153 (lafaz hadits ini) dan HR. Bukhari no. 6245 (dengan lafaz serupa)",
+    "derajat": "shahih",
+    "penilai": "Imam Muslim dan Imam Bukhari",
+    "rujukan": "https://sunnah.com/muslim:2153c"
+   },
+   "faedah": "Yuk, amalkan adab meminta izin tiga kali demi menjaga kehormatan dan kenyamanan bersama!",
+   "tema": [
+    "adab bertamu",
+    "meminta izin",
+    "sunnah harian"
+   ],
+   "alasan": "Memiliki landasan hadits shahih yang diriwayatkan oleh Imam Bukhari dan Imam Muslim.",
+   "sumber_riset": [],
+   "id": "h096",
+   "topik": "Meminta izin tiga kali sebelum masuk",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Seringkah kamu mengetuk pintu tanpa henti hingga membuat tuan rumah risih?",
+     "ikon": [
+      "pintu"
+     ],
+     "ilustrasi": "pintu",
+     "tokoh": "berdiri",
+     "stiker": [
+      "door",
+      "house"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ membimbing kita untuk meminta izin bertamu maksimal tiga kali saja.",
+      "label": "Izin Bertamu Tiga Kali",
+      "ikon": [
+       "rumah"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "house",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Ketuklah pintu dengan santun sambil mengucap salam, lalu beri jeda agar tuan rumah sempat bersiap.",
+      "label": "Ketuk Santun Beri Jeda",
+      "ikon": [
+       "jam",
+       "pintu"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "tokoh": "berdiri",
+      "stiker": [
+       "door",
+       "clock"
+      ]
+     },
+     {
+      "narasi": "Jika setelah tiga kali tetap tidak ada jawaban, segeralah pulang dengan hati yang lapang.",
+      "label": "Pulang dengan Lapang Dada",
+      "ikon": [
+       "jejak",
+       "hati"
+      ],
+      "ilustrasi": "hati",
+      "tokoh": "berjalan",
+      "stiker": [
+       "heart",
+       "footsteps"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Amalkan adab izin tiga kali ini demi menjaga kenyamanan dan kehormatan bersama.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "tokoh": "berbagi",
+     "stiker": [
+      "heart",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Mari muliakan tuan rumah dengan adab bertamu yang indah. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/Dhmaxmso9BQ/",
+   "fb": "https://www.facebook.com/reel/1180791227689109",
+   "yt": "https://youtube.com/shorts/pb0_BB0b6fM",
+   "waktu_posting": "2026-12-31T04:56:38"
   }
  ]
 }
