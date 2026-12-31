@@ -11891,6 +11891,749 @@
    "fb": "https://www.facebook.com/reel/1562900425901374",
    "yt": "https://youtube.com/shorts/h9AzNuQwaKo",
    "waktu_posting": "2026-12-31T12:14:30"
+  },
+  {
+   "judul_hook": "Nama Paling Dicintai Allah",
+   "narasi_hook": "Tahukah kamu, ada nama yang paling dicintai Allah?",
+   "adegan": [
+    {
+     "narasi": "Nama adalah doa dan identitas yang akan dipanggil seumur hidup, jadi orang tua dianjurkan memilih nama yang baik untuk anaknya."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda bahwa nama yang paling dicintai Allah adalah Abdullah dan Abdurrahman, nama yang menunjukkan penghambaan kepada Allah."
+    },
+    {
+     "narasi": "Nabi ﷺ juga pernah mengganti nama yang maknanya buruk dengan nama yang baik, menunjukkan betapa beliau peduli pada makna sebuah nama."
+    },
+    {
+     "narasi": "Maka saat memberi nama, pilihlah nama yang bermakna indah, bukan sekadar terdengar keren."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِنَّ أَحَبَّ أَسْمَائِكُمْ إِلَى اللَّهِ عَبْدُ اللَّهِ وَعَبْدُ الرَّحْمَنِ",
+    "terjemah": "Sesungguhnya nama kalian yang paling dicintai Allah adalah Abdullah dan Abdurrahman.",
+    "sumber": "HR. Muslim no. 2132",
+    "derajat": "shahih",
+    "penilai": "Muslim",
+    "rujukan": "https://sunnah.com/muslim:2132"
+   },
+   "faedah": "Pilihkan nama yang baik dan bermakna penghambaan untuk buah hatimu.",
+   "tema": [
+    "nama anak",
+    "adab",
+    "parenting islami"
+   ],
+   "alasan": "Hadits Ibnu Umar dalam Shahih Muslim no. 2132 (islamqa.info/ar/answers/44825).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h098",
+   "topik": "Memberi nama yang baik",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "",
+   "narasi_hook": "",
+   "adegan": [],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "",
+    "terjemah": "",
+    "sumber": "",
+    "derajat": ""
+   },
+   "faedah": "",
+   "tema": [
+    "doa bercermin"
+   ],
+   "alasan": "Tidak ada riwayat shahih yang mengaitkan doa dengan bercermin. Riwayat 'kana idza nazhara fil mir'ah...' dilemahkan Al-Albani (Irwa' al-Ghalil no. 74) dan semua jalurnya lemah (islamqa.info/ar/answers/239755). Doa 'Allahumma anta hassanta khalqi fahassin khuluqi' shahih (HR. Ahmad dari Aisyah) tetapi diucapkan mutlak, tidak khusus saat bercermin. Kalau mau dipakai, topiknya sebaiknya diganti menjadi 'Doa memohon akhlak yang baik' tanpa mengaitkan dengan cermin.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h099",
+   "topik": "Bercermin dan doanya",
+   "status": "Dilewati"
+  },
+  {
+   "judul_hook": "Kalimat Ajaib Peredam Amarah",
+   "narasi_hook": "Lagi marah besar? Rasulullah ﷺ mengajarkan satu kalimat penenangnya.",
+   "adegan": [
+    {
+     "narasi": "Suatu hari ada dua orang saling mencela di dekat Rasulullah ﷺ, hingga wajah salah satunya memerah karena marah."
+    },
+    {
+     "narasi": "Nabi ﷺ bersabda, beliau tahu satu kalimat yang jika diucapkan, hilanglah marah yang ia rasakan."
+    },
+    {
+     "narasi": "Kalimat itu adalah a'udzu billahi minasy syaithanir rajim, aku berlindung kepada Allah dari setan yang terkutuk."
+    },
+    {
+     "narasi": "Sebab marah yang meledak adalah celah bagi setan, maka berlindunglah kepada Allah begitu amarah mulai naik."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "إِنِّي لَأَعْلَمُ كَلِمَةً لَوْ قَالَهَا ذَهَبَ عَنْهُ مَا يَجِدُ، لَوْ قَالَ: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+    "terjemah": "Sungguh aku tahu satu kalimat yang jika ia ucapkan, akan hilang apa yang ia rasakan. Seandainya ia mengucapkan: Aku berlindung kepada Allah dari setan yang terkutuk.",
+    "sumber": "HR. Al-Bukhari no. 3282 dan Muslim no. 2610",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:3282"
+   },
+   "faedah": "Saat amarah naik, segera ucapkan ta'awudz dan berlindunglah kepada Allah.",
+   "tema": [
+    "marah",
+    "ta'awudz",
+    "doa harian"
+   ],
+   "alasan": "Hadits Sulaiman bin Shurad, muttafaq 'alaih (Bukhari 3282, 6115; Muslim 2610).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h100",
+   "topik": "Doa ketika marah",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Dzikir Saat Masuk Pasar",
+   "narasi_hook": "Tahukah kamu, ada dzikir khusus ketika masuk pasar?",
+   "adegan": [
+    {
+     "narasi": "Pasar adalah tempat orang sibuk dengan dunia dan sering lalai dari mengingat Allah."
+    },
+    {
+     "narasi": "Rasulullah ﷺ mengajarkan, siapa yang masuk pasar lalu mengucapkan laa ilaaha illallah wahdahu laa syariika lah, lahul mulku wa lahul hamdu, yuhyii wa yumiit, wa huwa hayyun laa yamuut, biyadihil khair, wa huwa 'alaa kulli syai-in qadiir."
+    },
+    {
+     "narasi": "Allah akan menuliskan baginya sejuta kebaikan, menghapus sejuta keburukan, dan mengangkatnya sejuta derajat."
+    },
+    {
+     "narasi": "Hadits ini dinilai hasan oleh Syaikh Al-Albani, meski sebagian ulama melemahkannya."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ دَخَلَ السُّوقَ فَقَالَ: لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ وَهُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ...",
+    "terjemah": "Barang siapa masuk pasar lalu mengucapkan: Tidak ada sesembahan yang benar selain Allah semata, tiada sekutu bagi-Nya, milik-Nya kerajaan dan pujian, Dia menghidupkan dan mematikan, Dia Maha Hidup tidak mati, di tangan-Nya kebaikan, dan Dia Mahakuasa atas segala sesuatu...",
+    "sumber": "HR. At-Tirmidzi no. 3428",
+    "derajat": "hasan",
+    "penilai": "Al-Albani (Silsilah Ash-Shahihah 3139); dilemahkan Ibnu Baz, dinilai munkar oleh Al-Bukhari & Abu Hatim",
+    "rujukan": "https://islamqa.info/ar/answers/329105"
+   },
+   "faedah": "Ingat Allah di tengah keramaian pasar, jangan biarkan dunia melalaikan hatimu.",
+   "tema": [
+    "doa masuk pasar",
+    "dzikir",
+    "doa harian"
+   ],
+   "alasan": "Dihasankan Al-Albani (Silsilah Ash-Shahihah no. 3139); At-Tirmidzi menyebutnya gharib dan sebagian ulama (mis. Zubair Ali Zai) melemahkannya. Perbedaan penilaian disebut di narasi (islamqa.info/en/answers/223533).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h101",
+   "topik": "Doa ketika masuk pasar",
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Derajat hadits ini diperselisihkan tajam: At-Tirmidzi menyebutnya gharib, Al-Bukhari dan Abu Hatim menilai sebagian jalurnya munkar, Syaikh Ibnu Baz melemahkannya dari semua jalur; Al-Albani dan Syu'aib Al-Arna'uth menghasankannya. Angka keutamaan (sejuta kebaikan/derajat) bergantung pada riwayat yang diperselisihkan, jadi demi kehati-hatian tidak ditayangkan otomatis.",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": false
+  },
+  {
+   "judul_hook": "Doa Safar Agar Perjalanan Berkah",
+   "narasi_hook": "Mau bepergian jauh? Jangan lupa doa yang dibaca Rasulullah ﷺ ini.",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ jika sudah duduk di atas kendaraannya untuk safar, beliau bertakbir tiga kali."
+    },
+    {
+     "narasi": "Lalu beliau membaca: subhanalladzi sakhkhara lana hadza wa ma kunna lahu muqrinin, wa inna ila rabbina lamunqalibun, Mahasuci Allah yang menundukkan kendaraan ini untuk kami."
+    },
+    {
+     "narasi": "Kemudian beliau memohon kepada Allah kebaikan, takwa, dan amal yang diridhai dalam perjalanan itu."
+    },
+    {
+     "narasi": "Dan ketika pulang, beliau menambahkan: aayibuuna taa-ibuuna 'aabiduuna lirabbinaa haamiduun."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ، اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى...",
+    "terjemah": "Mahasuci Allah yang telah menundukkan ini untuk kami, padahal kami tidak mampu menguasainya, dan sesungguhnya kami akan kembali kepada Rabb kami. Ya Allah, kami memohon kepada-Mu dalam perjalanan kami ini kebaikan dan takwa...",
+    "sumber": "HR. Muslim no. 1342",
+    "derajat": "shahih",
+    "penilai": "Muslim",
+    "rujukan": "https://sunnah.com/muslim:1342"
+   },
+   "faedah": "Awali setiap perjalananmu dengan takbir dan doa safar yang diajarkan Nabi ﷺ.",
+   "tema": [
+    "doa safar",
+    "perjalanan",
+    "doa harian"
+   ],
+   "alasan": "Hadits Ibnu Umar, Shahih Muslim no. 1342 (dorar.net/hadith/sharh/63916).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h102",
+   "topik": "Doa safar",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Ucapkan Ini Saat Kagum",
+   "narasi_hook": "Pernah kagum melihat sesuatu milikmu? Ada kalimat yang diajarkan Al-Quran.",
+   "adegan": [
+    {
+     "narasi": "Dalam surat Al-Kahfi, Allah menceritakan pemilik dua kebun yang sombong saat melihat kebunnya yang indah."
+    },
+    {
+     "narasi": "Temannya yang beriman menasihati: mengapa saat memasuki kebunmu tidak kau ucapkan masya Allah, laa quwwata illa billah?"
+    },
+    {
+     "narasi": "Artinya, semua ini terjadi atas kehendak Allah, dan tidak ada kekuatan kecuali dengan pertolongan Allah."
+    },
+    {
+     "narasi": "Maka saat kagum pada nikmat yang kita lihat, kembalikan kekaguman itu kepada Allah, bukan kepada diri sendiri."
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَلَوْلَا إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ",
+    "terjemah": "Dan mengapa ketika engkau memasuki kebunmu tidak mengucapkan: Masya Allah, tidak ada kekuatan kecuali dengan (pertolongan) Allah.",
+    "sumber": "QS. Al-Kahfi: 39",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.com/18/39"
+   },
+   "faedah": "Biasakan ucapkan masya Allah laa quwwata illa billah saat mengagumi nikmat.",
+   "tema": [
+    "masya allah",
+    "syukur",
+    "doa harian"
+   ],
+   "alasan": "Ayat Al-Quran; tidak ada tambahan keutamaan di luar ayat.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h103",
+   "topik": "Doa ketika melihat sesuatu yang disukai",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Doa Penutup Majelis Penghapus Dosa",
+   "narasi_hook": "Habis ngobrol panjang? Tutup dengan doa ini sebelum berdiri.",
+   "adegan": [
+    {
+     "narasi": "Kadang dalam sebuah majelis atau obrolan, banyak terucap kata-kata yang sia-sia."
+    },
+    {
+     "narasi": "Rasulullah ﷺ mengajarkan, sebelum berdiri dari majelis, ucapkanlah: subhanakallahumma wa bihamdika, asyhadu an laa ilaaha illa anta, astaghfiruka wa atuubu ilaik."
+    },
+    {
+     "narasi": "Siapa yang mengucapkannya, Allah ampuni kesalahan yang terjadi di majelisnya itu."
+    },
+    {
+     "narasi": "Doa ini singkat, jadi jadikan kebiasaan setiap selesai berkumpul, rapat, atau mengobrol."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ، إِلَّا غُفِرَ لَهُ مَا كَانَ فِي مَجْلِسِهِ ذَلِكَ",
+    "terjemah": "Mahasuci Engkau ya Allah dan dengan memuji-Mu, aku bersaksi tiada sesembahan yang benar selain Engkau, aku memohon ampun dan bertaubat kepada-Mu; melainkan diampuni baginya apa yang terjadi di majelisnya itu.",
+    "sumber": "HR. At-Tirmidzi no. 3433",
+    "derajat": "shahih",
+    "penilai": "At-Tirmidzi (hasan shahih), Al-Albani (shahih)",
+    "rujukan": "https://sunnah.com/tirmidhi:3433"
+   },
+   "faedah": "Tutup setiap majelis dan obrolanmu dengan doa kafaratul majelis.",
+   "tema": [
+    "kafaratul majelis",
+    "istighfar",
+    "doa harian"
+   ],
+   "alasan": "Hadits Abu Hurairah; At-Tirmidzi: hasan shahih; dishahihkan Al-Albani (Shahih At-Tirmidzi).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h104",
+   "topik": "Doa kafaratul majelis",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Ruqyah Sunnah Saat Sakit",
+   "narasi_hook": "Saat badan sakit, apa yang dilakukan Rasulullah ﷺ?",
+   "adegan": [
+    {
+     "narasi": "Aisyah radhiyallahu 'anha menceritakan, jika Rasulullah ﷺ sakit, beliau membaca al-mu'awwidzat untuk dirinya sendiri."
+    },
+    {
+     "narasi": "Al-mu'awwidzat adalah surat-surat perlindungan, yaitu Al-Falaq dan An-Nas, lalu beliau meniup dengan tiupan lembut."
+    },
+    {
+     "narasi": "Dalam riwayat Muslim, beliau juga mengusap tubuhnya dengan tangannya."
+    },
+    {
+     "narasi": "Ketika sakit beliau semakin berat, Aisyah yang membacakannya dan mengusapkan tangan beliau ke tubuhnya."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ إِذَا اشْتَكَى يَقْرَأُ عَلَى نَفْسِهِ بِالْمُعَوِّذَاتِ وَيَنْفُثُ",
+    "terjemah": "Bahwasanya Rasulullah ﷺ apabila sakit, beliau membaca al-mu'awwidzat untuk dirinya dan meniupkannya.",
+    "sumber": "HR. Al-Bukhari no. 5016 dan Muslim no. 2192",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:5016"
+   },
+   "faedah": "Saat sakit, bacalah Al-Falaq dan An-Nas, tiupkan, lalu usap tubuhmu.",
+   "tema": [
+    "ruqyah",
+    "sakit",
+    "mu'awwidzat"
+   ],
+   "alasan": "Hadits Aisyah, muttafaq 'alaih (Bukhari 5016, Muslim 2192).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h105",
+   "topik": "Meniup dan membaca doa saat sakit",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Alhamdulillah, Senang Maupun Susah",
+   "narasi_hook": "Bagaimana Rasulullah ﷺ bersikap saat mendapat kabar senang dan kabar buruk?",
+   "adegan": [
+    {
+     "narasi": "Aisyah radhiyallahu 'anha menceritakan, jika Rasulullah ﷺ melihat sesuatu yang beliau sukai, beliau mengucapkan alhamdulillahilladzi bini'matihi tatimmush shalihat."
+    },
+    {
+     "narasi": "Artinya, segala puji bagi Allah yang dengan nikmat-Nya sempurnalah segala kebaikan."
+    },
+    {
+     "narasi": "Dan jika beliau melihat sesuatu yang tidak disukai, beliau mengucapkan alhamdulillah 'ala kulli hal, segala puji bagi Allah dalam setiap keadaan."
+    },
+    {
+     "narasi": "Jadi lisan seorang mukmin tetap memuji Allah, baik saat lapang maupun sempit."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا رَأَى مَا يُحِبُّ قَالَ: الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ، وَإِذَا رَأَى مَا يَكْرَهُ قَالَ: الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ",
+    "terjemah": "Rasulullah ﷺ jika melihat sesuatu yang beliau sukai mengucapkan: Segala puji bagi Allah yang dengan nikmat-Nya sempurnalah kebaikan-kebaikan. Dan jika melihat sesuatu yang tidak disukai mengucapkan: Segala puji bagi Allah dalam setiap keadaan.",
+    "sumber": "HR. Ibnu Majah no. 3803",
+    "derajat": "hasan",
+    "penilai": "Al-Albani (Shahih Ibnu Majah no. 3081)",
+    "rujukan": "https://dorar.net/hadith/sharh/42716"
+   },
+   "faedah": "Biasakan memuji Allah, baik saat bahagia maupun saat diuji.",
+   "tema": [
+    "alhamdulillah",
+    "syukur",
+    "dzikir"
+   ],
+   "alasan": "Dihasankan Al-Albani (Shahih Ibnu Majah no. 3081, Shahih Al-Jami' no. 4640).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h106",
+   "topik": "Mengucapkan alhamdulillah dalam setiap keadaan",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Kalimat Harta Karun Surga",
+   "narasi_hook": "Mau tahu satu kalimat yang disebut harta karun surga?",
+   "adegan": [
+    {
+     "narasi": "Abu Musa Al-Asy'ari radhiyallahu 'anhu pernah dipanggil Rasulullah ﷺ dan ditawari: maukah aku tunjukkan satu harta simpanan dari simpanan surga?"
+    },
+    {
+     "narasi": "Lalu Nabi ﷺ bersabda: ucapkanlah laa haula wa laa quwwata illa billah, tiada daya dan kekuatan kecuali dengan pertolongan Allah."
+    },
+    {
+     "narasi": "Kalimat ini adalah pengakuan bahwa kita lemah, dan hanya Allah yang mampu menolong."
+    },
+    {
+     "narasi": "Ucapkan saat menghadapi tugas berat, saat bingung, atau kapan saja sebagai dzikir harian."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "يَا عَبْدَ اللَّهِ بْنَ قَيْسٍ، قُلْ: لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، فَإِنَّهَا كَنْزٌ مِنْ كُنُوزِ الْجَنَّةِ",
+    "terjemah": "Wahai Abdullah bin Qais, ucapkanlah: Laa haula wa laa quwwata illa billah, karena kalimat itu adalah salah satu harta simpanan dari simpanan surga.",
+    "sumber": "HR. Al-Bukhari no. 6384 dan Muslim no. 2704",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/muslim:2704"
+   },
+   "faedah": "Basahi lisanmu dengan laa haula wa laa quwwata illa billah setiap hari.",
+   "tema": [
+    "hauqalah",
+    "dzikir",
+    "tawakal"
+   ],
+   "alasan": "Hadits Abu Musa Al-Asy'ari, muttafaq 'alaih (Bukhari 4205, 6384; Muslim 2704).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h107",
+   "topik": "Membaca hauqalah laa haula wa laa quwwata illa billah",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Sedikit Tapi Rutin Itu Dicintai",
+   "narasi_hook": "Merasa tidak sempat baca Al-Quran banyak? Ini kabar gembira untukmu.",
+   "adegan": [
+    {
+     "narasi": "Banyak dari kita semangat membaca Al-Quran berlembar-lembar di awal, lalu berhenti sama sekali."
+    },
+    {
+     "narasi": "Padahal Rasulullah ﷺ bersabda, amalan yang paling dicintai Allah adalah yang paling rutin walaupun sedikit."
+    },
+    {
+     "narasi": "Maka bacalah Al-Quran setiap hari, meski hanya satu halaman atau beberapa ayat."
+    },
+    {
+     "narasi": "Pilih waktu yang tetap, misalnya setelah Subuh atau sebelum tidur, supaya menjadi kebiasaan."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "أَحَبُّ الْأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ",
+    "terjemah": "Amalan yang paling dicintai Allah Ta'ala adalah yang paling terus-menerus dikerjakan walaupun sedikit.",
+    "sumber": "HR. Muslim no. 783",
+    "derajat": "shahih",
+    "penilai": "Muslim",
+    "rujukan": "https://sunnah.com/muslim:783"
+   },
+   "faedah": "Baca Al-Quran setiap hari walau sedikit, yang penting rutin.",
+   "tema": [
+    "tilawah",
+    "istiqamah",
+    "al-quran"
+   ],
+   "alasan": "Hadits Aisyah; diriwayatkan Al-Bukhari (6465) dan Muslim (783), lafazh milik Muslim. Hadits ini umum tentang amalan rutin; tidak ditambah keutamaan khusus tilawah.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h108",
+   "topik": "Membaca Al-Quran setiap hari walau sedikit",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Surat Pendek Senilai Sepertiga Quran",
+   "narasi_hook": "Ada surat pendek yang nilainya setara sepertiga Al-Quran. Tahu yang mana?",
+   "adegan": [
+    {
+     "narasi": "Seorang sahabat mendengar temannya membaca surat Al-Ikhlas berulang-ulang, lalu menceritakannya kepada Rasulullah ﷺ seolah menganggapnya sedikit."
+    },
+    {
+     "narasi": "Rasulullah ﷺ bersabda: demi Dzat yang jiwaku di tangan-Nya, sungguh surat itu sebanding dengan sepertiga Al-Quran."
+    },
+    {
+     "narasi": "Surat Al-Ikhlas berisi pemurnian tauhid, mengenal Allah Yang Maha Esa dan tempat bergantung."
+    },
+    {
+     "narasi": "Maka jangan remehkan surat pendek ini, baca dan renungkan maknanya setiap hari."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "وَالَّذِي نَفْسِي بِيَدِهِ، إِنَّهَا لَتَعْدِلُ ثُلُثَ الْقُرْآنِ",
+    "terjemah": "Demi Dzat yang jiwaku berada di tangan-Nya, sungguh surat itu sebanding dengan sepertiga Al-Quran.",
+    "sumber": "HR. Al-Bukhari no. 5013",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:5013"
+   },
+   "faedah": "Rutinkan membaca surat Al-Ikhlas sambil merenungi kandungan tauhidnya.",
+   "tema": [
+    "al-ikhlas",
+    "keutamaan surat",
+    "dzikir"
+   ],
+   "alasan": "Hadits Abu Sa'id Al-Khudri, Shahih Al-Bukhari no. 5013.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h109",
+   "topik": "Membaca surat Al-Ikhlas sepertiga Al-Quran",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Rahasia Saling Mencintai",
+   "narasi_hook": "Mau hubungan dengan saudara makin erat? Ada sunnah sederhana untuk itu.",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ mengajarkan cara sederhana menumbuhkan rasa cinta di antara sesama, yaitu saling memberi hadiah."
+    },
+    {
+     "narasi": "Beliau bersabda: tahaadau tahaabbuu, saling memberi hadiahlah kalian, niscaya kalian akan saling mencintai."
+    },
+    {
+     "narasi": "Hadiah tidak harus mahal, makanan kecil atau barang sederhana pun bisa melembutkan hati."
+    },
+    {
+     "narasi": "Berikan kepada keluarga, tetangga, atau teman, dengan niat mempererat ukhuwah."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "تَهَادَوْا تَحَابُّوا",
+    "terjemah": "Saling memberi hadiahlah kalian, niscaya kalian saling mencintai.",
+    "sumber": "HR. Al-Bukhari dalam Al-Adab Al-Mufrad no. 594",
+    "derajat": "hasan",
+    "penilai": "Al-Albani (Shahih Al-Adab Al-Mufrad no. 463; Irwa' no. 1601)",
+    "rujukan": "https://en.tohed.com/hadith/al-adab-al-mufrad/594"
+   },
+   "faedah": "Hadiahkan sesuatu hari ini kepada saudaramu, walau sederhana.",
+   "tema": [
+    "hadiah",
+    "ukhuwah",
+    "akhlak"
+   ],
+   "alasan": "Hadits Abu Hurairah; dihasankan Al-Albani (Shahih Al-Adab Al-Mufrad no. 463, Irwa' no. 1601).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h110",
+   "topik": "Saling memberi hadiah",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Ciri Orang yang Dicintai Allah",
+   "narasi_hook": "Saat disakiti, kamu pilih membalas atau memaafkan?",
+   "adegan": [
+    {
+     "narasi": "Dalam surat Ali Imran, Allah menyebut sifat orang-orang bertakwa yang dijanjikan surga seluas langit dan bumi."
+    },
+    {
+     "narasi": "Di antaranya adalah orang yang menahan amarahnya, padahal ia mampu melampiaskannya."
+    },
+    {
+     "narasi": "Lalu lebih tinggi lagi, orang yang memaafkan kesalahan orang lain."
+    },
+    {
+     "narasi": "Dan Allah menutup ayat itu dengan firman-Nya: Allah mencintai orang-orang yang berbuat baik."
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ ۗ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ",
+    "terjemah": "Dan orang-orang yang menahan amarahnya dan memaafkan (kesalahan) orang lain. Dan Allah mencintai orang-orang yang berbuat kebaikan.",
+    "sumber": "QS. Ali 'Imran: 134",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.com/3/134"
+   },
+   "faedah": "Tahan amarahmu dan maafkan saudaramu, raihlah cinta Allah.",
+   "tema": [
+    "menahan amarah",
+    "memaafkan",
+    "akhlak"
+   ],
+   "alasan": "Ayat Al-Quran (QS. Ali 'Imran: 133-134).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h111",
+   "topik": "Menahan amarah dan memaafkan",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Amanah, Perintah Langsung dari Allah",
+   "narasi_hook": "Titipan sekecil apa pun, ternyata Allah sendiri yang memerintahkan untuk dijaga.",
+   "adegan": [
+    {
+     "narasi": "Amanah bukan hanya titipan barang, tapi juga janji, rahasia, pekerjaan, dan tanggung jawab yang dipercayakan kepada kita."
+    },
+    {
+     "narasi": "Allah berfirman dalam surat An-Nisa: sesungguhnya Allah menyuruh kalian menyampaikan amanah kepada yang berhak menerimanya."
+    },
+    {
+     "narasi": "Ayat ini juga memerintahkan untuk menetapkan hukum dengan adil di antara manusia."
+    },
+    {
+     "narasi": "Maka tunaikan setiap amanah tepat waktu dan sesuai haknya, karena itu adalah perintah Allah."
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا",
+    "terjemah": "Sesungguhnya Allah menyuruh kalian menyampaikan amanah kepada yang berhak menerimanya.",
+    "sumber": "QS. An-Nisa: 58",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.com/4/58"
+   },
+   "faedah": "Jaga dan tunaikan setiap amanah yang dipercayakan kepadamu.",
+   "tema": [
+    "amanah",
+    "kejujuran",
+    "akhlak"
+   ],
+   "alasan": "Ayat Al-Quran (QS. An-Nisa: 58).",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h112",
+   "topik": "Menunaikan amanah",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
+  },
+  {
+   "judul_hook": "Bantu Saudaramu, Allah Membantumu",
+   "narasi_hook": "Mau ditolong Allah? Mulailah dengan menolong saudaramu.",
+   "adegan": [
+    {
+     "narasi": "Rasulullah ﷺ bersabda, siapa yang melepaskan satu kesusahan seorang mukmin di dunia, Allah akan melepaskan darinya satu kesusahan di hari kiamat."
+    },
+    {
+     "narasi": "Siapa yang memudahkan orang yang sedang kesulitan, Allah akan memudahkannya di dunia dan akhirat."
+    },
+    {
+     "narasi": "Dan Allah senantiasa menolong hamba-Nya selama hamba itu menolong saudaranya."
+    },
+    {
+     "narasi": "Bantuan bisa berupa tenaga, harta, waktu, atau sekadar menemani saudara yang sedang susah."
+    }
+   ],
+   "dalil": {
+    "jenis": "hadits",
+    "arab": "مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ... وَاللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ",
+    "terjemah": "Barang siapa melepaskan satu kesusahan seorang mukmin dari kesusahan dunia, Allah akan melepaskan darinya satu kesusahan dari kesusahan hari kiamat... Dan Allah senantiasa menolong hamba selama hamba itu menolong saudaranya.",
+    "sumber": "HR. Muslim no. 2699",
+    "derajat": "shahih",
+    "penilai": "Muslim",
+    "rujukan": "https://sunnah.com/muslim:2699"
+   },
+   "faedah": "Ringankan beban saudaramu hari ini, Allah akan menolongmu.",
+   "tema": [
+    "tolong-menolong",
+    "ukhuwah",
+    "akhlak"
+   ],
+   "alasan": "Hadits Abu Hurairah, Shahih Muslim no. 2699.",
+   "sumber_riset": [
+    "manual"
+   ],
+   "id": "h113",
+   "topik": "Menolong saudara yang kesulitan",
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   }
  ]
 }

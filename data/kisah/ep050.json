@@ -639,21 +639,22 @@
    "latar_hook": "gurun",
    "adegan": [
     {
-     "narasi": "Setelah dituduh berdusta oleh gembong munafik, Zaid bin Arqam radhiyallahu 'anhu mengurung diri di rumah dengan kesedihan yang amat dalam. Kaumnya sendiri mencelanya karena dianggap mencari perkara dengan tokoh munafik yang berpengaruh tersebut.",
+     "narasi": "Setelah ucapannya dibantah dengan sumpah oleh gembong munafik, Zaid bin Arqam radhiyallahu 'anhu dilanda kesedihan yang amat dalam hingga ia memilih duduk di rumahnya. Pamannya sendiri pun menegurnya karena dianggap membuat perkara.",
      "latar": "tenda"
     },
     {
-     "narasi": "Ketika Zaid sedang berjalan tertunduk lesu, Rasulullah ﷺ menghampirinya, memijit telinganya dengan penuh kasih sayang, lalu tersenyum hangat kepadanya. Zaid merasa senyuman kasih sayang Nabi ﷺ itu jauh lebih berharga daripada kehidupan dunia yang fana.",
+     "narasi": "Dalam sebuah perjalanan, ketika Zaid berjalan tertunduk karena sedih, Rasulullah ﷺ menghampirinya, menjewer lembut telinganya, lalu tersenyum kepadanya. Zaid berkata, ia tak ingin menukar momen itu sekalipun dengan hidup kekal di dunia.",
      "latar": "langit"
     }
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "إِنَّ اللَّهَ عَزَّ وَجَلَّ قَدْ صَدَّقَكَ",
-    "terjemah": "Sesungguhnya Allah 'Azza wa Jalla telah membenarkan ucapanmu, wahai Zaid.",
-    "sumber": "HR. At-Tirmidzi no. 3312",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "إِنَّ اللَّهَ قَدْ صَدَّقَكَ يَا زَيْدُ",
+    "terjemah": "Sesungguhnya Allah telah membenarkanmu, wahai Zaid.",
+    "sumber": "HR. At-Tirmidzi no. 3312; asalnya dalam Shahih Al-Bukhari no. 4901 dan Muslim no. 2772",
+    "derajat": "shahih",
+    "penilai": "At-Tirmidzi (hasan shahih); asal kisahnya di Shahihain",
+    "rujukan": "https://sunnah.com/tirmidhi:3312"
    },
    "faedah": "Hibur dan kuatkan saudaramu yang sedang terpuruk dengan senyuman serta perhatian yang tulus.",
    "latar_faedah": "lentera",
@@ -663,7 +664,15 @@
     "menghibur sesama"
    ],
    "id": "ep050-07",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Narasi disesuaikan dengan riwayat shahih: yang menegur Zaid dalam riwayat Al-Bukhari adalah pamannya; adegan Nabi ﷺ menjewer lembut telinga Zaid dan tersenyum terjadi dalam perjalanan (HR. At-Tirmidzi no. 3313, dinilai sanadnya shahih oleh Al-Albani).",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   },
   {
    "menit": "40:40",
@@ -672,21 +681,22 @@
    "latar_hook": "kota",
    "adegan": [
     {
-     "narasi": "Abdullah bin Abdullah bin Ubay radhiyallahu 'anhu adalah sahabat mulia yang sangat berbakti kepada ayahnya, sang gembong munafik. Begitu mendengar kabar kemunafikan ayahnya, ia mendatangi Rasulullah ﷺ dan menawarkan diri untuk mengeksekusi ayahnya sendiri demi menjaga akidah.",
+     "narasi": "Setelah ucapan keji gembong munafik Abdullah bin Ubay sampai kepada Rasulullah ﷺ, Umar bin Khattab radhiyallahu 'anhu meminta izin untuk memenggalnya. Namun Rasulullah ﷺ melarangnya, agar orang-orang tidak berkata bahwa Muhammad membunuh sahabatnya sendiri.",
      "latar": "tenda"
     },
     {
-     "narasi": "Rasulullah ﷺ menolak niat itu dan memilih memperlakukan ayahnya dengan lembut selama masih hidup di Madinah. Di pintu gerbang Madinah, Abdullah menghadang ayahnya dan menegaskan bahwa Rasulullah ﷺ adalah sosok yang paling mulia.",
+     "narasi": "Putranya, Abdullah bin Abdullah bin Ubay radhiyallahu 'anhu, justru berdiri membela Rasulullah ﷺ. Ia menahan ayahnya dan bersumpah tak akan membiarkannya kembali sampai sang ayah mengakui bahwa dialah yang hina, dan Rasulullah ﷺ yang mulia.",
      "latar": "kota"
     }
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "بَلْ نَتَرَفَّقُ بِهِ وَنُحْسِنُ صُحْبَتَهُ مَا بَقِيَ مَعَنَا",
-    "terjemah": "Bahkan sebaliknya, kita bersikap lembut kepadanya dan memperlakukannya dengan baik selama ia masih hidup bersama kita.",
-    "sumber": "Sirah Ibnu Hisyam",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "arab": "دَعْهُ، لَا يَتَحَدَّثُ النَّاسُ أَنَّ مُحَمَّدًا يَقْتُلُ أَصْحَابَهُ",
+    "terjemah": "Biarkan dia, jangan sampai orang-orang berbicara bahwa Muhammad membunuh sahabat-sahabatnya.",
+    "sumber": "HR. Al-Bukhari no. 3518 dan Muslim no. 2584",
+    "derajat": "shahih",
+    "penilai": "Al-Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:3518"
    },
    "faedah": "Dahulukan loyalitas iman kepada Allah dan Rasul-Nya tanpa mengabaikan bakti kepada orang tua.",
    "latar_faedah": "masjid",
@@ -696,7 +706,15 @@
     "kebijaksanaan"
    ],
    "id": "ep050-08",
-   "status": "Belum"
+   "status": "Belum",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Dalil lama 'بل نترفق به ونحسن صحبته ما بقي معنا' dan kisah Abdullah menawarkan diri membunuh ayahnya berasal dari riwayat Ibnu Ishaq yang mursal (lemah), jadi diganti. Yang shahih: Umar meminta izin membunuh Abdullah bin Ubay dan Nabi ﷺ melarang (Bukhari 3518, Muslim 2584); putranya, Abdullah, menahan ayahnya sampai mengakui bahwa dialah yang hina dan Rasulullah ﷺ yang mulia (HR. At-Tirmidzi no. 3315, hasan shahih).",
+    "sumber_cek": [
+     "manual"
+    ]
+   },
+   "layak": true
   }
  ]
 }
