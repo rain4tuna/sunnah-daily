@@ -536,11 +536,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "يَقُولُونَ لَئِنْ رَجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ",
-    "terjemah": "Mereka berkata, 'Sungguh jika kita kembali ke Madinah, orang yang kuat benar-benar akan mengusir orang yang lemah dari sana.'",
+    "arab": "يَقُولُونَ لَئِنْ رَجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ ۚ وَلِلَّهِ الْعِزَّةُ وَلِرَسُولِهِ وَلِلْمُؤْمِنِينَ وَلَٰكِنَّ الْمُنَافِقِينَ لَا يَعْلَمُونَ",
+    "terjemah": "Mereka berkata, 'Sungguh, jika kita kembali ke Madinah, pastilah orang yang kuat akan mengusir orang yang lemah dari sana.' Padahal kekuatan itu hanyalah milik Allah, Rasul-Nya, dan orang-orang mukmin, tetapi orang-orang munafik itu tidak mengetahui.",
     "sumber": "QS. Al-Munafiqun: 8",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/63?from=8&to=8"
    },
    "faedah": "Tetaplah berani berkata jujur karena Allah pasti membela orang yang berada di atas kebenaran.",
    "latar_faedah": "langit",
@@ -550,7 +551,86 @@
     "pertolongan allah"
    ],
    "id": "ep050-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana Allah membuktikan kejujuran seorang pemuda yang sempat dicap pendusta?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Zaid bin Arqam radhiyallahu 'anhu mendengar gembong munafik Abdullah bin Ubay menghasut pengikutnya agar menghentikan sedekah dan mengusir kaum Muhajirin dari Madinah. Zaid pun segera melaporkannya kepada Rasulullah ﷺ.",
+      "label": "Laporan Ucapan Berbahaya",
+      "ikon": [
+       "masjid",
+       "koin"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "coins",
+       "mosque"
+      ]
+     },
+     {
+      "narasi": "Namun, gembong munafik itu bersumpah palsu membantahnya, hingga Zaid dicela dan dianggap pendusta oleh kaumnya sendiri.",
+      "label": "Fitnah Tuduhan Dusta",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "storm",
+       "rain cloud"
+      ]
+     },
+     {
+      "narasi": "Kesedihan Zaid sirna saat Allah menurunkan Surah Al-Munafiqun dari atas langit, membenarkan kejujuran sang pemuda.",
+      "label": "Pembelaan Dari Langit",
+      "ikon": [
+       "quran",
+       "cahaya"
+      ],
+      "ilustrasi": "quran",
+      "stiker": [
+       "holy book",
+       "divine light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Tetaplah berani berkata jujur, karena Allah pasti membela orang yang berada di atas kebenaran.",
+     "ikon": [
+      "timbangan"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "scale",
+      "sunrise"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan video penuh hikmah ini.",
+     "narasi": "Bagikan video penuh hikmah ini. Kebenaran sejati takkan pernah tertukar dengan fitnah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhnuWBAt1I0/",
+   "fb": "https://www.facebook.com/reel/1176004111961659",
+   "yt": "https://youtube.com/shorts/Hq8hj7e2Qsg",
+   "waktu_posting": "2026-12-31T17:07:18"
   },
   {
    "menit": "37:15",
