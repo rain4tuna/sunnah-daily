@@ -664,7 +664,7 @@
     "menghibur sesama"
    ],
    "id": "ep050-07",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "Narasi disesuaikan dengan riwayat shahih: yang menegur Zaid dalam riwayat Al-Bukhari adalah pamannya; adegan Nabi ﷺ menjewer lembut telinga Zaid dan tersenyum terjadi dalam perjalanan (HR. At-Tirmidzi no. 3313, dinilai sanadnya shahih oleh Al-Albani).",
@@ -672,7 +672,82 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana cara Rasulullah ﷺ menghibur seorang sahabat yang sedang terluka hatinya?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Saat ucapannya dibantah gembong munafik dan ditegur pamannya, Zaid bin Arqam terpuruk hingga mengurung diri di rumah.",
+      "label": "Zaid Dirundung Kesedihan Mendalam",
+      "ikon": [
+       "rumah",
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "house",
+       "door"
+      ]
+     },
+     {
+      "narasi": "Dalam sebuah perjalanan, saat Zaid berjalan tertunduk sedih, Rasulullah ﷺ menghampiri dan menjewer lembut telinganya sambil tersenyum.",
+      "label": "Rasulullah ﷺ Menghampiri Zaid",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "kafilah",
+      "stiker": [
+       "footprint",
+       "desert",
+       "path"
+      ]
+     },
+     {
+      "narasi": "Allah pun membenarkan ucapan Zaid, hingga ia merasa momen berharga itu tak tertandingi keabadian dunia.",
+      "label": "Allah Membenarkan Ucapan Zaid",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sunrise",
+       "light",
+       "sun"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Kuatkan dan hibur saudaramu yang terpuruk dengan senyuman serta perhatian yang tulus.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "river"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video penuh teladan ini",
+     "narasi": "Simpan video penuh teladan ini agar kita bisa selalu menghadirkan ketenangan bagi sesama. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dhn-L9tBYRx/",
+   "fb": "https://www.facebook.com/reel/4842385752643725",
+   "yt": "https://youtube.com/shorts/NKpvbSoTn0I",
+   "waktu_posting": "2026-12-31T19:25:24"
   },
   {
    "menit": "40:40",

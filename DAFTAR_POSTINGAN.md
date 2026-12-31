@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 422 video. Waktu dalam WIB, terbaru di atas.
+Total: 423 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 01 Jan 2027 02.25 | ep050-07 | Cara Nabi Menghibur Sahabat Berduka | HR. At-Tirmidzi no. 3312; asalnya dalam Shahih Al-Bukhari no. 4901 dan Muslim no. 2772 (shahih) | [IG](https://www.instagram.com/reel/Dhn-L9tBYRx/) · [YouTube](https://youtube.com/shorts/NKpvbSoTn0I) · [FB](https://www.facebook.com/reel/4842385752643725) |
 | 01 Jan 2027 00.07 | ep050-06 | Pembelaan dari Langit untuk Pemuda | QS. Al-Munafiqun: 8 | [IG](https://www.instagram.com/reel/DhnuWBAt1I0/) · [YouTube](https://youtube.com/shorts/Hq8hj7e2Qsg) · [FB](https://www.facebook.com/reel/1176004111961659) |
 | 31 Dec 2026 21.21 | ep050-05 | Seruan Golongan yang Sangat Busuk | HR. Bukhari no. 4905 (shahih) | [IG](https://www.instagram.com/reel/DhnbX5QR97f/) · [YouTube](https://youtube.com/shorts/Rd7ih5Vuxjo) · [FB](https://www.facebook.com/reel/1938421257141962) |
 | 31 Dec 2026 19.14 | h097 | Jangan Asal Duduk di Majelis! | QS. Al-Mujadilah: 11 | [IG](https://www.instagram.com/reel/DhnM4vihqOl/) · [YouTube](https://youtube.com/shorts/h9AzNuQwaKo) · [FB](https://www.facebook.com/reel/1562900425901374) |
