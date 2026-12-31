@@ -11775,6 +11775,122 @@
    "fb": "https://www.facebook.com/reel/1180791227689109",
    "yt": "https://youtube.com/shorts/pb0_BB0b6fM",
    "waktu_posting": "2026-12-31T04:56:38"
+  },
+  {
+   "judul_hook": "Jangan Asal Duduk di Majelis!",
+   "narasi_hook": "Pernahkah kamu datang ke majelis ilmu dan bingung mencari tempat karena jamaah sudah begitu ramai?",
+   "adegan": [
+    {
+     "narasi": "Amalan yang diajarkan Nabi ﷺ adalah berlapang-lapang serta bersedia menyisihkan ruang duduk untuk saudara sesama muslim yang baru hadir."
+    },
+    {
+     "narasi": "Caranya, saat majelis semakin padat, segera geser posisi duduk kita dan jangan sampai egois atau menyuruh orang lain berdiri."
+    },
+    {
+     "narasi": "Keutamaannya sangat istimewa, Allah berjanji bahwa siapa yang melapangkan tempat untuk saudaranya, niscaya Allah sendiri yang akan memberi kelapangan untuknya."
+    }
+   ],
+   "dalil": {
+    "jenis": "ayat",
+    "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِذَا قِيْلَ لَكُمْ تَفَسَّحُوْا فِى الْمَجٰلِسِ فَافْسَحُوْا يَفْسَحِ اللّٰهُ لَكُمْ...",
+    "terjemah": "Wahai orang-orang yang beriman, apabila dikatakan kepadamu, 'Berlapang-lapanglah dalam majelis,' maka lapangkanlah, niscaya Allah akan memberi kelapangan untukmu...",
+    "sumber": "QS. Al-Mujadilah: 11",
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/58?from=11&to=11"
+   },
+   "faedah": "Yuk, biasakan saling melapangkan tempat duduk dengan tulus di setiap majelis ilmu.",
+   "tema": [
+    "adab majelis",
+    "berlapang tempat",
+    "majelis ilmu"
+   ],
+   "alasan": "Dalil bersumber shahih dan qath'i langsung dari firman Allah dalam Al-Qur'an Surat Al-Mujadilah ayat 11 yang secara tegas memerintahkan adab berlapang-lapang di majelis dengan janji keutamaan kelapangan dari Allah Ta'ala.",
+   "sumber_riset": [],
+   "id": "h097",
+   "topik": "Adab duduk di majelis",
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bingung mencari tempat saat datang ke majelis ilmu yang sudah begitu ramai?",
+     "ikon": [
+      "masjid"
+     ],
+     "ilustrasi": "belajar_ilmu",
+     "tokoh": "berdiri",
+     "stiker": [
+      "mosque",
+      "seat"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Nabi ﷺ mengajarkan kita untuk berlapang-lapang dan menyisihkan ruang duduk bagi saudara yang baru hadir.",
+      "label": "Lapangkan Ruang Duduk",
+      "ikon": [
+       "sajadah"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "prayer mat",
+       "hall"
+      ]
+     },
+     {
+      "narasi": "Saat majelis makin padat, segera geser posisi duduk dan jangan pernah menyuruh orang lain berdiri.",
+      "label": "Geser Duduk Tanpa Egois",
+      "ikon": [
+       "hati"
+      ],
+      "ilustrasi": "majelis",
+      "tokoh": "duduk_membaca",
+      "stiker": [
+       "cushion",
+       "floor"
+      ]
+     },
+     {
+      "narasi": "Allah berjanji, siapa yang melapangkan tempat bagi saudaranya, niscaya Allah sendiri yang akan melapangkannya.",
+      "label": "Balasan Kelapangan Dari Allah",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "taman_berkah",
+      "tokoh": "berdoa",
+      "stiker": [
+       "light",
+       "garden"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari biasakan saling melapangkan ruang duduk dengan tulus di setiap majelis ilmu.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "lentera",
+     "tokoh": "berbagi",
+     "stiker": [
+      "lamp",
+      "book"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan. Jangan ragu bergeser demi saudaramu di majelis. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/DhnM4vihqOl/",
+   "fb": "https://www.facebook.com/reel/1562900425901374",
+   "yt": "https://youtube.com/shorts/h9AzNuQwaKo",
+   "waktu_posting": "2026-12-31T12:14:30"
   }
  ]
 }

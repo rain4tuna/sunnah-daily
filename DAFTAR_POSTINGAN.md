@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 419 video. Waktu dalam WIB, terbaru di atas.
+Total: 420 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 31 Dec 2026 19.14 | h097 | Jangan Asal Duduk di Majelis! | QS. Al-Mujadilah: 11 | [IG](https://www.instagram.com/reel/DhnM4vihqOl/) · [YouTube](https://youtube.com/shorts/h9AzNuQwaKo) · [FB](https://www.facebook.com/reel/1562900425901374) |
 | 31 Dec 2026 16.00 | ep050-04 | Dzikir Singkat Bernilai Pahala Berjam-jam | HR. Muslim no. 2726 (shahih) | [IG](https://www.instagram.com/reel/Dhm2pk4B0hY/) · [YouTube](https://youtube.com/shorts/Y8vrLj9fgPA) · [FB](https://www.facebook.com/reel/2124130574960392) |
 | 31 Dec 2026 11.56 | h096 | Ketuk Pintu Cuma Tiga Kali? | HR. Muslim no. 2153 (lafaz hadits ini) dan HR. Bukhari no. 6245 (dengan lafaz serupa) (shahih) | [IG](https://www.instagram.com/reel/Dhmaxmso9BQ/) · [YouTube](https://youtube.com/shorts/pb0_BB0b6fM) · [FB](https://www.facebook.com/reel/1180791227689109) |
 | 31 Dec 2026 10.07 | ep050-03 | Wanita Paling Berkah bagi Kaumnya | HR. Abu Dawud no. 3931 (hasan) | [IG](https://www.instagram.com/reel/DhmOP5iSHCb/) · [YouTube](https://youtube.com/shorts/L36L9Wi38Rc) · [FB](https://www.facebook.com/reel/1758539312361948) |
