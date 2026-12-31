@@ -427,8 +427,9 @@
     "arab": "دَعُوهَا فَإِنَّهَا مُنْتِنَةٌ",
     "terjemah": "Tinggalkanlah seruan itu, sesungguhnya ia adalah seruan yang busuk!",
     "sumber": "HR. Bukhari no. 4905",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:4905"
    },
    "faedah": "Jauhi fanatisme kelompok dan kesukuan karena dapat merusak persaudaraan dan memicu kehancuran bersama.",
    "latar_faedah": "lentera",
@@ -438,7 +439,85 @@
     "anti fanatisme"
    ],
    "id": "ep050-05",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mengapa seruan kelompok tertentu pernah disebut sangat busuk oleh Rasulullah ﷺ?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "night"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di dekat sumur Al-Muraisi', terjadi perselisihan sepele antara seorang sahabat Muhajirin dan Anshar saat mengambil air.",
+      "label": "Perselisihan di Dekat Sumur",
+      "ikon": [
+       "sumur",
+       "tetes_air"
+      ],
+      "ilustrasi": "air",
+      "stiker": [
+       "water",
+       "well"
+      ]
+     },
+     {
+      "narasi": "Perselisihan itu membesar ketika mereka saling berteriak memanggil kaum masing-masing untuk membela kelompoknya.",
+      "label": "Seruan Membela Kelompok",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "storm",
+       "wind"
+      ]
+     },
+     {
+      "narasi": "Mendengar seruan yang memecah belah itu, Rasulullah ﷺ menegur tegas dan memerintahkan meninggalkan fanatisme jahiliyah yang amat busuk.",
+      "label": "Teguran Tegas Rasulullah ﷺ",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "light",
+       "sun"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Mari jauhi fanatisme golongan dan kesukuan agar persaudaraan kita tidak rusak dan memicu kehancuran.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "garden",
+      "river"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan video ini ke saudaramu",
+     "narasi": "Bagikan video ini ke saudaramu agar kita selalu menjaga persaudaraan tanpa fanatisme golongan. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhnbX5QR97f/",
+   "fb": "https://www.facebook.com/reel/1938421257141962",
+   "yt": "https://youtube.com/shorts/Rd7ih5Vuxjo",
+   "waktu_posting": "2026-12-31T14:21:05"
   },
   {
    "menit": "27:45",

@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 420 video. Waktu dalam WIB, terbaru di atas.
+Total: 421 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 31 Dec 2026 21.21 | ep050-05 | Seruan Golongan yang Sangat Busuk | HR. Bukhari no. 4905 (shahih) | [IG](https://www.instagram.com/reel/DhnbX5QR97f/) · [YouTube](https://youtube.com/shorts/Rd7ih5Vuxjo) · [FB](https://www.facebook.com/reel/1938421257141962) |
 | 31 Dec 2026 19.14 | h097 | Jangan Asal Duduk di Majelis! | QS. Al-Mujadilah: 11 | [IG](https://www.instagram.com/reel/DhnM4vihqOl/) · [YouTube](https://youtube.com/shorts/h9AzNuQwaKo) · [FB](https://www.facebook.com/reel/1562900425901374) |
 | 31 Dec 2026 16.00 | ep050-04 | Dzikir Singkat Bernilai Pahala Berjam-jam | HR. Muslim no. 2726 (shahih) | [IG](https://www.instagram.com/reel/Dhm2pk4B0hY/) · [YouTube](https://youtube.com/shorts/Y8vrLj9fgPA) · [FB](https://www.facebook.com/reel/2124130574960392) |
 | 31 Dec 2026 11.56 | h096 | Ketuk Pintu Cuma Tiga Kali? | HR. Muslim no. 2153 (lafaz hadits ini) dan HR. Bukhari no. 6245 (dengan lafaz serupa) (shahih) | [IG](https://www.instagram.com/reel/Dhmaxmso9BQ/) · [YouTube](https://youtube.com/shorts/pb0_BB0b6fM) · [FB](https://www.facebook.com/reel/1180791227689109) |
