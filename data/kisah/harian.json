@@ -12090,7 +12090,7 @@
    ],
    "id": "h100",
    "topik": "Doa ketika marah",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -12098,7 +12098,79 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Lagi marah besar? Rasulullah ﷺ mengajarkan satu kalimat yang bisa langsung meredakannya.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "badai",
+     "stiker": [
+      "storm",
+      "cloud"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Suatu hari, ada dua orang saling mencela di dekat Rasulullah ﷺ sampai wajahnya memerah karena amarah.",
+      "label": "Dua Orang Saling Mencela",
+      "ikon": [
+       "awan_hujan"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "cloud",
+       "ground"
+      ]
+     },
+     {
+      "narasi": "Nabi ﷺ bersabda bahwa beliau tahu satu kalimat yang sanggup melenyapkan amarah itu seketika.",
+      "label": "Satu Kalimat Penenang",
+      "ikon": [
+       "lentera"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "lamp",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Ucapkanlah ta'awudz, memohon perlindungan kepada Allah dari setan terkutuk yang memanfaatkan amarah kita.",
+      "label": "Berlindung dari Godaan Setan",
+      "ikon": [
+       "tasbih",
+       "cahaya"
+      ],
+      "ilustrasi": "doa_malam",
+      "stiker": [
+       "prayer beads",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Begitu amarah mulai naik, segera ucapkan ta'awudz agar hati kembali tenang dan terjaga.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "taman_berkah",
+     "stiker": [
+      "heart",
+      "garden"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan agar mudah diamalkan",
+     "narasi": "Simpan agar mudah diamalkan saat amarah memuncak. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dhpw6lWBgK8/",
+   "fb": "https://www.facebook.com/reel/1732392635106278",
+   "yt": "https://youtube.com/shorts/25fLYxwnW08",
+   "waktu_posting": "2027-01-01T12:08:04"
   },
   {
    "judul_hook": "Dzikir Saat Masuk Pasar",
