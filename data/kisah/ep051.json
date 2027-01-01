@@ -732,11 +732,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "اللهُ أَكْبَرُ! أُعْطِيتُ مَفَاتِيحَ الشَّامِ... أُعْطِيتُ مَفَاتِيحَ فَارِسَ... أُعْطِيتُ مَفَاتِيحَ اليَمَنِ",
-    "terjemah": "Allahu Akbar! Aku telah diberi kunci-kunci negeri Syam... Aku telah diberi kunci-kunci negeri Persia... Aku telah diberi kunci-kunci negeri Yaman.",
+    "arab": "اللهُ أَكْبَرُ، أُعْطِيتُ مَفَاتِيحَ الشَّامِ... اللهُ أَكْبَرُ، أُعْطِيتُ مَفَاتِيحَ فَارِسَ... اللهُ أَكْبَرُ، أُعْطِيتُ مَفَاتِيحَ اليَمَنِ",
+    "terjemah": "Allahu Akbar! Aku telah diberi kunci-kunci (negeri) Syam... Allahu Akbar! Aku telah diberi kunci-kunci (kerajaan) Persia... Allahu Akbar! Aku telah diberi kunci-kunci (negeri) Yaman.",
     "sumber": "HR. Ahmad no. 18716 & An-Nasa'i dalam As-Sunan Al-Kubra no. 8820",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "derajat": "hasan",
+    "penilai": "Ibnu Hajar Al-Asqalani & Syaikh Al-Albani",
+    "rujukan": "https://almanhaj.or.id/4004-bukti-kenabian-dalam-perang-khandaq.html"
    },
    "faedah": "Jangan pernah meragukan janji pertolongan Allah meski keadaan saat ini tampak mustahil.",
    "latar_faedah": "lentera",
@@ -746,7 +747,19 @@
     "pertolongan Allah"
    ],
    "id": "ep051-08",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "1. Keterangan 'Rasulullah ﷺ tersenyum' saat memukul batu cadas tidak terdapat dalam riwayat hasan (hadits al-Bara' bin 'Azib); yang shahih beliau bertakbir dan menyemangati sahabat dengan kabar gembira wahyu. Riwayat yang menyebutkan beliau tertawa/tersenyum saat mencangkul batu di parit berstatus dha'if/lemah (HR. Ahmad no. 22861 dari Sahl bin Sa'd). 2. Penggunaan kata 'ramalan' tidak tepat untuk Rasulullah ﷺ karena berkonotasi nujum/perdukunan; kata yang benar secara syar'i adalah bisyarah (kabar gembira wahyu) atau nubuat kenabian. 3. Alat pemecah batu yang digunakan adalah beliung/cangkul batu (al-mi'wal), bukan kapak pemotong kayu.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRUy17TyI_GAVfmOKE06IBgxj2YT9mlQ2JfcUFXwkFZtOvb8ebw5FHh4w5vVzz0-vt2LlQyauXzMelKQ-vNH85slS_9dVRm_NAkdR9ybJBBTe2Sn-5BwFbyhKmbN5weO3xStxJO_f1iKdZkLHLtE0EkxM7SNJymEnKQA201MJI1bB4wiHhs8rYHeRBv8t84TXtZRILKHb3HYQLJ6xuJWCnnyEpyMsDx7HVdmZvUCtXSGnjw5InvxI=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJd1OQt3BJjpaSc3ZkYFaZ9PaZFd11mZrtGT77WgzcUSvlrHWtof3PDm3fANb9geDXlp8SaSQUYEEWy0ifgFNJV-WLRKdKRKdfLIXMtVRGoZdMKX0ugZJ0eZQk7kSWqiW8OceRYpR0y-8vQw==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgbTry1Yfdlmmrtf2m4CQdzQj6njcF3_jAbYsQRuRUQsbm9cRqbvmoPakeZi5yv1T-Mhjy9tk2vN3Ihv6mx3DU2sxeuWk89j5fZ76V-GMTizmvhYOx6VVGbw==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo2OvXjwlLk0oYC8X0OwlkBZz2MYZYvLtXxv4okPWJ1qliZeybTudxpT2NH58VBqtxPQKBsil5hecUKXO5a5tUu5gzyIpHM92j4ycxxEDFR8EEd33G5E17Arf2ojxzdbh-mJsdwy3TBzEuoqyeIEqsTuFiMBTlwqItkGmjSSNP4GpA_W2IMwJZuh6S25NYXAFfEo2Jims50F73tDaFZFmj-JDb-cV-KFeN-MEcy_z3VsP1RDz8UdwA7mCLkL44Ez1OU0iMNDy2pSI_uOhKv23NH8FcvNH9KMM5Hu5Ad2aN6MKyHARh4YmqZLAsKGSAhJzM3tkFNJCbEE2KKRzh3Ali7MLcU2aVhmfY0UnHVXsVonLXXIQqBcFL4rtM9k2nAvfZdnz58yKKjnMiGYaE3ntrFU3NBl6TSFU275xFm0P-PAjw0m4ZlJpjpz27C0a-huh7_xNKNClJu9f6",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRUy17TyI_GAVfmOKE06IBgxj2YT9mlQ2JfcUFXwkFZtOvb8ebw5FHh4w5vVzz0-vt2LlQyauXzMelKQ-vNH85slS_9dVRm_NAkdR9ybJBBTe2Sn-5BwFbyhKmbN5weO3xStxJO_f1iKdZkLHLtE0EkxM7SNJymEnKQA201MJI1bB4wiHhs8rYHeRBv8t84TXtZRILKHb3HYQLJ6xuJWCnnyEpyMsDx7HVdmZvUCtXSGnjw5InvxI="
+    ]
+   },
+   "layak": false
   }
  ]
 }
