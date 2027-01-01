@@ -320,11 +320,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "اللَّهُمَّ إِنَّ العَيْشَ عَيْشُ الآخِرَهْ، فَاغْفِرْ لِلْأَنْصَارِ وَالمُهَاجِرَهْ",
-    "terjemah": "Ya Allah, sesungguhnya kehidupan yang hakiki adalah kehidupan akhirat, maka ampunilah kaum Anshar dan Muhajirin.",
+    "arab": "اللَّهُمَّ إِنَّ الْعَيْشَ عَيْشُ الْآخِرَهْ، فَاغْفِرْ لِلْأَنْصَارِ وَالْمُهَاجِرَهْ",
+    "terjemah": "Ya Allah, sesungguhnya kehidupan yang hakiki hanyalah kehidupan akhirat, maka ampunilah kaum Anshar dan Muhajirin.",
     "sumber": "HR. Bukhari no. 2834 & Muslim no. 1805",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Bukhari dan Muslim",
+    "rujukan": "https://sunnah.com/bukhari:2834"
    },
    "faedah": "Ingatlah akhirat di saat lelah agar hati senantiasa tabah menghadapi ujian.",
    "latar_faedah": "lentera",
@@ -334,7 +335,90 @@
     "doa"
    ],
    "id": "ep051-04",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apa yang diucapkan Rasulullah ﷺ saat para sahabat kelelahan luar biasa?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "fajar",
+     "stiker": [
+      "dawn",
+      "sun"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Di tengah subuh yang dingin dan ancaman lapar, kaum Muhajirin serta Anshar berjuang menggali parit.",
+      "label": "Berjuang di Tengah Kelelahan",
+      "ikon": [
+       "awan_hujan",
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "trench",
+       "cold wind",
+       "rock"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ turut mengangkat tanah dan menyaksikan langsung keletihan luar biasa para sahabatnya.",
+      "label": "Kasih Sayang Rasulullah ﷺ",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "soil",
+       "ground",
+       "footprints"
+      ]
+     },
+     {
+      "narasi": "Beliau ﷺ menghibur mereka dengan mengingatkan bahwa kehidupan sejati hanyalah akhirat yang abadi.",
+      "label": "Akhirat Adalah Kehidupan Sejati",
+      "ikon": [
+       "cahaya",
+       "bintang"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "light",
+       "stars",
+       "garden"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Ingatlah akhirat di saat lelah, agar hati kita senantiasa tabah menghadapi ujian.",
+     "ikon": [
+      "lentera"
+     ],
+     "ilustrasi": "hati",
+     "tokoh": "berdoa",
+     "stiker": [
+      "heart",
+      "lantern"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Kehidupan akhirat adalah penenang lelah kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhpckQOpfVz/",
+   "fb": "https://www.facebook.com/reel/1732553625152773",
+   "yt": "https://youtube.com/shorts/s3NPvtNrsFQ",
+   "waktu_posting": "2027-01-01T09:10:07"
   },
   {
    "menit": "27:30",
