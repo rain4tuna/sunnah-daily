@@ -11930,7 +11930,7 @@
    ],
    "id": "h098",
    "topik": "Memberi nama yang baik",
-   "status": "Belum",
+   "status": "Diposting",
    "cek": {
     "kisah_lemah": false,
     "catatan": "",
@@ -11938,7 +11938,96 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Tahukah kamu, ada dua nama yang paling dicintai oleh Allah?",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "lentera",
+     "stiker": [
+      "lantern",
+      "light"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Nama adalah doa dan identitas seumur hidup, sehingga orang tua dianjurkan memilih nama terbaik.",
+      "label": "Nama Adalah Doa",
+      "ikon": [
+       "pena",
+       "gulungan"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "tokoh": "berdoa",
+      "stiker": [
+       "pen",
+       "scroll",
+       "carpet"
+      ]
+     },
+     {
+      "narasi": "Rasulullah ﷺ bersabda bahwa nama yang paling dicintai Allah adalah Abdullah dan Abdurrahman, lambang penghambaan.",
+      "label": "Abdullah dan Abdurrahman",
+      "ikon": [
+       "kitab",
+       "cahaya"
+      ],
+      "ilustrasi": "belajar_ilmu",
+      "stiker": [
+       "book",
+       "light"
+      ]
+     },
+     {
+      "narasi": "Nabi ﷺ bahkan pernah mengganti nama yang bermakna buruk menjadi baik karena sangat peduli pada maknanya.",
+      "label": "Nabi Peduli Makna",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "masjid",
+      "stiker": [
+       "scale",
+       "dome"
+      ]
+     },
+     {
+      "narasi": "Karena itu, pilihlah nama yang bermakna indah, bukan sekadar terdengar keren di telinga.",
+      "label": "Pilih Makna Indah",
+      "ikon": [
+       "bintang",
+       "hati"
+      ],
+      "ilustrasi": "taman_berkah",
+      "tokoh": "berdiri",
+      "stiker": [
+       "star",
+       "garden"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Pilihkan nama yang baik dan bermakna penghambaan tulus untuk buah hatimu.",
+     "ikon": [
+      "cahaya"
+     ],
+     "ilustrasi": "pintu",
+     "stiker": [
+      "door",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang untuk mengingat nama yang dicintai Allah. Ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/Dho_frWiHNw/",
+   "fb": "https://www.facebook.com/reel/3433128610204995",
+   "yt": "https://youtube.com/shorts/dJr4gFCsUik",
+   "waktu_posting": "2027-01-01T04:56:32"
   },
   {
    "judul_hook": "",

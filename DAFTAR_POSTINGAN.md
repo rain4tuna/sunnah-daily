@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 426 video. Waktu dalam WIB, terbaru di atas.
+Total: 427 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 01 Jan 2027 11.56 | h098 | Nama Paling Dicintai Allah | HR. Muslim no. 2132 (shahih) | [IG](https://www.instagram.com/reel/Dho_frWiHNw/) · [YouTube](https://youtube.com/shorts/dJr4gFCsUik) · [FB](https://www.facebook.com/reel/3433128610204995) |
 | 01 Jan 2027 10.05 | ep051-03 | Iman Kuat Diiringi Ikhtiar Matang | QS. Al-Anfal: 60 | [IG](https://www.instagram.com/reel/Dhoy1q-KRcF/) · [YouTube](https://youtube.com/shorts/HkmVN60NayM) · [FB](https://www.facebook.com/reel/1158159040381277) |
 | 01 Jan 2027 05.42 | ep051-01 | Rela Puji Kesyirikan Demi Memusuhi | QS. An-Nisa': 51 | [IG](https://www.instagram.com/reel/DhoUvePPoD2/) · [YouTube](https://youtube.com/shorts/6M_h830Wp1k) · [FB](https://www.facebook.com/reel/1654987942542914) |
 | 01 Jan 2027 04.01 | ep050-08 | Dilema Bakti dan Pembelaan Agama | HR. Al-Bukhari no. 3518 dan Muslim no. 2584 (shahih) | [IG](https://www.instagram.com/reel/DhoJLy2yZp9/) · [YouTube](https://youtube.com/shorts/I3YMxjHHKF8) · [FB](https://www.facebook.com/reel/1698262642029340) |
