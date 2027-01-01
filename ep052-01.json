@@ -1,0 +1,112 @@
+{
+ "menit": "01:40",
+ "judul_hook": "Saat Ujian Berat, Iman Bertambah?",
+ "narasi_hook": "Mengapa semakin genting keadaan, iman orang beriman justru kian bertambah kuat?",
+ "latar_hook": "gurun",
+ "adegan": [
+  {
+   "narasi": "Ketika sepuluh ribu pasukan sekutu mengepung Madinah dari berbagai penjuru, kaum mukminin yang hanya berjumlah sekitar tiga ribu orang sama sekali tidak goyah.",
+   "latar": "tenda"
+  },
+  {
+   "narasi": "Mereka justru teringat janji Allah dan Rasul-Nya bahwa pertolongan senantiasa mengiringi perjuangan berat. Pemandangan bala tentara musuh yang sangat besar tidak meruntuhkan asa, melainkan kian mempertebal keimanan serta kepasrahan mereka kepada Allah Ta'ala.",
+   "latar": "langit"
+  }
+ ],
+ "dalil": {
+  "jenis": "ayat",
+  "arab": "وَلَمَّا رَأَى الْمُؤْمِنُونَ الْأَحْزَابَ قَالُوا هَٰذَا مَا وَعَدَنَا اللَّهُ وَرَسُولُهُ وَصَدَقَ اللَّهُ وَرَسُولُهُ ۚ وَمَا زَادَهُمْ إِلَّا إِيمَانًا وَتَسْلِيمًا",
+  "terjemah": "Dan ketika orang-orang mukmin melihat golongan-golongan (yang bersekutu) itu, mereka berkata, 'Inilah yang dijanjikan Allah dan Rasul-Nya kepada kita.' Dan benarlah Allah dan Rasul-Nya. Dan yang demikian itu tidaklah menambah kepada mereka kecuali keimanan dan ketundukan.",
+  "sumber": "QS. Al-Ahzab: 22",
+  "derajat": "ayat",
+  "penilai": "",
+  "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/33?from=22&to=22"
+ },
+ "faedah": "Hadapi ujian hidup dengan tawakal dan keyakinan penuh akan pertolongan Allah.",
+ "latar_faedah": "kitab",
+ "tema": [
+  "keimanan",
+  "tawakal",
+  "perang khandaq"
+ ],
+ "id": "ep052-01",
+ "status": "Belum",
+ "cek": {
+  "kisah_lemah": false,
+  "catatan": "",
+  "sumber_cek": [
+   "https://id.wikisource.org/wiki/Al-Qur%27an/Al-Ahzab"
+  ]
+ },
+ "layak": true,
+ "storyboard_ikon": {
+  "hook": {
+   "narasi": "Mengapa saat keadaan semakin genting, iman orang beriman justru bertambah kuat?",
+   "ikon": [
+    "hati"
+   ],
+   "ilustrasi": "badai",
+   "stiker": [
+    "storm",
+    "darkness"
+   ]
+  },
+  "poin": [
+   {
+    "narasi": "Ketika sepuluh ribu pasukan sekutu mengepung Madinah, tiga ribu orang beriman tidak goyah.",
+    "label": "Pengepungan Kota Madinah",
+    "ikon": [
+     "masjid",
+     "gunung"
+    ],
+    "ilustrasi": "kota_malam",
+    "stiker": [
+     "city",
+     "mountain"
+    ]
+   },
+   {
+    "narasi": "Mereka justru teringat janji Allah dan Rasul-Nya, bahwa pertolongan senantiasa menyertai perjuangan berat.",
+    "label": "Janji Pertolongan Allah",
+    "ikon": [
+     "gulungan",
+     "cahaya"
+    ],
+    "ilustrasi": "lentera",
+    "stiker": [
+     "lamp",
+     "scroll"
+    ]
+   },
+   {
+    "narasi": "Bala tentara musuh yang besar tidak meruntuhkan asa, melainkan kian mempertebal keimanan serta kepasrahan mereka.",
+    "label": "Iman dan Ketundukan Bertambah",
+    "ikon": [
+     "hati",
+     "bintang"
+    ],
+    "ilustrasi": "fajar",
+    "stiker": [
+     "sunrise",
+     "light"
+    ]
+   }
+  ],
+  "faedah": {
+   "narasi": "Hadapi setiap ujian hidup dengan tawakal dan keyakinan penuh akan pertolongan Allah.",
+   "ikon": [
+    "sajadah"
+   ],
+   "ilustrasi": "doa_malam",
+   "stiker": [
+    "prayer mat",
+    "night"
+   ]
+  },
+  "penutup": {
+   "ajakan": "Simpan video ini sekarang.",
+   "narasi": "Simpan video ini sekarang. Ujian berat hadir untuk menguatkan iman kita. Ikuti Sunnah Daily untuk kisah berikutnya."
+  }
+ },
+ "gaya_video": "pixel"
+}

@@ -1,0 +1,44 @@
+Seri: sirah
+Kisah ep051-08: Kabar Gembira di Tengah Kepungan
+   Google Search: 20 kueri, 5 sitasi
+   dilewati: 1. Keterangan 'Rasulullah ﷺ tersenyum' saat memukul batu cadas tidak terdapat dalam riwayat hasan (hadits al-Bara' bin 'Azib); yang shahih beliau bertakbir dan menyemangati sahabat dengan kabar gembira wahyu. Riwayat yang menyebutkan beliau tertawa/tersenyum saat mencangkul batu di parit berstatus dha'if/lemah (HR. Ahmad no. 22861 dari Sahl bin Sa'd). 2. Penggunaan kata 'ramalan' tidak tepat untuk Rasulullah ﷺ karena berkonotasi nujum/perdukunan; kata yang benar secara syar'i adalah bisyarah (kabar gembira wahyu) atau nubuat kenabian. 3. Alat pemecah batu yang digunakan adalah beliung/cangkul batu (al-mi'wal), bukan kapak pemotong kayu.
+Menonton episode 52: Sirah Nabawiyah #52 - Perang Khandaq-2
+Kisah ep052-01: Saat Ujian Berat, Iman Bertambah?
+   Google Search: 0 kueri, 0 sitasi
+   Google Search: 5 kueri, 1 sitasi
+   template: rotasi Lemo -> pixel — badai, kota_malam, lentera, fajar, doa_malam
+   babak: hook, poin, poin, poin, dalil, faedah, penutup
+   TTS 1/7
+   TTS 2/7
+   TTS 3/7
+   TTS 4/7
+   TTS 5/7
+   TTS 6/7
+   TTS 7/7
+   SFX: 7 efek dipasang
+   Remotion 300/2025 frame
+   Remotion 600/2025 frame
+   Remotion 900/2025 frame
+   Remotion 1200/2025 frame
+   Remotion 1500/2025 frame
+   Remotion 1800/2025 frame
+   Remotion 2025/2025 frame
+Video 67.5 detik -> hasil/ep052-01.mp4
+   percobaan 1: curl HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+   percobaan 2: HTTP 400 b'{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+   upload langsung gagal, coba lewat URL: upload gagal: percobaan 1: curl HTTP 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} | percobaan 2: HTTP 400 b'{"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}'
+Diposting ke IG: https://www.instagram.com/reel/DhqkgKhMvAO/
+Diposting ke Facebook: https://www.facebook.com/reel/1199548512826699
+Diposting ke YouTube: https://youtube.com/shorts/4f8eq8njqO4
+::warning::TikTok dilewati: kredensial TikTok (TT_ACCESS_TOKEN atau TT_CLIENT_KEY/SECRET/REFRESH_TOKEN) belum diset.
+::warning::Telegram dilewati: TG_BOT_TOKEN / TG_CHAT_ID belum diset.
+
+Simpan video ini sekarang.. Saat Ujian Berat, Iman Bertambah?
+
+Inti faedah: Hadapi ujian hidup dengan tawakal dan keyakinan penuh akan pertolongan Allah.
+
+Dalil: "Dan ketika orang-orang mukmin melihat golongan-golongan (yang bersekutu) itu, mereka berkata, 'Inilah yang dijanjikan Allah dan Rasul-Nya kepada kita.' Dan benarlah Allah dan Rasul-Nya. Dan yang demikian itu tidaklah menambah kepada mereka kecuali keimanan dan ketundukan." (QS. Al-Ahzab: 22)
+
+Disarikan dari kajian Sirah Nabawiyah Bagian 52 - Perang Khandaq-2 bersama Ust. Dr. Firanda Andirja, M.A.. Topik: sirah nabawiyah, kisah Rasulullah ﷺ, keimanan, tawakal, perang khandaq.
+
+#sunnahdaily #sirahnabawiyah #kisahnabi #keimanan #tawakal
