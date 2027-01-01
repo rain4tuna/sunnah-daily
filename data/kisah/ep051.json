@@ -441,11 +441,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "فَإِذَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ شَدَّ عَلَى بَطْنِهِ حَجَرًا",
-    "terjemah": "Ternyata Rasulullah ﷺ telah mengikatkan batu pada perutnya (karena lapar).",
-    "sumber": "HR. Ahmad no. 18716",
-    "derajat_kata_ustadz": "hasan",
-    "dari_video": true
+    "arab": "...فَإِذَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ شَدَّ عَلَى بَطْنِهِ حَجَرًا",
+    "terjemah": "...Ternyata Rasulullah ﷺ telah mengikatkan sebuah batu pada perutnya (karena lapar).",
+    "sumber": "HR. Ahmad no. 14211; asalnya dalam Shahih Al-Bukhari no. 4101",
+    "derajat": "shahih",
+    "penilai": "Syaikh Syu'aib Al-Arna'uth (dan Imam Al-Bukhari)",
+    "rujukan": "https://sunnah.com/bukhari:4101"
    },
    "faedah": "Syukuri kemudahan rezeki hari ini dengan meneladani kesabaran Rasulullah ﷺ dan para sahabat.",
    "latar_faedah": "lentera",
@@ -455,7 +456,13 @@
     "keteladanan"
    ],
    "id": "ep051-05",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Klaim bahwa 'para sahabat mengikatkan batu ke perut mereka' bersumber dari hadits Abu Thalhah (HR. At-Tirmidzi no. 2371: para sahabat mengganjal satu batu dan Nabi dua batu) yang dinilai LEMAH (dha'if) oleh Syaikh Al-Albani dan para pentahqiq. Dalam riwayat yang SHAHIH (HR. Al-Bukhari no. 4101 dan HR. Ahmad no. 14211), kaum muslimin memang menahan lapar tiga hari tanpa makanan, tetapi yang mengganjal satu batu pada perutnya hanyalah Rasulullah ﷺ (dilihat oleh Jabir bin 'Abdillah). Selain itu, nomor rujukan HR. Ahmad keliru (bukan no. 18716, melainkan no. 14211 edisi Risalah).",
+    "sumber_cek": []
+   },
+   "layak": false
   },
   {
    "menit": "28:00",
@@ -478,11 +485,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "فَأَخَذَ المِعْوَلَ فَضَرَبَ فِي الكُدْيَةِ فَعَادَ كَثِيبًا أَهْيَلَ",
-    "terjemah": "Lalu beliau mengambil kapak dan memukul batu besar itu, maka batu itu seketika menjadi tumpukan pasir yang berhamburan.",
+    "arab": "...فَأَخَذَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ المِعْوَلَ فَضَرَبَ، فَعَادَ كَثِيبًا أَهْيَلَ أَوْ أَهْيَمَ...",
+    "terjemah": "...Lalu Nabi ﷺ mengambil beliung (pemecah batu) dan memukulnya, seketika tanah berbatu keras itu berubah menjadi tumpukan pasir yang berhamburan.",
     "sumber": "HR. Bukhari no. 4101",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam al-Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:4101"
    },
    "faedah": "Sertakan nama Allah dalam setiap kesulitan agar terbuka jalan keluar yang mudah.",
    "latar_faedah": "lentera",
@@ -492,7 +500,85 @@
     "pertolongan Allah"
    ],
    "id": "ep051-06",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apa yang dilakukan Nabi ﷺ saat para sahabat menemui jalan buntu?",
+     "ikon": [
+      "kunci"
+     ],
+     "ilustrasi": "hijrah_perjalanan",
+     "stiker": [
+      "rock",
+      "key"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Para sahabat menemui batu raksasa di dalam parit yang tidak bisa dihancurkan cangkul maupun kapak.",
+      "label": "Batu Keras di Parit",
+      "ikon": [
+       "gunung"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "rock",
+       "ground"
+      ]
+     },
+     {
+      "narasi": "Mereka mengadukan kesulitan kepada Rasulullah ﷺ yang tubuhnya sedang lemah karena tiga hari belum makan.",
+      "label": "Tiga Hari Belum Makan",
+      "ikon": [
+       "roti",
+       "kalender"
+      ],
+      "ilustrasi": "lentera",
+      "stiker": [
+       "bread",
+       "calendar"
+      ]
+     },
+     {
+      "narasi": "Beliau ﷺ turun mengayunkan kapak dengan bismillah, dan batu keras itu seketika pecah laksana pasir.",
+      "label": "Hancur Laksana Pasir",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "sand",
+       "light"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Sertakan nama Allah dalam setiap kesulitan agar terbuka jalan keluar yang mudah.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "doa_malam",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Selalu ada jalan keluar bersama nama Allah. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa",
+   "ig": "https://www.instagram.com/reel/DhqARkYsP8i/",
+   "fb": "https://www.facebook.com/reel/1501714385447154",
+   "yt": "https://youtube.com/shorts/4XleKJZESGM",
+   "waktu_posting": "2027-01-01T14:22:11"
   },
   {
    "menit": "31:50",

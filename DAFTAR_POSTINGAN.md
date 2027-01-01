@@ -1,9 +1,10 @@
 # Daftar Postingan Sunnah Daily
 
-Total: 429 video. Waktu dalam WIB, terbaru di atas.
+Total: 430 video. Waktu dalam WIB, terbaru di atas.
 
 | Tayang | ID | Judul | Dalil | Link |
 |---|---|---|---|---|
+| 01 Jan 2027 21.22 | ep051-06 | Batu Keras Hancur Seketika | HR. Bukhari no. 4101 (shahih) | [IG](https://www.instagram.com/reel/DhqARkYsP8i/) · [YouTube](https://youtube.com/shorts/4XleKJZESGM) · [FB](https://www.facebook.com/reel/1501714385447154) |
 | 01 Jan 2027 19.08 | h100 | Kalimat Ajaib Peredam Amarah | HR. Al-Bukhari no. 3282 dan Muslim no. 2610 (shahih) | [IG](https://www.instagram.com/reel/Dhpw6lWBgK8/) · [YouTube](https://youtube.com/shorts/25fLYxwnW08) · [FB](https://www.facebook.com/reel/1732392635106278) |
 | 01 Jan 2027 16.10 | ep051-04 | Doa Penenang di Tengah Kesulitan | HR. Bukhari no. 2834 & Muslim no. 1805 (shahih) | [IG](https://www.instagram.com/reel/DhpckQOpfVz/) · [YouTube](https://youtube.com/shorts/s3NPvtNrsFQ) · [FB](https://www.facebook.com/reel/1732553625152773) |
 | 01 Jan 2027 11.56 | h098 | Nama Paling Dicintai Allah | HR. Muslim no. 2132 (shahih) | [IG](https://www.instagram.com/reel/Dho_frWiHNw/) · [YouTube](https://youtube.com/shorts/dJr4gFCsUik) · [FB](https://www.facebook.com/reel/3433128610204995) |
