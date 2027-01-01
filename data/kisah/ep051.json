@@ -149,11 +149,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَشَاوِرْهُمْ فِي الْأَمْرِ",
-    "terjemah": "Dan bermusyawarahlah dengan mereka dalam urusan itu.",
+    "arab": "... وَشَاوِرْهُمْ فِي الْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ ...",
+    "terjemah": "... dan bermusyawarahlah dengan mereka dalam urusan itu. Kemudian, apabila engkau telah membulatkan tekad, maka bertawakallah kepada Allah...",
     "sumber": "QS. Ali 'Imran: 159",
-    "derajat_kata_ustadz": "",
-    "dari_video": true
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/3?from=159&to=159"
    },
    "faedah": "Jangan bersikap angkuh, dengarkanlah saran baik dari siapa pun yang menyampaikannya.",
    "latar_faedah": "lentera",
@@ -163,7 +164,19 @@
     "kepemimpinan"
    ],
    "id": "ep051-02",
-   "status": "Belum"
+   "status": "Dilewati",
+   "cek": {
+    "kisah_lemah": true,
+    "catatan": "Peristiwa penggalian parit pada Perang Khandaq dan keikutsertaan Rasulullah ﷺ serta para sahabat adalah peristiwa shahih dan tsabit (HR. Al-Bukhari dan Muslim). Namun, riwayat spesifik bahwa Salman Al-Farisi yang mencetuskan ide penggalian parit dengan alasan 'kebiasaan bangsa Persia jika terkepung' tidak memiliki sanad yang shahih. Riwayat ini mursal/munqathi' dari kalangan ahli maghazi (seperti Abu Ma'syar yang dinilai dha'if) dan dibawakan oleh Ibnu Hisyam dengan shighah tamridh ('yuqaalu' / dikatakan bahwa), sebagaimana diterangkan oleh Ibnu Hajar dalam Fathul Bari (7/393) serta diteliti oleh Syaikh Muhammad bin 'Abdillah Al-'Ausyan dalam Ma Sya'a wa Lam Yatsbut fis-Sirah an-Nabawiyyah.",
+    "sumber_cek": [
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGofRTvSedj-qh5wTjEz2kby21Sn_-_X1TPQh68ADvmQCsv5t_XAXouXwWUIHuyz3WXgPauB9OROjk_LDiZnknTKJ7l29CZ5j-EJzyfsOIch3aElQr6YH0C6d9l2lLF1XdMuMMvUM4Yw8k=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHislIuDeuan4wUosKIoh_ftwX8pX1OtF2Vc30iKfCLUXng0YDRihCYp1rHiPEUfYt7ezLwKSCmPfiWHgkAA0hvjDzSXLkP1AdZrBxaVCmxMQCxEWzpKdU=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUzBLkR_oLi9sjr04FVlt0lCoIAElspxoIG_eFhGMqgxg8PesCP8VPTJxmxV6Fy-SwyWgI4KxYg_CnxTzHgbdcAw3a4hdrr-GHDbrYMqW2HGdmI1J6Zw==",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHislIuDeuan4wUosKIoh_ftwX8pX1OtF2Vc30iKfCLUXng0YDRihCYp1rHiPEUfYt7ezLwKSCmPfiWHgkAA0hvjDzSXLkP1AdZrBxaVCmxMQCxEWzpKdU=",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZwqs5AI1i-AmD2-oXCFZ24RDD7HztpEx-m1CJgUcFf1Ytq1k-gTvURZ_WIJJ4bMbPbrhdUKHbCblpf29hEODNN4rCPldcnaZJQ7ZyDX2QE2p_9RHgHsobIH6P"
+    ]
+   },
+   "layak": false
   },
   {
    "menit": "16:15",
@@ -186,11 +199,12 @@
    ],
    "dalil": {
     "jenis": "ayat",
-    "arab": "وَأَعِدُّوا لَهُم مَّا اسْتَطَعْتُم مِّن قُوَّةٍ",
-    "terjemah": "Dan persiapkanlah untuk menghadapi mereka kekuatan apa saja yang kamu sanggupi.",
+    "arab": "وَأَعِدُّوا لَهُمْ مَا اسْتَطَعْتُمْ مِنْ قُوَّةٍ...",
+    "terjemah": "Dan persiapkanlah untuk (menghadapi) mereka apa saja kekuatan yang kamu sanggupi...",
     "sumber": "QS. Al-Anfal: 60",
-    "derajat_kata_ustadz": "",
-    "dari_video": false
+    "derajat": "ayat",
+    "penilai": "",
+    "rujukan": "https://quran.kemenag.go.id/quran/per-ayat/surah/8?from=60&to=60"
    },
    "faedah": "Sempurnakan ikhtiar terbaik dan perhitungan matang sebelum bertawakal kepada Allah Ta'ala.",
    "latar_faedah": "lentera",
@@ -200,7 +214,90 @@
     "kebijaksanaan"
    ],
    "id": "ep051-03",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "Kisah Perang Ahzab (Khandaq) dengan perbandingan pasukan 3.000 berbanding 10.000 orang serta bentang alam Madinah terlindung bukit batu vulkanik (harrah) dan kebun kurma bersumber dari riwayat sirah yang mu'tamad (seperti riwayat Ibnu Ishaq dalam Sirah Ibnu Hisyam). Angka lebar parit sekitar 4,5 hingga 6 meter adalah rekonstruksi/estimasi para peneliti sejarah militer agar parit tersebut tidak dapat dilompati kuda perang.",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Apakah tawakal berarti berdiam diri tanpa menyusun rencana?",
+     "ikon": [
+      "jam"
+     ],
+     "ilustrasi": "kota_malam",
+     "stiker": [
+      "clock",
+      "night",
+      "city"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Secara logika militer, tiga ribu pasukan muslimin yang minim senjata sulit menghadapi sepuluh ribu pasukan gabungan bersenjata lengkap.",
+      "label": "Tiga Ribu Lawan Sepuluh Ribu",
+      "ikon": [
+       "timbangan"
+      ],
+      "ilustrasi": "badai",
+      "stiker": [
+       "mountain",
+       "dust",
+       "shield"
+      ]
+     },
+     {
+      "narasi": "Namun, Rasulullah ﷺ tidak berserah begitu saja, melainkan memperhitungkan bentang alam Madinah yang terlindung bukit batu dan kebun kurma.",
+      "label": "Perhitungan Bentang Alam Madinah",
+      "ikon": [
+       "pohon_kurma",
+       "gunung"
+      ],
+      "ilustrasi": "hijrah_perjalanan",
+      "stiker": [
+       "palm tree",
+       "stone",
+       "hill"
+      ]
+     },
+     {
+      "narasi": "Beliau memutuskan menggali parit selebar enam meter di sisi utara yang terbuka agar kuda musuh tak mampu melompat.",
+      "label": "Gali Parit Enam Meter",
+      "ikon": [
+       "jejak"
+      ],
+      "ilustrasi": "fajar",
+      "stiker": [
+       "trench",
+       "stone",
+       "ground"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Sempurnakan ikhtiar terbaik dan perhitungan matang sebelum bertawakal kepada Allah Ta'ala.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "light",
+      "heart",
+      "path"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Simpan video ini sekarang",
+     "narasi": "Simpan video ini sekarang. Tawakal sejati selalu berjalan bersama ikhtiar nyata. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "pixel",
+   "ig": "https://www.instagram.com/reel/Dhoy1q-KRcF/",
+   "fb": "https://www.facebook.com/reel/1158159040381277",
+   "yt": "https://youtube.com/shorts/HkmVN60NayM",
+   "waktu_posting": "2027-01-01T03:05:42"
   },
   {
    "menit": "21:50",
