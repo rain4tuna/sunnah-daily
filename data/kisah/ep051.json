@@ -601,11 +601,12 @@
    ],
    "dalil": {
     "jenis": "hadits",
-    "arab": "فَأُقْسِمُ بِاللَّهِ لَقَدْ أَكَلُوا حَتَّى تَرَكُوهُ وَانْحَرَفُوا، وَإِنَّ بُرْمَتَنَا لَتَغِطُّ كَمَا هِيَ",
-    "terjemah": "Maka demi Allah, sungguh mereka semua makan sampai kenyang lalu pulang, sementara periuk kami masih mendidih penuh seperti semula.",
+    "arab": "...وَهُمْ أَلْفٌ، فَأُقْسِمُ بِاللَّهِ لَقَدْ أَكَلُوا حَتَّى تَرَكُوهُ وَانْحَرَفُوا، وَإِنَّ بُرْمَتَنَا لَتَغِطُّ كَمَا هِيَ، وَإِنَّ عَجِينَنَا لَيُخْبَزُ كَمَا هُوَ...",
+    "terjemah": "...dan mereka berjumlah seribu orang. Maka demi Allah, sungguh mereka semua makan sampai kenyang lalu pergi, sementara periuk kami masih mendidih penuh seperti semula dan adonan tepung kami masih terus dibuat roti seperti semula.",
     "sumber": "HR. Bukhari no. 4102",
-    "derajat_kata_ustadz": "shahih",
-    "dari_video": true
+    "derajat": "shahih",
+    "penilai": "Imam Bukhari",
+    "rujukan": "https://sunnah.com/bukhari:4102"
    },
    "faedah": "Keberkahan dari Allah Ta'ala mampu melipatgandakan hal kecil menjadi manfaat besar.",
    "latar_faedah": "lentera",
@@ -615,7 +616,100 @@
     "sedekah"
    ],
    "id": "ep051-07",
-   "status": "Belum"
+   "status": "Diposting",
+   "cek": {
+    "kisah_lemah": false,
+    "catatan": "",
+    "sumber_cek": []
+   },
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Bagaimana hidangan seekor kambing kecil sanggup mengenyangkan seribu orang pekerja parit?",
+     "ikon": [
+      "piring"
+     ],
+     "ilustrasi": "hidangan",
+     "stiker": [
+      "plate",
+      "food"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Melihat Rasulullah ﷺ kelaparan, Jabir diam-diam meminta istrinya memasak kambing kecil dan sedikit gandum.",
+      "label": "Niat Tulus Menjamu Nabi",
+      "ikon": [
+       "rumah",
+       "roti"
+      ],
+      "ilustrasi": "keluarga_hangat",
+      "stiker": [
+       "house",
+       "bread",
+       "wheat"
+      ]
+     },
+     {
+      "narasi": "Jabir berbisik mengundang beliau bersama beberapa sahabat saja, agar hidangan sederhana itu mencukupi.",
+      "label": "Undangan Terbatas Sahabat",
+      "ikon": [
+       "pintu"
+      ],
+      "ilustrasi": "pintu",
+      "stiker": [
+       "door",
+       "house"
+      ]
+     },
+     {
+      "narasi": "Namun Rasulullah ﷺ justru memanggil seribu pekerja parit dan mendoakan keberkahan atas makanan tersebut.",
+      "label": "Seruan Penuh Berkah",
+      "ikon": [
+       "cahaya"
+      ],
+      "ilustrasi": "majelis",
+      "stiker": [
+       "light",
+       "field"
+      ]
+     },
+     {
+      "narasi": "Mukjizat terjadi, seluruh sahabat makan hingga kenyang, sementara adonan dan periuk tetap penuh melimpah.",
+      "label": "Seribu Sahabat Kenyang",
+      "ikon": [
+       "roti",
+       "piring"
+      ],
+      "ilustrasi": "taman_berkah",
+      "stiker": [
+       "bread",
+       "plate",
+       "pot"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Yakinlah, keberkahan dari Allah Ta'ala sanggup melipatgandakan hal kecil menjadi manfaat luar biasa.",
+     "ikon": [
+      "hati"
+     ],
+     "ilustrasi": "hati",
+     "stiker": [
+      "heart",
+      "light"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Bagikan kisah penuh berkah ini",
+     "narasi": "Bagikan kisah penuh berkah ini. Rezeki kecil pun melimpah saat berkah Allah hadir. Ikuti Sunnah Daily untuk kisah berikutnya."
+    }
+   },
+   "gaya_video": "glossy",
+   "ig": "https://www.instagram.com/reel/DhqVcwohki5/",
+   "fb": "https://www.facebook.com/reel/30758727973715446",
+   "yt": "https://youtube.com/shorts/bYjJftLG-20",
+   "waktu_posting": "2027-01-01T17:27:38"
   },
   {
    "menit": "41:10",
