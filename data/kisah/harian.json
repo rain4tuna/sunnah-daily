@@ -12266,7 +12266,56 @@
      "manual"
     ]
    },
-   "layak": true
+   "layak": true,
+   "storyboard_ikon": {
+    "hook": {
+     "narasi": "Mau bepergian jauh? Jangan lupa doa yang dibaca Rasulullah ﷺ ini.",
+     "ikon": [
+      "lentera"
+     ]
+    },
+    "poin": [
+     {
+      "narasi": "Rasulullah ﷺ jika sudah duduk di atas kendaraannya untuk safar, beliau bertakbir tiga kali.",
+      "label": "",
+      "ikon": [
+       "kitab"
+      ]
+     },
+     {
+      "narasi": "Lalu beliau membaca: subhanalladzi sakhkhara lana hadza wa ma kunna lahu muqrinin, wa inna ila rabbina lamunqalibun, Mahasuci Allah yang menundukkan kendaraan ini untuk kami.",
+      "label": "",
+      "ikon": [
+       "kitab"
+      ]
+     },
+     {
+      "narasi": "Kemudian beliau memohon kepada Allah kebaikan, takwa, dan amal yang diridhai dalam perjalanan itu.",
+      "label": "",
+      "ikon": [
+       "kitab"
+      ]
+     },
+     {
+      "narasi": "Dan ketika pulang, beliau menambahkan: aayibuuna taa-ibuuna 'aabiduuna lirabbinaa haamiduun.",
+      "label": "",
+      "ikon": [
+       "kitab"
+      ]
+     }
+    ],
+    "faedah": {
+     "narasi": "Faedahnya, Awali setiap perjalananmu dengan takbir dan doa safar yang diajarkan Nabi ﷺ.",
+     "ikon": [
+      "hati"
+     ]
+    },
+    "penutup": {
+     "ajakan": "Tulis Aamiin di komentar",
+     "narasi": "Tulis aamiin di komentar, dan ikuti Sunnah Daily untuk sunnah berikutnya."
+    }
+   },
+   "gaya_video": "sketsa"
   },
   {
    "judul_hook": "Ucapkan Ini Saat Kagum",
